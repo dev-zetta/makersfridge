@@ -57,7 +57,7 @@ button:hover { border-color: var(--primary-strong); background: var(--primary-st
 .topbar-primary { display: flex; min-width: 0; align-items: center; gap: 1rem; }
 .topbar nav, .topbar nav form { display: flex; align-items: center; gap: 1rem; margin: 0; }
 .brand { display: inline-flex; align-items: center; gap: .65rem; color: var(--ink); font-size: 1.05rem; font-weight: 800; text-decoration: none; white-space: nowrap; }
-.brand-mark { display: grid; width: 2rem; aspect-ratio: 1; place-items: center; border-radius: .4rem; background: var(--primary); color: #fff; }
+.brand-mark { width: 2.5rem; height: auto; flex: none; }
 .global-region { display: block; margin: 0; }
 .global-region label { display: flex; align-items: center; gap: .45rem; font-size: .78rem; white-space: nowrap; }
 .global-region select { width: auto; min-height: 2.25rem; padding: .35rem 2rem .35rem .65rem; font-size: .88rem; font-weight: 700; }
@@ -383,7 +383,7 @@ dialog::backdrop { background: #101713aa; }
 }
 
 @media (max-width: 34rem) {
-  .topbar-primary { width: 100%; justify-content: space-between; gap: .5rem; }
+  .topbar-primary { width: 100%; flex-wrap: wrap; justify-content: space-between; gap: .5rem; }
   .global-region label > span { display: none; }
   .topbar nav { width: 100%; justify-content: flex-end; }
   .layout { padding: .75rem; }

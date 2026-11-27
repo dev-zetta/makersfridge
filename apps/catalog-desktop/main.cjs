@@ -139,6 +139,7 @@ async function startApplication() {
     autoHideMenuBar: true,
     backgroundColor: '#f4f1ea',
     title: "Maker's Fridge",
+    icon: path.join(process.resourcesPath, 'makersfridge-logo.png'),
     webPreferences: {
       contextIsolation: true,
       devTools: false,

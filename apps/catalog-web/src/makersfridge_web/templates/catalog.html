@@ -3,7 +3,13 @@
 {% block body_class %}catalog-page{% endblock %}
 {% block shell %}
 <header class="topbar">
-  <div class="topbar-primary"><a class="brand" href="/?region={{ filters.region }}" aria-label="Maker's Fridge catalog home"><span class="brand-mark" aria-hidden="true">M</span><span>Maker's Fridge</span></a>{{ region_switcher() }}</div>
+  <div class="topbar-primary">
+    <a class="brand" href="/?region={{ filters.region }}" aria-label="Maker's Fridge catalog home">
+      <img class="brand-mark" src="{{ url_for('static', path='/makersfridge-logo.png') }}" alt="" width="1390" height="1132">
+      <span>Maker's Fridge</span>
+    </a>
+    {{ region_switcher() }}
+  </div>
   <nav aria-label="Account navigation"><a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
 </header>
 <main class="layout" id="catalog-layout">

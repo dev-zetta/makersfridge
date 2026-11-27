@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Maker's Fridge{% endblock %}</title>
+  <link rel="icon" type="image/png" href="{{ url_for('static', path='/makersfridge-logo.png') }}">
   <link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
 </head>
 <body class="{% block body_class %}auth-page{% endblock %}">

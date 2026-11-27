@@ -1,0 +1,164 @@
+# Maintain the catalog
+
+## Set up a checkout
+
+On Ubuntu, Debian, Arch Linux, or Fedora, run this from the repository root.
+
+```bash
+./setup.sh
+```
+
+The script installs system prerequisites, Git LFS, `uv`, Python 3.12, and the project
+environment. It downloads and validates the LFS archive. It is safe to run again. Use
+`--skip-lfs-pull` for a metadata-only checkout, `--runtime-only` to skip development
+dependencies, or `--with-docker` to set up Docker for the web app. See `./setup.sh --help`
+for options.
+
+After upgrading a checkout from Maker's Supply Archive, run
+`uv sync --all-packages --extra dev` for the renamed Python packages and commands. Reinstall
+the `makersfridge-cad` folder if you use an installed [CAD skill](../skills/README.md).
+Existing `MAKERS_SUPPLY_*` web settings remain accepted, with `MAKERSFRIDGE_*` taking
+precedence. The Docker launcher can reuse an existing default state volume and container.
+See the [web app guide](../apps/catalog-web/README.md#backup-restore-and-upgrades) for
+backup and rollback.
+
+## Refresh and export data
+
+The default `sync` refreshes Bambu's regional catalog. This example checks US metadata,
+validates the checkout, builds SQLite, and exports one product's files. The full validation
+and export steps expect the LFS snapshot to be present.
+
+```bash
+uv run makersfridge sync --metadata-only --region us
+uv run makersfridge validate
+uv run makersfridge build-db
+uv run makersfridge materialize ia005-power-distribution-board-pdb-4-channels --output ./export
+```
+
+Synchronization stages changes in `.staging/` and promotes validated results. Use `--resume`
+to keep verified pages and partial downloads from a matching interrupted run. A completed
+run starts a fresh scan. Use `--dry-run` to keep tracked data intact or `--max-products` to
+limit a smoke test. Run `uv run makersfridge --help` for command details.
+
+Run a complete eight-region refresh before relying on regional subtotals. Prices retain
+their source currencies. Subtotals exclude shipping and taxes and do not convert currencies.
+The app excludes legacy offers with region/currency mismatches.
+
+```bash
+uv run makersfridge sync --metadata-only --resume
+uv run makersfridge validate --no-check-blobs
+uv run makersfridge build-db
+```
+
+## Import reviewed supplier records
+
+Choose suppliers explicitly, then rebuild the read-only catalog database. Omit `--region`
+for supplier-only imports.
+
+```bash
+uv run makersfridge sync --supplier bigtreetech --supplier biqu --resume
+uv run makersfridge sync --supplier waveshare --resume
+uv run makersfridge sync --supplier raspberry-pi --supplier espressif --resume
+uv run makersfridge sync --supplier noctua --supplier freecad-library --supplier generic-pc --resume
+uv run makersfridge sync --supplier openbuilds --resume
+uv run makersfridge build-db
+```
+
+`--supplier all` includes Bambu and the other suppliers. Use `--metadata-only` for metadata
+and download links, `--dry-run` to review changes, or `--product-id btt-skr-mini-e3-v3-0`
+with its supplier for a focused import. Completed imports fetch fresh metadata and reuse
+archived CAD. Use `--refresh-assets` to recheck mutable download URLs and replace extracted
+members. It requires binary downloads.
+
+Imports change only the selected product records and preserve stable IDs and saved
+references. An incomplete or failed import does not retire supplier products. Bambu
+reconciliation and backfills stay scoped to its own records. See
+[catalog coverage and sources](catalog-sources.md) for reference scope and provenance.
+
+## Repair the archive from cached pages
+
+- `uv run makersfridge backfill-metadata` reparses the canonical cached storefront page for
+  each product. It recovers overview text, specification tables, package contents, and
+  reviewed categories without new network requests. Use `--check` to preview changes in CI
+  or before promotion.
+- `uv run makersfridge backfill-assets` audits cached pages in `.staging/pages` for missed
+  CAD archives, direct models, PDFs, and other files. Review the discovery results, then run
+  `uv run makersfridge backfill-assets --download --resume` to archive them through the
+  validated pipeline. It does not refetch the cached storefront page or bypass current
+  `robots.txt` restrictions.
+- Either backfill accepts `--product-id <stable-id>` for a focused repair.
+- `uv run makersfridge process-images` backfills derived 800×800 images. Binary
+  synchronization produces them automatically. Processing preserves originals, removes the
+  known dark title bar only after detecting its border transition, and uses
+  aspect-preserving resize and centered padding. The metadata records dimensions, crop
+  height, algorithm version, parent asset, and source hash.
+
+## Files and validation
+
+| Path | Purpose |
+| --- | --- |
+| `data/products/*.json` | Authoritative, stable product records |
+| `data/blobs/sha256/` | Deduplicated files tracked by Git LFS |
+| `data/runs/latest.json` | Manifest of the latest material update |
+| [`reports/latest.md`](../reports/latest.md) | Human-readable update report |
+| [`config/aliases.json`](../config/aliases.json) | Reviewed cross-region identity overrides |
+| [`config/categories.json`](../config/categories.json) and [`config/catalog_overrides.json`](../config/catalog_overrides.json) | Category rules and per-product overrides |
+| [`apps/catalog-web/`](../apps/catalog-web/) | Web catalog and private parts-list service |
+
+Build SQLite reproducibly from the JSON. Releases include the database, and routine catalog
+updates do not commit a generated copy. Web and desktop apps keep saved user data in a
+separate database.
+
+Install and initialize Git LFS before binary synchronization. The default preflight budget
+is 5 GiB total and 500 MiB per file.
+
+```bash
+git lfs install
+uv run makersfridge lfs-preflight
+```
+
+Review the update report, preflight result, and the account's LFS storage and bandwidth
+quota before merging automated updates.
+
+The archive client checks `robots.txt` and starts requests to a host at least two seconds
+apart plus up to one second of jitter by default. It honors stricter source rates, including
+Waveshare's one request per minute. Retries back off exponentially and honor `Retry-After`.
+Downloads are checked against hashes and MIME signatures. ZIP extraction limits file sizes
+and compression ratios and checks for symlinks and path traversal. RAR and 7z files are kept
+as archives. A Bambu record is retired only after it is missing from every successfully
+checked region twice.
+
+When a source exceeds safety or LFS budgets, its metadata keeps a `rejection_reason` and no
+blob. For raster files with incorrect declared types, preserve the official filename and
+declared type in metadata and use the detected type for storage. Reject type mismatches in
+archives, models, and documents. See the [third-party notices](../NOTICE.md) and
+[mirror distribution policy](../RELEASE.md#public-mirror-distribution-policy) for rights
+handling.
+
+## Build and publish
+
+Use the [contributor guide](../CONTRIBUTING.md) for Python validation, the
+[web app guide](../apps/catalog-web/README.md#frontend-development-and-tests) for the
+frontend, and the [release guide](../RELEASE.md#acceptance-and-provenance) for acceptance
+checks. Node.js 22 is needed to rebuild the frontend or run its browser tests. The committed
+frontend bundle runs without it.
+
+The [standalone builder](../apps/catalog-web/README.md#portable-standalone-build) bundles
+the app and data by default. `--no-archive` leaves only the unpacked app in
+`dist/standalone/`. To build a split release, pass `--layout split` to the app builder and
+generate matching shared data packs with the following command.
+
+```bash
+uv run python scripts/build-data-packs.py --revision "$(git rev-parse HEAD)"
+```
+
+The built app and its data must use the same revision. Each shared pack is at most
+1,800,000,000 bytes. Local bundled builds keep `catalog.sqlite` and `assets/` together with
+the app.
+
+The reusable test workflow covers both Python suites, browser tests, lint and type checks,
+full catalog validation, LFS preflight, and container startup, backup, and restore. The
+candidate workflow tests four app targets against a shared snapshot and attaches checksums
+and evidence to an unpublished draft. Publication is a separate maintainer action. Weekly
+sync runs Sunday at 04:17 UTC and opens update proposals from `automation/catalog-sync` for
+review.

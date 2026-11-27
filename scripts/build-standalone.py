@@ -72,6 +72,7 @@ def build_electron_shell(project_root: Path, workspace: Path, backend: Path) -> 
 
     electron_output = workspace / "electron-dist"
     config = workspace / "electron-builder.json"
+    logo = project_root / "apps/catalog-web/src/makersfridge_web/static/makersfridge-logo.png"
     atomic_write(
         config,
         json.dumps(
@@ -80,12 +81,16 @@ def build_electron_shell(project_root: Path, workspace: Path, backend: Path) -> 
                 "productName": "Maker's Fridge",
                 "asar": True,
                 "npmRebuild": False,
+                "icon": str(logo),
                 "directories": {
                     "app": str(desktop),
                     "output": str(electron_output),
                 },
                 "files": ["main.cjs", "package.json"],
-                "extraResources": [{"from": str(backend), "to": "backend"}],
+                "extraResources": [
+                    {"from": str(backend), "to": "backend"},
+                    {"from": str(logo), "to": "makersfridge-logo.png"},
+                ],
                 "linux": {
                     "category": "Utility",
                     "executableName": "makersfridge",
