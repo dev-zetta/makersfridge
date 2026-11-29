@@ -10,7 +10,7 @@ import { parseArgs } from 'node:util';
 const HELP = `EA028 bearing housing with Extrudo's actual headless kernel (Node 24+).
 Usage: node extrudo_bearing_housing.mjs --extrudo SOURCE_CHECKOUT
        --reference VERIFIED_CATALOG_EXPORT --output NEW_DIRECTORY
-The output parent must exist. Run pnpm install and pnpm wasm in Extrudo first.
+Use a trusted Extrudo checkout with a prepared runtime. The output parent must exist.
 This example checks the catalog's EA028 source table and EU 2PCS variant.
 All housing dimensions and clearances are prototype design choices.`;
 
@@ -75,7 +75,7 @@ async function main() {
   assert.equal(step.byteLength, asset.size);
   assert.equal(hash(step), asset.sha256, 'Reference bytes have changed since catalog export');
 
-  // Absolute entrypoints work from an installed skill outside pnpm's workspace.
+  // Absolute entrypoints work when this example runs outside Extrudo's workspace.
   await import(pathToFileURL(join(runtime, 'scripts/ts-import.mjs')).href);
   const load = (path) => import(pathToFileURL(join(runtime, path)).href);
   const [{ Design }, { addAttachment }, { writeArchive }, { openDesign }, kernel] = await Promise.all([

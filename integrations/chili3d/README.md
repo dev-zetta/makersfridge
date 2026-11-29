@@ -40,5 +40,5 @@ owns the document; save before closing. Server state/logs live in
 `~/.local/state/makersfridge/chili3d-0.8.0/`. Stop the bridge with
 `chili3d-mcp stop`; it is started on demand rather than at login.
 
-The portable catalog skill's [Chili3D guide](../../skills/makersfridge-cad/references/chili3d.md)
-explains unmodified upstream installations as well as this optional transfer route.
+The [Chili3D integration guide](../cad/chili3d.md) covers the developer-run example
+with both unmodified upstream installations and this optional transfer route.

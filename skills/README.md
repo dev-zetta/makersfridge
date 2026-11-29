@@ -13,28 +13,29 @@ separately. Metadata-only checkouts work for lookup; exporting requires real fil
 
 ## Install
 
-Copy the entire `skills/makersfridge-cad` folder, including its scripts and references,
-into your agent's skills directory. From this repository, choose one destination:
+Download the [reviewed CAD skill v1.4.1](https://github.com/dev-zetta/makersfridge/releases/tag/makersfridge-cad-v1.4.1)
+or use the commands below to build it from this checkout. Scan the ZIP before
+installation. Extract its `makersfridge-cad` directory, including its helper
+and reference guide, into your agent's skills directory.
 
 | Agent | Per-project destination | Personal destination |
 | --- | --- | --- |
 | Codex | `<cad-project>/.agents/skills/makersfridge-cad` | `~/.agents/skills/makersfridge-cad` |
 | Claude Code | `<cad-project>/.claude/skills/makersfridge-cad` | `~/.claude/skills/makersfridge-cad` |
-| Other Agent Skills clients | Follow the client's skill-directory setting | Copy this same complete folder |
+| Other Agent Skills clients | Follow the client's skill-directory setting | Extract the same complete folder |
 
-For example, to install for a new Claude Code project on Linux/macOS, run from
-this repository, replacing `/path/to/cad-project` with your CAD project:
+For example, to install a locally built ZIP for a new Claude Code project on
+Linux or macOS, run from this repository after the scan:
 
 ```bash
 mkdir -p /path/to/cad-project/.claude/skills
-cp -R skills/makersfridge-cad /path/to/cad-project/.claude/skills/
+unzip -n dist/agent-skills/makersfridge-cad.zip -d /path/to/cad-project/.claude/skills
 ```
 
-For Codex use `.agents/skills` in the same commands. Check for an existing same-named
-folder before copying; review upgrades rather than nesting or merging skill versions.
-On Windows, copy the folder with Explorer or PowerShell to the corresponding path.
-Some older Codex clients use `~/.codex/skills`; follow that client's discovered
-skill location. Start a new session if the client has not discovered the new skill.
+For Codex use `.agents/skills` in the same commands. For an upgrade, replace
+the old skill directory as a unit to remove obsolete scripts. On Windows, extract
+the folder with Explorer or PowerShell. Some older Codex clients use
+`~/.codex/skills`. Start a new session to discover the installed skill.
 See the official [Codex skill locations](https://developers.openai.com/codex/skills)
 and [Claude Code skill locations](https://code.claude.com/docs/en/skills).
 
@@ -50,22 +51,9 @@ For example:
 > prepare its STEP reference, and use my connected Extrudo to design a parametric
 > housing. Keep the bearing source and rights information in the hardware BOM.
 
-For Extrudo, connect its desktop MCP using the configuration in Settings → Desktop →
-Agents and load its own CAD skill as described in the
-[tool reference](makersfridge-cad/references/cad-tools.md). This catalog skill works
-alongside that skill. It does not configure clients or install third-party bridges.
-
-For Chili3D, use the [official bridge and tested editable housing workflow](makersfridge-cad/references/chili3d.md).
-A [local build installer and optional file-transfer patch](../integrations/chili3d/README.md)
-let agents retain native feature history and verify real exporter bytes.
-
-For SolidCraft, use its built-in stdio MCP server and bundled modeling/checking
-skills. The [SolidCraft guide](makersfridge-cad/references/solidcraft.md) covers
-isolated and desktop sessions, project file access, native STEP import, and a
-runnable catalog-bearing housing example using the released CLI.
-The [desktop MCP example](makersfridge-cad/references/solidcraft-desktop.md) also
-builds and checks the housing in a native app, with a window screenshot and stable
-save/export paths. It requires a separate pristine test design.
+Use your configured CAD tool to import verified references into the intended
+design. The [developer CAD guides](../integrations/cad/cad-tools.md) document
+the tested Chili3D, SolidCraft, and Extrudo examples kept in the source checkout.
 
 You can also run the helper directly, from any directory:
 
@@ -75,27 +63,43 @@ python /path/to/skills/makersfridge-cad/scripts/catalog.py \
 ```
 
 Search and inspection are read-only. Export writes chosen files and a provenance
-manifest to a new output directory after checking their hashes and sizes. The
-archive's original files and private build progress are preserved.
-
-For an executable CAD example, run the [tested Extrudo EA028 housing workflow](makersfridge-cad/references/extrudo-e2e.md).
-It uses an optional, separate Extrudo source runtime and Node 24+ to produce an
-editable native assembly plus housing-only STEP/STL/3MF files, with geometry and
-interference checks. The native file was also opened in Extrudo's web app.
+manifest to a new output directory after checking their hashes and sizes.
 
 ## Maintain and validate
 
-The catalog and SolidCraft adapters have separate tests. Run from the repository:
+Run the skill and CAD integration tests from the repository:
 
 ```bash
-uv run pytest tests/test_agent_catalog.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
-uv run ruff check skills tests/test_agent_catalog.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
+uv run python -B -m pytest tests/test_agent_catalog.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
+uv run ruff check skills integrations/cad tests/test_agent_catalog.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
 python scripts/build-agent-skills.py
 ```
 
-The build command writes a ZIP for each skill under `dist/agent-skills/`, including
-its license and helper while excluding Python caches. Extract the skill folder into
-the destination above. It packages instructions and code, without catalog data.
+The build command writes the installable ZIP under `dist/agent-skills/`.
+It contains the skill instructions, catalog helper, reference guide, and license.
+Catalog data comes in its own release archives. The developer examples live
+in the source checkout.
+
+### SkillSpector review
+
+The installable skill was optimized to keep its executable scope to offline
+catalog lookup and verified local export. The source and rebuilt ZIP both
+received `SAFE` with 100% coverage in the static review.
+[NVIDIA SkillSpector v2.13.7](https://github.com/NVIDIA/SkillSpector/releases/tag/v2.13.7)
+
+The scan reports one permissions advisory (`LP3`) for the helper's local file
+access. The helper reads the selected catalog and writes only a requested
+export. Normal client approvals apply, and the skill grants no tool preapprovals.
+
+Before installation or publication, scan the exact ZIP you intend to use.
+
+```bash
+skillspector scan --no-llm --format json --fail-on-incomplete -- dist/agent-skills/makersfridge-cad.zip
+```
+
+Check that `execution_successful` is true, `analysis_completeness.status` is
+`complete`, and `risk_assessment.recommendation` is `SAFE`. Review any entries
+in `issues` before using the bundle.
 
 The CAD reference records upstream research separately from local verification.
 Check the installed CAD version's schema and capabilities before use. Update source

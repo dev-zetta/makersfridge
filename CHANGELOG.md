@@ -1,5 +1,12 @@
 # Changelog
 
+## CAD skill v1.4.1
+
+- Harden offline catalog reads and verified exports against unsafe metadata and
+  asset paths.
+- Publish a smaller skill ZIP reviewed with NVIDIA SkillSpector. The developer
+  CAD examples are available under `integrations/cad/`.
+
 ## v1.4.0
 
 - Rename the project to Maker's Fridge (`makersfridge`), including the app, Python

@@ -7,7 +7,8 @@ reference and 44 × 32 × 12 mm housing as the
 
 ## Start a disposable desktop
 
-Use matching SolidCraft desktop and CLI binaries. The tested release is 0.41.0,
+Use trusted, matching SolidCraft desktop and CLI binaries already installed on
+the machine. The tested release is 0.41.0,
 revision `3c8efdb51952ed9a5f3ebc722c2bad1454fe6d80`. The official
 [control protocol](https://github.com/tangency-labs/solidcraft/blob/v0.41.0/docs/control-protocol.md)
 and [MCP guide](https://github.com/tangency-labs/solidcraft/blob/v0.41.0/docs/mcp.md)
@@ -43,15 +44,15 @@ to replace work in the app. Desktop tests should have one driver at a time.
 
 ## Export the catalog reference and run
 
-Set `SKILL_DIR` and `CATALOG` to the installed skill and local archive. In a terminal
-with the same isolated profile variables as the app:
+Set `REPO` to the absolute path to the Maker's Fridge checkout and `CATALOG` to
+your local archive. In a terminal with the same isolated profile variables as the app:
 
 ```bash
 mkdir -p ./references ./cad
-python "$SKILL_DIR/scripts/catalog.py" --catalog "$CATALOG" \
+python "$REPO/skills/makersfridge-cad/scripts/catalog.py" --catalog "$CATALOG" \
   export ea028-high-performance-bearings \
   --asset-id model-3f4ff15eee8cf265bc90 --output ./references/ea028
-python "$SKILL_DIR/scripts/solidcraft_desktop_housing.py" \
+python "$REPO/integrations/cad/examples/solidcraft_desktop_housing.py" \
   --solidcraft-cli /absolute/path/to/solidcraft-cli \
   --connect 127.0.0.1:28789 \
   --reference ./references/ea028 --output ./cad/ea028-desktop

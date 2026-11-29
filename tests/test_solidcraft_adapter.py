@@ -12,8 +12,7 @@ from typing import Any
 import pytest
 
 SCRIPT = (
-    Path(__file__).resolve().parents[1]
-    / "skills/makersfridge-cad/scripts/solidcraft_bearing_housing.py"
+    Path(__file__).resolve().parents[1] / "integrations/cad/examples/solidcraft_bearing_housing.py"
 )
 SPEC = importlib.util.spec_from_file_location("solidcraft_adapter", SCRIPT)
 assert SPEC is not None and SPEC.loader is not None

@@ -6,11 +6,11 @@ Checked on **2026-11-14** against the official
 Its released Linux CLI, isolated stdio MCP server and native desktop MCP bridge
 were exercised locally. Other operating systems were not exercised.
 
-SolidCraft includes its own agent skills. Read its
+Use a trusted, already-installed SolidCraft CLI. Review its versioned
 [modeling skill and reference](https://github.com/tangency-labs/solidcraft/tree/v0.41.0/skills/solidcraft-modeling)
 and [checking skill](https://github.com/tangency-labs/solidcraft/tree/v0.41.0/skills/solidcraft-checking)
-for modeling operations. This catalog skill selects hardware, verifies reference
-files and preserves the BOM/source information around that workflow.
+before loading them for modeling operations. The catalog helper selects hardware,
+verifies reference files and preserves the BOM and source information.
 
 ## Choose the session
 
@@ -40,14 +40,13 @@ Do not assume its commands match another CAD server's names.
 Create the project's reference/output directories before starting a session.
 MCP file grants are separate from the working directory: cwd alone grants no
 access. Give a new session the project directory needed for the requested work.
-If an existing server refuses a path, follow its configuration instructions;
-do not bypass the restriction through the desktop control channel or broaden
-access to the entire machine. No client configuration is changed by this skill.
+If an existing server refuses a path, follow its configuration instructions and
+keep the grant limited to the project directory.
 
 ## Import the verified hardware
 
 Use `catalog.py` to inspect the exact regional variant and export selected assets,
-as described in [catalog-workflow.md](catalog-workflow.md). Use the manifest's
+as described in the [catalog workflow](../../skills/makersfridge-cad/references/catalog-workflow.md). Use the manifest's
 `package_path` and verify its hash before CAD use.
 
 - `file.insert_step` takes a `path` and optional `name`, `up` and rigid `matrix`.
@@ -84,15 +83,16 @@ dimensions and orientation before placing a different file.
 
 SolidCraft's [command scripts](https://github.com/tangency-labs/solidcraft/blob/v0.41.0/docs/scripts.md)
 use `{"commands":[{"command":"…","params":{…}}]}`. `solidcraft-cli run` executes
-them in a separate session, without changing a running desktop design. The bundled
-example accepts the same verified reference export as the Extrudo example:
+them in an isolated session. The repository example accepts the same verified
+reference export as the Extrudo example. Set `REPO` to the absolute path to the
+Maker's Fridge checkout and `CATALOG` to your local archive:
 
 ```bash
 mkdir -p ./references ./cad
-python "$SKILL_DIR/scripts/catalog.py" --catalog "$CATALOG" \
+python "$REPO/skills/makersfridge-cad/scripts/catalog.py" --catalog "$CATALOG" \
   export ea028-high-performance-bearings \
   --asset-id model-3f4ff15eee8cf265bc90 --output ./references/ea028
-python "$SKILL_DIR/scripts/solidcraft_bearing_housing.py" \
+python "$REPO/integrations/cad/examples/solidcraft_bearing_housing.py" \
   --solidcraft-cli /absolute/path/to/solidcraft-cli \
   --reference ./references/ea028 --output ./cad/ea028-solidcraft
 ```

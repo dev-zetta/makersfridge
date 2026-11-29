@@ -33,7 +33,8 @@ Windows x64, macOS (Apple Silicon or Intel), or Linux x64.
 
 - [Catalog coverage and sources](docs/catalog-sources.md)
 - [Self-host the web app or build from source](apps/catalog-web/README.md)
-- [Use the CAD skill with Codex, Claude Code, or other agents](skills/README.md)
+- The Maker's Fridge CAD skill was optimized for offline catalog access and reviewed
+  with NVIDIA SkillSpector. [Install the CAD skill and reproduce the scan](skills/README.md).
 - [Maintain the archive](docs/catalog-maintenance.md) · [Contribute](CONTRIBUTING.md)
 
 [Changelog](CHANGELOG.md) · [Third-party notices](NOTICE.md)

@@ -14,10 +14,11 @@ for this example.
 
 ## Runtime
 
-Use an existing Extrudo checkout, or obtain the upstream source separately. Do not
-assume that `@extrudo/api` or a global `extrudo` executable is published. In that
-checkout, prepare the source runtime as its [CLI guide](https://github.com/zoltanf/extrudo/blob/main/docs/cli.md)
-describes:
+Use an existing, trusted Extrudo source checkout with a prepared runtime. The
+example imports and executes code from the checkout you specify, so review that
+checkout and its provenance before running. For a separate developer setup, the
+[upstream CLI guide](https://github.com/zoltanf/extrudo/blob/main/docs/cli.md)
+describes how to prepare the source runtime:
 
 ```bash
 pnpm install --frozen-lockfile --ignore-scripts
@@ -32,17 +33,19 @@ actually used, because these are source entrypoints rather than a stable npm API
 
 ## Run from any CAD project
 
-Set `SKILL_DIR`, `CATALOG` and `EXTRUDO_SOURCE` to absolute local paths. Select and
-inspect the hardware before exporting the example's known STEP asset:
+Use a disposable CAD project. Set `REPO` to the Maker's Fridge checkout,
+`CATALOG` to the local archive, and `EXTRUDO_SOURCE` to the trusted source
+checkout, all as absolute paths. Select and inspect the hardware before exporting
+the example's known STEP asset:
 
 ```bash
-python "$SKILL_DIR/scripts/catalog.py" --catalog "$CATALOG" search EA028 --region eu
-python "$SKILL_DIR/scripts/catalog.py" --catalog "$CATALOG" show ea028-high-performance-bearings
+python "$REPO/skills/makersfridge-cad/scripts/catalog.py" --catalog "$CATALOG" search EA028 --region eu
+python "$REPO/skills/makersfridge-cad/scripts/catalog.py" --catalog "$CATALOG" show ea028-high-performance-bearings
 mkdir -p ./references ./cad
-python "$SKILL_DIR/scripts/catalog.py" --catalog "$CATALOG" \
+python "$REPO/skills/makersfridge-cad/scripts/catalog.py" --catalog "$CATALOG" \
   export ea028-high-performance-bearings \
   --asset-id model-3f4ff15eee8cf265bc90 --output ./references/ea028
-node "$SKILL_DIR/scripts/extrudo_bearing_housing.mjs" \
+node "$REPO/integrations/cad/examples/extrudo_bearing_housing.mjs" \
   --extrudo "$EXTRUDO_SOURCE" --reference ./references/ea028 --output ./cad/ea028-housing
 ```
 

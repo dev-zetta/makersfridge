@@ -1,9 +1,11 @@
 # Catalog commands and CAD handoff
 
-Run `scripts/catalog.py --help` relative to the installed skill directory. The helper
-requires Python 3.10+ and has no third-party dependencies. Commands return JSON on
-stdout; operational failures return a nonzero status with a message on stderr.
-It reads catalog data and creates only explicitly requested export directories.
+The bundled helper requires Python 3.10+ and has no third-party dependencies.
+Set `SKILL_DIR` to the installed skill directory and `CATALOG` to the catalog selected
+for this project. Run `python "$SKILL_DIR/scripts/catalog.py" --help` to list commands.
+Commands return JSON on stdout. Operational failures return a nonzero status with
+a message on stderr. The helper reads catalog data and creates export directories
+only when requested.
 
 ## Catalog layouts
 
@@ -14,9 +16,12 @@ It reads catalog data and creates only explicitly requested export directories.
 | SQLite file | The named database, opened read-only | Directory containing the database |
 
 Use a portable database with the assets from the same release. A repository-generated
-`dist/makersfridge.sqlite` has paths relative to the checkout, so use the checkout's
-JSON instead. The writable parts-list/state SQLite database has a different purpose
-and is not supported. No account, password, web session, or MCP server is needed.
+`dist/makersfridge.sqlite` has paths relative to the checkout, so point the helper
+at the checkout itself. Use public product data for lookup and keep private
+parts-list and build progress in the app. The helper works offline.
+Asset paths must stay within the checkout's blob store or the portable asset
+directory. A catalog record's hash checks the file against that record. To verify
+the provenance of the catalog itself, use the release checksums.
 
 ## Search and inspect
 
@@ -46,21 +51,21 @@ manufacturing dimension. Preserve the original precision and state any conversio
 ## Verified export
 
 ```bash
-mkdir -p ./references
+mkdir -p ./hardware
 python "$SKILL_DIR/scripts/catalog.py" --catalog "$CATALOG" \
   export PRODUCT_ID --asset-id MODEL_ASSET_ID --asset-id DRAWING_ASSET_ID \
-  --output ./references/selected-hardware
+  --output ./hardware/selected-hardware
 ```
 
 Choose IDs from `show`; export does not choose a variant on the agent's behalf.
 Repeated `--asset-id` selects multiple files. Each exported file retains its original
 metadata and has a `package_path` in `manifest.json`. Hash and size verification
 must succeed before the new output directory is published. A failed export removes
-its temporary directory; it never replaces an existing destination. Files remain
+its temporary directory. Choose a new destination for each export. Files remain
 ordinary files: archive members already extracted by the archive can be selected,
 but selecting an archive exports the archive itself.
-The parent of `--output` must exist; create the project's `references` directory
-first (with `mkdir -p` on Linux/macOS or an equivalent Windows command).
+Run the example from the CAD project. The parent of `--output` must already
+exist. Use `mkdir -p` on Linux or macOS or create the folder in Windows Explorer.
 
 Retain `product.json` and `manifest.json` beside the CAD project. Record the chosen
 variant separately because files may apply to a whole product family. Avoid inferring
@@ -83,7 +88,7 @@ API or an import format:
       "quantity": 1,
       "quantity_unit": "pack",
       "physical_part_quantity": 2,
-      "reference_manifest": "references/ea028/manifest.json",
+      "reference_manifest": "hardware/ea028/manifest.json",
       "design_parameters": {
         "radial_clearance_mm": 0.2
       },
@@ -110,7 +115,4 @@ and verify hashes before CAD use. These ZIPs are distinct from this helper's
 single-product export and are not accepted as `--catalog` inputs.
 
 Keep the user's build status and completed quantities with the project. Use the
-application's normal authenticated UI for requested list edits; the helper does not
-write to user-state SQLite or bypass CSRF. `GET /api/products` is the web search
-endpoint; there is no JSON product-detail endpoint or general JSON list-mutation API
-in this implementation. Prefer the offline helper for agent reads.
+app's normal UI for requested parts-list edits and the offline helper for catalog lookup.

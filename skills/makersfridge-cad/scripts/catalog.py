@@ -16,6 +16,15 @@ from typing import Any
 
 LFS_HEADER = b"version https://git-lfs.github.com/spec/v1"
 REGIONS = ("us", "eu", "uk", "ca", "au", "jp", "kr", "asia")
+WINDOWS_DEVICE_NAMES = {
+    "CON",
+    "CONIN$",
+    "CONOUT$",
+    "PRN",
+    "AUX",
+    "NUL",
+    *(f"{prefix}{digit}" for prefix in ("COM", "LPT") for digit in "123456789¹²³"),
+}
 
 
 class CatalogError(ValueError):
@@ -35,6 +44,7 @@ def _sqlite_products(path: Path) -> list[dict[str, Any]]:
     connection = sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)
     connection.row_factory = sqlite3.Row
     try:
+        connection.execute("PRAGMA trusted_schema=OFF")
         connection.execute("PRAGMA query_only=ON")
         products = []
         for raw in connection.execute("SELECT * FROM products ORDER BY id"):
@@ -87,6 +97,16 @@ def _sqlite_products(path: Path) -> list[dict[str, Any]]:
         connection.close()
 
 
+def _contained_path(path: Path, directory: Path) -> Path:
+    try:
+        resolved = path.resolve()
+    except RuntimeError as error:
+        raise CatalogError("Unsafe catalog path") from error
+    if not resolved.is_relative_to(directory):
+        raise CatalogError("Unsafe catalog path")
+    return resolved
+
+
 def load_catalog(path: Path) -> tuple[Path, list[dict[str, Any]]]:
     """Return the asset root and products without modifying any catalog files."""
     path = path.expanduser().resolve()
@@ -96,15 +116,19 @@ def load_catalog(path: Path) -> tuple[Path, list[dict[str, Any]]]:
         elif path.name == "products" and path.parent.name == "data":
             root, products_dir = path.parent.parent, path
         elif (path / "catalog.sqlite").is_file():
-            database = path / "catalog.sqlite"
+            database = _contained_path(path / "catalog.sqlite", path)
             return path, _sqlite_products(database)
         else:
             raise CatalogError(
                 "Expected a checkout with data/products/ or a portable catalog.sqlite"
             )
-        products = [
-            json.loads(file.read_text("utf-8")) for file in sorted(products_dir.glob("*.json"))
-        ]
+        products_dir = _contained_path(products_dir, products_dir)
+        products = []
+        for entry in sorted(products_dir.glob("*.json")):
+            file = _contained_path(entry, products_dir)
+            if not file.is_file():
+                raise CatalogError(f"Expected a regular product JSON file: {entry.name}")
+            products.append(json.loads(file.read_text("utf-8")))
         if any(
             not isinstance(product, dict)
             or not isinstance(product.get("id"), str)
@@ -122,14 +146,16 @@ def _asset_path(root: Path, asset: dict[str, Any]) -> Path | None:
     raw = asset.get("blob_path")
     if not raw:
         return None
-    # Both POSIX traversal and Windows path spellings are rejected on every host.
-    if not isinstance(raw, str) or "\\" in raw or re.match(r"^[A-Za-z]:", raw):
+    # Apply portable relative-path rules, including on hosts that accept colons.
+    if not isinstance(raw, str) or any(char in raw for char in ("\\", ":", "\x00")):
         raise CatalogError("Unsafe asset path")
     relative = Path(raw)
-    path = (root / relative).resolve()
-    if relative.is_absolute() or ".." in relative.parts or not path.is_relative_to(root):
+    if relative.is_absolute() or ".." in relative.parts:
         raise CatalogError("Unsafe asset path")
-    return path
+    for asset_dir in (Path("data/blobs"), Path("assets")):
+        if relative != asset_dir and relative.is_relative_to(asset_dir):
+            return _contained_path(root / relative, root / asset_dir)
+    raise CatalogError("Unsafe asset path")
 
 
 def inspect_asset(root: Path, asset: dict[str, Any]) -> dict[str, Any]:
@@ -210,14 +236,7 @@ def show(root: Path, product: dict[str, Any]) -> dict[str, Any]:
 def _safe_segment(value: str) -> str:
     value = re.sub(r'[<>:"/\\|?*\x00-\x1f\x7f]', "_", value).strip(" .")
     value = value.encode("utf-8")[:180].decode("utf-8", errors="ignore").rstrip(" .") or "file"
-    if value.split(".")[0].upper() in {
-        "CON",
-        "PRN",
-        "AUX",
-        "NUL",
-        *(f"COM{i}" for i in range(1, 10)),
-        *(f"LPT{i}" for i in range(1, 10)),
-    }:
+    if value.partition(".")[0].rstrip(" ").upper() in WINDOWS_DEVICE_NAMES:
         value = "_" + value
     return value
 
@@ -248,7 +267,7 @@ def export_assets(
             raise CatalogError(f"Asset {asset_id} is {status['availability']}")
         if not re.fullmatch(r"[0-9a-f]{64}", str(asset.get("sha256", ""))):
             raise CatalogError(f"Asset {asset_id} has no valid SHA-256 to verify")
-        if not isinstance(asset.get("size"), int) or asset["size"] < 0:
+        if type(asset.get("size")) is not int or asset["size"] < 0:
             raise CatalogError(f"Asset {asset_id} has no valid size to verify")
         selected.append(asset)
     temporary = Path(tempfile.mkdtemp(prefix=f".{output.name}-", dir=output.parent))
@@ -263,17 +282,19 @@ def export_assets(
             destination = temporary / relative
             destination.parent.mkdir(parents=True)
             source = _asset_path(root, asset)
-            if source is None:
+            if source is None or not source.is_file():
                 raise CatalogError(f"Asset {asset['id']} is missing")
             digest = hashlib.sha256()
             size = 0
-            with source.open("rb") as incoming, destination.open("wb") as outgoing:
+            with source.open("rb") as incoming, destination.open("xb") as outgoing:
                 if incoming.read(len(LFS_HEADER)).startswith(LFS_HEADER):
                     raise CatalogError(f"Asset {asset['id']} is lfs_pointer")
                 incoming.seek(0)
                 while chunk := incoming.read(1024 * 1024):
-                    digest.update(chunk)
                     size += len(chunk)
+                    if size > asset["size"]:
+                        raise CatalogError(f"Asset {asset['id']} failed size verification")
+                    digest.update(chunk)
                     outgoing.write(chunk)
             if digest.hexdigest() != asset["sha256"] or size != asset["size"]:
                 raise CatalogError(f"Asset {asset['id']} failed SHA-256 or size verification")

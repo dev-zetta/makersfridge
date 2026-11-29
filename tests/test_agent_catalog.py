@@ -229,6 +229,34 @@ def test_invalid_catalog_reports_concise_error(
     assert error.startswith("catalog: ") and "Traceback" not in error
 
 
+@pytest.mark.parametrize("metadata", ["product-file", "products-directory", "database"])
+def test_catalog_rejects_metadata_outside_selected_directory(
+    archive: tuple[Path, dict[str, Any]],
+    capsys: pytest.CaptureFixture[str],
+    tmp_path: Path,
+    metadata: str,
+) -> None:
+    root, _ = archive
+    if metadata == "database":
+        outside = tmp_path / "outside.sqlite"
+        build_database(Catalog(root), outside)
+        root = tmp_path / "portable"
+        root.mkdir()
+        (root / "catalog.sqlite").symlink_to(outside)
+    else:
+        target = root / "data/products"
+        if metadata == "product-file":
+            target /= "bearing-608.json"
+        outside = tmp_path / target.name
+        target.rename(outside)
+        target.symlink_to(outside, target_is_directory=metadata == "products-directory")
+
+    code, result, error = invoke(capsys, "--catalog", str(root), "search", "bearing")
+
+    assert code == 1 and result is None
+    assert error == "catalog: Unsafe catalog path\n"
+
+
 def test_export_verified_files_and_provenance(
     archive: tuple[Path, dict[str, Any]],
     capsys: pytest.CaptureFixture[str],
@@ -262,8 +290,25 @@ def test_export_verified_files_and_provenance(
     assert (root / "data/blobs/bearing.stp").read_bytes() == copied.read_bytes()
 
 
+@pytest.mark.parametrize("name", ["CON.stp", "lpt².stp", "COM¹.stp", "NUL .stp"])
+def test_export_names_avoid_windows_devices(name: str) -> None:
+    assert agent_catalog._safe_segment(name) == f"_{name}"
+
+
 @pytest.mark.parametrize(
-    "failure", ["hash", "size", "pointer", "traversal", "symlink", "missing", "rejected"]
+    "failure",
+    [
+        "hash",
+        "size",
+        "oversize",
+        "pointer",
+        "traversal",
+        "symlink",
+        "non_asset_file",
+        "non_asset_symlink",
+        "missing",
+        "rejected",
+    ],
 )
 def test_export_fails_without_partial_output(
     archive: tuple[Path, dict[str, Any]],
@@ -278,6 +323,8 @@ def test_export_fails_without_partial_output(
         blob.write_bytes(b"wrong bytes")
     elif failure == "size":
         asset["size"] += 1
+    elif failure == "oversize":
+        asset["size"] -= 1
     elif failure == "pointer":
         blob.write_bytes(agent_catalog.LFS_HEADER + b"\noid sha256:123\nsize 456\n")
         # A pointer remains unusable even if its own bytes match the recorded hash.
@@ -289,6 +336,13 @@ def test_export_fails_without_partial_output(
         outside.write_bytes(blob.read_bytes())
         blob.unlink()
         blob.symlink_to(outside)
+    elif failure in {"non_asset_file", "non_asset_symlink"}:
+        sibling = root / "local-project-file.stp"
+        blob.rename(sibling)
+        if failure == "non_asset_file":
+            asset["blob_path"] = sibling.name
+        else:
+            blob.symlink_to(sibling)
     elif failure == "missing":
         blob.unlink()
     elif failure == "rejected":

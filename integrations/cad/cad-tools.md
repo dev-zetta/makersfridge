@@ -1,4 +1,10 @@
-# CAD tool handoff
+# CAD integration examples
+
+These developer-run examples use reference files from the [catalog helper](../../skills/README.md).
+Run them explicitly from the repository with a trusted CAD installation you already
+control. Use a disposable document or isolated headless session, and grant file
+access only to the paths needed for the example. Each guide identifies its tested
+runtime and the files it writes.
 
 Checked **2026-11-14** against upstream repositories and documentation. Extrudo
 0.10.0 at revision `9631a7071b17014af4bb366fc521d4c74a93aa86` was exercised
@@ -11,9 +17,6 @@ on 2026-11-16; see [the Chili3D workflow](chili3d.md). Inspect available tools a
 version before use.
 
 ## Choose the existing modeling environment
-
-Preserve the user's selected CAD tool. The following routes are our integration
-recommendations, based on the linked upstream capabilities.
 
 | Tool | Verified upstream surface | Useful catalog handoff |
 | --- | --- | --- |
@@ -44,8 +47,8 @@ The desktop app documents a token-protected endpoint at
 `http://127.0.0.1:7474/mcp`; Settings → Desktop → Agents supplies client config.
 The browser app alone does not imply that this desktop connection exists.
 
-1. Obtain the vendor skill through the connected server's skill support,
-   `get_skill`, or the release skill ZIP. Inspect live tool schemas.
+1. Review the vendor skill for the installed version before loading it through
+   the connected server or from a verified release. Inspect live tool schemas.
 2. Read the design before editing. The documented tools include `get_design`,
    `get_bodies`, parameter changes, feature edits, screenshots, save, and export.
 3. Pass verified catalog dimensions as named parameters. The vendor skill uses

@@ -14,12 +14,13 @@ The project now uses `makersfridge` for packages, commands, and build artifacts.
 The app discovers existing Maker's Supply Archive profiles during upgrade. Earlier
 versions are available on the [GitHub releases page](https://github.com/dev-zetta/makersfridge/releases).
 
-The `makersfridge-cad.zip` asset contains offline JSON and SQLite lookup, verified
-CAD reference export, and runnable Chili3D, Extrudo, and SolidCraft examples.
-Extract the complete skill folder into the agent's skill directory. See `skills/README.md`.
-Python 3.10+ is required for the helper. CAD runtimes are separate optional tools.
-The skill ZIP contains original code and instructions. The separate Chili3D app
-patch is AGPL-3.0, with its license in `integrations/chili3d/`.
+The CAD skill has its own release and supports offline JSON and SQLite lookup
+and verified CAD reference export. Extract the complete skill folder into the
+agent's skill directory. The helper requires Python 3.10+.
+[CAD skill download and review instructions](skills/README.md)
+The repository's `integrations/cad/cad-tools.md` describes the developer-run Chili3D,
+Extrudo, and SolidCraft examples. The separate Chili3D app patch is AGPL-3.0,
+with its license in `integrations/chili3d/`.
 
 ## Downloads and installation
 
@@ -106,6 +107,10 @@ Push the reviewed commit and run **Prepare unpublished release candidate**, vers
 `1.4.0`, on that commit. Reruns may update the same draft only; they cannot replace a
 published release or reuse the version for a different commit. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
+Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)
+on the skill ZIP downloaded from the draft. Record the ZIP's SHA-256 with the
+review result so it can be matched to the published asset.
+
 Weekly catalog updates remain pull requests. Dispatch **Test** on the update branch
 to run full validation before merging; weekly sync also runs both Python suites.
 

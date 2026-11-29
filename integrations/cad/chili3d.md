@@ -5,9 +5,9 @@ Verified 2026-11-16 with Chili3D **0.8.0**, commit
 [`@chili3d/mcp`](https://github.com/xiangechen/chili3d-mcp) **0.1.0** at
 `dd08fe36616a93ee247553f17297535588974173`.
 The [GitHub release](https://github.com/xiangechen/chili3d/releases/tag/0.8.0)
-has no installer assets: this is a browser CAD app. A local production build runs
-its OpenCascade WASM kernel in the browser, with no in-app AI subscription/key needed
-when an external agent drives the official bridge.
+distributes the browser app as source. A local production build runs its
+OpenCascade WASM kernel in the browser. The example uses a trusted local app
+and an already-installed official bridge.
 
 ## Connect an existing installation
 
@@ -40,8 +40,9 @@ chili3d-mcp call load_skill --json - <<'JSON'
 JSON
 ```
 
-Call `load_skill` separately for `app-guide`, `parametric-modeling`, `modeling-api`
-and `shape-query` as needed. Its argument is singular `name`, not `names`.
+Review the bridge's versioned skill sources before loading them. Call `load_skill`
+separately for `app-guide`, `parametric-modeling`, `modeling-api` and `shape-query`
+as needed. Pass the singular `name` argument.
 Use live schemas: `select_nodes` takes `nodeIds`, whereas `export_nodes` takes `ids`.
 
 ## Catalog handoff and editable modeling
@@ -69,11 +70,12 @@ source dimensions, solid counts and volumes rather than those labels.
 
 ## EA028 bearing-housing example
 
-Prepare from a verified EA028 export (EU variant `48795653767516`, 608ZZ P5,
-8 × 22 × 7 mm, one pack of two bearings):
+Set `REPO` to the absolute path to the Maker's Fridge checkout. From a disposable
+CAD project, prepare a verified EA028 export (EU variant `48795653767516`,
+608ZZ P5, 8 × 22 × 7 mm, one pack of two bearings):
 
 ```bash
-python "$SKILL_DIR/scripts/chili3d_bearing_housing.py" \
+python "$REPO/integrations/cad/examples/chili3d_bearing_housing.py" \
   --reference ./references/ea028 --output ./chili3d-model
 ```
 
@@ -83,10 +85,10 @@ an isolated new document. Read `get_document_state` for the **two solid node IDs
 inside the imported groups, then build with the official CLI:
 
 ```bash
-python "$SKILL_DIR/scripts/chili3d_bearing_housing.py" \
+python "$REPO/integrations/cad/examples/chili3d_bearing_housing.py" \
   --output ./chili3d-model --mcp-cli /absolute/path/to/chili3d-mcp \
   --bearing-node-id FIRST_SOLID_ID --bearing-node-id SECOND_SOLID_ID
-python "$SKILL_DIR/scripts/chili3d_bearing_housing.py" \
+python "$REPO/integrations/cad/examples/chili3d_bearing_housing.py" \
   --output ./chili3d-model --mcp-cli /absolute/path/to/chili3d-mcp --verify
 ```
 
@@ -109,13 +111,13 @@ ID**. A returned `ok: true` and byte count prove conversion, not that a download
 was saved. Collect the file, confirm its bytes and reimport it before claiming a
 round trip.
 
-The repository's optional local integration patch adds `returnData: true` to the
+The [optional local integration patch](../chili3d/README.md) adds `returnData: true` to the
 `export_nodes` schema. It returns `dataBase64` instead of requesting a browser
 download. If that field is advertised by the installed app, the adapter can write
 and hash-check the actual bytes:
 
 ```bash
-python "$SKILL_DIR/scripts/chili3d_bearing_housing.py" \
+python "$REPO/integrations/cad/examples/chili3d_bearing_housing.py" \
   --output ./chili3d-model --mcp-cli /absolute/path/to/chili3d-mcp --export
 ```
 
