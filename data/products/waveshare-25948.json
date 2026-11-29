@@ -29,6 +29,22 @@
       "applies_to_skus": [
         "25948"
       ],
+      "blob_path": "data/blobs/sha256/f8/f89d350b1311137aa5c3d52320b2e15cef5c8a14dbf1b7be07a58185d894fb2c.jpg",
+      "id": "image-99c34b29344540ee0322",
+      "kind": "image",
+      "media_type": "image/jpeg",
+      "original_filename": "esp32-s3-touch-lcd-4.3-1.jpg",
+      "retrieved_at": "2026-11-17T04:06:15Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f89d350b1311137aa5c3d52320b2e15cef5c8a14dbf1b7be07a58185d894fb2c",
+      "size": 32079,
+      "source_url": "https://www.waveshare.com/media/catalog/product/cache/1/image/560x560/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-4.3-1.jpg"
+    },
+    {
+      "applies_to_skus": [
+        "25948"
+      ],
       "archive_member_path": "esp32-s3-touch-lcd-4_3.stp",
       "blob_path": "data/blobs/sha256/d5/d535d0e3b561c8f3d45a39f51eb2f1210d5e1d4875d104c339eb33e190a161c2.stp",
       "id": "model-70c53e4459d30d940455",
@@ -42,22 +58,6 @@
       "sha256": "d535d0e3b561c8f3d45a39f51eb2f1210d5e1d4875d104c339eb33e190a161c2",
       "size": 31338066,
       "source_url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4.3/ESP32-S3-Touch-LCD-4in3_3D_Drawing.zip"
-    },
-    {
-      "applies_to_skus": [
-        "25948"
-      ],
-      "blob_path": "data/blobs/sha256/f8/f89d350b1311137aa5c3d52320b2e15cef5c8a14dbf1b7be07a58185d894fb2c.jpg",
-      "id": "image-99c34b29344540ee0322",
-      "kind": "image",
-      "media_type": "image/jpeg",
-      "original_filename": "esp32-s3-touch-lcd-4.3-1.jpg",
-      "retrieved_at": "2026-11-17T04:06:15Z",
-      "rights_status": "unknown",
-      "role": "image",
-      "sha256": "f89d350b1311137aa5c3d52320b2e15cef5c8a14dbf1b7be07a58185d894fb2c",
-      "size": 32079,
-      "source_url": "https://www.waveshare.com/media/catalog/product/cache/1/image/560x560/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-4.3-1.jpg"
     },
     {
       "applies_to_skus": [
@@ -114,7 +114,7 @@
   "description_text": "Waveshare ESP32-S3 display development board with a 4.3-inch 800x480 capacitive touch LCD, Wi-Fi/Bluetooth connectivity, CAN, RS485, I2C, a TF card slot, and USB Type-C. This entry selects the version with touch function.\n\nSelect only touch SKU 25948; the shop also lists no-touch SKU 30493. This model is for ESP32-S3-Touch-LCD-4.3, not the distinct 4.3B/4.3C products. The official ZIP contains esp32-s3-touch-lcd-4_3.stp without an explicit hardware revision. The configurable shop page does not establish a reliable exact per-SKU price.",
   "first_seen": "2026-11-17T04:06:15Z",
   "id": "waveshare-25948",
-  "last_seen": "2026-11-17T04:06:15Z",
+  "last_seen": "2026-11-29T14:23:17Z",
   "manufacturer": "Waveshare",
   "measurements": [],
   "name": "Waveshare ESP32-S3-Touch-LCD-4.3",
@@ -124,7 +124,7 @@
       "listed": true,
       "missing_runs": 0,
       "region": "global",
-      "retrieved_at": "2026-11-17T04:06:15Z",
+      "retrieved_at": "2026-11-29T14:23:17Z",
       "store_id": "waveshare-global",
       "url": "https://www.waveshare.com/esp32-s3-touch-lcd-4.3.htm"
     }
