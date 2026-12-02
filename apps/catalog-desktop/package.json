@@ -10,5 +10,8 @@
   "devDependencies": {
     "electron": "43.8.7",
     "electron-builder": "26.15.3"
+  },
+  "overrides": {
+    "tar": "8.0.5"
   }
 }
