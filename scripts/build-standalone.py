@@ -96,7 +96,13 @@ def build_electron_shell(project_root: Path, workspace: Path, backend: Path) -> 
                     "executableName": "makersfridge",
                     "target": "dir",
                 },
-                "mac": {"category": "public.app-category.utilities", "target": "dir"},
+                "mac": {
+                    "category": "public.app-category.utilities",
+                    "target": "dir",
+                    # Packaging changes the Electron bundle and invalidates its original signature.
+                    "identity": "-",
+                    "hardenedRuntime": False,
+                },
                 "win": {"executableName": "makersfridge", "target": "dir"},
             },
             indent=2,
@@ -108,7 +114,12 @@ def build_electron_shell(project_root: Path, workspace: Path, backend: Path) -> 
         command = ["cmd.exe", "/d", "/s", "/c", subprocess.list2cmdline(command)]
     subprocess.run(command, cwd=desktop, check=True)
 
-    candidates = [path for path in electron_output.iterdir() if path.is_dir()]
+    # electron-builder can leave hidden icon-conversion directories beside the app.
+    candidates = [
+        path
+        for path in electron_output.iterdir()
+        if path.is_dir() and not path.name.startswith(".")
+    ]
     if len(candidates) != 1:
         names = ", ".join(path.name for path in candidates) or "none"
         raise RuntimeError(f"expected one unpacked Electron app, found: {names}")
