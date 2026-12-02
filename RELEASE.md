@@ -1,6 +1,12 @@
-# Maker's Fridge v1.4.0
+# Maker's Fridge v1.4.1
 
-This release includes 451 catalog products. It adds BIGTREETECH, BIQU, Waveshare,
+Source checkouts can now restore the catalog's cover and gallery images with
+`uv run makersfridge fetch-images`. The web app reports Git LFS pointers as
+unavailable assets. Portable app downloads use the shared data packs below.
+
+## Catalog and compatibility
+
+Version 1.4.0 expanded the catalog to 451 products, adding BIGTREETECH, BIQU, Waveshare,
 Raspberry Pi, Espressif, Noctua, OpenBuilds, and other part sources. The catalog
 covers PC and NAS builds, linear motion, panel controls, power, sensors,
 enclosure hardware, and robotics. Supplier filters work alongside category
@@ -25,7 +31,7 @@ with its license in `integrations/chili3d/`.
 ## Downloads and installation
 
 Choose one app archive: Linux x64, Windows x64, macOS Intel, or macOS Apple Silicon.
-Download **every** `makersfridge-data-1.4.0-*.zip` pack from the same release. Verify
+Download **every** `makersfridge-data-1.4.1-*.zip` pack from the same release. Verify
 `SHA256SUMS.txt`, then extract the app and every data ZIP into one directory. These
 archives contain matching root-relative paths; no file joining is needed. On Windows
 prefer a short directory such as `C:\MakersFridge` to avoid legacy path limits.
@@ -104,7 +110,7 @@ catalog changes cannot use this exception. Commit generated data and its accepta
 separately from source changes.
 
 Push the reviewed commit and run **Prepare unpublished release candidate**, version
-`1.4.0`, on that commit. Reruns may update the same draft only; they cannot replace a
+`1.4.1`, on that commit. Reruns may update the same draft only; they cannot replace a
 published release or reuse the version for a different commit. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
 Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)

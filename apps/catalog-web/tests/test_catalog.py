@@ -281,6 +281,22 @@ def test_human_datetime_formats_iso_values() -> None:
 
 
 @pytest.mark.anyio
+async def test_asset_route_rejects_lfs_placeholder(tmp_path: Path) -> None:
+    settings = make_settings(tmp_path)
+    (tmp_path / "data/blobs/sha256/bb/normalized.png").write_text(
+        "version https://git-lfs.github.com/spec/v1\n"
+        f"oid sha256:{'b' * 64}\nsize 16\n"
+    )
+    client = await authenticated_client(settings)
+    try:
+        image = await client.get("/assets/ia005-power-board/normalized-image")
+    finally:
+        await client.aclose()
+    assert image.status_code == 404
+    assert "Git LFS" in image.json()["detail"]
+
+
+@pytest.mark.anyio
 async def test_catalog_pages_and_assets_require_login(tmp_path: Path) -> None:
     settings = make_settings(tmp_path)
     anonymous = httpx.AsyncClient(

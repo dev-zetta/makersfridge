@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.1
+
+- Download just the catalog cover and gallery images in a metadata-only checkout
+  with `makersfridge fetch-images`.
+- Return an unavailable response for Git LFS placeholders instead of serving
+  pointer text as a catalog file.
+
 ## CAD skill v1.4.1
 
 - Harden offline catalog reads and verified exports against unsafe metadata and

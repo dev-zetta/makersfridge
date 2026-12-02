@@ -23,6 +23,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.concurrency import run_in_threadpool
 
+from makersfridge.lfs import is_lfs_pointer
 from makersfridge_web.builds import BUILD_STATUSES
 from makersfridge_web.catalog import (
     SearchFilters,
@@ -410,6 +411,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             asset["kind"] == "model" and path.suffix.casefold() in {".stl", ".3mf"}
         )
         size = path.stat().st_size
+        if is_lfs_pointer(path):
+            raise HTTPException(404, "Asset blob needs to be downloaded with Git LFS")
         start, end, status_code = 0, max(size - 1, 0), 200
         requested_range = request.headers.get("range", "")
         if requested_range.startswith("bytes=") and "," not in requested_range:

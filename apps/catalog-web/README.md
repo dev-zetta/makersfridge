@@ -88,6 +88,13 @@ rows or saved prices. Back up the state database before upgrading. To roll back 
 older application, stop the service and restore the pre-upgrade state backup; do not
 manually remove migration tables or lower `user_version`. The catalog schema remains v5.
 
+### Display images in a metadata-only checkout
+
+From the repository root, run `uv run makersfridge fetch-images` with Git LFS installed.
+This downloads the cover and gallery images. Refresh the catalog afterward. The running
+server reads the images from disk, so the database and application can stay running.
+Use `git lfs pull` to download the whole asset archive for a portable build.
+
 ## Portable standalone build
 
 Official downloads use a platform app plus shared ZIP data packs. Extract the app and

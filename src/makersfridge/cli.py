@@ -1,4 +1,5 @@
 from pathlib import Path
+from subprocess import CalledProcessError
 from typing import Annotated
 
 import typer
@@ -11,7 +12,7 @@ from makersfridge.diffing import diff_products
 from makersfridge.enrichment import enrich_products
 from makersfridge.http import ArchiveHttpClient
 from makersfridge.images import ImageProcessor
-from makersfridge.lfs import lfs_preflight
+from makersfridge.lfs import fetch_catalog_images, lfs_preflight
 from makersfridge.metadata_backfill import CachedMetadataBackfill
 from makersfridge.models import Region
 from makersfridge.storage import Catalog
@@ -236,6 +237,24 @@ def lfs_preflight_command(
         typer.echo(error, err=True)
     if report.errors:
         raise typer.Exit(1)
+
+
+@app.command("fetch-images")
+def fetch_images_command(
+    root: Annotated[Path, typer.Option(exists=True, file_okay=False)] = Path("."),
+) -> None:
+    """Download the Git LFS images displayed by the catalog."""
+    try:
+        count = fetch_catalog_images(Catalog(root.resolve()))
+    except (OSError, ValueError, CalledProcessError) as error:
+        message = (
+            f"Git LFS pull failed (exit {error.returncode}). Check Git LFS and its remote."
+            if isinstance(error, CalledProcessError)
+            else str(error)
+        )
+        typer.echo(message, err=True)
+        raise typer.Exit(1) from error
+    typer.echo(f"{count} catalog images available")
 
 
 @app.command("process-images")
