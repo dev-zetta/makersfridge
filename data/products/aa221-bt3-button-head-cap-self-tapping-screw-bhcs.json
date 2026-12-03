@@ -980,7 +980,7 @@
   "description_text": "For 3D printed parts, which often have gaps between layers and varying hole sizes, we recommend using BT self-tapping screws. These screws provide moderate torque for insertion, prevent loosening, and can be installed and removed multiple times. Using these screws and matching them with the recommended hole size ensures easy and secure connections for your printed parts, eliminating the need for nuts and avoiding issues like screw loosening or hole shrinkage.\n\nWe have included the relevant data for the twisting torque and loosening torque experiments of PLA and PETG material specimens, as well as the recommended hole sizes for design. The model files for testing are available for download at the end of the details page. All test holes are printed perpendicularly to the platform. When designing a bolt bottom hole on the side of the part, it is recommended to use a size one size larger than the recommended size for lying flat to prevent interlayer compression cracking.\n\nTest Data for Self-Tapping Screws 3D Document for Screws Test\n\nSelf-Tapping Screws for 3D Printing\n\nCarbon Steel Button Head Cap Self Tapping Screw (BHCS)\n\nNominal thread: BT2~BT3\n\nStrength grade: 4.8\n\nType of thread: Metric coarse thread\n\nFull thread series",
   "first_seen": "2026-08-23T00:23:31Z",
   "id": "aa221-bt3-button-head-cap-self-tapping-screw-bhcs",
-  "last_seen": "2026-11-19T06:49:00Z",
+  "last_seen": "2026-11-29T13:30:11Z",
   "manufacturer": "Bambu Lab",
   "measurements": [],
   "name": "BT3 Button Head Cap Self Tapping Screw (BHCS)",
@@ -1788,7 +1788,7 @@
       "variant_id": "41654805659708"
     },
     {
-      "available": false,
+      "available": true,
       "currency": "GBP",
       "image_url": "https://store.bblcdn.eu/481efcd02d9d41e58bce5e16d9d9d092.png",
       "part_number": "AA222",
@@ -1814,7 +1814,7 @@
       "variant_id": "41654805725244"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "GBP",
       "image_url": "https://store.bblcdn.eu/af9ff2f15c1148cca87605e606472529.png",
       "part_number": "AA223",

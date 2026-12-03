@@ -1,31 +1,39 @@
 {
-  "assets_downloaded": 20,
+  "assets_downloaded": 1,
   "assets_rejected": 0,
-  "bytes_downloaded": 10414597,
-  "completed_at": "2026-11-18T19:29:25Z",
+  "bytes_downloaded": 25096,
+  "completed_at": "2026-11-29T14:28:31Z",
   "metadata_only": false,
-  "products_written": 33,
+  "products_written": 74,
   "regions": [
     {
-      "products_seen": 33,
+      "products_seen": 74,
       "region": "global",
       "success": true
     }
   ],
   "schema_version": 1,
-  "started_at": "2026-11-18T19:28:52Z",
+  "started_at": "2026-11-29T14:23:17Z",
   "supplier_ids": [
     "adafruit",
+    "bigtreetech",
+    "biqu",
     "du-bro",
     "e-switch",
+    "espressif",
+    "freecad-library",
+    "generic-pc",
     "hiwin",
     "igus",
     "leviton",
     "littelfuse",
     "mean-well",
+    "noctua",
     "openbuilds",
     "pololu",
+    "raspberry-pi",
     "southco",
-    "trendnet"
+    "trendnet",
+    "waveshare"
   ]
 }
