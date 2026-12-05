@@ -9,9 +9,18 @@
   },
   "devDependencies": {
     "electron": "43.8.7",
-    "electron-builder": "26.15.3"
+    "electron-builder": "26.18.1",
+    "temp": "file:build/winstaller-temp"
   },
   "overrides": {
+    "@electron/asar": "4.3.4",
+    "@electron/universal": "3.0.6",
+    "app-builder-lib": {
+      "minimatch": "11.0.10"
+    },
+    "electron-winstaller": {
+      "temp": "$temp"
+    },
     "tar": "8.0.5"
   }
 }

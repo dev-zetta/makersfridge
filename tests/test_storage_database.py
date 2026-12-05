@@ -1,3 +1,4 @@
+import hashlib
 import json
 import sqlite3
 from datetime import UTC, datetime
@@ -16,7 +17,35 @@ from makersfridge.models import (
     RegionalOffer,
 )
 from makersfridge.portable import build_portable_catalog
-from makersfridge.storage import Catalog
+from makersfridge.storage import Catalog, copy_verified_blob
+
+
+def test_catalog_writers_share_one_lock(tmp_path: Path) -> None:
+    with (
+        Catalog(tmp_path).writer_lock(),
+        pytest.raises(RuntimeError, match="another process is updating"),
+        Catalog(tmp_path).writer_lock(),
+    ):
+        pytest.fail("the second writer entered")
+    with Catalog(tmp_path).writer_lock():
+        pass
+
+
+def test_verified_blob_copy_keeps_previous_file_on_failure(tmp_path: Path) -> None:
+    source = tmp_path / "source"
+    source.write_bytes(b"partial")
+    destination = tmp_path / "blob"
+    destination.write_bytes(b"previous")
+    digest = hashlib.sha256(b"complete").hexdigest()
+
+    with pytest.raises(ValueError, match="integrity verification"):
+        copy_verified_blob(source, destination, digest)
+    assert destination.read_bytes() == b"previous"
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["blob", "source"]
+
+    source.write_bytes(b"complete")
+    copy_verified_blob(source, destination, digest)
+    assert destination.read_bytes() == b"complete"
 
 
 def sample_product() -> Product:

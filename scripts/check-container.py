@@ -85,8 +85,17 @@ def main() -> None:
 
         def login(url: str) -> httpx.Client:
             client = httpx.Client(base_url=url, follow_redirects=True, timeout=15)
+            form = client.get("/login")
+            csrf = re.search(r'name="csrf" value="([^"]+)"', form.text)
+            if csrf is None:
+                raise RuntimeError("missing sign-in CSRF token")
             response = client.post(
-                "/login", data={"username": "check-admin", "password": "isolated test password"}
+                "/login",
+                data={
+                    "username": "check-admin",
+                    "password": "isolated test password",
+                    "csrf": csrf.group(1),
+                },
             )
             if response.status_code != 200 or "Hardware catalog" not in response.text:
                 raise RuntimeError("container login failed")

@@ -1,20 +1,90 @@
 const assert = require('node:assert/strict')
+const { execFileSync } = require('node:child_process')
 const { EventEmitter } = require('node:events')
 const fs = require('node:fs')
+const os = require('node:os')
 const path = require('node:path')
+const { PassThrough } = require('node:stream')
 const test = require('node:test')
 const vm = require('node:vm')
 
+test('Windows installer scratch directories are cleaned up on exit', () => {
+  const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'catalog-installer-'))
+  try {
+    execFileSync(process.execPath, ['-e', `
+      const { writeFileSync } = require('node:fs')
+      const { createRequire } = require('node:module')
+      const { join } = require('node:path')
+      const { promisify } = require('node:util')
+      const installerRequire = createRequire(require.resolve('electron-winstaller/package.json'))
+      const temp = installerRequire('temp')
+      temp.track()
+      promisify(temp.mkdir)('si-').then(directory => writeFileSync(join(directory, 'file'), 'test'))
+    `], {
+      cwd: path.join(__dirname, '..'),
+      env: { ...process.env, TMPDIR: scratch, TMP: scratch, TEMP: scratch }
+    })
+    assert.deepEqual(fs.readdirSync(scratch), [])
+  } finally {
+    fs.rmSync(scratch, { recursive: true, force: true })
+  }
+})
+
 const source = fs.readFileSync(path.join(__dirname, '../main.cjs'), 'utf8')
-const loadInitialPage = vm.runInNewContext(source + '\nloadInitialPage', {
-  require: name => name === 'electron'
-    ? { app: {
-        getPath: () => '/tmp/makersfridge-startup-test', setPath() {},
-        requestSingleInstanceLock: () => false, quit() {}, on() {}
-      } }
-    : require(name),
-  process: { env: {} },
-  console
+const { authenticateLocalRequests, loadInitialPage, waitForBackend } = vm.runInNewContext(
+  source + '\n;({ authenticateLocalRequests, loadInitialPage, waitForBackend })', {
+    require: name => name === 'electron'
+      ? { app: {
+          getPath: () => '/tmp/makersfridge-startup-test', setPath() {},
+          requestSingleInstanceLock: () => false, quit() {}, on() {}
+        } }
+      : require(name),
+    process: { env: {} },
+    console, URL, setTimeout, clearTimeout
+  }
+)
+
+test('only the sidecar startup message establishes its local origin', async () => {
+  const service = new EventEmitter()
+  service.stdout = new PassThrough()
+  const ready = waitForBackend(service)
+  service.stdout.write('startup log\nMAKERSFRIDGE_BACKEND_PORT 31')
+  service.stdout.end('337\n')
+  assert.equal(await ready, 'http://127.0.0.1:31337')
+})
+
+test('startup reports a rejected sidecar before any port was announced', async () => {
+  const service = new EventEmitter()
+  service.stdout = new PassThrough()
+  const ready = waitForBackend(service)
+  service.emit('exit', 42, null)
+  await assert.rejects(ready, /Catalog service exited with code 42/)
+  service.stdout.end()
+})
+
+test('desktop credentials stay bound to the app window and exact sidecar origin', () => {
+  let handler
+  const window = {
+    webContents: {
+      id: 1,
+      session: { webRequest: { onBeforeSendHeaders(callback) { handler = callback } } }
+    }
+  }
+  const origin = 'http://127.0.0.1:8080'
+  const token = 'a'.repeat(64)
+  authenticateLocalRequests(window, origin, token)
+  function request(url, webContentsId, requestHeaders = {}) {
+    return new Promise(resolve => handler({ url, webContentsId, requestHeaders }, resolve))
+  }
+  return Promise.all([
+    request(`${origin}/static/styles.css`, 1, { authorization: 'replace me' }),
+    request(`${origin}/`, 2),
+    request('http://127.0.0.1:8081/', 1, { Authorization: `Bearer ${token}` })
+  ]).then(([catalog, otherWindow, otherOrigin]) => {
+    assert.deepEqual(catalog.requestHeaders, { Authorization: `Bearer ${token}` })
+    assert.deepEqual(otherWindow.requestHeaders, {})
+    assert.deepEqual(otherOrigin.requestHeaders, {})
+  })
 })
 
 test('early navigation can cancel the initial load without a fatal startup error', async () => {

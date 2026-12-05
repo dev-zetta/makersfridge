@@ -1,4 +1,5 @@
 import sqlite3
+from contextlib import aclosing
 from dataclasses import replace
 from datetime import UTC, datetime
 from pathlib import Path
@@ -8,9 +9,10 @@ import httpx
 import pytest
 from makersfridge_web.app import create_app, human_datetime
 from makersfridge_web.catalog import SearchFilters, product_detail, search_products
-from makersfridge_web.config import Settings
+from makersfridge_web.config import DesktopAccess, Settings
 from makersfridge_web.security import PASSWORDS, now
 from makersfridge_web.state import connect, migrate
+from test_auth import submit_login
 
 from makersfridge.database import build_database
 from makersfridge.models import (
@@ -240,11 +242,7 @@ async def authenticated_client(settings: Settings) -> httpx.AsyncClient:
     client = httpx.AsyncClient(
         transport=httpx.ASGITransport(app=create_app(settings)), base_url="http://test"
     )
-    response = await client.post(
-        "/login",
-        data={"username": "admin", "password": "correct horse battery"},
-        follow_redirects=False,
-    )
+    response = await submit_login(client)
     assert response.status_code == 303
     return client
 
@@ -317,6 +315,7 @@ async def test_catalog_pages_and_assets_require_login(tmp_path: Path) -> None:
     finally:
         await client.aclose()
     assert catalog.status_code == 200
+    assert catalog.headers["cache-control"] == "private, no-store"
     assert "Power Distribution Board" in catalog.text
     assert "/assets/ia005-power-board/normalized-image" in catalog.text
     assert detail.status_code == 200
@@ -365,21 +364,30 @@ async def test_catalog_pages_and_assets_require_login(tmp_path: Path) -> None:
 
 
 @pytest.mark.anyio
-async def test_local_mode_needs_no_login_information(tmp_path: Path) -> None:
-    settings = replace(make_settings(tmp_path), local_mode=True)
-    client = httpx.AsyncClient(
-        transport=httpx.ASGITransport(app=create_app(settings)), base_url="http://test"
-    )
-    try:
-        catalog = await client.get("/")
-        login = await client.get("/login", follow_redirects=False)
-    finally:
-        await client.aclose()
+async def test_desktop_mode_requires_app_authentication(tmp_path: Path) -> None:
+    desktop = DesktopAccess(port=8000, token="a" * 64)
+    auth = {"Authorization": f"Bearer {desktop.token}"}
+    settings = replace(make_settings(tmp_path), desktop_access=desktop)
+    async with httpx.AsyncClient(
+        transport=httpx.ASGITransport(app=create_app(settings)), base_url=desktop.origin
+    ) as client:
+        assert (await client.get("/")).status_code == 401
+        assert (await client.get("/healthz")).status_code == 401
+        assert (await client.get("/static/styles.css")).status_code == 401
+        denied = await client.get("/", headers={"Authorization": "Bearer different"})
+        assert denied.status_code == 401
+        assert (await client.get("http://127.0.0.1:8001/", headers=auth)).status_code == 400
+        assert (await client.post("/lists", headers=auth)).status_code == 403
+        mismatched_origin = {**auth, "Origin": "http://127.0.0.1:8001"}
+        assert (await client.post("/lists", headers=mismatched_origin)).status_code == 403
+        catalog = await client.get("/", headers=auth)
+        login = await client.get("/login", headers=auth, follow_redirects=False)
 
     assert catalog.status_code == 200
     assert "Power Distribution Board" in catalog.text
     assert "Local app" in catalog.text
     assert "Sign out" not in catalog.text
+    assert desktop.token not in catalog.text
     assert login.status_code == 303
     assert login.headers["location"] == "/"
 
@@ -407,6 +415,28 @@ async def test_catalog_view_controls_and_query_filters(tmp_path: Path) -> None:
     assert "Jan 2, 2026 at 12:00 AM UTC" in detail.text
     assert "view=compact" in response.text
     assert 'class="product-grid view-grid"' in invalid_view.text
+
+
+@pytest.mark.anyio
+@pytest.mark.parametrize("requested_page", [2, 0, 10**30])
+async def test_catalog_bounds_page_to_matching_results(tmp_path: Path, requested_page: int) -> None:
+    settings = make_settings(tmp_path)
+    async with aclosing(await authenticated_client(settings)) as client:
+        filters = {"q": "IA005", "page": requested_page}
+        page = await client.get("/", params=filters)
+        api = await client.get("/api/products", params=filters)
+        empty = await client.get("/", params={**filters, "q": "unmatched-19zz"})
+    assert page.status_code == 200
+    assert "Showing 1–1 of 1" in page.text
+    assert "Page 1 of 1" in page.text
+    assert "data-previous-page" not in page.text
+    assert api.status_code == 200
+    assert api.headers["cache-control"] == "private, no-store"
+    assert api.json()["page"] == 1
+    assert len(api.json()["items"]) == 1
+    assert empty.status_code == 200
+    assert "No matching products" in empty.text
+    assert "data-page-status" not in empty.text
 
 
 @pytest.mark.anyio

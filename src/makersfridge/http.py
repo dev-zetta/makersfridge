@@ -1,10 +1,13 @@
 from __future__ import annotations
 
 import random
+import socket
 import time
-from collections.abc import Mapping
+from collections.abc import Iterator, Mapping
+from contextlib import contextmanager
 from dataclasses import dataclass, field
 from email.utils import parsedate_to_datetime
+from ipaddress import ip_address
 from urllib.parse import urlsplit
 from urllib.robotparser import RobotFileParser
 
@@ -19,6 +22,53 @@ class RobotsDeniedError(RuntimeError):
     pass
 
 
+class DestinationDeniedError(ValueError):
+    pass
+
+
+class PublicNetworkTransport(httpx.BaseTransport):
+    def __init__(self) -> None:
+        self._transports: dict[str, httpx.HTTPTransport] = {}
+
+    def handle_request(self, request: httpx.Request) -> httpx.Response:
+        host = request.url.raw_host.decode("ascii")
+        try:
+            records = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+        except OSError as error:
+            raise httpx.ConnectError(f"unable to resolve {host}", request=request) from error
+        addresses = list(dict.fromkeys(record[4][0] for record in records))
+        for value in addresses:
+            address = ip_address(value)
+            if not address.is_global or address.is_multicast or address.is_reserved:
+                raise DestinationDeniedError(f"{host} must resolve only to public addresses")
+        if not addresses:
+            raise httpx.ConnectError(f"no addresses returned for {host}", request=request)
+        transport = self._transports.get(host)
+        if transport is None:
+            # Separate host pools keep TLS sessions isolated when CDN hosts share an IP.
+            transport = httpx.HTTPTransport()
+            self._transports[host] = transport
+        last_error: httpx.RequestError | None = None
+        for address_text in addresses:
+            pinned_request = httpx.Request(
+                request.method,
+                request.url.copy_with(host=address_text),
+                headers=request.headers,
+                stream=request.stream,
+                extensions={**request.extensions, "sni_hostname": host},
+            )
+            try:
+                return transport.handle_request(pinned_request)
+            except (httpx.ConnectError, httpx.ConnectTimeout) as error:
+                last_error = error
+        assert last_error is not None
+        raise last_error
+
+    def close(self) -> None:
+        for transport in self._transports.values():
+            transport.close()
+
+
 @dataclass
 class ArchiveHttpClient:
     delay: float = 2.0
@@ -26,14 +76,16 @@ class ArchiveHttpClient:
     retries: int = 6
     timeout: float = 30.0
     transport: httpx.BaseTransport | None = None
+    allowed_hosts: frozenset[str] | None = None
     _robots: dict[str, RobotFileParser | None] = field(default_factory=dict, init=False)
     _last_request: dict[str, float] = field(default_factory=dict, init=False)
 
     def __post_init__(self) -> None:
         self.client = httpx.Client(
-            follow_redirects=True,
+            follow_redirects=False,
             timeout=self.timeout,
-            transport=self.transport,
+            transport=self.transport or PublicNetworkTransport(),
+            trust_env=False,
             headers={"User-Agent": USER_AGENT, "Accept": "*/*"},
         )
 
@@ -45,6 +97,21 @@ class ArchiveHttpClient:
 
     def close(self) -> None:
         self.client.close()
+
+    @contextmanager
+    def restrict_to(self, hosts: frozenset[str]) -> Iterator[None]:
+        existing = self.allowed_hosts
+        self.allowed_hosts = hosts if existing is None else existing & hosts
+        try:
+            yield
+        finally:
+            self.allowed_hosts = existing
+
+    def _check_destination(self, url: httpx.URL) -> None:
+        if url.scheme != "https" or not url.host or url.userinfo or url.port is not None:
+            raise DestinationDeniedError("archive sources require HTTPS without credentials")
+        if self.allowed_hosts is not None and url.host not in self.allowed_hosts:
+            raise DestinationDeniedError(f"unreviewed archive source host: {url.host}")
 
     def _origin(self, url: str) -> str:
         parts = urlsplit(url)
@@ -74,15 +141,21 @@ class ArchiveHttpClient:
         parser = RobotFileParser()
         parser.set_url(robots_url)
         try:
-            self._throttle(robots_url)
-            response = self.client.get(robots_url)
-            if response.is_success:
-                parser.parse(response.text.splitlines())
-                self._robots[origin] = parser
-                return parser
-            if 400 <= response.status_code < 500:
-                self._robots[origin] = None
-                return None
+            request = self.client.build_request("GET", robots_url)
+            response = self._send(request, check_robots=False)
+            try:
+                if response.is_success:
+                    response.read()
+                    parser.parse(response.text.splitlines())
+                    self._robots[origin] = parser
+                    return parser
+                if 400 <= response.status_code < 500:
+                    self._robots[origin] = None
+                    return None
+            finally:
+                response.close()
+        except DestinationDeniedError:
+            parser.parse(["User-agent: *", "Disallow: /"])
         except httpx.HTTPError as error:
             error_request = getattr(error, "request", None)
             if error_request is not None and self._origin(str(error_request.url)) != origin:
@@ -95,8 +168,23 @@ class ArchiveHttpClient:
         return parser
 
     def allowed(self, url: str) -> bool:
+        self._check_destination(httpx.URL(url))
         parser = self._robots_parser(url)
         return parser is None or parser.can_fetch(USER_AGENT, url)
+
+    def _send(self, request: httpx.Request, *, check_robots: bool) -> httpx.Response:
+        for _ in range(self.client.max_redirects + 1):
+            self._check_destination(request.url)
+            url = str(request.url)
+            if check_robots and not self.allowed(url):
+                raise RobotsDeniedError(f"robots.txt disallows {url}")
+            self._throttle(url)
+            response = self.client.send(request, stream=True)
+            if response.next_request is None:
+                return response
+            response.close()
+            request = response.next_request
+        raise httpx.TooManyRedirects("Exceeded maximum allowed redirects", request=request)
 
     def request(
         self,
@@ -108,21 +196,17 @@ class ArchiveHttpClient:
         check_robots: bool = True,
         stream: bool = False,
     ) -> httpx.Response:
-        if check_robots and not self.allowed(url):
-            raise RobotsDeniedError(f"robots.txt disallows {url}")
         last_error: Exception | None = None
         for attempt in range(self.retries + 1):
             try:
-                self._throttle(url)
-                if stream:
-                    request = self.client.build_request(method, url, headers=headers, json=json)
-                    response = self.client.send(request, stream=True)
-                else:
-                    response = self.client.request(method, url, headers=headers, json=json)
+                request = self.client.build_request(method, url, headers=headers, json=json)
+                response = self._send(request, check_robots=check_robots)
                 if response.status_code not in {429, 500, 502, 503, 504}:
                     try:
                         response.raise_for_status()
-                    except httpx.HTTPStatusError:
+                        if not stream:
+                            response.read()
+                    except BaseException:
                         response.close()
                         raise
                     return response

@@ -403,11 +403,20 @@ def test_binary_sync_generates_and_reuses_normalized_display_images(tmp_path: Pa
         engine = SyncEngine(tmp_path, client)
         first = engine.run(SyncOptions(regions=(Region.US,)))
         second = engine.run(SyncOptions(regions=(Region.US,)))
+        archived = Catalog(tmp_path).products()[0]
+        model = next(asset for asset in archived.assets if asset.original_filename == "board.step")
+        assert model.blob_path is not None
+        blob = tmp_path / model.blob_path
+        blob.write_bytes(b"ISO-10303")
+        repaired = engine.run(SyncOptions(regions=(Region.US,)))
 
     product = Catalog(tmp_path).products()[0]
     display_images = [asset for asset in product.assets if asset.image_processing]
     assert first.promoted is True
     assert second.promoted is False
+    assert repaired.promoted is True
+    assert repaired.diff.has_changes is False
+    assert blob.read_bytes() == b"ISO-10303-21;\nENDSEC;"
     assert len(display_images) == 2
     assert all(asset.image_processing.crop_top == 200 for asset in display_images)
     assert all(asset.parent_asset_id for asset in display_images)

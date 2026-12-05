@@ -1,5 +1,6 @@
 import hashlib
 import io
+import json
 import stat
 import zipfile
 from datetime import UTC, datetime
@@ -53,10 +54,12 @@ def test_ingest_deduplicates_and_extracts_supported_models(tmp_path: Path) -> No
     content = zip_bytes({"CAD/board.step": b"ISO-10303-21;\nENDSEC;", "readme.txt": b"help"})
     store, client = make_store(tmp_path, content)
     try:
-        stored, extracted = store.ingest(archive_asset(), NOW)
+        previous = archive_asset().model_copy(update={"rejection_reason": "prior download failed"})
+        stored, extracted = store.ingest(previous, NOW)
     finally:
         client.close()
     assert stored.blob_path and (tmp_path / stored.blob_path).is_file()
+    assert stored.rejection_reason is None
     assert stat.S_IMODE((tmp_path / stored.blob_path).stat().st_mode) == 0o644
     assert len(extracted) == 2
     assert extracted[0].archive_member_path == "CAD/board.step"
@@ -88,14 +91,14 @@ def test_ingest_reuses_verified_completed_download(tmp_path: Path) -> None:
     assert calls == 1
 
 
-def test_ingest_recovers_complete_unmarked_partial(tmp_path: Path) -> None:
+def test_ingest_redownloads_unverified_partial(tmp_path: Path) -> None:
     content = zip_bytes({"CAD/board.step": b"ISO-10303-21;\nENDSEC;"})
 
     def handler(request: httpx.Request) -> httpx.Response:
         if request.url.path == "/robots.txt":
             return httpx.Response(404)
-        assert request.headers["Range"] == f"bytes={len(content)}-"
-        return httpx.Response(416, headers={"Content-Range": f"bytes */{len(content)}"})
+        assert "Range" not in request.headers
+        return httpx.Response(200, content=content)
 
     client = ArchiveHttpClient(delay=0, transport=httpx.MockTransport(handler))
     staging = tmp_path / ".staging"
@@ -112,6 +115,52 @@ def test_ingest_recovers_complete_unmarked_partial(tmp_path: Path) -> None:
     assert stored.size == len(content)
     assert len(extracted) == 1
     assert (downloads / f"{key}.complete").is_file()
+
+
+@pytest.mark.parametrize("range_supported", [True, False])
+def test_ingest_resumes_only_the_saved_version(tmp_path: Path, range_supported: bool) -> None:
+    asset = archive_asset()
+    content = zip_bytes({"CAD/board.step": b"ISO-10303-21;\nENDSEC;"})
+    split = len(content) // 2
+    requested_ranges = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        assert request.headers["Accept-Encoding"] == "identity"
+        requested = request.headers.get("Range")
+        requested_ranges.append(requested)
+        if requested is None:
+            return httpx.Response(200, content=content)
+        assert request.headers["If-Range"] == '"current"'
+        if not range_supported:
+            return httpx.Response(416, headers={"Content-Range": f"bytes */{len(content)}"})
+        return httpx.Response(
+            206,
+            content=content[split:],
+            headers={
+                "ETag": '"current"',
+                "Content-Range": f"bytes {split}-{len(content) - 1}/{len(content)}",
+            },
+        )
+
+    staging = tmp_path / ".staging"
+    downloads = staging / "downloads"
+    downloads.mkdir(parents=True)
+    key = hashlib.sha256(str(asset.source_url).encode()).hexdigest()
+    (downloads / f"{key}.part").write_bytes(content[:split])
+    marker = downloads / f"{key}.resume"
+    marker.write_text(json.dumps({
+        "etag": '"current"', "url": str(asset.source_url), "total": len(content)
+    }))
+    with ArchiveHttpClient(delay=0, transport=httpx.MockTransport(handler)) as client:
+        stored, _ = AssetStore(Catalog(tmp_path), client, staging).ingest(asset, NOW)
+
+    assert stored.sha256 == hashlib.sha256(content).hexdigest()
+    assert requested_ranges == (
+        [f"bytes={split}-"] if range_supported else [f"bytes={split}-", None]
+    )
+    assert not marker.exists()
 
 
 @pytest.mark.parametrize("member", ["../escape.step", "/absolute.step", "C:/drive.step"])

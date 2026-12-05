@@ -102,6 +102,29 @@ class PilotProduct(BaseModel):
                 raise ValueError("asset applicability must use this product's reviewed SKUs")
         return self
 
+    def request_hosts(self) -> frozenset[str]:
+        sources = [self.product_url, *(asset.url for asset in self.assets)]
+        hosts = {url.host for url in sources if url.host is not None}
+        # These hosts deliver media for the reviewed storefronts and release pages.
+        if self.source_kind == "shopify":
+            hosts.add("cdn.shopify.com")
+        if self.supplier_id == "waveshare":
+            hosts.update(("waveshare.com", "www.waveshare.com", "files.waveshare.com"))
+        if self.supplier_id == "openbuilds":
+            hosts.update(("openbuilds.com", "www.openbuilds.com", "builds.openbuilds.com"))
+        if self.supplier_id == "noctua":
+            hosts.update(("noctua.at", "www.noctua.at", "cdn.noctua.at"))
+        if "github.com" in hosts:
+            hosts.update(
+                (
+                    "codeload.github.com",
+                    "objects.githubusercontent.com",
+                    "raw.githubusercontent.com",
+                    "release-assets.githubusercontent.com",
+                )
+            )
+        return frozenset(hosts)
+
 
 class PilotCatalog(BaseModel):
     model_config = ConfigDict(extra="forbid")

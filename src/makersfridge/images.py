@@ -7,7 +7,7 @@ from pathlib import Path
 from PIL import Image, ImageOps, UnidentifiedImageError
 
 from makersfridge.models import Asset, AssetKind, ImageProcessing
-from makersfridge.storage import Catalog, atomic_write
+from makersfridge.storage import Catalog, copy_verified_blob
 from makersfridge.validation import sha256_file
 
 PROCESSING_ALGORITHM = "catalog-display-v1"
@@ -144,11 +144,8 @@ class ImageProcessor:
         digest = sha256_file(temporary)
         destination = self.catalog.blob_path(digest, ".png")
         relative = destination.relative_to(self.catalog.root).as_posix()
-        if destination.exists():
-            if destination.stat().st_size != temporary.stat().st_size:
-                raise ValueError(f"hash collision at {relative}")
-        else:
-            atomic_write(destination, temporary.read_bytes())
+        if not destination.is_file() or sha256_file(destination) != digest:
+            copy_verified_blob(temporary, destination, digest)
         destination.chmod(0o644)
         return digest, temporary.stat().st_size, relative
 

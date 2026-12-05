@@ -1,10 +1,13 @@
 from __future__ import annotations
 
+import errno
 import hashlib
 import json
 import os
+import sys
 import tempfile
-from collections.abc import Iterable
+from collections.abc import Iterable, Iterator
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
@@ -54,6 +57,26 @@ def atomic_write(path: Path, content: str | bytes) -> None:
         raise
 
 
+def copy_verified_blob(source: Path, destination: Path, expected_digest: str) -> None:
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    fd, temporary = tempfile.mkstemp(prefix=f".{destination.name}.", dir=destination.parent)
+    temporary_path = Path(temporary)
+    digest = hashlib.sha256()
+    try:
+        with os.fdopen(fd, "wb") as target, source.open("rb") as stream:
+            while chunk := stream.read(1024 * 1024):
+                digest.update(chunk)
+                target.write(chunk)
+            if digest.hexdigest() != expected_digest:
+                raise ValueError(f"source blob failed integrity verification: {source.name}")
+            target.flush()
+            os.fsync(target.fileno())
+        temporary_path.chmod(0o644)
+        temporary_path.replace(destination)
+    finally:
+        temporary_path.unlink(missing_ok=True)
+
+
 class Catalog:
     def __init__(self, root: Path) -> None:
         self.root = root
@@ -78,6 +101,61 @@ class Catalog:
     def write_products(self, products: Iterable[Product]) -> None:
         for product in sorted(products, key=lambda item: item.id):
             self.write_product(product)
+
+    @contextmanager
+    def writer_lock(self) -> Iterator[None]:
+        lock_path = self.root / ".staging" / "catalog-writer.lock"
+        lock_path.parent.mkdir(parents=True, exist_ok=True)
+        with lock_path.open("a+b") as lock:
+            try:
+                if sys.platform == "win32":
+                    import msvcrt
+
+                    lock.seek(0)
+                    msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+                else:
+                    import fcntl
+
+                    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except OSError as error:
+                if error.errno in {errno.EACCES, errno.EAGAIN, errno.EWOULDBLOCK}:
+                    raise RuntimeError("another process is updating this catalog") from error
+                raise
+            yield
+
+    def promote_from(
+        self,
+        staged: Catalog,
+        product_ids: set[str],
+        *,
+        copy_blobs: bool = True,
+        write_products: bool = True,
+    ) -> bool:
+        changed = False
+        if copy_blobs:
+            blobs = {
+                asset.blob_path: asset.sha256
+                for product_id in product_ids
+                for asset in staged.load_product(product_id).assets
+                if asset.blob_path and asset.sha256
+            }
+            for relative, digest in sorted(blobs.items()):
+                source = staged.root / relative
+                destination = self.root / relative
+                # The staged snapshot has already been validated. Files that are
+                # still hard-linked to it do not need a second copy or hash.
+                if not destination.is_file() or not destination.samefile(source):
+                    copy_verified_blob(source, destination, digest)
+                    changed = True
+        if write_products:
+            for product_id in sorted(product_ids):
+                source = staged.product_path(product_id)
+                destination = self.product_path(product_id)
+                content = source.read_bytes()
+                if not destination.is_file() or destination.read_bytes() != content:
+                    atomic_write(destination, content)
+                    changed = True
+        return changed
 
     def blob_path(self, sha256: str, suffix: str) -> Path:
         normalized_suffix = suffix.lower() if suffix.startswith(".") else f".{suffix.lower()}"

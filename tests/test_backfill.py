@@ -37,8 +37,8 @@ def test_cached_asset_backfill_downloads_and_extracts_missing_files(tmp_path: Pa
      "priceCurrency":"USD","price":"4.39"}}
     </script>
     <p class="pct_downloadContent">
-      <a href="https://cdn.example.com/motor.pdf">Specification</a>
-      <a href="https://cdn.example.com/motor.zip">3D Model</a>
+      <a href="https://store.bblcdn.com/motor.pdf">Specification</a>
+      <a href="https://store.bblcdn.com/motor.zip">3D Model</a>
     </p><div class="pct"><p>Compact motor.</p></div>
     """
     page_key = hashlib.sha256(b"us:micro-motor").hexdigest()

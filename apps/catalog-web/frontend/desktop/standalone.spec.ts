@@ -87,6 +87,8 @@ test("delivered offline app preserves lists, previews models, exports, and stops
     application = launched.app;
     let page = launched.page;
     const origin = new URL(page.url()).origin;
+    expect((await fetch(`${origin}/healthz`)).status).toBe(401);
+    expect((await fetch(`${origin}/lists`)).status).toBe(401);
     await page.getByRole("searchbox").fill("motor");
     await page.getByRole("button", { name: "Apply filters" }).click();
     await expect(page.locator(".product-card").first()).toBeVisible();
@@ -160,6 +162,8 @@ test("delivered offline app preserves lists, previews models, exports, and stops
         await copyFile(destination, "test-results/desktop/project-export.zip");
       }
     }
+    await page.getByRole("combobox", { name: "Theme", exact: true }).selectOption("dark");
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await page.close();
     await expect.poll(async () => {
       try { await fetch(`${origin}/healthz`); return false; } catch { return true; }
@@ -170,6 +174,10 @@ test("delivered offline app preserves lists, previews models, exports, and stops
     launched = await launch();
     application = launched.app;
     page = launched.page;
+    const theme = page.getByRole("combobox", { name: "Theme", exact: true });
+    await expect(theme).toHaveValue("dark");
+    await expect(page.locator("body")).toHaveCSS("background-color", "rgb(17, 25, 35)");
+    await theme.selectOption("system");
     await page.goto(new URL(listPath, page.url()).href);
     await expect(page.getByRole("heading", { name: "Žluťoučký 🔩" })).toBeVisible();
     await expect(page.locator(".line-item")).toHaveCount(1);

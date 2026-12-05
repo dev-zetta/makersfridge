@@ -134,10 +134,13 @@ quota before merging automated updates.
 The archive client checks `robots.txt` and starts requests to a host at least two seconds
 apart plus up to one second of jitter by default. It honors stricter source rates, including
 Waveshare's one request per minute. Retries back off exponentially and honor `Retry-After`.
-Downloads are checked against hashes and MIME signatures. ZIP extraction limits file sizes
-and compression ratios and checks for symlinks and path traversal. RAR and 7z files are kept
-as archives. A Bambu record is retired only after it is missing from every successfully
-checked region twice.
+Every redirect must stay on a reviewed HTTPS host and resolve to public addresses. If a
+supplier changes its download host, review the new destination before extending the supplier
+source configuration. A partial download resumes only when the server confirms the same strong
+ETag and the expected remaining bytes. Downloads are checked against hashes and MIME signatures.
+ZIP extraction limits file sizes and compression ratios and checks for symlinks and path
+traversal. RAR and 7z files are kept as archives. A Bambu record is retired only after it is
+missing from every successfully checked region twice.
 
 When a source exceeds safety or LFS budgets, its metadata keeps a `rejection_reason` and no
 blob. For raster files with incorrect declared types, preserve the official filename and

@@ -1,3 +1,37 @@
+const themeSwitch = document.querySelector<HTMLSelectElement>("[data-theme-switch]");
+const themeCookie = "makersfridge-theme";
+
+if (themeSwitch && CSS.supports("color", "light-dark(black, white)")) {
+  const root = document.documentElement;
+  const applyTheme = (value: string | undefined): void => {
+    if (value === "light" || value === "dark") {
+      root.dataset.theme = value;
+      themeSwitch.value = value;
+    } else {
+      delete root.dataset.theme;
+      themeSwitch.value = "system";
+    }
+  };
+  applyTheme(root.dataset.theme);
+  themeSwitch.closest("label")?.removeAttribute("hidden");
+
+  themeSwitch.addEventListener("change", () => {
+    applyTheme(themeSwitch.value);
+    // A host-only cookie survives the changing loopback port of the desktop app.
+    const preference = root.dataset.theme ?? "";
+    const maxAge = preference ? 365 * 24 * 60 * 60 : 0;
+    const secure = location.protocol === "https:" ? "; Secure" : "";
+    document.cookie = `${themeCookie}=${preference}; Path=/; Max-Age=${maxAge}; SameSite=Lax${secure}`;
+  });
+
+  window.addEventListener("pageshow", (event) => {
+    if (!event.persisted) return;
+    const prefix = `${themeCookie}=`;
+    const cookie = document.cookie.split(/;\s*/).find((entry) => entry.startsWith(prefix));
+    applyTheme(cookie?.slice(prefix.length));
+  });
+}
+
 const filterForm = document.querySelector<HTMLFormElement>("#catalog-filters");
 
 document.querySelectorAll<HTMLSelectElement>("[data-global-region-switch]").forEach((control) => {
@@ -12,18 +46,7 @@ document.querySelectorAll<HTMLSelectElement>("[data-auto-submit]").forEach((cont
   control.addEventListener("change", () => filterForm?.requestSubmit());
 });
 
-document.querySelectorAll<HTMLInputElement>("[data-change-submit]").forEach((control) => {
-  control.addEventListener("change", () => filterForm?.requestSubmit());
-});
-
-const search = document.querySelector<HTMLInputElement>("[data-search-submit]");
-let searchTimer: number | undefined;
-search?.addEventListener("input", () => {
-  window.clearTimeout(searchTimer);
-  searchTimer = window.setTimeout(() => filterForm?.requestSubmit(), 550);
-});
 filterForm?.addEventListener("submit", () => {
-  window.clearTimeout(searchTimer);
   filterForm.setAttribute("aria-busy", "true");
 });
 
@@ -103,10 +126,9 @@ type SelectedProduct = {
 };
 
 const selectionKey = "makersfridge-selection-v1";
-const selectionDrawer = document.querySelector<HTMLElement>("#selection-drawer");
+const selectionDrawer = document.querySelector<HTMLDialogElement>("#selection-drawer");
 const selectionOpen = document.querySelector<HTMLButtonElement>("#selection-open");
 const selectionClose = document.querySelector<HTMLButtonElement>("#selection-close");
-const selectionBackdrop = document.querySelector<HTMLButtonElement>("#selection-backdrop");
 const selectionItems = document.querySelector<HTMLOListElement>("#selection-items");
 const selectionEmpty = document.querySelector<HTMLElement>("[data-selection-empty]");
 const selectionForm = document.querySelector<HTMLFormElement>("#catalog-selection-form");
@@ -157,17 +179,6 @@ function productFromCheckbox(checkbox: HTMLInputElement): SelectedProduct {
   };
 }
 
-function setDrawer(open: boolean): void {
-  if (!selectionDrawer || !selectionBackdrop || !selectionOpen) return;
-  selectionDrawer.classList.toggle("open", open);
-  selectionDrawer.setAttribute("aria-hidden", String(!open));
-  selectionDrawer.inert = !open;
-  selectionBackdrop.hidden = !open;
-  document.body.classList.toggle("selection-drawer-open", open);
-  if (open) selectionClose?.focus();
-  else selectionOpen.focus();
-}
-
 function renderSelection(): void {
   const selected = [...selectedProducts.values()];
   document.querySelectorAll<HTMLElement>("[data-selection-count]").forEach((element) => {
@@ -178,7 +189,7 @@ function renderSelection(): void {
     checkbox.closest(".product-card")?.classList.toggle("selected", checkbox.checked);
   });
   if (selectionItems) {
-    selectionItems.replaceChildren(...selected.map((product) => {
+    selectionItems.replaceChildren(...selected.map((product, index) => {
       const item = document.createElement("li");
       if (product.image) {
         const image = document.createElement("img");
@@ -210,6 +221,8 @@ function renderSelection(): void {
         selectedProducts.delete(product.id);
         saveSelection();
         renderSelection();
+        const nextItem = selectionItems.children[Math.min(index, selectedProducts.size - 1)];
+        (nextItem?.querySelector<HTMLButtonElement>(".selection-remove") ?? listSelect)?.focus();
       });
       item.append(details, remove);
       return item;
@@ -249,18 +262,30 @@ function initializeProductSelectors(root: ParentNode = document): void {
 
 initializeProductSelectors();
 
-selectionOpen?.addEventListener("click", () => setDrawer(true));
-selectionClose?.addEventListener("click", () => setDrawer(false));
-selectionBackdrop?.addEventListener("click", () => setDrawer(false));
+selectionOpen?.addEventListener("click", () => {
+  if (!selectionDrawer || selectionDrawer.open) return;
+  selectionDrawer.showModal();
+  document.body.classList.add("selection-drawer-open");
+});
+selectionClose?.addEventListener("click", () => selectionDrawer?.close());
+selectionDrawer?.addEventListener("close", () => {
+  if (selectionDrawer.open) return;
+  document.body.classList.remove("selection-drawer-open");
+  selectionOpen?.focus();
+});
+selectionDrawer?.addEventListener("click", (event) => {
+  if (event.target !== selectionDrawer) return;
+  const { top, right, bottom, left } = selectionDrawer.getBoundingClientRect();
+  if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+    selectionDrawer.close();
+  }
+});
 selectionClear?.addEventListener("click", () => {
   selectedProducts.clear();
   saveSelection();
   renderSelection();
 });
 listSelect?.addEventListener("change", updateNewListFields);
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && selectionDrawer?.classList.contains("open")) setDrawer(false);
-});
 
 if (document.querySelector("[data-selection-committed]")) {
   selectedProducts.clear();

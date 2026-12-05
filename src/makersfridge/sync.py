@@ -10,8 +10,8 @@ from pathlib import Path
 
 from pydantic import HttpUrl
 
-from makersfridge.assets import AssetStore, UnsafeAssetError, asset_from_parsed
-from makersfridge.config import STORES
+from makersfridge.assets import AssetStore, asset_from_parsed
+from makersfridge.config import BAMBU_SOURCE_HOSTS, STORES
 from makersfridge.diffing import CatalogDiff, diff_products
 from makersfridge.discovery import ProductStub, discover_products, product_url
 from makersfridge.enrichment import enrich_product, enrich_products
@@ -263,33 +263,13 @@ class SyncEngine:
         rejected = 0
         bytes_downloaded = 0
         if not metadata_only:
-            complete_assets = []
-            for asset in assets:
-                if asset.image_processing is not None:
-                    complete_assets.append(asset)
-                    continue
-                blob_exists = bool(
-                    asset.blob_path and (asset_store.catalog.root / asset.blob_path).is_file()
-                )
-                if asset.sha256 and blob_exists:
-                    complete_assets.append(asset)
-                    continue
-                try:
-                    stored, extracted = asset_store.ingest(asset, now)
-                except UnsafeAssetError as error:
-                    complete_assets.append(
-                        asset.model_copy(
-                            update={"rejection_reason": str(error), "retrieved_at": now}
-                        )
-                    )
-                    rejected += 1
-                    continue
-                complete_assets.extend([stored, *extracted])
-                downloaded += 1
-                bytes_downloaded += stored.size or 0
+            mirrored = asset_store.mirror_assets(assets, now)
+            downloaded = mirrored.downloaded
+            rejected = mirrored.rejected
+            bytes_downloaded = mirrored.byte_count
             assets = (
                 ImageProcessor(asset_store.catalog, asset_store.staging_dir)
-                .process(complete_assets)
+                .process(mirrored.assets)
                 .assets
             )
 
@@ -361,28 +341,11 @@ class SyncEngine:
             return previous, downloaded, bytes_downloaded, rejected
         return candidate, downloaded, bytes_downloaded, rejected
 
-    def _promote(self, staged: Catalog, product_ids: set[str] | None = None) -> None:
-        products = [p for p in staged.products() if product_ids is None or p.id in product_ids]
-        referenced_blobs = sorted(
-            {asset.blob_path for product in products for asset in product.assets if asset.blob_path}
-        )
-        for relative in referenced_blobs:
-            blob = staged.root / relative
-            destination = self.catalog.root / relative
-            if not destination.exists():
-                destination.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(blob, destination)
-        # Staging begins with exact copies. Keep untouched suppliers' JSON bytes,
-        # including legacy schema records, rather than serializing them again.
-        for source in sorted(staged.products_dir.glob("*.json")):
-            if product_ids is not None and source.stem not in product_ids:
-                continue
-            destination = self.catalog.products_dir / source.name
-            content = source.read_bytes()
-            if not destination.is_file() or destination.read_bytes() != content:
-                atomic_write(destination, content)
-
     def run(self, options: SyncOptions) -> SyncResult:
+        with self.catalog.writer_lock(), self.client.restrict_to(BAMBU_SOURCE_HOSTS):
+            return self._run(options)
+
+    def _run(self, options: SyncOptions) -> SyncResult:
         if not options.regions or any(region not in STORES for region in options.regions):
             raise ValueError("Bambu synchronization requires supported regional storefronts")
         started_at = utc_now()
@@ -509,12 +472,15 @@ class SyncEngine:
             assets_rejected=assets_rejected,
             bytes_downloaded=bytes_downloaded,
         )
-        promoted = diff.has_changes and not options.dry_run
-        if promoted:
-            self._promote(
+        promoted = False
+        if not options.dry_run and (diff.has_changes or not options.metadata_only):
+            promoted = self.catalog.promote_from(
                 stage_catalog,
                 {product.id for product in after if product.supplier_id == "bambu-lab"},
+                copy_blobs=not options.metadata_only,
+                write_products=diff.has_changes,
             )
+        if promoted:
             atomic_write(self.root / "data" / "runs" / "latest.json", canonical_json(manifest))
             atomic_write(self.root / "reports" / "latest.md", diff.markdown())
         assert self.checkpoint is not None

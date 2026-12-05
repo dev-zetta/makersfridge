@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 
@@ -11,13 +11,31 @@ def environment(name: str, default: str) -> str:
 
 
 @dataclass(frozen=True)
+class DesktopAccess:
+    port: int
+    token: str = field(repr=False)
+
+    @property
+    def host(self) -> str:
+        return "127.0.0.1" if self.port == 80 else f"127.0.0.1:{self.port}"
+
+    @property
+    def origin(self) -> str:
+        return f"http://{self.host}"
+
+
+@dataclass(frozen=True)
 class Settings:
     root: Path
     catalog_db: Path
     state_db: Path
     secret_key: str
     secure_cookies: bool = True
-    local_mode: bool = False
+    desktop_access: DesktopAccess | None = None
+
+    @property
+    def local_mode(self) -> bool:
+        return self.desktop_access is not None
 
     @classmethod
     def from_environment(cls) -> Settings:

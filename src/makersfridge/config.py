@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from urllib.parse import urlsplit
 
 from makersfridge.models import Region
 
@@ -90,6 +91,22 @@ STORES: dict[Region, StoreConfig] = {
         "USD",
     ),
 }
+
+BAMBU_SOURCE_HOSTS = frozenset(
+    {
+        host
+        for store in STORES.values()
+        for url in (store.store_url, store.api_url)
+        if (host := urlsplit(url).hostname)
+    }
+    | {
+        "cdn.shopify.com",
+        "store.bambulab.com",
+        "store-temp.bambulab.com",
+        "store.bblcdn.com",
+        "store.bblcdn.eu",
+    }
+)
 
 COLLECTION_PATH = "/collections/makers-supply?skr=yes"
 SEARCH_PATH = "/mall-goods/product/aggregateGlobalSearchV2"

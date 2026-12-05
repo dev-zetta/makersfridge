@@ -10,7 +10,7 @@
     </a>
     {{ region_switcher() }}
   </div>
-  <nav aria-label="Account navigation"><a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
+  <nav aria-label="Account navigation">{{ theme_switcher() }}<a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
 </header>
 <main class="layout" id="catalog-layout">
   <aside class="filters" aria-label="Catalog filters">
@@ -23,13 +23,13 @@
         <input type="hidden" name="view" value="{{ filters.view }}">
         <input type="hidden" name="region" value="{{ filters.region }}">
         {% if target_list_id %}<input type="hidden" name="list_id" value="{{ target_list_id }}">{% endif %}
-        <label>Search <span class="search-field"><span aria-hidden="true">⌕</span><input type="search" name="q" value="{{ filters.query }}" placeholder="Name, SKU, dimensions…" autocomplete="off" data-search-submit></span></label>
+        <label>Search <span class="search-field"><span aria-hidden="true">⌕</span><input type="search" name="q" value="{{ filters.query }}" placeholder="Name, SKU, dimensions…" autocomplete="off"></span></label>
         <label>Supplier <select name="supplier_id" aria-label="Supplier" data-auto-submit><option value="">All suppliers</option>{% for item in suppliers %}<option value="{{ item.id }}" {% if filters.supplier_id == item.id %}selected{% endif %}>{{ item.label }} ({{ item.count }})</option>{% endfor %}</select></label>
         <label>Category <select name="category" data-auto-submit><option value="">All categories</option>{% for item in categories %}<option value="{{ item.id }}" {% if filters.category == item.id %}selected{% endif %}>{{ item.label }} ({{ item.count }})</option>{% endfor %}</select></label>
         <label>Availability <select name="availability" data-auto-submit><option value="">Any availability</option><option value="available" {% if filters.availability == 'available' %}selected{% endif %}>Available</option><option value="unavailable" {% if filters.availability == 'unavailable' %}selected{% endif %}>Unavailable</option></select></label>
         <label>Asset type <select name="asset_kind" data-auto-submit><option value="">Any asset type</option>{% for kind in ['image','model','document','archive'] %}<option value="{{ kind }}" {% if filters.asset_kind == kind %}selected{% endif %}>{{ kind|title }}</option>{% endfor %}</select></label>
         <label>Lifecycle <select name="lifecycle" data-auto-submit><option value="active" {% if filters.lifecycle == 'active' %}selected{% endif %}>Active products</option><option value="inactive" {% if filters.lifecycle == 'inactive' %}selected{% endif %}>Unlisted products</option><option value="all" {% if filters.lifecycle == 'all' %}selected{% endif %}>All products</option></select></label>
-        <fieldset class="price-filter"><legend>Price range</legend><div class="price-range"><label>Minimum<input name="min_price" inputmode="decimal" value="{{ filters.minimum_price or '' }}" placeholder="0" data-change-submit></label><label>Maximum<input name="max_price" inputmode="decimal" value="{{ filters.maximum_price or '' }}" placeholder="Any" data-change-submit></label></div></fieldset>
+        <fieldset class="price-filter"><legend>Price range</legend><div class="price-range"><label>Minimum<input name="min_price" inputmode="decimal" value="{{ filters.minimum_price or '' }}" placeholder="0"></label><label>Maximum<input name="max_price" inputmode="decimal" value="{{ filters.maximum_price or '' }}" placeholder="Any"></label></div></fieldset>
         <div class="filter-actions"><button type="submit">Apply filters</button><a class="secondary-button" href="/?view={{ filters.view }}{% if target_list_id %}&list_id={{ target_list_id }}{% endif %}">Clear</a></div>
       </form>
     </div>
@@ -42,7 +42,7 @@
     <div class="product-grid view-{{ filters.view }}" data-view="{{ filters.view }}">
       {% for product in products %}
       <article class="product-card">
-        <label class="product-selector"><input type="checkbox" value="{{ product.id }}" data-product-select data-product-name="{{ product.name }}" data-product-price="{{ product.price or '' }}" data-product-currency="{{ product.currency or '' }}" data-product-image="{% if product.image_id %}/assets/{{ product.id }}/{{ product.image_id }}{% endif %}"><span>Select</span></label>
+        <label class="product-selector"><input type="checkbox" value="{{ product.id }}" data-product-select data-product-name="{{ product.name }}" data-product-price="{{ product.price or '' }}" data-product-currency="{{ product.currency or '' }}" data-product-image="{% if product.image_id %}/assets/{{ product.id }}/{{ product.image_id }}{% endif %}"><span>Select <span class="sr-only">{{ product.name }}</span></span></label>
         <a href="/products/{{ product.id }}?region={{ filters.region }}&amp;return_to={{ catalog_return_url|urlencode }}">
           <div class="product-media">
             {% if product.image_id %}<img loading="lazy" decoding="async" src="/assets/{{ product.id }}/{{ product.image_id }}" alt="{{ product.name }}" data-image-fallback><div class="image-placeholder" hidden><span aria-hidden="true">◇</span><span>Image unavailable</span></div>{% else %}<div class="image-placeholder"><span aria-hidden="true">◇</span><span>No image published</span></div>{% endif %}
@@ -61,9 +61,8 @@
     {% if total %}<nav class="pagination" aria-label="Pagination" data-pagination>{% if previous_url %}<a class="secondary-button" href="{{ previous_url }}" data-previous-page>← Previous</a>{% else %}<span></span>{% endif %}<span data-page-status>Page {{ filters.page }} of {{ ((total - 1) // filters.page_size) + 1 }}</span>{% if next_url %}<a class="secondary-button" href="{{ next_url }}" data-next-page>Next →</a>{% else %}<span></span>{% endif %}</nav><p class="infinite-status muted" data-infinite-status role="status" aria-live="polite"></p>{% endif %}
   </section>
 </main>
-<button class="selection-backdrop" id="selection-backdrop" type="button" aria-label="Close parts selection" hidden></button>
-<aside class="selection-drawer" id="selection-drawer" role="dialog" aria-modal="true" aria-labelledby="selection-title" aria-hidden="true" inert>
-  <header><div><p class="section-label">Parts list builder</p><h2 id="selection-title">Selected hardware</h2><p class="muted"><span data-selection-count>0</span> products selected across your filtered results</p></div><button class="drawer-close" id="selection-close" type="button" aria-label="Close parts selection">×</button></header>
+<dialog class="selection-drawer" id="selection-drawer" aria-labelledby="selection-title">
+  <header><div><p class="section-label">Parts list builder</p><h2 id="selection-title">Selected hardware</h2><p class="muted"><span data-selection-count>0</span> products selected across your filtered results</p></div><button class="drawer-close" id="selection-close" type="button" aria-label="Close parts selection" autofocus>×</button></header>
   <div class="selection-content"><div class="selection-empty" data-selection-empty><span aria-hidden="true">✓</span><p>Select products with the checkboxes in the catalog. Your selection stays while you search, filter, and change pages.</p></div><ol class="selection-items" id="selection-items"></ol></div>
   <form method="post" action="/selection/add" id="catalog-selection-form" class="selection-form">
     <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
@@ -73,5 +72,5 @@
     <label>Quantity for each product<input type="number" name="quantity" min="1" max="100000" value="1" required></label>
     <div class="selection-form-actions"><button type="button" class="link-button selection-clear" id="selection-clear">Clear selection</button><button type="submit" id="selection-submit" disabled>Add selected products</button></div>
   </form>
-</aside>
+</dialog>
 {% endblock %}

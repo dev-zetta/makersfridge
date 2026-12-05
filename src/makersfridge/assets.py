@@ -1,23 +1,26 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import mimetypes
 import os
 import re
 import shutil
 import stat
 import zipfile
-from dataclasses import dataclass
+from collections import defaultdict
+from contextlib import suppress
+from dataclasses import asdict, dataclass
 from datetime import datetime
 from pathlib import Path, PurePosixPath
 
 import httpx
 from pydantic import HttpUrl
 
-from makersfridge.http import ArchiveHttpClient
+from makersfridge.http import ArchiveHttpClient, DestinationDeniedError, RobotsDeniedError
 from makersfridge.models import Asset, AssetKind, RightsStatus
 from makersfridge.parser import ParsedAsset
-from makersfridge.storage import Catalog, atomic_write
+from makersfridge.storage import Catalog, atomic_write, copy_verified_blob
 from makersfridge.validation import sha256_file
 
 EXTRACTABLE_SUFFIXES = {".3mf", ".dxf", ".dwg", ".iges", ".igs", ".step", ".stl", ".stp"}
@@ -42,6 +45,54 @@ class DownloadLimits:
 
 
 DEFAULT_LIMITS = DownloadLimits()
+COMPLETE_DOWNLOAD_PREFIX = "v2:"
+
+
+@dataclass(frozen=True)
+class PartialDownload:
+    etag: str
+    url: str
+    total: int
+
+    @classmethod
+    def from_response(cls, response: httpx.Response, total: int | None) -> PartialDownload | None:
+        etag = response.headers.get("ETag", "")
+        if total is None or total <= 0 or not re.fullmatch(r'"[^"\s]*"', etag):
+            return None
+        return cls(etag, str(response.url), total)
+
+    @classmethod
+    def load(cls, marker: Path, size: int, limit: int) -> PartialDownload | None:
+        try:
+            data = json.loads(marker.read_text("utf-8"))
+            resume = cls(**data)
+            if (
+                0 < size < resume.total <= limit
+                and re.fullmatch(r'"[^"\s]*"', resume.etag)
+                and isinstance(resume.url, str)
+            ):
+                return resume
+        except (OSError, ValueError, TypeError):
+            pass
+        return None
+
+    def matches(self, response: httpx.Response, start: int) -> bool:
+        expected_range = f"bytes {start}-{self.total - 1}/{self.total}"
+        expected_length = str(self.total - start)
+        return (
+            response.status_code == 206
+            and response.headers.get("Content-Range") == expected_range
+            and response.headers.get("Content-Length", expected_length) == expected_length
+            and self == self.from_response(response, self.total)
+        )
+
+
+@dataclass(frozen=True)
+class MirroredAssets:
+    assets: list[Asset]
+    downloaded: int
+    rejected: int
+    byte_count: int
 
 
 def make_asset_id(kind: AssetKind, identity: str) -> str:
@@ -138,63 +189,145 @@ class AssetStore:
         self.limits = limits
         self.downloads_dir = staging_dir / "downloads"
 
+    def has_blob(self, asset: Asset) -> bool:
+        if asset.sha256 and asset.blob_path:
+            path = self.catalog.root / asset.blob_path
+            with suppress(FileNotFoundError):
+                return path.is_file() and path.stat().st_size == asset.size
+        return False
+
+    def mirror_assets(self, assets: list[Asset], retrieved_at: datetime) -> MirroredAssets:
+        children: dict[str, list[Asset]] = defaultdict(list)
+        for asset in assets:
+            if asset.parent_asset_id:
+                children[asset.parent_asset_id].append(asset)
+        mirrored: list[Asset] = []
+        reused_roots: set[str] = set()
+        downloaded = rejected = byte_count = 0
+        for asset in assets:
+            if asset.parent_asset_id:
+                continue
+            if self.has_blob(asset) and all(
+                self.has_blob(child) for child in children[asset.id] if child.archive_member_path
+            ):
+                mirrored.append(asset)
+                reused_roots.add(asset.id)
+                continue
+            try:
+                stored, extracted = self.ingest(asset, retrieved_at)
+            except UnsafeAssetError as error:
+                mirrored.append(
+                    asset.model_copy(
+                        update={
+                            "rejection_reason": str(error),
+                            "retrieved_at": retrieved_at,
+                            "sha256": None,
+                            "size": None,
+                            "blob_path": None,
+                        }
+                    )
+                )
+                rejected += 1
+            else:
+                mirrored.extend([stored, *extracted])
+                downloaded += 1
+                byte_count += stored.size or 0
+        mirrored.extend(
+            asset
+            for asset in assets
+            if asset.parent_asset_id in reused_roots
+            and (not asset.image_processing or self.has_blob(asset))
+        )
+        return MirroredAssets(mirrored, downloaded, rejected, byte_count)
+
     def _download(self, asset: Asset) -> Path:
         self.downloads_dir.mkdir(parents=True, exist_ok=True)
         key = hashlib.sha256(str(asset.source_url).encode()).hexdigest()
         partial = self.downloads_dir / f"{key}.part"
         complete = self.downloads_dir / f"{key}.complete"
-        if partial.is_file() and complete.is_file():
-            expected_hash = complete.read_text("ascii").strip()
-            if expected_hash and sha256_file(partial) == expected_hash:
-                _check_signature(partial, asset.original_filename)
-                return partial
-            complete.unlink(missing_ok=True)
+        checkpoint = self.downloads_dir / f"{key}.resume"
         existing = partial.stat().st_size if partial.exists() else 0
-        headers = {"Range": f"bytes={existing}-"} if existing else None
+        limit = self.limits.max_download_size
+        if (
+            0 < existing <= limit
+            and complete.is_file()
+            and complete.read_text("ascii", errors="replace").strip()
+            == COMPLETE_DOWNLOAD_PREFIX + sha256_file(partial)
+        ):
+            _check_signature(partial, asset.original_filename)
+            return partial
+        complete.unlink(missing_ok=True)
+        resume = PartialDownload.load(checkpoint, existing, limit)
+        headers = {"Accept-Encoding": "identity"}
+        if resume:
+            headers.update({"Range": f"bytes={existing}-", "If-Range": resume.etag})
         try:
             response = self.client.request(
                 "GET", str(asset.source_url), headers=headers, stream=True
             )
         except httpx.HTTPStatusError as error:
-            content_range = error.response.headers.get("Content-Range", "")
-            match = re.fullmatch(r"bytes \*/(\d+)", content_range)
-            if error.response.status_code == 416 and match and int(match.group(1)) == existing:
-                _check_signature(partial, asset.original_filename)
-                atomic_write(complete, sha256_file(partial) + "\n")
-                return partial
-            raise
+            if resume is None or error.response.status_code != 416:
+                raise
+            response = self.client.request(
+                "GET", str(asset.source_url), headers={"Accept-Encoding": "identity"}, stream=True
+            )
+            resume = None
+        if resume and response.status_code == 206 and not resume.matches(response, existing):
+            response.close()
+            response = self.client.request(
+                "GET", str(asset.source_url), headers={"Accept-Encoding": "identity"}, stream=True
+            )
+            resume = None
         try:
-            append = existing > 0 and response.status_code == 206
-            starting_size = existing if append else 0
+            append = resume is not None and resume.matches(response, existing)
+            if not append and response.status_code != 200:
+                raise UnsafeAssetError(f"unexpected download status: {response.status_code}")
+            if response.headers.get("Content-Encoding", "identity").lower() != "identity":
+                raise UnsafeAssetError("asset server did not honor the identity encoding request")
             content_length = response.headers.get("Content-Length")
-            if (
-                content_length
-                and starting_size + int(content_length) > self.limits.max_download_size
+            if content_length is not None and (
+                not content_length.isascii() or not content_length.isdecimal()
             ):
+                raise UnsafeAssetError("invalid asset Content-Length")
+            length = int(content_length) if content_length is not None else None
+            total = resume.total if append and resume is not None else length
+            if total is not None and total > limit:
                 raise UnsafeAssetError(f"asset exceeds download limit: {asset.source_url}")
             mode = "ab" if append else "wb"
+            if not append:
+                checkpoint.unlink(missing_ok=True)
             with partial.open(mode) as stream:
+                if not append:
+                    replacement = PartialDownload.from_response(response, total)
+                    if replacement:
+                        atomic_write(checkpoint, json.dumps(asdict(replacement)))
                 for chunk in response.iter_bytes(CHUNK_SIZE):
-                    stream.write(chunk)
-                    if stream.tell() > self.limits.max_download_size:
+                    if stream.tell() + len(chunk) > limit:
+                        checkpoint.unlink(missing_ok=True)
                         raise UnsafeAssetError(f"asset exceeds download limit: {asset.source_url}")
+                    stream.write(chunk)
+                downloaded = stream.tell()
+                if total is not None and downloaded != total:
+                    if downloaded > total:
+                        checkpoint.unlink(missing_ok=True)
+                    raise httpx.ReadError(
+                        "asset byte count does not match the response", request=response.request
+                    )
         finally:
             response.close()
-        if partial.stat().st_size == 0:
+        if downloaded == 0:
             raise UnsafeAssetError(f"empty asset: {asset.source_url}")
         _check_signature(partial, asset.original_filename)
-        atomic_write(complete, sha256_file(partial) + "\n")
+        atomic_write(complete, COMPLETE_DOWNLOAD_PREFIX + sha256_file(partial) + "\n")
+        checkpoint.unlink(missing_ok=True)
         return partial
 
     def _store_file(self, source: Path, filename: str) -> tuple[str, int, str]:
         digest = sha256_file(source)
         destination = self.catalog.blob_path(digest, _suffix(filename))
         relative = destination.relative_to(self.catalog.root).as_posix()
-        if destination.exists():
-            if destination.stat().st_size != source.stat().st_size:
-                raise UnsafeAssetError(f"hash collision at {relative}")
-        else:
-            atomic_write(destination, source.read_bytes())
+        if not destination.is_file() or sha256_file(destination) != digest:
+            copy_verified_blob(source, destination, digest)
         # Blobs are mounted into the web container read-only and served by its
         # unprivileged user. Temporary downloads intentionally start private,
         # but committed archive content must be readable independently of the
@@ -203,7 +336,10 @@ class AssetStore:
         return digest, source.stat().st_size, relative
 
     def ingest(self, asset: Asset, retrieved_at: datetime) -> tuple[Asset, list[Asset]]:
-        partial = self._download(asset)
+        try:
+            partial = self._download(asset)
+        except (DestinationDeniedError, RobotsDeniedError) as error:
+            raise UnsafeAssetError(str(error)) from error
         detected_image = _detected_image(partial)
         storage_filename = asset.original_filename
         media_type = asset.media_type
@@ -225,9 +361,14 @@ class AssetStore:
                 "size": size,
                 "blob_path": blob_path,
                 "retrieved_at": retrieved_at,
+                "rejection_reason": None,
             }
         )
-        extracted = self.extract(stored) if _suffix(stored.original_filename) == ".zip" else []
+        try:
+            extracted = self.extract(stored) if _suffix(stored.original_filename) == ".zip" else []
+        except UnsafeAssetError:
+            partial.with_suffix(".complete").unlink(missing_ok=True)
+            raise
         return stored, extracted
 
     def extract(self, archive: Asset) -> list[Asset]:
