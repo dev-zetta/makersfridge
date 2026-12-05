@@ -2,10 +2,12 @@ from __future__ import annotations
 
 import json
 import sqlite3
+from contextlib import closing
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from makersfridge.models import Product
-from makersfridge.storage import Catalog
+from makersfridge.storage import Catalog, require_product_retention
 
 SCHEMA = """
 PRAGMA foreign_keys = ON;
@@ -307,17 +309,20 @@ def insert_product(connection: sqlite3.Connection, product: Product) -> None:
 
 
 def build_database(catalog: Catalog, output: Path) -> None:
+    products = sorted(catalog.products(), key=lambda item: item.id)
     output.parent.mkdir(parents=True, exist_ok=True)
-    temporary = output.with_suffix(f"{output.suffix}.tmp")
-    temporary.unlink(missing_ok=True)
-    connection = sqlite3.connect(temporary)
-    try:
-        connection.executescript(SCHEMA)
-        with connection:
-            for product in sorted(catalog.products(), key=lambda item: item.id):
-                insert_product(connection, product)
-        connection.execute("PRAGMA user_version = 6")
-        connection.execute("VACUUM")
-    finally:
-        connection.close()
-    temporary.replace(output)
+    with TemporaryDirectory(prefix=".catalog-build-", dir=output.parent) as directory:
+        temporary = Path(directory) / output.name
+        with closing(sqlite3.connect(temporary)) as connection:
+            connection.executescript(SCHEMA)
+            with connection:
+                for product in products:
+                    insert_product(connection, product)
+            connection.execute("PRAGMA user_version = 6")
+            connection.execute("VACUUM")
+        if output.is_file():
+            uri = output.resolve().as_uri() + "?mode=ro"
+            with closing(sqlite3.connect(uri, uri=True)) as existing:
+                retained = (row[0] for row in existing.execute("SELECT id FROM products"))
+                require_product_retention(retained, (product.id for product in products))
+        temporary.replace(output)

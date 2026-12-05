@@ -12,7 +12,12 @@ from makersfridge.diffing import diff_products
 from makersfridge.http import ArchiveHttpClient
 from makersfridge.images import ImageProcessor
 from makersfridge.models import Asset, Region, RegionRun, RunManifest, utc_now
-from makersfridge.storage import atomic_write, canonical_json, snapshot_identity
+from makersfridge.storage import (
+    atomic_write,
+    canonical_json,
+    require_product_retention,
+    snapshot_identity,
+)
 from makersfridge.suppliers import SUPPLIERS
 from makersfridge.suppliers.adapters import ADAPTERS
 from makersfridge.suppliers.catalog import load_pilots_snapshot
@@ -217,6 +222,7 @@ class SupplierSyncEngine(SyncEngine):
             details = "; ".join(f"{i.product_id}: {i.message}" for i in issues[:10])
             raise RuntimeError(f"staged supplier catalog failed validation: {details}")
         after = staged.products()
+        require_product_retention((p.id for p in existing), (p.id for p in after))
         diff = diff_products(existing, after)
         receipt = RunManifest(
             started_at=started,

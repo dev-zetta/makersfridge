@@ -30,7 +30,13 @@ from makersfridge.models import (
 )
 from makersfridge.parser import ParsedProduct, parse_product_page
 from makersfridge.reconcile import REGION_ORDER, AliasRegistry, Observation, Reconciler
-from makersfridge.storage import Catalog, atomic_write, canonical_json, snapshot_identity
+from makersfridge.storage import (
+    Catalog,
+    atomic_write,
+    canonical_json,
+    require_product_retention,
+    snapshot_identity,
+)
 from makersfridge.sync_state import SyncCheckpoint, resume_signature
 from makersfridge.validation import validate_catalog
 
@@ -491,6 +497,7 @@ class SyncEngine:
             detail = "; ".join(f"{issue.product_id}: {issue.message}" for issue in issues[:10])
             raise RuntimeError(f"staged catalog failed validation: {detail}")
         after = stage_catalog.products()
+        require_product_retention((p.id for p in existing), (p.id for p in after))
         diff = diff_products(existing, after)
         manifest = RunManifest(
             started_at=started_at,

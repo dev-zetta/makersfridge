@@ -2,7 +2,9 @@
 
 Source checkouts can now restore the catalog's cover and gallery images with
 `uv run makersfridge fetch-images`. The web app reports Git LFS pointers as
-unavailable assets. Portable app downloads use the shared data packs below.
+unavailable assets. The refreshed catalog contains 453 products. Sync and database
+builds protect archived product IDs, and unlisted items are available from the
+catalog's Lifecycle filter. Portable app downloads use the shared data packs below.
 
 ## Catalog and compatibility
 

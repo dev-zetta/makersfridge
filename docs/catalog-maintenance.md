@@ -50,6 +50,17 @@ uv run makersfridge validate --no-check-blobs
 uv run makersfridge build-db
 ```
 
+## Product retention
+
+A complete Bambu scan marks a regional offer unlisted after two consecutive successful
+scans miss it. A product with no remaining listed offers becomes inactive. Its ID,
+metadata, and archived assets remain in the catalog and in rebuilt SQLite databases.
+Use **Lifecycle → Unlisted products** or **All products** to find it in the web app.
+Switch to **All / Global** to search across storefronts.
+
+Sync rejects snapshots that lose existing product IDs. A database rebuild also refuses
+to replace an existing catalog when its canonical JSON is missing previous product IDs.
+
 ## Import reviewed supplier records
 
 Choose suppliers explicitly, then rebuild the read-only catalog database. Omit `--region`

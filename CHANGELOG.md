@@ -6,6 +6,7 @@
   with `makersfridge fetch-images`.
 - Return an unavailable response for Git LFS placeholders instead of serving
   pointer text as a catalog file.
+- Preserve unlisted products and reject syncs or database rebuilds that lose product IDs.
 
 ## CAD skill v1.4.1
 

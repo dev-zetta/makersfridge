@@ -11,6 +11,13 @@ from typing import Any
 from makersfridge.models import Product, RunManifest
 
 
+def require_product_retention(existing_ids: Iterable[str], candidate_ids: Iterable[str]) -> None:
+    missing = sorted(set(existing_ids).difference(candidate_ids))
+    if missing:
+        examples = ", ".join(missing[:10])
+        raise ValueError(f"Catalog would lose {len(missing)} archived product(s): {examples}")
+
+
 def snapshot_identity(root: Path) -> str:
     """Identify the authoritative JSON and reviewed rules, independent of checkout path."""
     digest = hashlib.sha256()

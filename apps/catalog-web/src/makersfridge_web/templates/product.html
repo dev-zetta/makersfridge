@@ -29,7 +29,7 @@
     {% else %}<div class="gallery-empty image-placeholder"><span aria-hidden="true">◇</span><span>No official product images were mirrored.</span></div>{% endif %}
   </section>
   <section class="product-heading surface">
-    <div class="product-badges"><span class="meta-labels"><span class="eyebrow">{{ product.categories|join(' · ') or 'Uncategorized' }}</span>{% if 'kit' in product.tags %}<span class="type-badge prominent">Kit / project bundle</span>{% endif %}{% if 'generic-reference' in product.tags %}<span class="type-badge prominent reference-badge">Generic reference</span>{% endif %}</span><span class="status {{ 'available' if product.active else 'unavailable' }}">{{ 'Active' if product.active else 'Removed' }}</span></div>
+    <div class="product-badges"><span class="meta-labels"><span class="eyebrow">{{ product.categories|join(' · ') or 'Uncategorized' }}</span>{% if 'kit' in product.tags %}<span class="type-badge prominent">Kit / project bundle</span>{% endif %}{% if 'generic-reference' in product.tags %}<span class="type-badge prominent reference-badge">Generic reference</span>{% endif %}</span><span class="status {{ 'available' if product.active else 'unavailable' }}">{{ 'Active' if product.active else 'Unlisted' }}</span></div>
     <h1>{{ product.name }}</h1>
     <dl class="fact-list product-primary-facts">
       <dt>Supplier</dt><dd>{{ product.supplier_label }}</dd>
@@ -38,7 +38,7 @@
       <dt>Product ID</dt><dd><code>{{ product.id }}</code></dd>
       <dt>First archived</dt><dd><time datetime="{{ product.first_seen }}" data-local-time>{{ product.first_seen|human_datetime }}</time></dd>
       <dt>Last verified</dt><dd><time datetime="{{ product.last_seen }}" data-local-time>{{ product.last_seen|human_datetime }}</time></dd>
-      {% if product.removed_at %}<dt>Removed</dt><dd><time datetime="{{ product.removed_at }}" data-local-time>{{ product.removed_at|human_datetime }}</time></dd>{% endif %}
+      {% if product.removed_at %}<dt>Unlisted since</dt><dd><time datetime="{{ product.removed_at }}" data-local-time>{{ product.removed_at|human_datetime }}</time></dd>{% endif %}
     </dl>
     <div class="product-description-shell">
       <div class="product-description" id="product-description" data-product-description>

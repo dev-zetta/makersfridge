@@ -3,6 +3,8 @@ import sqlite3
 from datetime import UTC, datetime
 from pathlib import Path
 
+import pytest
+
 from makersfridge.database import build_database
 from makersfridge.models import (
     Asset,
@@ -70,6 +72,32 @@ def test_database_matches_json(tmp_path: Path) -> None:
         assert connection.execute(
             "SELECT product_id FROM product_search WHERE product_search MATCH 'Power'"
         ).fetchall() == [("ia005-power-board",)]
+
+
+def test_database_rebuild_keeps_unlisted_products_and_refuses_to_drop_ids(tmp_path: Path) -> None:
+    catalog = Catalog(tmp_path)
+    product = sample_product()
+    catalog.write_product(product)
+    output = tmp_path / "catalog.sqlite"
+    build_database(catalog, output)
+
+    product.active = False
+    product.removed_at = product.last_seen
+    product.offers[0].listed = False
+    catalog.write_product(product)
+    build_database(catalog, output)
+    with sqlite3.connect(output) as connection:
+        assert connection.execute("SELECT id, active FROM products").fetchall() == [(product.id, 0)]
+        assert connection.execute("SELECT listed FROM offers").fetchall() == [(0,)]
+        assert connection.execute(
+            "SELECT product_id FROM product_search WHERE product_search MATCH 'Power'"
+        ).fetchall() == [(product.id,)]
+
+    original = output.read_bytes()
+    catalog.product_path(product.id).unlink()
+    with pytest.raises(ValueError, match=product.id):
+        build_database(catalog, output)
+    assert output.read_bytes() == original
 
 
 def test_portable_catalog_uses_named_asset_files(tmp_path: Path) -> None:
