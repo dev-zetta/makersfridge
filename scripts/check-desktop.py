@@ -155,6 +155,7 @@ def main() -> None:
                         "3MF",
                         "Unicode exports",
                         "list persistence",
+                        "model library persistence",
                         "sidecar shutdown",
                     ],
                 },

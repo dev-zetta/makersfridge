@@ -62,7 +62,26 @@ MIGRATIONS = [
       completed_at TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL
     );
     CREATE INDEX build_steps_list ON build_steps(list_id, created_at, id);
+    """,
     """
+    CREATE TABLE library_models (
+      id TEXT PRIMARY KEY, owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      title TEXT NOT NULL, description TEXT NOT NULL, filename TEXT NOT NULL, format TEXT NOT NULL,
+      media_type TEXT NOT NULL, size INTEGER NOT NULL CHECK(size > 0), sha256 TEXT NOT NULL,
+      created_at TEXT NOT NULL, published_at TEXT
+    );
+    CREATE INDEX library_models_owner ON library_models(owner_id, created_at DESC, id DESC);
+    CREATE INDEX library_models_published ON library_models(published_at DESC, id DESC)
+      WHERE published_at IS NOT NULL;
+    CREATE TABLE library_model_files (
+      model_id TEXT PRIMARY KEY REFERENCES library_models(id) ON DELETE CASCADE,
+      data BLOB NOT NULL
+    );
+    CREATE TABLE model_import_tokens (
+      owner_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+      token_digest TEXT NOT NULL UNIQUE, expires_at TEXT NOT NULL
+    );
+    """,
 ]
 
 

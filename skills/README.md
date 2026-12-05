@@ -2,19 +2,20 @@
 
 [`makersfridge-cad`](makersfridge-cad/SKILL.md) connects a local Maker's Fridge
 Archive catalog to an agent's CAD workflow. It includes offline JSON search and
-product inspection, verified file exports, a BOM handoff, and researched guidance
+product inspection, verified file exports, model library imports, a BOM handoff, and guidance
 for Chili3D, SolidCraft, Extrudo, build123d, CadQuery, FreeCAD, and OpenSCAD.
 
 The same skill folder follows the [Agent Skills format](https://agentskills.io/specification).
-It requires Python 3.10+ and either a checkout's `data/products/` or an extracted
-portable `catalog.sqlite` with its matching `assets/`. It does not require the web
-app, Python project dependencies, or a new MCP service. CAD tools are installed
-separately. Metadata-only checkouts work for lookup; exporting requires real files.
+It requires Python 3.10+. Offline lookup and export use a checkout's `data/products/`
+or a portable `catalog.sqlite` with matching `assets/`. Import uses a running app
+with the model library. Metadata-only checkouts work for lookup. Exporting requires
+the asset files, and CAD tools are installed separately.
 
 ## Install
 
-Download the [reviewed CAD skill v1.4.1](https://github.com/dev-zetta/makersfridge/releases/tag/makersfridge-cad-v1.4.1)
-or use the commands below to build it from this checkout. Scan the ZIP before
+Build the skill from this checkout to use model library imports. The
+[reviewed CAD skill v1.4.1](https://github.com/dev-zetta/makersfridge/releases/tag/makersfridge-cad-v1.4.1)
+supports offline lookup and export. Scan the ZIP before
 installation. Extract its `makersfridge-cad` directory, including its helper
 and reference guide, into your agent's skills directory.
 
@@ -64,6 +65,8 @@ python /path/to/skills/makersfridge-cad/scripts/catalog.py \
 
 Search and inspection are read-only. Export writes chosen files and a provenance
 manifest to a new output directory after checking their hashes and sizes.
+Import saves a selected CAD file as a draft in the running app.
+[Model import instructions](makersfridge-cad/references/catalog-workflow.md#import-a-model)
 
 ## Maintain and validate
 
@@ -82,14 +85,12 @@ in the source checkout.
 
 ### SkillSpector review
 
-The installable skill was optimized to keep its executable scope to offline
-catalog lookup and verified local export. The source and rebuilt ZIP both
-received `SAFE` with 100% coverage in the static review.
+The v1.4.1 skill's source and rebuilt ZIP received `SAFE` with 100% coverage
+in the static review of offline catalog lookup and verified local export.
 [NVIDIA SkillSpector v2.13.7](https://github.com/NVIDIA/SkillSpector/releases/tag/v2.13.7)
 
-The scan reports one permissions advisory (`LP3`) for the helper's local file
-access. The helper reads the selected catalog and writes only a requested
-export. Normal client approvals apply, and the skill grants no tool preapprovals.
+That scan reports one permissions advisory (`LP3`) for the helper's local file
+access. Normal client approvals apply, and the skill grants no tool preapprovals.
 
 Before installation or publication, scan the exact ZIP you intend to use.
 

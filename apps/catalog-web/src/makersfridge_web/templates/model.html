@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}{{ model.title }} · Maker's Fridge{% endblock %}
+{% block body_class %}catalog-page{% endblock %}
+{% block shell %}
+{% include "_model_nav.html" %}
+<main class="model-library">
+  <section class="model-panel model-results">
+    <a href="/models{% if not can_manage %}?view=published{% endif %}">← Model library</a>
+    <h1>{{ model.title }}</h1>
+    <p class="muted">{{ 'Published on this installation' if model.published_at else 'Private model' }}</p>
+    {% if model.description %}<p class="build-notes">{{ model.description }}</p>{% endif %}
+    <dl class="fact-list">
+      <dt>File</dt><dd>{{ model.filename }}</dd>
+      <dt>Format</dt><dd>{{ model.format|upper }}</dd>
+      <dt>Size</dt><dd>{{ '{:,}'.format(model.size) }} bytes</dd>
+      <dt>Imported</dt><dd>{{ model.created_at|human_datetime }}</dd>
+      <dt>SHA-256</dt><dd><code>{{ model.sha256 }}</code></dd>
+    </dl>
+    <a class="secondary-button" href="/models/{{ model.id }}/download">Download CAD file</a>
+  </section>
+  {% if can_manage %}
+    <aside class="model-sidebar" aria-label="Manage model">
+      <section class="model-panel">
+        <h2>Publish on this installation</h2>
+        <p class="muted">Published models appear in the library for everyone with access to this installation.</p>
+        <form action="/models/{{ model.id }}/visibility" method="post">
+          <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+          <input type="hidden" name="published" value="{{ 'false' if model.published_at else 'true' }}">
+          <button type="submit">{{ 'Unpublish' if model.published_at else 'Publish model' }}</button>
+        </form>
+      </section>
+      <section class="model-panel">
+        <h2>Contribute to Maker's Fridge</h2>
+        <p class="muted">Send the bundle to the catalog maintainers with the author's name, source URL and redistribution license. Approved contributions can ship in future releases.</p>
+        <a class="secondary-button" href="/models/{{ model.id }}/submission">Download submission bundle</a>
+      </section>
+      <section class="model-panel">
+        <details>
+          <summary>Delete model</summary>
+          <p class="muted">This removes the file and its listing from this installation.</p>
+          <form action="/models/{{ model.id }}/delete" method="post">
+            <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+            <button type="submit" class="danger">Delete model permanently</button>
+          </form>
+        </details>
+      </section>
+    </aside>
+  {% endif %}
+</main>
+{% endblock %}

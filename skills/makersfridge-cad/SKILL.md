@@ -1,17 +1,26 @@
 ---
 name: makersfridge-cad
-description: Find Maker's Fridge hardware, inspect exact variants and dimensions, and export verified local reference files for CAD projects using Chili3D, SolidCraft, Extrudo, build123d, CadQuery, FreeCAD, or OpenSCAD. Use when designing around catalog parts or preparing a hardware BOM from Maker's Fridge.
+description: Find Maker's Fridge hardware, inspect exact variants and dimensions, export verified CAD reference files, or import user-selected CAD files into the Maker's Fridge model library. Use when designing around catalog parts, preparing a hardware BOM, or saving a CAD model to Maker's Fridge.
 license: MIT
 metadata:
-  version: "1.4.1"
+  version: "1.5.0"
   requires-python: "3.10+"
 ---
 
 # Maker's Fridge CAD
 
 Use the archive to select real hardware and prepare measurements, reference files,
-and a BOM for an editable CAD design. The bundled helper runs offline using the
-Python standard library.
+and a BOM for an editable CAD design. The bundled helper uses the Python standard
+library. Catalog lookup and reference exports work offline.
+
+## Import a model
+
+When asked to save a CAD file in the user's Maker's Fridge library, use the
+[import command](references/catalog-workflow.md#import-a-model). Confirm which
+file and app origin the user selected. Run one import with the one-time token
+provided through the environment or an interactive terminal. Keep the token out
+of the chat, shell arguments, and command output. Return the draft's model ID and
+link from the receipt. Publishing is a separate action in the app.
 
 ## Locate the catalog
 
@@ -73,7 +82,8 @@ named dimensions and clearance parameters. An imported STEP solid does not recov
 the original feature history. Confirm units, orientation, and a known physical
 dimension before using it for fit. Mesh formats can require an explicit scale.
 
-Keep generated CAD source and exports separate from the archive originals. Check
+Keep generated CAD source and exports in the project or import selected models
+into the user's library when asked. Check
 model validity, dimensions, interference, and export/reimport behavior using the
 selected tool where available. Distinguish checks actually run from proposed checks;
 do not claim physical fit from a screenshot or a successful export alone.

@@ -24,6 +24,8 @@ Windows x64, macOS (Apple Silicon or Intel), or Linux x64.
   region.
 - **Grab the design files.** Check dimensions and source links, preview STL and 3MF models,
   and download available CAD files.
+- **Keep your own CAD library.** Import your models, publish them on your installation,
+  or prepare a submission for a future Maker's Fridge release.
 - **Keep track of a build.** Save parts and quantities, add notes and checklists, and export
   a project ZIP with the list and available design files.
 

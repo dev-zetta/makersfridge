@@ -6,7 +6,7 @@ on:
       version:
         description: Version matching all package metadata (without v)
         type: string
-        default: "1.4.2"
+        default: "1.5.0"
         required: true
 
 permissions:

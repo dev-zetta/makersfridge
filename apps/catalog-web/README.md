@@ -2,7 +2,7 @@
 
 This application is a server-rendered FastAPI browser for the archive. It keeps the
 generated catalog SQLite database read-only and stores accounts, sessions, sharing,
-parts lists, and captured prices in a separate writable SQLite database.
+parts lists, captured prices, and the model library in a separate writable SQLite database.
 
 ## Features and cost semantics
 
@@ -175,6 +175,28 @@ uv run makersfridge build-db --output dist/makersfridge.sqlite
 docker compose -f apps/catalog-web/compose.yml restart catalog-web
 ```
 
+## Model library
+
+Open **Model library → Import a model** to add a STEP, STP, STL, or 3MF file. Each file
+can be up to 32 MiB, and each account can store up to 512 MiB. Imports start private.
+**Publish model** makes a file searchable and downloadable under **Published models**
+for people with access to the installation. The owner can unpublish or delete it.
+
+To propose a model for an official release, use **Download submission bundle** and
+give the ZIP to the catalog maintainers along with an author name, a source URL, and
+the redistribution license. Approved contributions go through
+[maintainer review and catalog import](../../docs/catalog-maintenance.md#include-a-submitted-model-in-a-release).
+
+For an agent-assisted import, use **Generate import code**. Give the app address to the
+updated CAD skill and enter the code at the helper's terminal prompt, or set
+`MAKERSFRIDGE_IMPORT_TOKEN` in its process environment. The code expires after
+15 minutes or one successful import.
+[CAD skill import instructions](../../skills/makersfridge-cad/references/catalog-workflow.md#import-a-model)
+
+CAD files and their metadata are stored together in the app's state database. Keep the
+same desktop profile or web state volume when upgrading. The state backup below includes
+both model bytes and publication settings.
+
 ## Backup, restore, and upgrades
 
 Back up state with SQLite's online backup API from the running container volume:
@@ -184,8 +206,8 @@ docker compose -f apps/catalog-web/compose.yml exec catalog-web \
   python -c "import sqlite3; s=sqlite3.connect('/state/catalog-web.sqlite'); d=sqlite3.connect('/state/catalog-web.backup.sqlite'); s.backup(d); d.close(); s.close()"
 ```
 
-Copy `/state/catalog-web.backup.sqlite` out of the volume and store it securely; it
-contains account and private-list data. Test restores periodically. To restore, stop
+Copy `/state/catalog-web.backup.sqlite` out of the volume and store it securely. It
+contains account data, private lists, and CAD files. Test restores periodically. To restore, stop
 the service, preserve the current database, copy the selected backup to
 `/state/catalog-web.sqlite`, then start the service and verify `/healthz` plus a login.
 Never restore while the application is running.

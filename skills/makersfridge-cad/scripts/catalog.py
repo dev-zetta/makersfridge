@@ -1,21 +1,31 @@
 #!/usr/bin/env python3
-"""Query local Maker's Fridge data and export verified CAD reference files."""
+"""Find and export catalog references or import a CAD model into Maker's Fridge."""
 
 from __future__ import annotations
 
 import argparse
+import getpass
 import hashlib
+import http.client
+import ipaddress
 import json
+import os
 import re
+import secrets
 import shutil
 import sqlite3
 import sys
 import tempfile
+import warnings
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 LFS_HEADER = b"version https://git-lfs.github.com/spec/v1"
 REGIONS = ("us", "eu", "uk", "ca", "au", "jp", "kr", "asia")
+MODEL_EXTENSIONS = {".3mf", ".step", ".stl", ".stp"}
+MAX_MODEL_SIZE = 32 * 1024 * 1024
+MAX_IMPORT_RESPONSE = 16 * 1024
 WINDOWS_DEVICE_NAMES = {
     "CON",
     "CONIN$",
@@ -28,7 +38,7 @@ WINDOWS_DEVICE_NAMES = {
 
 
 class CatalogError(ValueError):
-    """A local catalog operation could not be completed."""
+    """A catalog or library operation could not be completed."""
 
 
 def _provenance(row: dict[str, Any]) -> dict[str, Any]:
@@ -206,9 +216,14 @@ def search(
         offers = product.get("offers", [])
         variants = product.get("variants", [])
         if region:
+            reference = (
+                product.get("supplier_id", "bambu-lab") != "bambu-lab"
+                and not offers
+                and not variants
+            )
             offers = [offer for offer in offers if offer["region"] == region]
             variants = [variant for variant in variants if variant["region"] == region]
-            if not offers and not variants:
+            if not reference and not offers and not variants:
                 continue
         text = _search_text(product)
         if all(term in text for term in terms):
@@ -322,10 +337,156 @@ def export_assets(
     }
 
 
+def _import_connection(app_url: str) -> http.client.HTTPConnection:
+    if any(character.isspace() or ord(character) < 32 for character in app_url):
+        raise CatalogError("Enter the Maker's Fridge app origin")
+    try:
+        origin = urlsplit(app_url)
+        hostname, port = origin.hostname, origin.port
+    except ValueError:
+        raise CatalogError("Enter the Maker's Fridge app origin") from None
+    if (
+        not hostname
+        or origin.username is not None
+        or origin.path not in ("", "/")
+        or origin.query
+        or origin.fragment
+    ):
+        raise CatalogError("Enter the Maker's Fridge app origin")
+    if origin.scheme == "https":
+        try:
+            return http.client.HTTPSConnection(
+                hostname.encode("idna").decode("ascii"), port, timeout=60
+            )
+        except UnicodeError:
+            raise CatalogError("Enter a valid Maker's Fridge hostname") from None
+    if origin.scheme == "http":
+        try:
+            if ipaddress.ip_address(hostname).is_loopback:
+                return http.client.HTTPConnection(hostname, port, timeout=60)
+        except ValueError:
+            pass
+    raise CatalogError("Use HTTPS or a literal HTTP loopback address for the app")
+
+
+def _import_token() -> str:
+    token = os.environ.get("MAKERSFRIDGE_IMPORT_TOKEN")
+    if token is None:
+        try:
+            with warnings.catch_warnings():
+                warnings.simplefilter("error", getpass.GetPassWarning)
+                token = getpass.getpass("Maker's Fridge one-time import token: ")
+        except (EOFError, getpass.GetPassWarning):
+            raise CatalogError(
+                "Provide the one-time token through MAKERSFRIDGE_IMPORT_TOKEN "
+                "or run the command in an interactive terminal"
+            ) from None
+    token = token.strip()
+    if not re.fullmatch(r"[A-Za-z0-9_-]{43}", token):
+        raise CatalogError("Enter a valid Maker's Fridge one-time import token")
+    return token
+
+
+def _check_import_status(status: int) -> None:
+    if status == 201:
+        return
+    reasons = {
+        400: "The app did not accept the model upload form",
+        401: "The one-time import token is invalid, expired or already used",
+        403: "This app did not authorize the import",
+        404: "This app does not expose the CAD import endpoint",
+        409: "The import conflicts with the model library's current state",
+        413: "The file exceeds the app's file size or storage limit",
+        415: "The app rejected the CAD file format",
+        422: "The app could not validate the CAD file or its metadata",
+        429: "The app is busy with other model imports",
+        503: "The app is temporarily unavailable for model imports",
+    }
+    if 300 <= status < 400:
+        raise CatalogError("The app redirected the import. Use its final origin")
+    raise CatalogError(reasons.get(status, f"The app rejected the import (HTTP {status})"))
+
+
+def import_model(app_url: str, file_path: Path, name: str, description: str) -> dict[str, Any]:
+    connection = _import_connection(app_url)
+    name, description = name.strip(), description.strip()
+    if len(name) > 120 or len(description) > 2000:
+        raise CatalogError("Use up to 120 characters for the name and 2,000 for the description")
+    file_path = file_path.expanduser()
+    filename = file_path.name
+    if file_path.suffix.lower() not in MODEL_EXTENSIONS:
+        raise CatalogError("Choose a STEP, STP, STL or 3MF file")
+    if re.search(r'[\x00-\x1f\x7f\ud800-\udfff"\\]', filename) or len(filename.encode()) > 255:
+        raise CatalogError("Choose a portable CAD filename of at most 255 UTF-8 bytes")
+    if not file_path.is_file():
+        raise CatalogError(f"CAD file was not found: {file_path}")
+    with file_path.open("rb") as source:
+        content = source.read(MAX_MODEL_SIZE + 1)
+    if not 0 < len(content) <= MAX_MODEL_SIZE:
+        raise CatalogError("The CAD file must contain data and be at most 32 MiB")
+    if content.startswith(LFS_HEADER):
+        raise CatalogError("Hydrate the Git LFS file before importing")
+
+    boundary = f"makersfridge-{secrets.token_hex(16)}"
+    fields = "".join(
+        f'--{boundary}\r\nContent-Disposition: form-data; name="{key}"\r\n\r\n{value}\r\n'
+        for key, value in (("name", name), ("description", description))
+    )
+    try:
+        opening = (
+            f'{fields}--{boundary}\r\nContent-Disposition: form-data; name="file"; '
+            f'filename="{filename}"\r\nContent-Type: application/octet-stream\r\n\r\n'
+        ).encode()
+    except UnicodeError:
+        raise CatalogError("Enter a name and description in Unicode text") from None
+    closing = f"\r\n--{boundary}--\r\n".encode()
+    token = _import_token()
+    try:
+        connection.request(
+            "POST",
+            "/api/models/import",
+            body=(opening, content, closing),
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": f"multipart/form-data; boundary={boundary}",
+                "Content-Length": str(len(opening) + len(content) + len(closing)),
+            },
+        )
+        with connection.getresponse() as response:
+            _check_import_status(response.status)
+            payload = response.read(MAX_IMPORT_RESPONSE + 1)
+    except (OSError, http.client.HTTPException, UnicodeError):
+        raise CatalogError(
+            "Could not confirm the import. Check the app's model library before retrying"
+        ) from None
+    finally:
+        connection.close()
+
+    try:
+        result = json.loads(payload) if len(payload) <= MAX_IMPORT_RESPONSE else None
+    except (UnicodeError, json.JSONDecodeError):
+        result = None
+    if (
+        not isinstance(result, dict)
+        or not all(isinstance(result.get(key), str) for key in ("id", "name", "filename"))
+        or not re.fullmatch(r"[a-f0-9]{32}", result["id"])
+        or result.get("url") != f"/models/{result['id']}"
+        or result.get("sha256") != hashlib.sha256(content).hexdigest()
+        or result.get("size") != len(content)
+        or result.get("published") is not False
+    ):
+        raise CatalogError(
+            "The app returned an unexpected receipt. Check the model library before retrying"
+        )
+    return {
+        key: result[key] for key in ("id", "name", "filename", "sha256", "size", "url", "published")
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--catalog", required=True, type=Path, help="Checkout or portable data path"
+        "--catalog", type=Path, help="Checkout or portable data path for search, show or export"
     )
     commands = parser.add_subparsers(dest="command", required=True)
     search_parser = commands.add_parser(
@@ -342,27 +503,37 @@ def main(argv: list[str] | None = None) -> int:
     export_parser.add_argument("product_id")
     export_parser.add_argument("--asset-id", action="append", required=True)
     export_parser.add_argument("--output", type=Path, required=True)
+    import_parser = commands.add_parser("import", help="Import a CAD file as a private model draft")
+    import_parser.add_argument("file", type=Path)
+    import_parser.add_argument("--app-url", required=True, help="Maker's Fridge app origin")
+    import_parser.add_argument("--name", default="")
+    import_parser.add_argument("--description", default="")
     args = parser.parse_args(argv)
+    if args.command != "import" and args.catalog is None:
+        parser.error("--catalog is required for search, show and export")
     try:
-        root, products = load_catalog(args.catalog)
-        if args.command == "search":
-            if args.limit < 1:
-                raise CatalogError("Limit must be at least 1")
-            result = search(products, args.query, args.limit, args.region)
+        if args.command == "import":
+            result = import_model(args.app_url, args.file, args.name, args.description)
         else:
-            product = next((item for item in products if item["id"] == args.product_id), None)
-            if product is None:
-                raise CatalogError(f"Product was not found: {args.product_id}")
-            result = (
-                show(root, product)
-                if args.command == "show"
-                else export_assets(
-                    root,
-                    product,
-                    args.asset_id,
-                    args.output,
+            root, products = load_catalog(args.catalog)
+            if args.command == "search":
+                if args.limit < 1:
+                    raise CatalogError("Limit must be at least 1")
+                result = search(products, args.query, args.limit, args.region)
+            else:
+                product = next((item for item in products if item["id"] == args.product_id), None)
+                if product is None:
+                    raise CatalogError(f"Product was not found: {args.product_id}")
+                result = (
+                    show(root, product)
+                    if args.command == "show"
+                    else export_assets(
+                        root,
+                        product,
+                        args.asset_id,
+                        args.output,
+                    )
                 )
-            )
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0
     except (

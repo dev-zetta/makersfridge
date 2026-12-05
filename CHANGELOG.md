@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.0
+
+- Add a persistent Model Library to the web and desktop apps for STEP, STP, STL, and 3MF files.
+- Publish models within an installation or prepare submission bundles for reviewed inclusion in future releases.
+- Import private models with the Maker's Fridge CAD skill and a one-time code.
+
 ## v1.4.2
 
 - Add System, Light, and Dark themes to the web and desktop catalog.
