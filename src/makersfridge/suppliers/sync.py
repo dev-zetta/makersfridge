@@ -7,11 +7,11 @@ from pathlib import Path
 
 import httpx
 
-from makersfridge.assets import AssetStore, UnsafeAssetError
+from makersfridge.assets import AssetStore
 from makersfridge.diffing import diff_products
 from makersfridge.http import ArchiveHttpClient
 from makersfridge.images import ImageProcessor
-from makersfridge.models import Asset, Region, RegionRun, RunManifest, utc_now
+from makersfridge.models import Region, RegionRun, RunManifest, utc_now
 from makersfridge.storage import (
     atomic_write,
     canonical_json,
@@ -74,6 +74,10 @@ class SupplierSyncEngine(SyncEngine):
             raise ValueError("asset refresh requires binary downloads")
         if options.max_products is not None and options.max_products < 1:
             raise ValueError("max_products must be positive")
+        with self.catalog.writer_lock():
+            return self._run_suppliers(options)
+
+    def _run_suppliers(self, options: SupplierSyncOptions) -> SyncResult:
         started = utc_now()
         manifest_path = options.manifest or self.root / "config" / "supplier-pilots.json"
         pilots, manifest_identity = load_pilots_snapshot(manifest_path)
@@ -136,7 +140,9 @@ class SupplierSyncEngine(SyncEngine):
         store = AssetStore(staged, self.client, self.staging)
         downloaded = rejected = byte_count = 0
         for spec in selected:
-            candidate = ADAPTERS[spec.source_kind].fetch(spec, pages, started)
+            hosts = spec.request_hosts()
+            with self.client.restrict_to(hosts):
+                candidate = ADAPTERS[spec.source_kind].fetch(spec, pages, started)
             for assignment in candidate.category_assignments:
                 definition = definitions.get(assignment.id, {})
                 assignment.label = str(definition.get("label", assignment.id.title()))
@@ -190,29 +196,14 @@ class SupplierSyncEngine(SyncEngine):
                 ]
                 candidate.assets = [*roots, *children]
             if not options.metadata_only:
-                assets: list[Asset] = []
-                for asset in candidate.assets:
-                    if (
-                        asset.sha256
-                        and asset.blob_path
-                        and (staged.root / asset.blob_path).is_file()
-                    ):
-                        assets.append(asset)
-                        continue
-                    try:
-                        stored, extracted = store.ingest(asset, started)
-                    except UnsafeAssetError as error:
-                        assets.append(
-                            asset.model_copy(
-                                update={"rejection_reason": str(error), "retrieved_at": started}
-                            )
-                        )
-                        rejected += 1
-                        continue
-                    assets.extend([stored, *extracted])
-                    downloaded += 1
-                    byte_count += stored.size or 0
-                candidate.assets = ImageProcessor(staged, self.staging).process(assets).assets
+                with self.client.restrict_to(hosts):
+                    mirrored = store.mirror_assets(candidate.assets, started)
+                downloaded += mirrored.downloaded
+                rejected += mirrored.rejected
+                byte_count += mirrored.byte_count
+                candidate.assets = (
+                    ImageProcessor(staged, self.staging).process(mirrored.assets).assets
+                )
             if previous and _signature(previous) == _signature(candidate):
                 candidate = previous
             staged.write_product(candidate)
@@ -235,8 +226,8 @@ class SupplierSyncEngine(SyncEngine):
             assets_rejected=rejected,
             bytes_downloaded=byte_count,
         )
-        promoted = diff.has_changes and not options.dry_run
-        if promoted:
+        promoted = False
+        if not options.dry_run and (diff.has_changes or not options.metadata_only):
             if load_pilots_snapshot(manifest_path)[1] != manifest_identity:
                 raise RuntimeError("reviewed source manifests changed during import; retry sync")
             for product_id, original in original_bytes.items():
@@ -244,7 +235,13 @@ class SupplierSyncEngine(SyncEngine):
                 current = path.read_bytes() if path.is_file() else None
                 if current != original:
                     raise RuntimeError(f"product changed during import: {product_id}; retry sync")
-            self._promote(staged, {spec.id for spec in selected})
+            promoted = self.catalog.promote_from(
+                staged,
+                {spec.id for spec in selected},
+                copy_blobs=not options.metadata_only,
+                write_products=diff.has_changes,
+            )
+        if promoted:
             atomic_write(
                 self.root / "data" / "runs" / "suppliers-latest.json", canonical_json(receipt)
             )

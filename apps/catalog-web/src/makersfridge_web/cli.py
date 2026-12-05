@@ -1,8 +1,11 @@
 from __future__ import annotations
 
 import getpass
+import logging
 import sys
+from copy import deepcopy
 from typing import Annotated
+from urllib.parse import unquote
 from uuid import uuid4
 
 import typer
@@ -12,6 +15,16 @@ from makersfridge_web.security import INVITE_LIFETIME, PASSWORDS, now, token, to
 from makersfridge_web.state import connect, migrate
 
 app = typer.Typer(name="makersfridge-web", no_args_is_help=True)
+
+
+class InvitationAccessLogFilter(logging.Filter):
+    def filter(self, record: logging.LogRecord) -> bool:
+        # Uvicorn's access formatter receives (client, method, path, version, status).
+        if isinstance(record.args, tuple) and len(record.args) == 5:
+            client, method, target, version, status = record.args
+            if isinstance(target, str) and "/invite/" in unquote(target.partition("?")[0]):
+                record.args = (client, method, "/invite/[redacted]", version, status)
+        return True
 
 
 @app.command("migrate")
@@ -91,5 +104,11 @@ def serve(
 ) -> None:
     """Run the catalog web service."""
     import uvicorn
+    from uvicorn.config import LOGGING_CONFIG
 
-    uvicorn.run("makersfridge_web.app:app", host=host, port=port, reload=reload)
+    log_config = deepcopy(LOGGING_CONFIG)
+    log_config["filters"] = {"invite": {"()": InvitationAccessLogFilter}}
+    log_config["handlers"]["access"]["filters"] = ["invite"]
+    uvicorn.run(
+        "makersfridge_web.app:app", host=host, port=port, reload=reload, log_config=log_config
+    )

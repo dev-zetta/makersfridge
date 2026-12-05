@@ -1,6 +1,7 @@
-const { app, BrowserWindow, dialog, shell } = require('electron')
+const { app, BrowserWindow, dialog, nativeTheme, shell } = require('electron')
 const { spawn } = require('node:child_process')
-const net = require('node:net')
+const { randomBytes } = require('node:crypto')
+const { createInterface } = require('node:readline')
 const path = require('node:path')
 const fs = require('node:fs')
 
@@ -43,34 +44,59 @@ function backendExecutable() {
   return path.join(process.resourcesPath, 'backend', filename)
 }
 
-function reservePort() {
+function waitForBackend(service) {
   return new Promise((resolve, reject) => {
-    const server = net.createServer()
-    server.unref()
-    server.once('error', reject)
-    server.listen(0, '127.0.0.1', () => {
-      const address = server.address()
-      const port = typeof address === 'object' && address ? address.port : null
-      server.close(() => port ? resolve(port) : reject(new Error('No local port available')))
+    const lines = createInterface({ input: service.stdout })
+    const timeout = setTimeout(
+      () => fail(new Error('Catalog service did not become ready')),
+      120_000
+    )
+    function cleanup() {
+      clearTimeout(timeout)
+      service.removeListener('error', fail)
+      service.removeListener('exit', onExit)
+      lines.close()
+      service.stdout.resume()
+    }
+    function fail(error) {
+      cleanup()
+      reject(error)
+    }
+    function onExit(code, signal) {
+      const reason = signal ?? `code ${code}`
+      fail(new Error(`Catalog service exited with ${reason}.\n${backendError}`))
+    }
+    service.once('error', fail)
+    service.once('exit', onExit)
+    lines.on('line', line => {
+      const message = /^MAKERSFRIDGE_BACKEND_PORT ([1-9]\d{0,4})$/.exec(line)
+      if (!message) return
+      const port = Number(message[1])
+      if (port > 65_535) {
+        fail(new Error('Catalog service returned an invalid port'))
+        return
+      }
+      cleanup()
+      resolve(new URL(`http://127.0.0.1:${port}`).origin)
     })
   })
 }
 
-async function waitForBackend(url) {
-  for (let attempt = 0; attempt < 1200; attempt += 1) {
-    if (backend.exitCode !== null || backend.signalCode !== null) {
-      const reason = backend.signalCode ?? `code ${backend.exitCode}`
-      throw new Error(`Catalog service exited with ${reason}.\n${backendError}`)
+function authenticateLocalRequests(window, localOrigin, token) {
+  const { webContents } = window
+  const credential = `Bearer ${token}`
+  webContents.session.webRequest.onBeforeSendHeaders((details, callback) => {
+    const headers = details.requestHeaders
+    const local = details.webContentsId === webContents.id
+      && new URL(details.url).origin === localOrigin
+    for (const [name, value] of Object.entries(headers)) {
+      if (name.toLowerCase() === 'authorization' && (local || value === credential)) {
+        delete headers[name]
+      }
     }
-    try {
-      const response = await fetch(`${url}/healthz`)
-      if (response.ok) return
-    } catch {
-      // The sidecar is still starting.
-    }
-    await new Promise(resolve => setTimeout(resolve, 100))
-  }
-  throw new Error('Catalog service did not become ready')
+    if (local) headers.Authorization = credential
+    callback({ requestHeaders: headers })
+  })
 }
 
 function openExternalLinks(window, localOrigin) {
@@ -81,13 +107,15 @@ function openExternalLinks(window, localOrigin) {
     }
     return { action: 'deny' }
   })
-  window.webContents.on('will-navigate', (event, url) => {
-    const target = new URL(url)
+  function handleNavigation(event) {
+    const target = new URL(event.url)
     if (target.origin !== localOrigin) {
       event.preventDefault()
-      if (['http:', 'https:'].includes(target.protocol)) void shell.openExternal(url)
+      if (['http:', 'https:'].includes(target.protocol)) void shell.openExternal(target.href)
     }
-  })
+  }
+  window.webContents.on('will-navigate', handleNavigation)
+  window.webContents.on('will-redirect', handleNavigation)
 }
 
 async function loadInitialPage(window, url) {
@@ -101,21 +129,17 @@ async function loadInitialPage(window, url) {
 }
 
 async function startApplication() {
-  const port = await reservePort()
-  if (quitting) return
-  const url = `http://127.0.0.1:${port}`
+  const accessToken = randomBytes(32).toString('hex')
   backend = spawn(
     backendExecutable(),
     [
-      '--port', String(port),
+      '--port', '0',
+      '--auth-stdin',
       '--data-dir', dataDirectory(),
       '--state-dir', app.getPath('userData')
     ],
-    { stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true }
+    { stdio: ['pipe', 'pipe', 'pipe'], windowsHide: true }
   )
-  const spawnFailure = new Promise((resolve, reject) => {
-    backend.once('error', reject)
-  })
   backend.stdout.on('data', chunk => console.log(`[catalog] ${chunk.toString().trimEnd()}`))
   backend.stderr.on('data', chunk => {
     backendError = (backendError + chunk.toString()).slice(-8192)
@@ -127,7 +151,10 @@ async function startApplication() {
       app.quit()
     }
   })
-  await Promise.race([waitForBackend(url), spawnFailure])
+  const ready = waitForBackend(backend)
+  backend.stdin.on('error', error => console.error(`[catalog startup] ${error.message}`))
+  backend.stdin.end(`${accessToken}\n`)
+  const url = await ready
   if (quitting) return
 
   mainWindow = new BrowserWindow({
@@ -137,7 +164,7 @@ async function startApplication() {
     minHeight: 640,
     show: false,
     autoHideMenuBar: true,
-    backgroundColor: '#f4f1ea',
+    backgroundColor: nativeTheme.shouldUseDarkColors ? '#111923' : '#f5f6f7',
     title: "Maker's Fridge",
     icon: path.join(process.resourcesPath, 'makersfridge-logo.png'),
     webPreferences: {
@@ -147,7 +174,8 @@ async function startApplication() {
       sandbox: true
     }
   })
-  openExternalLinks(mainWindow, new URL(url).origin)
+  authenticateLocalRequests(mainWindow, url, accessToken)
+  openExternalLinks(mainWindow, url)
   mainWindow.once('ready-to-show', () => mainWindow.show())
   mainWindow.once('closed', () => {
     mainWindow = null

@@ -139,6 +139,8 @@ uv run makersfridge-web invite \
 ```
 
 The command prints a one-use URL that expires in 24 hours; it sends no email.
+The web server redacts invitation URLs from its access log. Configure any reverse
+proxy to redact or skip access logs for `/invite/` requests as well.
 
 ## Docker deployment
 
@@ -159,6 +161,10 @@ The container runs as UID 10001 with a read-only root filesystem and binds to ho
 loopback port 8000. Put an HTTPS reverse proxy in front of it and preserve
 `X-Forwarded-Proto`. Do not expose plain HTTP, weaken the security headers, mount the
 archive writable, or run multiple replicas against the same state database.
+
+Each server process runs one project ZIP export at a time. Exports over 8 MiB use
+an `export-spool` directory beside the state database. Keep space on the state
+volume for the archive, which can include up to 5 GiB of files.
 
 The health endpoint is `/healthz`; it returns success only when SQLite schema v5 is
 readable. After catalog JSON changes, atomically regenerate the host database and

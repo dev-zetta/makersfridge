@@ -1,14 +1,17 @@
+{% from "_theme_switcher.html" import theme_switcher -%}
+{% set theme = request.cookies.get("makersfridge-theme") -%}
 <!doctype html>
-<html lang="en">
+<html lang="en"{% if theme in ("light", "dark") %} data-theme="{{ theme }}"{% endif %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="{{ theme if theme in ('light', 'dark') else 'light dark' }}">
   <title>{% block title %}Maker's Fridge{% endblock %}</title>
   <link rel="icon" type="image/png" href="{{ url_for('static', path='/makersfridge-logo.png') }}">
   <link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
 </head>
 <body class="{% block body_class %}auth-page{% endblock %}">
-  {% block shell %}<main class="auth-card">{% block content %}{% endblock %}</main>{% endblock %}
+  {% block shell %}<main class="auth-card">{% block content %}{% endblock %}{{ theme_switcher() }}</main>{% endblock %}
   <script type="module" src="{{ url_for('static', path='/catalog.js') }}"></script>
   {% block scripts %}{% endblock %}
 </body>

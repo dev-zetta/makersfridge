@@ -1,12 +1,16 @@
 from __future__ import annotations
 
+import errno
 import re
 import secrets
 import sqlite3
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from tempfile import SpooledTemporaryFile
+from threading import BoundedSemaphore
 from typing import Annotated, Any, cast
 from urllib.parse import quote, urlencode
 from uuid import uuid4
@@ -22,6 +26,7 @@ from fastapi.responses import (
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.concurrency import run_in_threadpool
+from starlette.types import Receive, Scope, Send
 
 from makersfridge.lfs import is_lfs_pointer
 from makersfridge_web.builds import BUILD_STATUSES
@@ -74,6 +79,33 @@ REGION_OPTIONS = (
 )
 REGION_LABELS = dict(REGION_OPTIONS)
 LOCAL_USER_ID = "local-user"
+LOGIN_WINDOW = timedelta(minutes=15)
+LOGIN_ATTEMPT_LIMIT = 5
+LOGIN_TOKEN = re.compile(r"[A-Za-z0-9_-]{43}")
+PRIVATE_NO_STORE = {"Cache-Control": "private, no-store"}
+INVITE_HEADERS = {**PRIVATE_NO_STORE, "Referrer-Policy": "no-referrer"}
+
+
+class ProjectArchiveResponse(StreamingResponse):
+    def __init__(
+        self, archive: SpooledTemporaryFile[bytes], slot: BoundedSemaphore, headers: dict[str, str]
+    ) -> None:
+        self.archive = archive
+        self.slot = slot
+        super().__init__(self.content(), media_type="application/zip", headers=headers)
+
+    async def content(self) -> AsyncIterator[bytes]:
+        while chunk := await run_in_threadpool(self.archive.read, 64 * 1024):
+            yield chunk
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        try:
+            await super().__call__(scope, receive, send)
+        finally:
+            try:
+                self.archive.close()
+            finally:
+                self.slot.release()
 
 
 def selected_region(request: Request, explicit: str | None = None) -> str:
@@ -127,6 +159,8 @@ templates.env.filters["human_datetime"] = human_datetime
 
 def create_app(settings: Settings | None = None) -> FastAPI:
     settings = settings or Settings.from_environment()
+    project_export_slot = BoundedSemaphore()
+    login_cookie = "__Host-makersfridge-login" if settings.secure_cookies else "makersfridge_login"
 
     @asynccontextmanager
     async def lifespan(_: FastAPI) -> AsyncIterator[None]:
@@ -144,8 +178,24 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.state.settings = settings
     app.mount("/static", StaticFiles(directory=PACKAGE / "static"), name="static")
 
+    desktop_access = settings.desktop_access
+    if desktop_access is not None:
+        desktop_auth = f"Bearer {desktop_access.token}".encode("ascii")
+
     @app.middleware("http")
     async def security_headers(request: Request, call_next: Any) -> Any:
+        if desktop_access is not None:
+            if request.headers.getlist("host") != [desktop_access.host]:
+                return Response(status_code=400)
+            authorization = request.headers.getlist("authorization")
+            if len(authorization) != 1 or not secrets.compare_digest(
+                authorization[0].encode("latin-1"), desktop_auth
+            ):
+                return Response(status_code=401, headers={"WWW-Authenticate": "Bearer"})
+            if request.method not in {"GET", "HEAD", "OPTIONS"} and request.headers.getlist(
+                "origin"
+            ) != [desktop_access.origin]:
+                return Response(status_code=403)
         response = await call_next(request)
         response.headers["Content-Security-Policy"] = (
             "default-src 'self'; img-src 'self' data:; style-src 'self'; "
@@ -153,6 +203,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             "base-uri 'self'; frame-ancestors 'none'"
         )
         response.headers["Referrer-Policy"] = "same-origin"
+        request_path = request.scope["path"]
+        content_type = response.headers.get("content-type", "").partition(";")[0]
+        if content_type in {"text/html", "application/json"} and request_path != "/healthz":
+            response.headers.update(PRIVATE_NO_STORE)
+        if request_path.startswith("/invite/"):
+            response.headers.update(INVITE_HEADERS)
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["X-Frame-Options"] = "DENY"
         response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
@@ -250,10 +306,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             minimum_price=decimal_filter(minimum_price),
             maximum_price=decimal_filter(maximum_price),
             view=view if view in {"grid", "list", "compact"} else "grid",
-            page=max(page, 1),
+            page=page,
         )
         products, total = search_products(settings.catalog_db, filters)
-        return products, total, filters
+        return products, total, replace(filters, page=filters.bounded_page(total))
 
     @app.get("/", response_class=HTMLResponse)
     async def browse(
@@ -887,26 +943,30 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             ),
         }
         if format == "zip":
+            if not project_export_slot.acquire(blocking=False):
+                raise HTTPException(
+                    503, "Another project export is in progress. Try again shortly.",
+                    headers={"Retry-After": "5"},
+                )
             try:
-                archive = await run_in_threadpool(
-                    build_project_archive, settings, selected, include_images=include_images
-                )
-            except (ProjectExportError, OSError) as error:
-                detail = str(error) if isinstance(error, ProjectExportError) else (
-                    "A local file became unavailable during export. Please try again."
-                )
-                raise HTTPException(409, detail) from error
-
-            async def project_content() -> AsyncIterator[bytes]:
                 try:
-                    while chunk := await run_in_threadpool(archive.read, 64 * 1024):
-                        yield chunk
-                finally:
-                    archive.close()
-
-            return StreamingResponse(
-                project_content(), media_type="application/zip", headers=headers
-            )
+                    archive = await run_in_threadpool(
+                        build_project_archive, settings, selected, include_images=include_images
+                    )
+                except ProjectExportError as error:
+                    raise HTTPException(409, str(error)) from error
+                except OSError as error:
+                    if error.errno in {errno.ENOSPC, errno.EDQUOT, errno.EFBIG}:
+                        raise HTTPException(
+                            507, "Insufficient temporary storage for this project export."
+                        ) from error
+                    raise HTTPException(
+                        409, "A local file became unavailable during export. Please try again."
+                    ) from error
+            except BaseException:
+                project_export_slot.release()
+                raise
+            return ProjectArchiveResponse(archive, project_export_slot, headers)
         try:
             content, media_type = export_list(selected, format)
         except ValueError as error:
@@ -917,57 +977,87 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             headers=headers,
         )
 
+    def login_form(
+        request: Request, error: str | None = None, status_code: int = 200
+    ) -> Response:
+        raw = request.cookies.get(login_cookie, "")
+        if not LOGIN_TOKEN.fullmatch(raw):
+            raw = token()
+        response = templates.TemplateResponse(
+            request, "login.html", {"csrf": raw, "error": error},
+            status_code=status_code, headers=PRIVATE_NO_STORE,
+        )
+        response.set_cookie(
+            login_cookie, raw, max_age=int(LOGIN_WINDOW.total_seconds()),
+            httponly=True, secure=settings.secure_cookies, samesite="strict",
+        )
+        return response
+
     @app.get("/login", response_class=HTMLResponse)
-    async def login_page(request: Request) -> Any:
+    def login_page(request: Request) -> Response:
         if settings.local_mode:
             return RedirectResponse("/", status_code=303)
-        return templates.TemplateResponse(request, "login.html", {"error": None})
+        return login_form(request)
 
     @app.post("/login")
-    async def login(
+    def login(
         request: Request,
         username: Annotated[str, Form()],
         password: Annotated[str, Form()],
+        csrf: Annotated[str, Form()] = "",
         remember_me: Annotated[bool, Form()] = False,
-    ) -> Any:
+    ) -> Response:
         if settings.local_mode:
             raise HTTPException(404, "Login is disabled in the local app")
+        login_token = request.cookies.get(login_cookie, "")
+        if (
+            not LOGIN_TOKEN.fullmatch(login_token)
+            or not LOGIN_TOKEN.fullmatch(csrf)
+            or not secrets.compare_digest(login_token, csrf)
+        ):
+            return login_form(request, "Sign-in form expired. Please try again.", 403)
+
         identity = f"{request.client.host if request.client else 'unknown'}:{username.casefold()}"
         with connect(settings.state_db) as connection:
             attempt = connection.execute(
                 "SELECT * FROM login_attempts WHERE identity = ?", (identity,)
             ).fetchone()
-            is_blocked = (
-                attempt
-                and attempt["blocked_until"]
-                and attempt["blocked_until"] > now().isoformat()
-            )
-            if is_blocked:
-                return templates.TemplateResponse(
-                    request,
-                    "login.html",
-                    {"error": "Too many attempts; try again later."},
-                    status_code=429,
-                )
+            if attempt and attempt["blocked_until"] and (
+                attempt["blocked_until"] > now().isoformat()
+            ):
+                return login_form(request, "Too many attempts; try again later.", 429)
             user = connection.execute(
                 "SELECT * FROM users WHERE username = ? COLLATE NOCASE AND active = 1", (username,)
             ).fetchone()
             if user is None or not verify_password(str(user["password_hash"]), password):
-                failures = int(attempt["failures"]) + 1 if attempt else 1
-                blocked = (now() + timedelta(minutes=15)).isoformat() if failures >= 5 else None
                 with connection:
+                    connection.execute("BEGIN IMMEDIATE")
+                    clock = now()
+                    attempt = connection.execute(
+                        "SELECT * FROM login_attempts WHERE identity = ?", (identity,)
+                    ).fetchone()
+                    if attempt and attempt["blocked_until"] and (
+                        attempt["blocked_until"] > clock.isoformat()
+                    ):
+                        return login_form(request, "Too many attempts; try again later.", 429)
+
+                    in_window = attempt and attempt["blocked_until"] is None and (
+                        attempt["window_started"] > (clock - LOGIN_WINDOW).isoformat()
+                    )
+                    failures = int(attempt["failures"]) + 1 if in_window else 1
+                    started = attempt["window_started"] if in_window else clock.isoformat()
+                    blocked = (
+                        (clock + LOGIN_WINDOW).isoformat()
+                        if failures >= LOGIN_ATTEMPT_LIMIT else None
+                    )
                     connection.execute(
                         """INSERT INTO login_attempts VALUES (?, ?, ?, ?)
                            ON CONFLICT(identity) DO UPDATE SET failures=excluded.failures,
+                           window_started=excluded.window_started,
                            blocked_until=excluded.blocked_until""",
-                        (identity, failures, now().isoformat(), blocked),
+                        (identity, failures, started, blocked),
                     )
-                return templates.TemplateResponse(
-                    request,
-                    "login.html",
-                    {"error": "Invalid username or password."},
-                    status_code=401,
-                )
+                return login_form(request, "Invalid username or password.", 401)
             raw, csrf = token(), token()
             session_lifetime = (
                 REMEMBERED_SESSION_LIFETIME if remember_me else SESSION_LIFETIME
@@ -984,7 +1074,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                         now().isoformat(),
                     ),
                 )
-        response = RedirectResponse("/", status_code=303)
+        response = RedirectResponse("/", status_code=303, headers=PRIVATE_NO_STORE)
         response.set_cookie(
             SESSION_COOKIE,
             raw,
@@ -992,6 +1082,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             secure=settings.secure_cookies,
             samesite="lax",
             max_age=(int(session_lifetime.total_seconds()) if remember_me else None),
+        )
+        response.delete_cookie(
+            login_cookie, secure=settings.secure_cookies, httponly=True, samesite="strict"
         )
         return response
 
@@ -1027,9 +1120,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             ).fetchone()
         if invite is None:
             raise HTTPException(404, "Invitation is invalid or expired")
-        return templates.TemplateResponse(
-            request, "invite.html", {"token": raw_token, "error": None}
-        )
+        return templates.TemplateResponse(request, "invite.html", {"error": None})
 
     @app.post("/invite/{raw_token}")
     async def accept_invite(
@@ -1045,7 +1136,6 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 request,
                 "invite.html",
                 {
-                    "token": raw_token,
                     "error": "Use a 3+ character name and 12+ character password.",
                 },
                 status_code=422,
@@ -1066,10 +1156,14 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 )
             except sqlite3.IntegrityError as error:
                 raise HTTPException(409, "Username is already in use") from error
-            connection.execute(
-                "UPDATE invites SET used_at = ?, used_by = ? WHERE token_hash = ?",
-                (now().isoformat(), user_id, hashed),
+            redeemed_at = now().isoformat()
+            updated = connection.execute(
+                """UPDATE invites SET used_at = ?, used_by = ?
+                   WHERE token_hash = ? AND used_at IS NULL AND expires_at > ?""",
+                (redeemed_at, user_id, hashed, redeemed_at),
             )
+            if updated.rowcount != 1:
+                raise HTTPException(404, "Invitation is invalid or expired")
         return RedirectResponse("/login", status_code=303)
 
     app.state.current_user = current_user

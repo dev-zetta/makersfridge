@@ -28,7 +28,6 @@ jobs:
     timeout-minutes: 330
     env:
       BRANCH_NAME: automation/catalog-sync
-      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,10 +42,19 @@ jobs:
         run: uv sync --frozen --all-packages --extra dev
       - name: Synchronize
         shell: bash
+        env:
+          METADATA_ONLY: ${{ inputs.metadata_only }}
+          MAX_PRODUCTS: ${{ inputs.max_products }}
         run: |
           args=(--supplier all --resume)
-          if [[ "${{ inputs.metadata_only }}" == "true" ]]; then args+=(--metadata-only); fi
-          if [[ -n "${{ inputs.max_products }}" ]]; then args+=(--max-products "${{ inputs.max_products }}"); fi
+          if [[ "$METADATA_ONLY" == "true" ]]; then args+=(--metadata-only); fi
+          if [[ -n "$MAX_PRODUCTS" ]]; then
+            if [[ ! "$MAX_PRODUCTS" =~ ^[0-9]+$ ]]; then
+              echo "max_products must be a positive integer" >&2
+              exit 2
+            fi
+            args+=(--max-products "$MAX_PRODUCTS")
+          fi
           uv run makersfridge sync "${args[@]}"
           cat reports/latest.md reports/suppliers-latest.md > reports/combined-sync.md
       - name: Verify generated data
@@ -57,6 +65,8 @@ jobs:
           uv run pytest apps/catalog-web/tests
       - name: Create update branch and pull request
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "makersfridge-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

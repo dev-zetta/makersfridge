@@ -73,8 +73,12 @@ def build_project_archive(
     }
     used: set[str] = set()
     total_bytes = 0
-    # Ownership is transferred to the streaming response, which closes it on completion.
-    output = tempfile.SpooledTemporaryFile(max_size=8 * 1024**2, mode="w+b")  # noqa: SIM115
+    # Keep disk-backed exports on the writable state volume.
+    spool_dir = settings.state_db.parent / "export-spool"
+    spool_dir.mkdir(mode=0o700, parents=True, exist_ok=True)
+    output = tempfile.SpooledTemporaryFile(  # noqa: SIM115
+        max_size=8 * 1024**2, mode="w+b", dir=str(spool_dir)
+    )
 
     def unique_path(parent: str, filename: str) -> str:
         candidate = f"{parent}/{filename}"

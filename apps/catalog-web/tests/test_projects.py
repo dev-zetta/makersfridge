@@ -1,3 +1,6 @@
+import asyncio
+import csv
+import errno
 import hashlib
 import io
 import json
@@ -7,15 +10,17 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from dataclasses import replace
 from pathlib import Path, PurePosixPath
+from threading import Event
 from uuid import uuid4
 
 import httpx
 import pytest
 from makersfridge_web import state
 from makersfridge_web.app import create_app
-from makersfridge_web.config import Settings
+from makersfridge_web.config import DesktopAccess, Settings
 from makersfridge_web.security import PASSWORDS, now, token_hash
 from makersfridge_web.state import connect, migrate
+from test_auth import submit_login
 from test_catalog import authenticated_client, make_settings
 
 
@@ -382,9 +387,7 @@ async def test_projects_follow_existing_sharing_permissions(
     async with httpx.AsyncClient(
         transport=httpx.ASGITransport(app=create_app(settings)), base_url="http://test"
     ) as member:
-        await member.post(
-            "/login", data={"username": "member", "password": "member secure password"}
-        )
+        assert (await submit_login(member, "member", "member secure password")).status_code == 303
         token = csrf(settings, "member")
         page = await member.get(f"/lists/{list_id}")
         assert page.status_code == read_status
@@ -418,6 +421,9 @@ async def test_project_zip_preserves_data_hashes_rights_and_duplicate_filenames(
     catalog_hash = hashlib.sha256(settings.catalog_db.read_bytes()).hexdigest()
     async with logged_in(settings) as client:
         list_id, item_id = await new_list(client, settings)
+        notes = "  +Plus sign, keep as text"
+        with connect(settings.state_db) as connection, connection:
+            connection.execute("UPDATE list_items SET notes=? WHERE id=?", (notes, item_id))
         await client.post(
             f"/lists/{list_id}/items",
             data={
@@ -439,6 +445,10 @@ async def test_project_zip_preserves_data_hashes_rights_and_duplicate_filenames(
     assert response.status_code == 200
     assert response.headers["content-type"] == "application/zip"
     assert response.headers["cache-control"] == "private, no-store"
+    assert (settings.state_db.parent / "export-spool").is_dir()
+    assert next(item["notes"] for item in regular_json["items"] if item["id"] == item_id) == notes
+    rows = list(csv.DictReader(io.StringIO(regular_csv)))
+    assert any(row["notes"] == "'" + notes for row in rows)
     with zipfile.ZipFile(io.BytesIO(response.content)) as archive:
         assert archive.testzip() is None
         assert json.loads(archive.read("parts-list.json")) == regular_json
@@ -467,6 +477,58 @@ async def test_project_zip_preserves_data_hashes_rights_and_duplicate_filenames(
         assert {offer["region"] for offer in product["offers"]} == {"us", "eu"}
         assert all("blob_path" not in row for row in product["assets"])
     assert hashlib.sha256(settings.catalog_db.read_bytes()).hexdigest() == catalog_hash
+
+
+@pytest.mark.anyio
+async def test_project_archive_slot_covers_streaming_and_is_released(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    settings = make_settings(tmp_path)
+    started, release = Event(), Event()
+
+    class HeldArchive(io.BytesIO):
+        def read(self, size: int = -1) -> bytes:
+            started.set()
+            if not release.wait(5):
+                raise TimeoutError("test did not release its archive")
+            return super().read(size)
+
+    def build_archive(*_args: object, **_kwargs: object) -> HeldArchive:
+        return HeldArchive(b"archive")
+
+    monkeypatch.setattr("makersfridge_web.app.build_project_archive", build_archive)
+    async with logged_in(settings) as client:
+        list_id, _ = await new_list(client, settings)
+        url = f"/lists/{list_id}/export?format=zip"
+        first = asyncio.create_task(client.get(url))
+        try:
+            assert await asyncio.to_thread(started.wait, 5)
+            busy = await client.get(url)
+            assert busy.status_code == 503
+            assert busy.headers["retry-after"] == "5"
+        finally:
+            release.set()
+            result = await first
+        assert result.content == b"archive"
+        assert (await client.get(url)).status_code == 200
+
+
+@pytest.mark.anyio
+async def test_project_archive_reports_storage_exhaustion(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    settings = make_settings(tmp_path)
+
+    def no_space(*_args: object, **_kwargs: object) -> None:
+        raise OSError(errno.ENOSPC, "disk full")
+
+    monkeypatch.setattr("makersfridge_web.app.build_project_archive", no_space)
+    async with logged_in(settings) as client:
+        list_id, _ = await new_list(client, settings)
+        for _ in range(2):
+            response = await client.get(f"/lists/{list_id}/export?format=zip")
+            assert response.status_code == 507
+            assert "temporary storage" in response.json()["detail"]
 
 
 @pytest.mark.anyio
@@ -557,11 +619,15 @@ async def test_empty_project_zip_and_authentication(tmp_path: Path) -> None:
 
 @pytest.mark.anyio
 async def test_project_features_in_login_free_desktop_mode(tmp_path: Path) -> None:
-    settings = replace(make_settings(tmp_path), local_mode=True)
+    desktop = DesktopAccess(port=8000, token="a" * 64)
+    headers = {"Authorization": f"Bearer {desktop.token}", "Origin": desktop.origin}
+    settings = replace(make_settings(tmp_path), desktop_access=desktop)
     app = create_app(settings)
     async with (
         app.router.lifespan_context(app),
-        httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url="http://test") as client,
+        httpx.AsyncClient(
+            transport=httpx.ASGITransport(app=app), base_url=desktop.origin, headers=headers
+        ) as client,
     ):
         token = token_hash("local-csrf", settings.secret_key)
         result = await client.post(
@@ -591,7 +657,7 @@ async def test_project_features_in_login_free_desktop_mode(tmp_path: Path) -> No
     async with (
         restarted.router.lifespan_context(restarted),
         httpx.AsyncClient(
-            transport=httpx.ASGITransport(app=restarted), base_url="http://test"
+            transport=httpx.ASGITransport(app=restarted), base_url=desktop.origin, headers=headers
         ) as client,
     ):
         assert "Local build done" in (await client.get(url)).text

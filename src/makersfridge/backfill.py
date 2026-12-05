@@ -6,12 +6,13 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from makersfridge.assets import AssetStore, UnsafeAssetError, asset_from_parsed
+from makersfridge.config import BAMBU_SOURCE_HOSTS
 from makersfridge.http import ArchiveHttpClient
 from makersfridge.images import ImageProcessor
 from makersfridge.models import AssetKind, Product, utc_now
 from makersfridge.parser import ParsedProduct, parse_product_page
 from makersfridge.reconcile import REGION_ORDER
-from makersfridge.storage import Catalog, atomic_write
+from makersfridge.storage import Catalog
 from makersfridge.validation import validate_catalog
 
 
@@ -76,23 +77,6 @@ class CachedAssetBackfill:
             )
         return staged
 
-    def _promote(self, staged: Catalog) -> None:
-        products = staged.products()
-        referenced = {
-            asset.blob_path for product in products for asset in product.assets if asset.blob_path
-        }
-        for relative in sorted(referenced):
-            source = staged.root / relative
-            destination = self.catalog.root / relative
-            if not destination.exists():
-                destination.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(source, destination)
-        for source in staged.products_dir.glob("*.json"):
-            destination = self.catalog.products_dir / source.name
-            payload = source.read_bytes()
-            if not destination.exists() or destination.read_bytes() != payload:
-                atomic_write(destination, payload)
-
     def run(
         self,
         product_ids: set[str] | None = None,
@@ -100,6 +84,17 @@ class CachedAssetBackfill:
         download: bool = False,
         dry_run: bool = False,
         resume: bool = True,
+    ) -> AssetBackfillResult:
+        with self.catalog.writer_lock(), self.client.restrict_to(BAMBU_SOURCE_HOSTS):
+            return self._run(product_ids, download=download, dry_run=dry_run, resume=resume)
+
+    def _run(
+        self,
+        product_ids: set[str] | None,
+        *,
+        download: bool,
+        dry_run: bool,
+        resume: bool,
     ) -> AssetBackfillResult:
         products = self.catalog.products()
         known_ids = {product.id for product in products}
@@ -112,7 +107,8 @@ class CachedAssetBackfill:
         asset_store = AssetStore(staged, self.client, self.work_dir) if staged else None
         processor = ImageProcessor(staged, self.work_dir) if staged else None
         timestamp = utc_now()
-        scanned = changed = missing_pages = discovered = downloaded = extracted = rejected = 0
+        changed_ids: set[str] = set()
+        scanned = missing_pages = discovered = downloaded = extracted = rejected = 0
         bytes_downloaded = 0
         for product in products:
             if product.id not in requested_ids or product.supplier_id != "bambu-lab":
@@ -122,24 +118,34 @@ class CachedAssetBackfill:
             if parsed is None:
                 missing_pages += 1
                 continue
-            existing_urls = {
-                str(asset.source_url) for asset in product.assets if asset.parent_asset_id is None
+            existing_roots = {
+                str(asset.source_url): asset
+                for asset in product.assets
+                if asset.parent_asset_id is None
             }
             missing = [
                 asset
                 for asset in parsed.assets
-                if asset.kind is not AssetKind.IMAGE and asset.url not in existing_urls
+                if asset.kind is not AssetKind.IMAGE
+                and (asset.url not in existing_roots or not existing_roots[asset.url].blob_path)
             ]
             if not missing:
                 continue
-            changed += 1
+            changed_ids.add(product.id)
             discovered += len(missing)
             if not download:
                 continue
             assert staged is not None and asset_store is not None and processor is not None
-            assets = list(product.assets)
+            replaced_ids = {
+                existing_roots[asset.url].id for asset in missing if asset.url in existing_roots
+            }
+            assets = [
+                asset
+                for asset in product.assets
+                if asset.id not in replaced_ids and asset.parent_asset_id not in replaced_ids
+            ]
             for parsed_asset in missing:
-                candidate = asset_from_parsed(parsed_asset)
+                candidate = existing_roots.get(parsed_asset.url) or asset_from_parsed(parsed_asset)
                 try:
                     stored, members = asset_store.ingest(candidate, timestamp)
                 except UnsafeAssetError as error:
@@ -164,12 +170,12 @@ class CachedAssetBackfill:
             if issues:
                 detail = "; ".join(f"{issue.product_id}: {issue.message}" for issue in issues[:10])
                 raise RuntimeError(f"staged asset backfill failed validation: {detail}")
-            promoted = changed > 0 and not dry_run
+            promoted = bool(changed_ids) and not dry_run
             if promoted:
-                self._promote(staged)
+                self.catalog.promote_from(staged, changed_ids)
         return AssetBackfillResult(
             products_scanned=scanned,
-            products_with_missing_assets=changed,
+            products_with_missing_assets=len(changed_ids),
             cached_pages_missing=missing_pages,
             assets_discovered=discovered,
             assets_downloaded=downloaded,

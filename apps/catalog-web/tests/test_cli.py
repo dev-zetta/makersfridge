@@ -1,8 +1,9 @@
+import logging
 from pathlib import Path
 from uuid import uuid4
 
 import pytest
-from makersfridge_web.cli import app
+from makersfridge_web.cli import InvitationAccessLogFilter, app
 from makersfridge_web.security import PASSWORDS, now
 from makersfridge_web.state import connect, migrate
 from typer.testing import CliRunner
@@ -27,3 +28,20 @@ def test_create_admin_if_missing_is_non_interactive(
 
     assert result.exit_code == 0
     assert "already exists" in result.stdout
+
+
+@pytest.mark.parametrize(
+    ("path", "expected"),
+    [
+        ("/invite/test-token?source=mail", "/invite/[redacted]"),
+        ("/proxy/invite%2Ftest-token", "/invite/[redacted]"),
+        ("/lists", "/lists"),
+    ],
+)
+def test_access_log_filter_redacts_invitation_requests(path: str, expected: str) -> None:
+    record = logging.LogRecord(
+        "uvicorn.access", logging.INFO, __file__, 1, '%s - "%s %s HTTP/%s" %d',
+        ("test", "GET", path, "1.1", 200), None,
+    )
+    assert InvitationAccessLogFilter().filter(record)
+    assert record.getMessage() == f'test - "GET {expected} HTTP/1.1" 200'

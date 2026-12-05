@@ -6,7 +6,8 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import socket
+import re
+import secrets
 import subprocess
 import sys
 import tarfile
@@ -29,32 +30,47 @@ def check_backend(installed: Path) -> None:
             / "resources/backend"
             / ("makersfridge-backend.exe" if sys.platform == "win32" else "makersfridge-backend")
         )
-    with socket.socket() as sock:
-        sock.bind(("127.0.0.1", 0))
-        port = sock.getsockname()[1]
+    token = secrets.token_hex(32)
     with (
         tempfile.TemporaryDirectory(prefix="backend-state-Ž-") as state,
         tempfile.TemporaryFile() as log,
+        (Path(state) / "startup").open("wb") as startup,
     ):
         service = subprocess.Popen(
             [
                 str(backend),
                 "--port",
-                str(port),
+                "0",
+                "--auth-stdin",
                 "--data-dir",
                 str(installed),
                 "--state-dir",
                 state,
             ],
-            stdout=log,
+            stdin=subprocess.PIPE,
+            stdout=startup,
             stderr=log,
         )
         try:
+            assert service.stdin is not None
+            service.stdin.write(f"{token}\n".encode("ascii"))
+            service.stdin.close()
+            port: int | None = None
             for _ in range(1200):
                 if service.poll() is not None:
                     break
+                if port is None:
+                    output = Path(startup.name).read_text(encoding="ascii")
+                    signal = re.search(r"^MAKERSFRIDGE_BACKEND_PORT ([1-9]\d{0,4})$", output, re.M)
+                    if signal:
+                        port = int(signal[1])
+                    else:
+                        time.sleep(0.1)
+                        continue
                 try:
-                    with urllib.request.urlopen(f"http://127.0.0.1:{port}/healthz", timeout=1):
+                    request = urllib.request.Request(f"http://127.0.0.1:{port}/healthz")
+                    request.add_unredirected_header("Authorization", f"Bearer {token}")
+                    with urllib.request.urlopen(request, timeout=1):
                         print("packaged sidecar preflight passed", flush=True)
                         return
                 except OSError:

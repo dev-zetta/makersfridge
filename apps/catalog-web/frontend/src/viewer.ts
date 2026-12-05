@@ -209,6 +209,8 @@ document.addEventListener("keydown", (event) => {
 const dialog = document.querySelector<HTMLDialogElement>("#model-dialog");
 const host = document.querySelector<HTMLDivElement>("#model-viewer");
 const title = document.querySelector<HTMLElement>("#model-title");
+const rotationControl = document.querySelector<HTMLButtonElement>("#model-rotation");
+let previewRequest: AbortController | undefined;
 
 type SurfaceMaterial = THREE.Material & {
   alphaMap?: THREE.Texture | null;
@@ -358,11 +360,15 @@ function addStudioLights(
   scene.add(floor);
 }
 
-async function preview(url: string, name: string): Promise<void> {
+async function preview(url: string, name: string, signal: AbortSignal): Promise<void> {
   if (!dialog || !host || !title) return;
   host.replaceChildren();
   host.setAttribute("aria-busy", "true");
   title.textContent = name;
+  if (rotationControl) {
+    rotationControl.disabled = true;
+    rotationControl.setAttribute("aria-pressed", "false");
+  }
   dialog.showModal();
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(45, host.clientWidth / host.clientHeight, 0.1, 10000);
@@ -380,78 +386,63 @@ async function preview(url: string, name: string): Promise<void> {
   renderer.toneMappingExposure = 0.96;
   host.append(renderer.domElement);
 
-  const room = new RoomEnvironment();
-  const pmrem = new THREE.PMREMGenerator(renderer);
-  const environment = pmrem.fromScene(room, 0.035).texture;
-  scene.environment = environment;
-  scene.environmentIntensity = 0.82;
-  room.dispose();
-  pmrem.dispose();
-
-  const controls = new OrbitControls(camera, renderer.domElement);
-  controls.enableDamping = true;
-  controls.dampingFactor = 0.075;
-  controls.screenSpacePanning = true;
-  controls.autoRotate = true;
-  controls.autoRotateSpeed = 0.65;
-  renderer.domElement.addEventListener("pointerdown", () => {
-    controls.autoRotate = false;
-  }, { once: true });
-
-  let active = true;
-  let object: THREE.Object3D | null = null;
+  let controls: OrbitControls | undefined;
   const resize = () => {
     camera.aspect = host.clientWidth / host.clientHeight;
     camera.updateProjectionMatrix();
     renderer.setSize(host.clientWidth, host.clientHeight);
   };
-  const cleanup = () => {
-    if (!active) return;
-    active = false;
+  signal.addEventListener("abort", () => {
     renderer.setAnimationLoop(null);
-    controls.dispose();
+    controls?.dispose();
     removeEventListener("resize", resize);
     disposeObject(scene);
-    environment.dispose();
+    scene.environment?.dispose();
     renderer.dispose();
     renderer.forceContextLoss();
-    host.removeAttribute("aria-busy");
-  };
-  dialog.addEventListener("close", cleanup, { once: true });
+    renderer.domElement.remove();
+  }, { once: true });
 
+  const room = new RoomEnvironment();
+  const pmrem = new THREE.PMREMGenerator(renderer);
   try {
-    const extension = name.split(".").pop()?.toLowerCase();
-    if (extension === "stl") {
-      const geometry = await new STLLoader().loadAsync(url) as ColorStlGeometry;
-      const hasColors = geometry.hasColors === true || geometry.hasAttribute("color");
-      object = new THREE.Mesh(
-        geometry,
-        new THREE.MeshPhysicalMaterial({
-          clearcoat: 0.46,
-          clearcoatRoughness: 0.2,
-          color: hasColors ? 0xffffff : MODEL_COLOR,
-          metalness: 0.18,
-          opacity: geometry.alpha ?? 1,
-          roughness: 0.24,
-          transparent: (geometry.alpha ?? 1) < 1,
-          vertexColors: hasColors,
-        }),
-      );
-    } else if (extension === "3mf") {
-      object = await new ThreeMFLoader().loadAsync(url);
-    } else {
-      throw new Error("Unsupported preview format");
-    }
-  } catch (error) {
-    cleanup();
-    throw error;
+    scene.environment = pmrem.fromScene(room, 0.035).texture;
+  } finally {
+    room.dispose();
+    pmrem.dispose();
   }
-  if (!active) {
-    disposeObject(object);
-    return;
+  scene.environmentIntensity = 0.82;
+
+  const response = await fetch(url, { signal });
+  if (!response.ok) throw new Error(`The model could not be loaded (HTTP ${response.status}).`);
+  const bytes = await response.arrayBuffer();
+  if (signal.aborted || !dialog.open) return;
+
+  const extension = name.split(".").pop()?.toLowerCase();
+  let object: THREE.Object3D;
+  if (extension === "stl") {
+    const geometry = new STLLoader().parse(bytes) as ColorStlGeometry;
+    const hasColors = geometry.hasColors === true || geometry.hasAttribute("color");
+    object = new THREE.Mesh(
+      geometry,
+      new THREE.MeshPhysicalMaterial({
+        clearcoat: 0.46,
+        clearcoatRoughness: 0.2,
+        color: hasColors ? 0xffffff : MODEL_COLOR,
+        metalness: 0.18,
+        opacity: geometry.alpha ?? 1,
+        roughness: 0.24,
+        transparent: (geometry.alpha ?? 1) < 1,
+        vertexColors: hasColors,
+      }),
+    );
+  } else if (extension === "3mf") {
+    object = new ThreeMFLoader().parse(bytes);
+  } else {
+    throw new Error("Unsupported preview format");
   }
-  prepareObject(object, renderer);
   scene.add(object);
+  prepareObject(object, renderer);
   const bounds = new THREE.Box3().setFromObject(object);
   const center = bounds.getCenter(new THREE.Vector3());
   const dimensions = bounds.getSize(new THREE.Vector3());
@@ -467,28 +458,57 @@ async function preview(url: string, name: string): Promise<void> {
   camera.near = Math.max(size / 1000, 0.01);
   camera.far = Math.max(size * 100, 10);
   camera.updateProjectionMatrix();
-  controls.target.set(0, 0, 0);
-  controls.minDistance = size * 0.35;
-  controls.maxDistance = size * 12;
-  controls.update();
+  const orbit = new OrbitControls(camera, renderer.domElement);
+  controls = orbit;
+  orbit.enableDamping = true;
+  orbit.dampingFactor = 0.075;
+  orbit.screenSpacePanning = true;
+  orbit.autoRotateSpeed = 0.65;
+  orbit.minDistance = size * 0.35;
+  orbit.maxDistance = size * 12;
+  orbit.update();
+
+  const setRotation = (rotating: boolean): void => {
+    orbit.autoRotate = rotating;
+    rotationControl?.setAttribute("aria-pressed", String(rotating));
+  };
+  const motion = matchMedia("(prefers-reduced-motion: reduce)");
+  setRotation(!motion.matches);
+  motion.addEventListener("change", (event) => setRotation(!event.matches), { signal });
+  renderer.domElement.addEventListener("pointerdown", () => setRotation(false), { signal });
+  if (rotationControl) {
+    rotationControl.disabled = false;
+    rotationControl.addEventListener("click", () => setRotation(!orbit.autoRotate), { signal });
+  }
   addEventListener("resize", resize, { passive: true });
   host.setAttribute("aria-busy", "false");
   renderer.setAnimationLoop(() => {
-    controls.update();
+    orbit.update();
     renderer.render(scene, camera);
   });
 }
 
+dialog?.addEventListener("close", () => {
+  if (dialog.open) return;
+  previewRequest?.abort();
+  previewRequest = undefined;
+  host?.removeAttribute("aria-busy");
+});
+
 document.querySelectorAll<HTMLButtonElement>(".preview-button").forEach((button) => {
   button.addEventListener("click", () => {
-    void preview(button.dataset.modelUrl ?? "", button.dataset.modelName ?? "Model").catch((error: unknown) => {
-      if (host) {
-        host.setAttribute("aria-busy", "false");
-        const message = error instanceof Error ? error.message : "Preview failed";
-        host.textContent = /WebGL context/i.test(message)
-          ? "3D preview is unavailable on this graphics setup. Download the model to view it in another application."
-          : message;
-      }
+    previewRequest?.abort();
+    const request = new AbortController();
+    previewRequest = request;
+    const { modelUrl = "", modelName = "Model" } = button.dataset;
+    void preview(modelUrl, modelName, request.signal).catch((error: unknown) => {
+      if (!host || !dialog?.open || previewRequest !== request || request.signal.aborted) return;
+      request.abort();
+      host.setAttribute("aria-busy", "false");
+      const message = error instanceof Error ? error.message : "Preview failed";
+      host.textContent = /WebGL context/i.test(message)
+        ? "3D preview is unavailable on this graphics setup. Download the model to view it in another application."
+        : message;
     });
   });
 });
@@ -505,6 +525,7 @@ function selectList(): void {
     option.hidden = Boolean(
       option.dataset.region && option.dataset.region !== "global" && option.dataset.region !== region,
     );
+    option.disabled = option.hidden;
   }
   if (variantSelector.selectedOptions[0]?.hidden) variantSelector.value = "";
 }

@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import re
 import sqlite3
 from collections import defaultdict
 from decimal import Decimal, InvalidOperation
@@ -218,6 +219,12 @@ def _decimal_text(value: Decimal | None) -> str | None:
     return format(value.quantize(Decimal("0.01")), "f")
 
 
+def _csv_cell(value: object) -> object:
+    if isinstance(value, str) and re.match(r"[\s\ufeff]*[=+@＝＋－＠-]|[\t\r\n]", value):
+        return "'" + value
+    return value
+
+
 def export_list(selected_list: dict[str, Any], output_format: str) -> tuple[str, str]:
     if output_format == "json":
         content = json.dumps(selected_list, ensure_ascii=False, indent=2, default=str)
@@ -231,9 +238,10 @@ def export_list(selected_list: dict[str, Any], output_format: str) -> tuple[str,
         "captured_price", "captured_currency", "current_price", "current_currency",
     ])
     for item in selected_list["items"]:
-        writer.writerow([
+        row = (
             item["product_id"], item["name"], item["variant_id"], item["quantity"],
             item["notes"], selected_list["region"], item["captured_price"],
             item["captured_currency"], item["current_price"], item["current_currency"],
-        ])
+        )
+        writer.writerow(_csv_cell(value) for value in row)
     return output.getvalue(), "text/csv"

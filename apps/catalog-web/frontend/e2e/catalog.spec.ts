@@ -143,6 +143,47 @@ test("renders embedded 3MF material data when available", async ({ page }) => {
   await expect(viewer.locator("canvas")).toBeVisible();
 });
 
+test("cancels a pending model preview and respects reduced motion in the next preview", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/products/aa004-bt2-6-socket-head-cap-self-tapping-screw-shcs");
+  const firstModel = page.locator('.preview-button[data-model-name$=".3mf"]').first();
+  const secondModel = page.locator('.preview-button[data-model-name$=".stl"]').first();
+  const firstUrl = new URL((await firstModel.getAttribute("data-model-url"))!, page.url()).href;
+  const viewer = page.locator("#model-viewer");
+  const dialog = page.locator("#model-dialog");
+  const rotation = dialog.getByRole("button", { name: "Auto-rotate" });
+  let release = (): void => {};
+  const blocked = new Promise<void>((resolve) => { release = resolve; });
+  await page.route(firstUrl, async (route) => {
+    await blocked;
+    await route.fulfill({ status: 503 }).catch(() => {});
+  });
+  try {
+    await Promise.all([page.waitForRequest(firstUrl), firstModel.click()]);
+    await expect(viewer).toHaveAttribute("aria-busy", "true");
+    await Promise.all([
+      page.waitForEvent("requestfailed", {
+        predicate: (request) => request.url() === firstUrl,
+        timeout: 5000,
+      }),
+      page.keyboard.press("Escape"),
+    ]);
+    await expect(dialog).toBeHidden();
+    await secondModel.click();
+    await expect(viewer).toHaveAttribute("aria-busy", "false", { timeout: 30_000 });
+    await expect(viewer.locator("canvas")).toBeVisible();
+    await expect(rotation).toHaveAttribute("aria-pressed", "false");
+    await rotation.click();
+    await expect(rotation).toHaveAttribute("aria-pressed", "true");
+    await rotation.click();
+    await expect(rotation).toHaveAttribute("aria-pressed", "false");
+  } finally {
+    release();
+  }
+});
+
 test("reports unavailable WebGL and finishes its loading state", async ({ page }) => {
   await page.addInitScript(() => {
     const original = HTMLCanvasElement.prototype.getContext;
@@ -201,6 +242,25 @@ test("filters automatically and switches responsive result layouts", async ({ pa
   await page.getByTitle("Collapse filters").click();
   await expect(layout).toHaveClass(/filters-collapsed/);
   await expect(page.getByTitle("Expand filters")).toBeVisible();
+});
+
+test("submits search and the complete price range together", async ({ page }) => {
+  const originalUrl = page.url();
+  await page.getByLabel("Search").fill("motor");
+  await page.getByLabel("Minimum", { exact: true }).fill("1");
+  const maximum = page.getByLabel("Maximum", { exact: true });
+  await maximum.fill("1000");
+  await maximum.blur();
+  // A typing pause used to submit the search after 550 ms.
+  await page.waitForTimeout(700);
+  await expect(page).toHaveURL(originalUrl);
+  await expect(maximum).toHaveValue("1000");
+  await page.getByRole("button", { name: "Apply filters" }).click();
+  await expect(page).toHaveURL((url) => (
+    url.searchParams.get("q") === "motor"
+    && url.searchParams.get("min_price") === "1"
+    && url.searchParams.get("max_price") === "1000"
+  ));
 });
 
 test("switches the global storefront scope across catalog and product pages", async ({ page }) => {
@@ -294,6 +354,29 @@ test("creates a regional parts list", async ({ page }) => {
   await page.getByRole("button", { name: "Create list" }).click();
   await expect(page.getByRole("heading", { name: "Browser test BOM" })).toBeVisible();
   await expect(page.getByText("Taxes, shipping, and currency conversion are not included.")).toBeVisible();
+});
+
+test("offers variants from the destination list’s region", async ({ page }) => {
+  await page.goto("/lists");
+  await page.getByLabel("Name", { exact: true }).fill("Cross-region destination");
+  await page.getByLabel("Store region").selectOption("eu");
+  await page.getByRole("button", { name: "Create list" }).click();
+  await expect(page.getByRole("heading", { name: "Cross-region destination" })).toBeVisible();
+
+  await page.goto("/products/bb001-compression-spring?region=us");
+  await expect(page.getByRole("heading", { name: "USA variants and pricing" })).toBeVisible();
+  await page.getByLabel("Add to list").selectOption({ label: "Cross-region destination (EU)" });
+  const variants = page.getByRole("combobox", { name: "Variant", exact: true });
+  const euOption = variants.locator('option[data-region="eu"]').first();
+  await expect(euOption).toHaveJSProperty("disabled", false);
+  await expect(variants.locator('option[data-region="us"]').first()).toHaveJSProperty(
+    "disabled", true,
+  );
+  const euVariant = (await euOption.getAttribute("value"))!;
+  await variants.selectOption(euVariant);
+  await page.getByRole("button", { name: "Add item" }).click();
+  await expect(page.getByRole("heading", { name: "Cross-region destination" })).toBeVisible();
+  await expect(page.locator(".line-item")).toContainText(euVariant);
 });
 
 test("saves build progress across reloads and exports a project ZIP", async ({ page }) => {
@@ -398,4 +481,20 @@ test("selects filtered catalog products into a new parts list", async ({ page })
   await expect(page.getByRole("heading", { name: "Catalog picker BOM" })).toBeVisible();
   await expect(page.locator(".line-item")).toHaveCount(1);
   await expect(page.getByRole("link", { name: "Browse and select products" })).toBeVisible();
+});
+
+test("selection drawer keeps keyboard focus and restores it when closed", async ({ page }) => {
+  const open = page.getByRole("button", { name: /Selected 0/ });
+  await open.focus();
+  await page.keyboard.press("Enter");
+  const drawer = page.getByRole("dialog", { name: "Selected hardware" });
+  await expect(drawer.getByRole("button", { name: "Close parts selection" })).toBeFocused();
+  await page.keyboard.press("Tab");
+  const list = drawer.getByLabel("Parts list");
+  await expect(list).toBeFocused();
+  await page.locator("#selection-open").evaluate((element: HTMLButtonElement) => element.focus());
+  await expect(list).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(drawer).toBeHidden();
+  await expect(open).toBeFocused();
 });

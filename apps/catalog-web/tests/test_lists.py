@@ -10,6 +10,7 @@ from makersfridge_web.config import Settings
 from makersfridge_web.parts import current_price, list_view
 from makersfridge_web.security import PASSWORDS, now
 from makersfridge_web.state import connect
+from test_auth import submit_login
 from test_catalog import authenticated_client, make_settings
 
 
@@ -226,11 +227,7 @@ async def test_viewer_can_read_but_not_edit_shared_list(tmp_path: Path) -> None:
     viewer = httpx.AsyncClient(
         transport=httpx.ASGITransport(app=create_app(settings)), base_url="http://test"
     )
-    await viewer.post(
-        "/login",
-        data={"username": "viewer", "password": "viewer secure password"},
-        follow_redirects=False,
-    )
+    assert (await submit_login(viewer, "viewer", "viewer secure password")).status_code == 303
     with connect(settings.state_db) as connection:
         viewer_csrf = str(
             connection.execute(

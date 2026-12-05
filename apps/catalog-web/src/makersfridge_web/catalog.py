@@ -34,6 +34,10 @@ class SearchFilters:
     page: int = 1
     page_size: int = 24
 
+    def bounded_page(self, total: int) -> int:
+        last_page = max(1, (total + self.page_size - 1) // self.page_size)
+        return min(max(1, self.page), last_page)
+
 
 @contextmanager
 def connect_catalog(path: Path) -> Iterator[sqlite3.Connection]:
@@ -137,6 +141,7 @@ def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, 
                 parameters,
             ).fetchone()[0]
         )
+        page = filters.bounded_page(total)
         rows = connection.execute(
             f"""SELECT DISTINCT p.id, p.name, p.description_text, p.categories_json, p.tags_json,
                        p.active, p.supplier_id, p.manufacturer, p.hardware_revision,
@@ -151,7 +156,7 @@ def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, 
                         AND source.kind='image' AND source.parent_asset_id IS NULL
                         AND source.blob_path IS NOT NULL ORDER BY source.id LIMIT 1) image_id
                 {from_clause} ORDER BY p.name COLLATE NOCASE LIMIT ? OFFSET ?""",  # noqa: S608
-            [*parameters, filters.page_size, (filters.page - 1) * filters.page_size],
+            [*parameters, filters.page_size, (page - 1) * filters.page_size],
         ).fetchall()
     products = [dict(row) for row in rows]
     for product in products:
@@ -418,6 +423,7 @@ def product_detail(
                 str(product["name"]), str(variant["title"])
             )
         source_variants = product["variants"]
+        product["list_variants"] = source_variants
         if region != "global":
             product["offers"] = [
                 offer for offer in product["offers"] if offer["region"] in {region, "global"}

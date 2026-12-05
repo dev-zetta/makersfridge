@@ -8,9 +8,9 @@ version = "1.4.1"
 description = "Visual browser and parts-list manager for Maker's Fridge"
 requires-python = ">=3.12"
 dependencies = [
-  "anyio>=4.4,<4.10",
+  "anyio>=4.14.2,<5",
   "argon2-cffi>=23.1,<26",
-  "fastapi>=0.115,<0.116",
+  "fastapi>=0.165.1,<0.166",
   "jinja2>=3.1,<4",
   "makersfridge",
   "python-multipart>=0.0.9,<1",
