@@ -1,10 +1,12 @@
-# Maker's Fridge v1.4.1
+# Maker's Fridge v1.4.2
 
-Source checkouts can now restore the catalog's cover and gallery images with
-`uv run makersfridge fetch-images`. The web app reports Git LFS pointers as
-unavailable assets. The refreshed catalog contains 453 products. Sync and database
-builds protect archived product IDs, and unlisted items are available from the
-catalog's Lifecycle filter. Portable app downloads use the shared data packs below.
+The web and desktop catalog now offer System, Light, and Dark themes. The desktop
+catalog service authenticates requests from the app. This release also updates
+dependencies and hardens sign-in, invitations, exports, and supplier downloads.
+
+Catalog fixes improve regional variant selection, pagination, keyboard focus, and
+3D preview cancellation. The release includes the verified 453-product catalog
+snapshot and shared offline data packs listed below.
 
 ## Catalog and compatibility
 
@@ -33,7 +35,7 @@ with its license in `integrations/chili3d/`.
 ## Downloads and installation
 
 Choose one app archive: Linux x64, Windows x64, macOS Intel, or macOS Apple Silicon.
-Download **every** `makersfridge-data-1.4.1-*.zip` pack from the same release. Verify
+Download **every** `makersfridge-data-1.4.2-*.zip` pack from the same release. Verify
 `SHA256SUMS.txt`, then extract the app and every data ZIP into one directory. These
 archives contain matching root-relative paths; no file joining is needed. On Windows
 prefer a short directory such as `C:\MakersFridge` to avoid legacy path limits.
@@ -112,7 +114,7 @@ catalog changes cannot use this exception. Commit generated data and its accepta
 separately from source changes.
 
 Push the reviewed commit and run **Prepare unpublished release candidate**, version
-`1.4.1`, on that commit. Reruns may update the same draft only; they cannot replace a
+`1.4.2`, on that commit. Reruns may update the same draft only; they cannot replace a
 published release or reuse the version for a different commit. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
 Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)

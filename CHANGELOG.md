@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.2
+
+- Add System, Light, and Dark themes to the web and desktop catalog.
+- Authenticate the desktop catalog service and upgrade dependencies flagged by security audits.
+- Harden sign-in, invitation handling, spreadsheet exports, and supplier downloads.
+- Improve sync recovery, catalog pagination, regional variant selection, keyboard focus, and CAD preview cancellation.
+
 ## v1.4.1
 
 - Download just the catalog cover and gallery images in a metadata-only checkout
