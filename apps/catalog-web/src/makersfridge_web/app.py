@@ -42,6 +42,7 @@ from makersfridge_web.catalog import (
     suppliers,
 )
 from makersfridge_web.config import Settings
+from makersfridge_web.model_routes import SKILL_IMPORT_PATH, model_router
 from makersfridge_web.parts import (
     accessible_lists,
     current_price,
@@ -187,15 +188,20 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         if desktop_access is not None:
             if request.headers.getlist("host") != [desktop_access.host]:
                 return Response(status_code=400)
-            authorization = request.headers.getlist("authorization")
-            if len(authorization) != 1 or not secrets.compare_digest(
-                authorization[0].encode("latin-1"), desktop_auth
-            ):
-                return Response(status_code=401, headers={"WWW-Authenticate": "Bearer"})
-            if request.method not in {"GET", "HEAD", "OPTIONS"} and request.headers.getlist(
-                "origin"
-            ) != [desktop_access.origin]:
-                return Response(status_code=403)
+            # The skill supplies a one-use credential scoped to this route.
+            skill_import = (
+                request.method == "POST" and request.scope["path"] == SKILL_IMPORT_PATH
+            )
+            if not skill_import:
+                authorization = request.headers.getlist("authorization")
+                if len(authorization) != 1 or not secrets.compare_digest(
+                    authorization[0].encode("latin-1"), desktop_auth
+                ):
+                    return Response(status_code=401, headers={"WWW-Authenticate": "Bearer"})
+                if request.method not in {"GET", "HEAD", "OPTIONS"} and request.headers.getlist(
+                    "origin"
+                ) != [desktop_access.origin]:
+                    return Response(status_code=403)
         response = await call_next(request)
         response.headers["Content-Security-Policy"] = (
             "default-src 'self'; img-src 'self' data:; style-src 'self'; "
@@ -251,6 +257,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     ) -> None:
         if not secrets.compare_digest(str(user["csrf_token"]), supplied):
             raise HTTPException(status.HTTP_403_FORBIDDEN, "Invalid CSRF token")
+
+    app.include_router(model_router(settings, templates, require_user, check_csrf))
 
     @app.get("/healthz")
     async def health() -> dict[str, str]:

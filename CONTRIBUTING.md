@@ -15,6 +15,13 @@ uv run makersfridge validate
 Keep source fixes, collector changes, and generated data in separate commits. Never
 commit credentials, cookies, `.staging/`, partial downloads, or generated SQLite files.
 
+## CAD model contributions
+
+To propose a model for future releases, export its release submission ZIP from the Model
+Library and send it to a maintainer with the public source, author attribution, and permission
+to redistribute the file. The [catalog maintenance guide](docs/catalog-maintenance.md#include-a-submitted-model-in-a-release)
+covers how a maintainer verifies and imports the bundle.
+
 ## Identity overrides
 
 `config/aliases.json` maps a regional source identity to a stable product ID:

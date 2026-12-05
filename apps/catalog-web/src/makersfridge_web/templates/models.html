@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}Model library · Maker's Fridge{% endblock %}
+{% block body_class %}catalog-page{% endblock %}
+{% block shell %}
+{% include "_model_nav.html" %}
+<main class="model-library" id="model-library">
+  <section class="model-results" aria-labelledby="model-library-title">
+    <h1 id="model-library-title">Model library</h1>
+    <nav class="model-tabs" aria-label="Model visibility">
+      <a href="/models" {% if view == 'mine' %}aria-current="page"{% endif %}>My models</a>
+      <a href="/models?view=published" {% if view == 'published' %}aria-current="page"{% endif %}>Published models</a>
+    </nav>
+    <form class="model-search" action="/models" method="get" role="search" aria-label="Models">
+      <input type="hidden" name="view" value="{{ view }}">
+      <label>Search models <input type="search" name="q" value="{{ query }}" maxlength="120"></label>
+      <button type="submit">Search</button>
+      {% if query %}<a class="secondary-button" href="/models?view={{ view }}">Clear</a>{% endif %}
+    </form>
+    <div class="list-grid">
+      {% for model in models %}
+        <a class="list-card model-card" href="/models/{{ model.id }}">
+          <h2>{{ model.title }}</h2>
+          <p class="muted">{{ model.format|upper }} · {{ model.filename }}</p>
+          {% if model.description %}<p class="clamp">{{ model.description }}</p>{% endif %}
+          {% if view == 'mine' %}
+            <p class="muted">{{ 'Published on this installation' if model.published_at else 'Private' }}</p>
+          {% endif %}
+        </a>
+      {% else %}
+        <div class="empty-state">
+          {% if query %}<p>No models match your search.</p>
+          {% elif view == 'published' %}<p>No models have been published on this installation.</p>
+          {% else %}<p>Import a CAD file to start your library.</p>{% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    {% if previous or next %}
+      <nav class="pagination" aria-label="Model pages">
+        {% if previous %}<a class="secondary-button" href="{{ previous }}">← Previous</a>{% else %}<span></span>{% endif %}
+        <span>Page {{ page }}</span>
+        {% if next %}<a class="secondary-button" href="{{ next }}">Next →</a>{% endif %}
+      </nav>
+    {% endif %}
+  </section>
+  <aside class="model-sidebar" aria-label="Import options">
+    <section class="model-panel" id="import-model">
+      <h2>Import a model</h2>
+      <p class="muted" id="model-formats">STEP, STP, STL or 3MF, up to 32 MiB. Imports start private.</p>
+      {% if error %}<p class="warning" role="alert">{{ error }}</p>{% endif %}
+      <form action="/models/import" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        <label>CAD file <input type="file" name="file" accept=".step,.stp,.stl,.3mf" required aria-describedby="model-formats"></label>
+        <label>Name <input name="name" maxlength="120" placeholder="Uses filename if left blank"></label>
+        <label>Description <textarea name="description" rows="3" maxlength="2000"></textarea></label>
+        <button type="submit">Import model</button>
+      </form>
+    </section>
+    <section class="model-panel" id="skill-import">
+      <h2>Import with the CAD skill</h2>
+      <p class="muted">Give the app address to <code>$makersfridge-cad</code> and enter the one-time code when its import helper prompts you.</p>
+      <form action="/models/import-code" method="post">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        {% if import_code %}
+          <label>App address <input readonly value="{{ app_origin }}"></label>
+          <label>Import code <input readonly value="{{ import_code }}" autocomplete="off" spellcheck="false"></label>
+          <p class="muted">Expires in 15 minutes or after one successful import.</p>
+        {% endif %}
+        <button class="secondary-button" type="submit">{{ 'Replace import code' if import_code else 'Generate import code' }}</button>
+      </form>
+    </section>
+  </aside>
+</main>
+{% endblock %}

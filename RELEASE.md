@@ -1,12 +1,13 @@
-# Maker's Fridge v1.4.2
+# Maker's Fridge v1.5.0
 
-The web and desktop catalog now offer System, Light, and Dark themes. The desktop
-catalog service authenticates requests from the app. This release also updates
-dependencies and hardens sign-in, invitations, exports, and supplier downloads.
+The desktop and web apps now have a Model Library. Import STEP, STP, STL, or 3MF
+files up to 32 MiB. Imports start private. Publish a model to share it with people
+who have access to your installation, or download a submission bundle for catalog
+maintainers to review for a future Maker's Fridge release.
 
-Catalog fixes improve regional variant selection, pagination, keyboard focus, and
-3D preview cancellation. The release includes the verified 453-product catalog
-snapshot and shared offline data packs listed below.
+The release includes the verified 453-product catalog snapshot and shared offline
+data packs. Models, publication settings, parts lists, and build progress stay with
+the app profile when you replace the app and data packs.
 
 ## Catalog and compatibility
 
@@ -24,9 +25,10 @@ The project now uses `makersfridge` for packages, commands, and build artifacts.
 The app discovers existing Maker's Supply Archive profiles during upgrade. Earlier
 versions are available on the [GitHub releases page](https://github.com/dev-zetta/makersfridge/releases).
 
-The CAD skill has its own release and supports offline JSON and SQLite lookup
-and verified CAD reference export. Extract the complete skill folder into the
-agent's skill directory. The helper requires Python 3.10+.
+The bundled Maker's Fridge CAD skill v1.5.0 imports models into the running app with
+a one-time code. Offline JSON and SQLite lookup and verified CAD reference export
+remain available. Extract the complete skill folder into the agent's skill directory.
+The helper requires Python 3.10+.
 [CAD skill download and review instructions](skills/README.md)
 The repository's `integrations/cad/cad-tools.md` describes the developer-run Chili3D,
 Extrudo, and SolidCraft examples. The separate Chili3D app patch is AGPL-3.0,
@@ -35,7 +37,7 @@ with its license in `integrations/chili3d/`.
 ## Downloads and installation
 
 Choose one app archive: Linux x64, Windows x64, macOS Intel, or macOS Apple Silicon.
-Download **every** `makersfridge-data-1.4.2-*.zip` pack from the same release. Verify
+Download **every** `makersfridge-data-1.5.0-*.zip` pack from the same release. Verify
 `SHA256SUMS.txt`, then extract the app and every data ZIP into one directory. These
 archives contain matching root-relative paths; no file joining is needed. On Windows
 prefer a short directory such as `C:\MakersFridge` to avoid legacy path limits.
@@ -54,9 +56,9 @@ system security globally. Signing and notarization are deferred.
 ## Upgrade and recovery
 
 Extract each release into a fresh directory and retain the previous app/data until
-verified. Lists and the local secret remain in the existing OS user-data directory;
-the additive build-progress migration preserves existing accounts and lists. Back up the user-data
-directory with the app closed before upgrading; restore it with the app closed.
+verified. Models, lists, and the local secret remain in the existing OS user-data
+directory. The migration adds the model library tables and preserves existing
+accounts and lists. Close the app before backing up or restoring the user-data directory.
 
 Hosted deployments must follow the online SQLite backup and paired image/state
 rollback instructions in `apps/catalog-web/README.md`. Release validation tests
@@ -66,7 +68,8 @@ container startup, online state backup, and restoration into a stopped service.
 
 The candidate workflow validates one immutable commit, builds shared data once, and
 checks all four delivered app archives using isolated state. Acceptance covers offline
-launch, search, STL/3MF previews, Unicode exports, persistence, and sidecar shutdown.
+launch, search, STL/3MF previews, Unicode exports, list and model persistence, and
+sidecar shutdown.
 `RELEASE-EVIDENCE.json` identifies the tested app hashes, snapshot, and validation run.
 Screenshots and platform receipts are included in `platform-evidence.tar.gz`.
 The GPU-less Linux and Intel macOS CI runners use Chromium's explicit SwANGLE graphics driver.
@@ -114,7 +117,7 @@ catalog changes cannot use this exception. Commit generated data and its accepta
 separately from source changes.
 
 Push the reviewed commit and run **Prepare unpublished release candidate**, version
-`1.4.2`, on that commit. Reruns may update the same draft only; they cannot replace a
+`1.5.0`, on that commit. Reruns may update the same draft only; they cannot replace a
 published release or reuse the version for a different commit. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
 Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)

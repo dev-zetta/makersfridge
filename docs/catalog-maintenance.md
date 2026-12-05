@@ -86,6 +86,31 @@ references. An incomplete or failed import does not retire supplier products. Ba
 reconciliation and backfills stay scoped to its own records. See
 [catalog coverage and sources](catalog-sources.md) for reference scope and provenance.
 
+## Include a submitted model in a release
+
+The Model Library can export a release submission ZIP. A contributor shares the ZIP with
+a maintainer along with the author attribution, a public source URL, and the license or
+permission covering redistribution of that exact CAD file. Publishing in an installation's
+Model Library makes the model available there. Release submissions go through catalog review.
+
+Review the model, public attribution, source, and redistribution terms before importing it
+from the repository root.
+
+```bash
+uv run makersfridge import-model-submission ./submission.zip \
+  --author 'Model author' \
+  --source-url https://example.org/model \
+  --license-url https://example.org/model/license
+uv run makersfridge validate
+uv run makersfridge lfs-preflight
+uv run makersfridge build-db
+```
+
+The command records the source, license, author, and SHA-256 with a stable product ID. Include
+the reported product JSON and Git LFS blob in the catalog pull request. Future release packs
+built from the merged catalog include both. Follow the [release acceptance steps](../RELEASE.md#acceptance-and-provenance)
+when assembling a release.
+
 ## Repair the archive from cached pages
 
 - `uv run makersfridge backfill-metadata` reparses the canonical cached storefront page for

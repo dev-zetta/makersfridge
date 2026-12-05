@@ -26,8 +26,11 @@ protections enabled.
 
 Close the app and back up its user data before upgrading. Extract the new release into a
 fresh folder and keep your previous app and data packs until you've checked your saved lists
-and progress. The app stores lists and progress in the OS user's application data, outside
-the folder you extract. Close the app before restoring a backup.
+and models. Lists, build progress, and imported CAD files live together in the OS user's
+application data, outside the folder you extract. Close the app before restoring a backup.
+
+Open [Model library](../apps/catalog-web/README.md#model-library) from the catalog to import
+your own CAD files, publish them on your installation, or prepare a release submission.
 
 Upgrading from **Maker's Supply Archive** keeps your existing desktop profile when a Maker's
 Fridge profile has yet to be created. The legacy profile holds lists, build progress,

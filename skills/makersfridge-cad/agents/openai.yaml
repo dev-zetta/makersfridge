@@ -1,4 +1,4 @@
 interface:
   display_name: "Maker's Fridge CAD"
-  short_description: "Select catalog hardware and prepare verified CAD references"
+  short_description: "Find CAD references and import models into Maker's Fridge"
   default_prompt: "Use $makersfridge-cad to select hardware from my local catalog and prepare reference files and a BOM for my CAD design."

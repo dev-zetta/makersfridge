@@ -4,8 +4,25 @@ The bundled helper requires Python 3.10+ and has no third-party dependencies.
 Set `SKILL_DIR` to the installed skill directory and `CATALOG` to the catalog selected
 for this project. Run `python "$SKILL_DIR/scripts/catalog.py" --help` to list commands.
 Commands return JSON on stdout. Operational failures return a nonzero status with
-a message on stderr. The helper reads catalog data and creates export directories
-only when requested.
+a message on stderr.
+
+## Import a model
+
+In the running Maker's Fridge app, open **Model library** and choose **Generate import
+code**. Use the app origin shown there and select a STEP, STP, STL, or 3MF file
+up to 32 MiB. The helper uses HTTPS or an HTTP literal loopback address for a
+desktop or local server. Run in an interactive terminal to enter the code without
+echoing it, or supply it through the `MAKERSFRIDGE_IMPORT_TOKEN` environment variable.
+
+```bash
+python "$SKILL_DIR/scripts/catalog.py" import ./enclosure.step \
+  --app-url https://makersfridge.example.com --name "Controller enclosure"
+```
+
+The receipt contains the draft's ID, app-relative URL, size, and SHA-256. Open it in
+the app to publish to that installation or use the app's upstream submission
+workflow. Each code can authorize one import. If the connection fails without a
+receipt, check **My models** before trying again.
 
 ## Catalog layouts
 
@@ -18,7 +35,7 @@ only when requested.
 Use a portable database with the assets from the same release. A repository-generated
 `dist/makersfridge.sqlite` has paths relative to the checkout, so point the helper
 at the checkout itself. Use public product data for lookup and keep private
-parts-list and build progress in the app. The helper works offline.
+parts-list and build progress in the app. These catalog commands work offline.
 Asset paths must stay within the checkout's blob store or the portable asset
 directory. A catalog record's hash checks the file against that record. To verify
 the provenance of the catalog itself, use the release checksums.
@@ -34,7 +51,8 @@ python "$SKILL_DIR/scripts/catalog.py" --catalog "$CATALOG" show ea028-high-perf
 `search` returns `items`, `total`, and `limit`. All query terms must match searchable
 metadata; this is literal matching rather than SQLite query syntax or semantic search.
 `--region` narrows results and their offer/variant summaries to `us`, `eu`, `uk`, `ca`,
-`au`, `jp`, `kr`, or `asia`. It does not refresh prices or guarantee stock.
+`au`, `jp`, `kr`, or `asia`. Community models without offers or variants appear in
+every region. Results use the catalog's stored price and availability snapshots.
 `show` returns full product metadata, including inactive products when addressed by ID.
 Product IDs are stable family identifiers; variant IDs are region-specific strings.
 

@@ -1,0 +1,16 @@
+<header class="topbar">
+  <div class="topbar-primary"><a class="brand" href="/?region={{ global_region }}">Maker's Fridge</a></div>
+  <nav aria-label="Account navigation">
+    {{ theme_switcher() }}
+    <a href="/?region={{ global_region }}">Catalog</a>
+    <a href="/lists">Parts lists</a>
+    {% if local_mode %}
+      <span class="muted">Local app</span>
+    {% else %}
+      <form method="post" action="/logout">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        <button class="link-button">Sign out</button>
+      </form>
+    {% endif %}
+  </nav>
+</header>

@@ -2,11 +2,15 @@ from __future__ import annotations
 
 import hashlib
 import importlib.util
+import io
 import json
 import sqlite3
 from datetime import datetime
+from email import policy
+from email.parser import BytesParser
 from pathlib import Path
 from typing import Any
+from unittest.mock import Mock
 
 import pytest
 
@@ -152,6 +156,34 @@ def test_show_json_and_sqlite_keep_provenance(
     assert hashlib.sha256(database.read_bytes()).hexdigest() == before_hash
     assert database.stat().st_mtime_ns == before_mtime
     assert set(root.iterdir()) == before_entries
+
+
+def test_offerless_community_model_is_searchable_in_every_region(
+    archive: tuple[Path, dict[str, Any]], capsys: pytest.CaptureFixture[str]
+) -> None:
+    root, record = archive
+    Catalog(root).write_product(
+        Product.model_validate(
+            {
+                "id": "community-brass-stand",
+                "name": "Brass stand model",
+                "supplier_id": "community-models",
+                "first_seen": record["first_seen"],
+                "last_seen": record["last_seen"],
+            }
+        )
+    )
+    db = root / "catalog.sqlite"
+    build_database(Catalog(root), db)
+    for path in (root, db):
+        for region in ("eu", "us"):
+            code, result, error = invoke(
+                capsys, "--catalog", str(path), "search", "brass stand", "--region", region
+            )
+            assert code == 0, error
+            assert result["total"] == 1
+            assert result["items"][0]["id"] == "community-brass-stand"
+            assert result["items"][0]["offers"] == []
 
 
 def test_portable_directory_search_show_and_export(
@@ -389,3 +421,108 @@ def test_existing_output_is_never_overwritten(
     assert code == 1 and "already exists" in error
     assert sentinel.read_text() == "keep"
     assert list(output.iterdir()) == [sentinel]
+
+
+def test_import_sends_selected_file_and_returns_private_receipt(
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+    tmp_path: Path,
+) -> None:
+    file = tmp_path / "Brass Hülsen.step"
+    content = b"ISO-10303-21;\nENDSEC;\nEND-ISO-10303-21;\n"
+    file.write_bytes(content)
+    token = "T" * 43
+    monkeypatch.setenv("MAKERSFRIDGE_IMPORT_TOKEN", token)
+    model_id = "1" * 32
+    receipt = {
+        "id": model_id,
+        "name": "Bushing",
+        "filename": file.name,
+        "sha256": hashlib.sha256(content).hexdigest(),
+        "size": len(content),
+        "url": f"/models/{model_id}",
+        "published": False,
+    }
+    response = io.BytesIO(json.dumps(receipt).encode())
+    response.status = 201  # type: ignore[attr-defined]
+    client = Mock()
+    client.getresponse.return_value = response
+    connect = Mock(return_value=client)
+    monkeypatch.setattr(agent_catalog.http.client, "HTTPConnection", connect)
+
+    code, result, error = invoke(
+        capsys,
+        "import",
+        str(file),
+        "--app-url",
+        "http://127.0.0.1:8080",
+        "--name",
+        "Bushing",
+        "--description",
+        "CAD geometry for our assembly",
+    )
+
+    assert (code, result, error) == (0, receipt, "")
+    connect.assert_called_once_with("127.0.0.1", 8080, timeout=60)
+    assert client.request.call_args.args == ("POST", "/api/models/import")
+    headers = client.request.call_args.kwargs["headers"]
+    body = b"".join(client.request.call_args.kwargs["body"])
+    assert headers["Authorization"] == f"Bearer {token}"
+    assert int(headers["Content-Length"]) == len(body)
+    message = BytesParser(policy=policy.default).parsebytes(
+        f"Content-Type: {headers['Content-Type']}\r\n\r\n".encode() + body
+    )
+    fields = {
+        part.get_param("name", header="Content-Disposition"): part for part in message.iter_parts()
+    }
+    assert fields["name"].get_payload(decode=True) == b"Bushing"
+    assert fields["description"].get_payload(decode=True) == b"CAD geometry for our assembly"
+    assert fields["file"].get_filename() == file.name
+    assert fields["file"].get_payload(decode=True) == content
+    client.close.assert_called_once()
+
+
+def test_import_refuses_redirect_without_exposing_credentials(
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+    tmp_path: Path,
+) -> None:
+    file = tmp_path / "Part.step"
+    file.write_text("ISO-10303-21;")
+    token = "T" * 43
+    monkeypatch.setenv("MAKERSFRIDGE_IMPORT_TOKEN", token)
+    response = io.BytesIO(token.encode())
+    response.status = 307  # type: ignore[attr-defined]
+    client = Mock()
+    client.getresponse.return_value = response
+    connect = Mock(return_value=client)
+    monkeypatch.setattr(agent_catalog.http.client, "HTTPSConnection", connect)
+
+    code, result, error = invoke(
+        capsys, "import", str(file), "--app-url", "https://models.example.com"
+    )
+
+    assert code == 1 and result is None
+    assert "redirected" in error and token not in error
+    connect.assert_called_once()
+    client.request.assert_called_once()
+    client.close.assert_called_once()
+
+
+@pytest.mark.parametrize(
+    "origin",
+    ["http://models.example.com", "https://models.example.com/models", "https://user@example.com"],
+)
+def test_import_requires_an_explicit_secure_app_origin(
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+    tmp_path: Path,
+    origin: str,
+) -> None:
+    prompt = Mock()
+    monkeypatch.delenv("MAKERSFRIDGE_IMPORT_TOKEN", raising=False)
+    monkeypatch.setattr(agent_catalog.getpass, "getpass", prompt)
+    code, result, error = invoke(capsys, "import", str(tmp_path / "Part.step"), "--app-url", origin)
+    assert code == 1 and result is None
+    assert "app origin" in error or "loopback" in error
+    prompt.assert_not_called()

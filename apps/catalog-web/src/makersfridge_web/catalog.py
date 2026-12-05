@@ -10,9 +10,10 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any, cast
 
+from makersfridge.model_submission import COMMUNITY_MODELS_SUPPLIER
 from makersfridge.suppliers import SUPPLIERS
 
-SUPPLIER_LABELS = SUPPLIERS
+SUPPLIER_LABELS = {**SUPPLIERS, COMMUNITY_MODELS_SUPPLIER: "Community models"}
 STORE_LABELS = {
     "biqu-global": "BIQU global store",
     "waveshare-global": "Waveshare global store",

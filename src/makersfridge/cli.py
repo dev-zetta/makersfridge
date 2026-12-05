@@ -14,6 +14,7 @@ from makersfridge.http import ArchiveHttpClient
 from makersfridge.images import ImageProcessor
 from makersfridge.lfs import fetch_catalog_images, lfs_preflight
 from makersfridge.metadata_backfill import CachedMetadataBackfill
+from makersfridge.model_submission import import_model_submission
 from makersfridge.models import Region
 from makersfridge.storage import Catalog
 from makersfridge.suppliers import SUPPLIERS
@@ -58,6 +59,32 @@ def build_db_command(
     """Build a queryable SQLite catalog from canonical JSON records."""
     build_database(Catalog(root.resolve()), output)
     typer.echo(str(output))
+
+
+@app.command("import-model-submission")
+def import_model_submission_command(
+    bundle: Annotated[Path, typer.Argument(exists=True, dir_okay=False, readable=True)],
+    author: Annotated[str, typer.Option(help="Public attribution for the model author.")],
+    source_url: Annotated[str, typer.Option(help="Reviewed public source URL for the model.")],
+    license_url: Annotated[
+        str, typer.Option(help="Reviewed license or permission URL allowing redistribution.")
+    ],
+    root: Annotated[Path, typer.Option(exists=True, file_okay=False)] = Path("."),
+) -> None:
+    """Stage a reviewed model from a library submission ZIP in the catalog source."""
+    try:
+        product = import_model_submission(
+            Catalog(root.resolve()),
+            bundle,
+            author=author,
+            source_url=source_url,
+            license_url=license_url,
+        )
+    except (OSError, RuntimeError, ValueError) as error:
+        typer.echo(str(error), err=True)
+        raise typer.Exit(1) from error
+    typer.echo(f"Catalog product: {product.id}")
+    typer.echo(f"Model blob: {product.assets[0].blob_path}")
 
 
 @app.command("enrich")

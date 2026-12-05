@@ -113,11 +113,11 @@ def test_additive_migration_preserves_legacy_list_data_and_is_atomic(tmp_path: P
                ('i', 'l', 'p', 'eu-variant', 3, 'original note', '1.25', 'EUR', 't0', 't1', 't2')"""
         )
         before = connection.execute("SELECT * FROM list_items").fetchall()
-    assert migrate(database) == 2
-    assert migrate(database) == 2
+    assert migrate(database) == len(state.MIGRATIONS)
+    assert migrate(database) == len(state.MIGRATIONS)
     with connect(database) as connection:
         assert [tuple(row) for row in connection.execute("SELECT * FROM list_items")] == before
-        assert connection.execute("PRAGMA user_version").fetchone()[0] == 2
+        assert connection.execute("PRAGMA user_version").fetchone()[0] == len(state.MIGRATIONS)
         assert connection.execute("SELECT COUNT(*) FROM list_item_progress").fetchone()[0] == 0
         assert connection.execute("SELECT region FROM lists").fetchone()[0] == "eu"
 
@@ -127,7 +127,7 @@ def test_failed_migration_rolls_back_schema_and_version(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     database = tmp_path / "state.sqlite"
-    migrate(database)
+    current_version = migrate(database)
     monkeypatch.setattr(
         state,
         "MIGRATIONS",
@@ -139,7 +139,7 @@ def test_failed_migration_rolls_back_schema_and_version(
     with pytest.raises(sqlite3.OperationalError):
         migrate(database)
     with connect(database) as connection:
-        assert connection.execute("PRAGMA user_version").fetchone()[0] == 2
+        assert connection.execute("PRAGMA user_version").fetchone()[0] == current_version
         assert (
             connection.execute("SELECT name FROM sqlite_master WHERE name='unfinished'").fetchone()
             is None

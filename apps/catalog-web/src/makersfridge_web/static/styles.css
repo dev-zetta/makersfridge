@@ -388,6 +388,25 @@ dialog::backdrop { background: var(--scrim); }
 .lists-page { display: grid; grid-template-columns: 2fr 1fr; gap: 1.25rem; }
 .list-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; }
 .list-card { padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: inherit; box-shadow: var(--shadow); text-decoration: none; }
+.model-library { display: grid; grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr); align-items: start; gap: 1.25rem; max-width: 80rem; margin: auto; padding: 1.5rem; }
+.model-library h1, .model-library h2 { overflow-wrap: anywhere; }
+.model-results { min-width: 0; }
+.model-tabs { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.model-tabs a { padding-block: .6rem; color: var(--ink); text-decoration: none; }
+.model-tabs a[aria-current="page"] { border-bottom: .15rem solid var(--primary); font-weight: 700; }
+.model-search { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-bottom: 1rem; }
+.model-search label { flex: 1 1 11rem; }
+.model-card h2 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.model-card p { margin: .35rem 0 0; overflow-wrap: anywhere; }
+.model-card:hover { border-color: var(--primary); }
+.model-sidebar { display: grid; gap: 1rem; }
+.model-panel { min-width: 0; padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow-wrap: anywhere; }
+.model-panel h2 { margin-top: 0; }
+.model-panel input, .model-panel textarea { min-width: 0; width: 100%; }
+.model-panel form button { justify-self: start; }
+@media (max-width: 50rem) {
+  .model-library { grid-template-columns: minmax(0, 1fr); padding: 1rem; }
+}
 .list-page { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; }
 .list-page > section { padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .list-heading, .list-items { grid-column: 1 / -1; }

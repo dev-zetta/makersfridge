@@ -1,4 +1,6 @@
-import { _electron as electron, expect, test, type ElectronApplication } from "@playwright/test";
+import {
+  _electron as electron, expect, test, type ElectronApplication, type Locator,
+} from "@playwright/test";
 import { copyFile, mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -12,6 +14,26 @@ type NativeDownload = {
   once(event: "done", callback: (event: unknown, state: string) => void): void;
 };
 
+async function saveDownload(
+  app: ElectronApplication, destination: string, filename: string, link: Locator,
+): Promise<Buffer> {
+  await app.evaluate(({ session }, destination) => {
+    const status = globalThis as unknown as DownloadGlobal;
+    status.catalogDownload = null;
+    session.defaultSession.once("will-download", (_event: unknown, item: NativeDownload) => {
+      item.setSavePath(destination);
+      item.once("done", (_event, state) => {
+        status.catalogDownload = { filename: item.getFilename(), state };
+      });
+    });
+  }, destination);
+  await link.click();
+  await expect.poll(() => app.evaluate(() => (
+    globalThis as unknown as DownloadGlobal
+  ).catalogDownload)).toEqual({ filename, state: "completed" });
+  return readFile(destination);
+}
+
 async function cleanup(app: ElectronApplication | undefined, child: ChildProcess | undefined): Promise<void> {
   if (!app || !child || child.exitCode !== null) return;
   await Promise.race([app.close().catch(() => {}),
@@ -23,10 +45,16 @@ async function cleanup(app: ElectronApplication | undefined, child: ChildProcess
   }
 }
 
-test("delivered offline app preserves lists, previews models, exports, and stops its sidecar", async () => {
+test("delivered offline app preserves lists and CAD imports, previews models, exports, and stops its sidecar", async () => {
   const executablePath = process.env.E2E_DESKTOP_EXECUTABLE;
   if (!executablePath) throw new Error("E2E_DESKTOP_EXECUTABLE must identify the extracted app");
   const state = await mkdtemp(path.join(tmpdir(), "catalog-state-Ž-"));
+  const importedName = "Imported triangle";
+  const importedFilename = "triangle.stl";
+  const importedBytes = Buffer.from(
+    "solid triangle\nfacet normal 0 0 1\nouter loop\nvertex 0 0 0\nvertex 1 0 0\n"
+    + "vertex 0 1 0\nendloop\nendfacet\nendsolid triangle\n",
+  );
   let application: ElectronApplication | undefined;
   let child: ChildProcess | undefined;
   const launch = async () => {
@@ -130,27 +158,12 @@ test("delivered offline app preserves lists, previews models, exports, and stops
     for (const format of ["CSV", "JSON", "ZIP"]) {
       console.log(`Downloading ${format}`);
       const destination = path.join(state, `export.${format.toLowerCase()}`);
-      await application.evaluate(({ session }, destination) => {
-        const status = globalThis as unknown as DownloadGlobal;
-        status.catalogDownload = null;
-        session.defaultSession.once("will-download", (_event: unknown, item: NativeDownload) => {
-          item.setSavePath(destination);
-          item.once("done", (_event, state) => {
-            status.catalogDownload = { filename: item.getFilename(), state };
-          });
-        });
-      }, destination);
-      if (format === "ZIP") {
-        await page.getByRole("button", { name: "Export project ZIP", exact: true }).click();
-      } else {
-        await page.getByRole("link", { name: `Export ${format}` }).click();
-      }
-      await expect.poll(() => application!.evaluate(() => (
-        globalThis as unknown as DownloadGlobal
-      ).catalogDownload)).toEqual({
-        filename: `Žluťoučký 🔩.${format.toLowerCase()}`, state: "completed",
-      });
-      const content = await readFile(destination);
+      const link = format === "ZIP"
+        ? page.getByRole("button", { name: "Export project ZIP", exact: true })
+        : page.getByRole("link", { name: `Export ${format}` });
+      const content = await saveDownload(
+        application, destination, `Žluťoučký 🔩.${format.toLowerCase()}`, link,
+      );
       expect(content.length).toBeGreaterThan(0);
       if (format === "JSON") {
         const exported = JSON.parse(content.toString());
@@ -162,6 +175,17 @@ test("delivered offline app preserves lists, previews models, exports, and stops
         await copyFile(destination, "test-results/desktop/project-export.zip");
       }
     }
+    await page.goto(origin);
+    await page.getByRole("link", { name: "Model library", exact: true }).click();
+    await page.getByLabel("CAD file").setInputFiles({
+      name: importedFilename, mimeType: "model/stl", buffer: importedBytes,
+    });
+    await page.getByLabel("Name", { exact: true }).fill(importedName);
+    await page.getByRole("button", { name: "Import model", exact: true }).click();
+    await expect(page.getByRole("heading", { name: importedName })).toBeVisible();
+    await expect(page.getByText("Private model", { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: "Publish model", exact: true }).click();
+    await expect(page.getByRole("button", { name: "Unpublish", exact: true })).toBeVisible();
     await page.getByRole("combobox", { name: "Theme", exact: true }).selectOption("dark");
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await page.close();
@@ -178,6 +202,15 @@ test("delivered offline app preserves lists, previews models, exports, and stops
     await expect(theme).toHaveValue("dark");
     await expect(page.locator("body")).toHaveCSS("background-color", "rgb(17, 25, 35)");
     await theme.selectOption("system");
+    await page.getByRole("link", { name: "Model library", exact: true }).click();
+    await page.getByRole("link", { name: "Published models", exact: true }).click();
+    await page.getByRole("link", { name: new RegExp(importedName) }).click();
+    await expect(page.getByRole("heading", { name: importedName })).toBeVisible();
+    const downloadedBytes = await saveDownload(
+      application, path.join(state, importedFilename), importedFilename,
+      page.getByRole("link", { name: "Download CAD file", exact: true }),
+    );
+    expect(downloadedBytes.equals(importedBytes)).toBe(true);
     await page.goto(new URL(listPath, page.url()).href);
     await expect(page.getByRole("heading", { name: "Žluťoučký 🔩" })).toBeVisible();
     await expect(page.locator(".line-item")).toHaveCount(1);

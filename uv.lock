@@ -472,7 +472,7 @@ wheels = [
 
 [[package]]
 name = "makersfridge"
-version = "1.4.2"
+version = "1.5.0"
 source = { editable = "." }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -506,7 +506,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "makersfridge-web"
-version = "1.4.2"
+version = "1.5.0"
 source = { editable = "apps/catalog-web" }
 dependencies = [
     { name = "anyio" },
