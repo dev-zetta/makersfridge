@@ -47,6 +47,20 @@
   "assets": [
     {
       "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/12/12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31.png",
+      "id": "image-41641e43279640960ec8",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "FAT014.png",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31",
+      "size": 115597,
+      "source_url": "https://store.bblcdn.com/s7/fmpta/e61a0e95f08f43818b823ab1d7ecb977/FAT014.png"
+    },
+    {
+      "applies_to_skus": [],
       "blob_path": "data/blobs/sha256/61/616381785425dc83011d335fb0553d58c5b8105c178820acc2e2dab73af40637.png",
       "id": "image-e571c4d82873d48cf054",
       "kind": "image",
@@ -226,6 +240,86 @@
       "sha256": "5ee5d0059ec7b674473a798cb9905295473d68d8c9cb46d07b280ee2388a5e41",
       "size": 1323391,
       "source_url": "https://store.bblcdn.com/s7/default/256271eb85994dd5802cd2c5e79874a7/PTFE_f8524ab8-01ae-4c53-9092-5d259103307b.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/a2/a2df8b4c3c723f22dcc17b841e0b249882da807386ad4d5edc871ac4902251d5.png",
+      "id": "image-4d82b112d02e584eef11",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "SCA019.png",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "a2df8b4c3c723f22dcc17b841e0b249882da807386ad4d5edc871ac4902251d5",
+      "size": 111746,
+      "source_url": "https://store.bblcdn.com/s7/default/64b319666d7b4d86a7492670b511f068/SCA019.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/a2/a2df8b4c3c723f22dcc17b841e0b249882da807386ad4d5edc871ac4902251d5.png",
+      "id": "image-5f69bd45fb7fa04b4b1e",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "SCA019.png",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "a2df8b4c3c723f22dcc17b841e0b249882da807386ad4d5edc871ac4902251d5",
+      "size": 111746,
+      "source_url": "https://store.bblcdn.com/s7/default/d48957860e344d13a1b3fb22a750ec3b/SCA019.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/12/12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31.png",
+      "id": "image-0f67f89791c212a50d82",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "FAT014.png",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31",
+      "size": 115597,
+      "source_url": "https://store.bblcdn.com/s7/default/55073289a91f43e785023f95f7a3d665/FAT014.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/12/12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31.png",
+      "id": "image-0b1441d1483032c2dedd",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "FAT014.png",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31",
+      "size": 115597,
+      "source_url": "https://store.bblcdn.com/s7/default/dfe582b8f6d748599d1dfe133de3f63a/FAT014.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/fd/fdf7cd1ade2314bb6ea527b024c43e28a61468d09d6d3ae0cc6a8beed0bb80ec.png",
+      "id": "image-display-72f3437ef1d84b82eafa",
+      "image_processing": {
+        "algorithm": "catalog-display-v1",
+        "crop_top": 0,
+        "output_height": 800,
+        "output_width": 800,
+        "source_height": 800,
+        "source_sha256": "12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31",
+        "source_width": 800
+      },
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "FAT014.catalog.png",
+      "parent_asset_id": "image-41641e43279640960ec8",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "fdf7cd1ade2314bb6ea527b024c43e28a61468d09d6d3ae0cc6a8beed0bb80ec",
+      "size": 92261,
+      "source_url": "https://store.bblcdn.com/s7/fmpta/e61a0e95f08f43818b823ab1d7ecb977/FAT014.png"
     },
     {
       "applies_to_skus": [],
@@ -538,6 +632,102 @@
       "sha256": "43d86520a10eb9aaf5abac8aa404b43a92cbd2daa398e83c49a066dbb32adfb9",
       "size": 91126,
       "source_url": "https://store.bblcdn.com/s7/default/256271eb85994dd5802cd2c5e79874a7/PTFE_f8524ab8-01ae-4c53-9092-5d259103307b.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/4a/4a7f2e44519453f31998897a4c483cc77bd8db29d2a12cf6858cc0ada1b0c724.png",
+      "id": "image-display-9b3e1c47407880fb8039",
+      "image_processing": {
+        "algorithm": "catalog-display-v1",
+        "crop_top": 0,
+        "output_height": 800,
+        "output_width": 800,
+        "source_height": 800,
+        "source_sha256": "a2df8b4c3c723f22dcc17b841e0b249882da807386ad4d5edc871ac4902251d5",
+        "source_width": 800
+      },
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "SCA019.catalog.png",
+      "parent_asset_id": "image-4d82b112d02e584eef11",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "4a7f2e44519453f31998897a4c483cc77bd8db29d2a12cf6858cc0ada1b0c724",
+      "size": 102159,
+      "source_url": "https://store.bblcdn.com/s7/default/64b319666d7b4d86a7492670b511f068/SCA019.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/4a/4a7f2e44519453f31998897a4c483cc77bd8db29d2a12cf6858cc0ada1b0c724.png",
+      "id": "image-display-211cc9a7a6110f1ab2cf",
+      "image_processing": {
+        "algorithm": "catalog-display-v1",
+        "crop_top": 0,
+        "output_height": 800,
+        "output_width": 800,
+        "source_height": 800,
+        "source_sha256": "a2df8b4c3c723f22dcc17b841e0b249882da807386ad4d5edc871ac4902251d5",
+        "source_width": 800
+      },
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "SCA019.catalog.png",
+      "parent_asset_id": "image-5f69bd45fb7fa04b4b1e",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "4a7f2e44519453f31998897a4c483cc77bd8db29d2a12cf6858cc0ada1b0c724",
+      "size": 102159,
+      "source_url": "https://store.bblcdn.com/s7/default/d48957860e344d13a1b3fb22a750ec3b/SCA019.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/fd/fdf7cd1ade2314bb6ea527b024c43e28a61468d09d6d3ae0cc6a8beed0bb80ec.png",
+      "id": "image-display-3c77a86a5aedd36a1dd8",
+      "image_processing": {
+        "algorithm": "catalog-display-v1",
+        "crop_top": 0,
+        "output_height": 800,
+        "output_width": 800,
+        "source_height": 800,
+        "source_sha256": "12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31",
+        "source_width": 800
+      },
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "FAT014.catalog.png",
+      "parent_asset_id": "image-0f67f89791c212a50d82",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "fdf7cd1ade2314bb6ea527b024c43e28a61468d09d6d3ae0cc6a8beed0bb80ec",
+      "size": 92261,
+      "source_url": "https://store.bblcdn.com/s7/default/55073289a91f43e785023f95f7a3d665/FAT014.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/fd/fdf7cd1ade2314bb6ea527b024c43e28a61468d09d6d3ae0cc6a8beed0bb80ec.png",
+      "id": "image-display-4683fb5fa392afdc394f",
+      "image_processing": {
+        "algorithm": "catalog-display-v1",
+        "crop_top": 0,
+        "output_height": 800,
+        "output_width": 800,
+        "source_height": 800,
+        "source_sha256": "12f5f8054402225c073978d7e51b710f41451877920583eeabb73e10ebea5e31",
+        "source_width": 800
+      },
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "FAT014.catalog.png",
+      "parent_asset_id": "image-0b1441d1483032c2dedd",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "fdf7cd1ade2314bb6ea527b024c43e28a61468d09d6d3ae0cc6a8beed0bb80ec",
+      "size": 92261,
+      "source_url": "https://store.bblcdn.com/s7/default/dfe582b8f6d748599d1dfe133de3f63a/FAT014.png"
     }
   ],
   "box_contents": [],
@@ -581,14 +771,22 @@
     },
     {
       "kind": "paragraph",
-      "text": "Replacement guide of the PTFE Tube for different devices: Bambu Lab Wiki"
+      "text": "A2L/A1 mini/A1/H2C/H2D/H2S/P2S/X2D/X1/P1/AMS/AMS 2 Pro/AMS HT: Replacement guide of the PTFE Tube for different devices: Bambu Lab Wiki"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bambu Lab H3C: Replacement guide of the PTFE Tube for different devices: Bambu Lab Wiki"
+    },
+    {
+      "kind": "paragraph",
+      "text": "P3C: Replacement guide of the PTFE Tube for different devices: Bambu Lab Wiki"
     }
   ],
-  "description_html": "<div class=\"pct pct_mc\">\n<div class=\"pct_t-stpc\"><!-- 第一条 -->\n<div class=\"pct_st-p\">\n<h3 class=\"pct_st\">Overview</h3>\n<p class=\"pct_p\">The function of PTFE Tube is to reduce resistance and guide filament. The tube's inner diameter is 2.5mm, and its outer diameter is 4mm.</p>\n<p class=\"pct_p\">Please note that the PTFE tubes are consumables and are at risk of wear, as they may rub against the filament over time. We recommend that you check the PTFE tubes for wear during your maintenance of the machine.</p>\n<p class=\"pct_p\"><strong><span style=\"color: #ff2a00;\">If the tubes are worn and not replaced in time, this may lead to feeding failures, filament accumulation inside the AMS, etc.  </span></strong></p>\n</div>\n<div class=\"pct_st-p\">\n<h3 class=\"pct_st\"></h3>\n</div>\n<div class=\"pct_st-p\">\n<h3 class=\"pct_st\">Installation</h3>\n<p class=\"pct_p\">Replacement guide of the PTFE Tube for different devices: <span style=\"color: #00ae42;\"><strong><a href=\"https://e.bambulab.com/t?c=ZBe06QuaKspfja5p\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">Bambu Lab Wiki</a></strong></span></p>\n</div>\n</div>\n</div>",
-  "description_text": "The function of PTFE Tube is to reduce resistance and guide filament. The tube's inner diameter is 2.5mm, and its outer diameter is 4mm.\n\nPlease note that the PTFE tubes are consumables and are at risk of wear, as they may rub against the filament over time. We recommend that you check the PTFE tubes for wear during your maintenance of the machine.\n\nIf the tubes are worn and not replaced in time, this may lead to feeding failures, filament accumulation inside the AMS, etc.\n\nReplacement guide of the PTFE Tube for different devices: Bambu Lab Wiki",
+  "description_html": "<div class=\"pct pct_mc\">\n<div class=\"pct_t-stpc\"><!-- 第一条 -->\n<div class=\"pct_st-p\">\n<h3 class=\"pct_st\">Overview</h3>\n<p class=\"pct_p\">The function of PTFE Tube is to reduce resistance and guide filament. The tube's inner diameter is 2.5mm, and its outer diameter is 4mm.</p>\n<p class=\"pct_p\">Please note that the PTFE tubes are consumables and are at risk of wear, as they may rub against the filament over time. We recommend that you check the PTFE tubes for wear during your maintenance of the machine.</p>\n<p class=\"pct_p\"><strong><span style=\"color: #ff2a00;\">If the tubes are worn and not replaced in time, this may lead to feeding failures, filament accumulation inside the AMS, etc.  </span></strong></p>\n</div>\n<div class=\"pct_st-p\">\n<h3 class=\"pct_st\"></h3>\n</div>\n<div class=\"pct_st-p\">\n<h3 class=\"pct_st\">Installation</h3>\n<p>A2L/A1 mini/A1/H2C/H2D/H2S/P2S/X2D/X1/P1/AMS/AMS 2 Pro/AMS HT: Replacement guide of the PTFE Tube for different devices: <span style=\"color: #00ae42;\"><strong><a href=\"https://e.bambulab.com/t?c=ZBe06QuaKspfja5p\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">Bambu Lab Wiki</a></strong></span></p>\n<p class=\"pct_p\">Bambu Lab H3C: Replacement guide of the PTFE Tube for different devices: <span style=\"color: #00ae42;\"><strong><a href=\"https://e.bambulab.com/t?c=m4UwFQUZKoAiZUWG\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">Bambu Lab Wiki</a></strong></span></p>\n<p class=\"pct_p\">P3C: Replacement guide of the PTFE Tube for different devices: <span style=\"color: #00ae42;\"><strong><a href=\"https://e.bambulab.com/t?c=k1L9p4cR5x2V0t6Q\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">Bambu Lab Wiki</a></strong></span></p>\n<p class=\"pct_p\"><span style=\"color: #00ae42;\"><strong></strong></span></p>\n</div>\n</div>\n</div>",
+  "description_text": "The function of PTFE Tube is to reduce resistance and guide filament. The tube's inner diameter is 2.5mm, and its outer diameter is 4mm.\n\nPlease note that the PTFE tubes are consumables and are at risk of wear, as they may rub against the filament over time. We recommend that you check the PTFE tubes for wear during your maintenance of the machine.\n\nIf the tubes are worn and not replaced in time, this may lead to feeding failures, filament accumulation inside the AMS, etc.\n\nA2L/A1 mini/A1/H2C/H2D/H2S/P2S/X2D/X1/P1/AMS/AMS 2 Pro/AMS HT: Replacement guide of the PTFE Tube for different devices: Bambu Lab Wiki\n\nBambu Lab H3C: Replacement guide of the PTFE Tube for different devices: Bambu Lab Wiki\n\nP3C: Replacement guide of the PTFE Tube for different devices: Bambu Lab Wiki",
   "first_seen": "2026-08-23T00:23:31Z",
   "id": "ptfe-tubes",
-  "last_seen": "2026-11-19T06:49:00Z",
+  "last_seen": "2026-12-02T10:40:39Z",
   "manufacturer": "Bambu Lab",
   "measurements": [],
   "name": "PTFE Tubes",
@@ -598,9 +796,9 @@
       "currency": "USD",
       "listed": true,
       "missing_runs": 0,
-      "price": "16.99",
+      "price": "12.99",
       "region": "us",
-      "retrieved_at": "2026-11-10T12:06:28Z",
+      "retrieved_at": "2026-12-02T10:40:39Z",
       "store_id": "",
       "url": "https://us.store.bambulab.com/en/products/ptfe-tubes?skr=yes"
     },
@@ -609,42 +807,42 @@
       "currency": "CAD",
       "listed": true,
       "missing_runs": 0,
-      "price": "22.99",
+      "price": "16.99",
       "region": "ca",
-      "retrieved_at": "2026-11-10T12:06:28Z",
+      "retrieved_at": "2026-12-02T10:40:39Z",
       "store_id": "",
       "url": "https://ca.store.bambulab.com/en/products/ptfe-tubes?skr=yes"
     },
     {
-      "available": false,
+      "available": true,
       "currency": "EUR",
       "listed": true,
       "missing_runs": 0,
-      "price": "17.99",
+      "price": "13.99",
       "region": "eu",
-      "retrieved_at": "2026-11-19T06:49:00Z",
+      "retrieved_at": "2026-12-02T10:40:39Z",
       "store_id": "",
       "url": "https://eu.store.bambulab.com/en/products/ptfe-tubes?skr=yes"
     },
     {
-      "available": false,
+      "available": true,
       "currency": "GBP",
       "listed": true,
       "missing_runs": 0,
-      "price": "14.99",
+      "price": "11.99",
       "region": "uk",
-      "retrieved_at": "2026-11-19T06:49:00Z",
+      "retrieved_at": "2026-12-02T10:40:39Z",
       "store_id": "",
       "url": "https://uk.store.bambulab.com/en/products/ptfe-tubes?skr=yes"
     },
     {
-      "available": false,
+      "available": true,
       "currency": "AUD",
       "listed": true,
       "missing_runs": 0,
-      "price": "25.99",
+      "price": "20.99",
       "region": "au",
-      "retrieved_at": "2026-11-10T12:06:28Z",
+      "retrieved_at": "2026-12-02T10:40:39Z",
       "store_id": "",
       "url": "https://au.store.bambulab.com/en/products/ptfe-tubes?skr=yes"
     },
@@ -653,9 +851,9 @@
       "currency": "USD",
       "listed": true,
       "missing_runs": 0,
-      "price": "16.99",
+      "price": "12.99",
       "region": "asia",
-      "retrieved_at": "2026-11-19T06:49:00Z",
+      "retrieved_at": "2026-12-02T10:40:39Z",
       "store_id": "",
       "url": "https://asia.store.bambulab.com/en/products/ptfe-tubes?skr=yes"
     }
@@ -668,6 +866,7 @@
     "FAT009",
     "FAT010",
     "FAT011",
+    "FAT014",
     "FAZ082"
   ],
   "related_links": [],
@@ -942,7 +1141,13 @@
     "794169831279570947",
     "794170992770453507",
     "794416934090190851",
-    "794418887687933955"
+    "794418887687933955",
+    "801780203436167168",
+    "801977851007033347",
+    "801978053398929411",
+    "801978207560634371",
+    "802005724900151296",
+    "802017373430272000"
   ],
   "source_tables": [],
   "specifications": {},
@@ -952,12 +1157,24 @@
     {
       "available": false,
       "currency": "USD",
+      "image_url": "https://store.bblcdn.com/s7/fmpta/e61a0e95f08f43818b823ab1d7ecb977/FAT014.png",
+      "price": "12.99",
+      "region": "us",
+      "sku": "801780203436167168",
+      "store_id": "",
+      "title": "PTFE Tubes - P3C / 510±3mm *6 + 423+3mm *1 + 350+3mm FEP*7",
+      "url": "https://us.store.bambulab.com/products/ptfe-tubes?id=801780203436167168",
+      "variant_id": "801780203436167168"
+    },
+    {
+      "available": false,
+      "currency": "USD",
       "image_url": "https://store.bblcdn.com/s7/default/8f4a22730e8645f7b19ac6c6b5f68e4b/20261103-225516.png",
       "price": "16.99",
       "region": "us",
       "sku": "794165246016106497",
       "store_id": "",
-      "title": "PTFE Tubes - Bambu Lab H3C / 92mm*1 + 450mm*1 + 540mm*6 + 565mm*2 + 415mm*9",
+      "title": "PTFE Tubes - Bambu Lab H3C / 92mm *1 + 450mm *1 + 540mm *6 + 565mm *2 + 415mm FEP*9",
       "url": "https://us.store.bambulab.com/products/ptfe-tubes?id=794165246016106497",
       "variant_id": "794165246016106497"
     },
@@ -1286,7 +1503,7 @@
       "variant_id": "723049025637523585"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "USD",
       "image_url": "https://store.bblcdn.com/s7/default/2df28dab6df4477bb72a9fcd16bdbdb1/20240328-094138.jpg",
       "price": "3.99",
@@ -1358,7 +1575,7 @@
       "variant_id": "723049025637523615"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "USD",
       "image_url": "https://store.bblcdn.com/s7/default/2df28dab6df4477bb72a9fcd16bdbdb1/20240328-094138.jpg",
       "price": "3.99",
@@ -1492,12 +1709,24 @@
     {
       "available": false,
       "currency": "CAD",
+      "image_url": "https://store.bblcdn.com/s5/default/91e2b194b7854841b996f0b1fa71e454/FAT014.png",
+      "price": "16.99",
+      "region": "ca",
+      "sku": "802005724900151296",
+      "store_id": "",
+      "title": "PTFE Tubes - P3C / 510±3mm *6 + 423+3mm *1 + 350+3mm FEP*7",
+      "url": "https://ca.store.bambulab.com/products/ptfe-tubes?id=802005724900151296",
+      "variant_id": "802005724900151296"
+    },
+    {
+      "available": false,
+      "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/4e4b4573754b47dbaf2200fdf15b6c5b/20261103-225516.png",
       "price": "22.99",
       "region": "ca",
       "sku": "794169831279570947",
       "store_id": "",
-      "title": "PTFE Tubes - Bambu Lab H3C / 92mm*1 + 450mm*1 + 540mm*6 + 565mm*2 + 415mm*9",
+      "title": "PTFE Tubes - Bambu Lab H3C / 92mm *1 + 450mm *1 + 540mm *6 + 565mm *2 + 415mm FEP*9",
       "url": "https://ca.store.bambulab.com/products/ptfe-tubes?id=794169831279570947",
       "variant_id": "794169831279570947"
     },
@@ -1514,7 +1743,7 @@
       "variant_id": "737978885155258371"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1550,7 +1779,7 @@
       "variant_id": "726226298652901392"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1574,7 +1803,7 @@
       "variant_id": "726226298652901402"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1598,7 +1827,7 @@
       "variant_id": "726226298652901412"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1646,7 +1875,7 @@
       "variant_id": "726226298652901432"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1694,7 +1923,7 @@
       "variant_id": "726226298652901452"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1742,7 +1971,7 @@
       "variant_id": "726226298652901472"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1778,7 +2007,7 @@
       "variant_id": "726226298652901487"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1814,7 +2043,7 @@
       "variant_id": "726226298652901502"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1850,7 +2079,7 @@
       "variant_id": "726226298652901517"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1886,7 +2115,7 @@
       "variant_id": "726226298652901532"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1922,7 +2151,7 @@
       "variant_id": "726226298657095686"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -1958,7 +2187,7 @@
       "variant_id": "726226298657095701"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -2006,7 +2235,7 @@
       "variant_id": "726226298657095721"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/baa0323bec654c8ebe1d1950a7d41d7a.png",
       "price": "12.99",
@@ -2030,6 +2259,18 @@
       "variant_id": "726226298657095731"
     },
     {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://store.bblcdn.eu/s8/default/a21577eefba8457a9f59ac4b9341d594/FAT014.png",
+      "price": "13.99",
+      "region": "eu",
+      "sku": "801977851007033347",
+      "store_id": "",
+      "title": "PTFE Tubes - P3C / 510±3mm *6 + 423+3mm *1 + 350+3mm FEP*7",
+      "url": "https://eu.store.bambulab.com/products/ptfe-tubes?id=801977851007033347",
+      "variant_id": "801977851007033347"
+    },
+    {
       "available": false,
       "currency": "EUR",
       "image_url": "https://store.bblcdn.eu/s8/default/fabcc4b0da8f43818be924be45e9f192/20261103-225516.png",
@@ -2037,7 +2278,7 @@
       "region": "eu",
       "sku": "794167641546723331",
       "store_id": "",
-      "title": "PTFE Tubes - Bambu Lab H3C / 92mm*1 + 450mm*1 + 540mm*6 + 565mm*2 + 415mm*9",
+      "title": "PTFE Tubes - Bambu Lab H3C / 92mm *1 + 450mm *1 + 540mm *6 + 565mm *2 + 415mm FEP*9",
       "url": "https://eu.store.bambulab.com/products/ptfe-tubes?id=794167641546723331",
       "variant_id": "794167641546723331"
     },
@@ -2210,7 +2451,7 @@
       "variant_id": "723293485526503513"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "EUR",
       "image_url": "https://store.bblcdn.eu/s8/default/14df6753830541349aa974ce6a5a2a51/4mPTFE_cfdcd944-5d0a-4496-8c9d-4f1442c34a0a.png",
       "price": "3.99",
@@ -2570,6 +2811,18 @@
       "variant_id": "723293485530697786"
     },
     {
+      "available": true,
+      "currency": "GBP",
+      "image_url": "https://store.bblcdn.eu/s4/default/9d61b669a1d7486298e0309c2a3e6129/FAT014.png",
+      "price": "11.99",
+      "region": "uk",
+      "sku": "801978053398929411",
+      "store_id": "",
+      "title": "PTFE Tubes - P3C / 510±3mm *6 + 423+3mm *1 + 350+3mm FEP*7",
+      "url": "https://uk.store.bambulab.com/products/ptfe-tubes?id=801978053398929411",
+      "variant_id": "801978053398929411"
+    },
+    {
       "available": false,
       "currency": "GBP",
       "image_url": "https://store.bblcdn.eu/s4/default/94adb76d991040e8a84b489bbd54a0a4/20261103-225516.png",
@@ -2577,7 +2830,7 @@
       "region": "uk",
       "sku": "794170992770453507",
       "store_id": "",
-      "title": "PTFE Tubes - Bambu Lab H3C / 92mm*1 + 450mm*1 + 540mm*6 + 565mm*2 + 415mm*9",
+      "title": "PTFE Tubes - Bambu Lab H3C / 92mm *1 + 450mm *1 + 540mm *6 + 565mm *2 + 415mm FEP*9",
       "url": "https://uk.store.bambulab.com/products/ptfe-tubes?id=794170992770453507",
       "variant_id": "794170992770453507"
     },
@@ -3110,6 +3363,18 @@
       "variant_id": "726231834401132588"
     },
     {
+      "available": true,
+      "currency": "AUD",
+      "image_url": "https://store.bblcdn.com/s2/default/a6c8ff889b184abbb26eee1cabafae76/FAT014.png",
+      "price": "20.99",
+      "region": "au",
+      "sku": "801978207560634371",
+      "store_id": "",
+      "title": "PTFE Tubes - P3C / 510±3mm *6 + 423+3mm *1 + 350+3mm FEP*7",
+      "url": "https://au.store.bambulab.com/products/ptfe-tubes?id=801978207560634371",
+      "variant_id": "801978207560634371"
+    },
+    {
       "available": false,
       "currency": "AUD",
       "image_url": "https://store.bblcdn.com/s2/default/59b34efc9e11448d961425eef3644bed/20261103-225516.png",
@@ -3117,7 +3382,7 @@
       "region": "au",
       "sku": "794416934090190851",
       "store_id": "",
-      "title": "PTFE Tubes - Bambu Lab H3C / 92mm*1 + 450mm*1 + 540mm*6 + 565mm*2 + 415mm*9",
+      "title": "PTFE Tubes - Bambu Lab H3C / 92mm *1 + 450mm *1 + 540mm *6 + 565mm *2 + 415mm FEP*9",
       "url": "https://au.store.bambulab.com/products/ptfe-tubes?id=794416934090190851",
       "variant_id": "794416934090190851"
     },
@@ -3652,12 +3917,24 @@
     {
       "available": true,
       "currency": "USD",
+      "image_url": "https://store.bblcdn.com/s1/default/464fbaf54f8e431bbe3dda10289bbc23/FAT014.png",
+      "price": "12.99",
+      "region": "asia",
+      "sku": "802017373430272000",
+      "store_id": "",
+      "title": "PTFE Tubes - P3C / 510±3mm *6 + 423+3mm *1 + 350+3mm FEP*7",
+      "url": "https://asia.store.bambulab.com/products/ptfe-tubes?id=802017373430272000",
+      "variant_id": "802017373430272000"
+    },
+    {
+      "available": false,
+      "currency": "USD",
       "image_url": "https://store.bblcdn.com/s1/default/ba2725d008ab4abea0593e35e67891b9/20261103-225516.png",
       "price": "16.99",
       "region": "asia",
       "sku": "794418887687933955",
       "store_id": "",
-      "title": "PTFE Tubes - Bambu Lab H3C / 92mm*1 + 450mm*1 + 540mm*6 + 565mm*2 + 415mm*9",
+      "title": "PTFE Tubes - Bambu Lab H3C / 92mm *1 + 450mm *1 + 540mm *6 + 565mm *2 + 415mm FEP*9",
       "url": "https://asia.store.bambulab.com/products/ptfe-tubes?id=794418887687933955",
       "variant_id": "794418887687933955"
     },

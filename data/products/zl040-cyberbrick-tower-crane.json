@@ -1,0 +1,666 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "cyberbrick-tower-crane",
+      "product_id": "804566652388741120",
+      "region": "us",
+      "store_id": "",
+      "supplier_id": "bambu-lab"
+    },
+    {
+      "handle": "cyberbrick-tower-crane",
+      "product_id": "804566045976219648",
+      "region": "ca",
+      "store_id": "",
+      "supplier_id": "bambu-lab"
+    },
+    {
+      "handle": "cyberbrick-tower-crane",
+      "product_id": "804566873168453632",
+      "region": "eu",
+      "store_id": "",
+      "supplier_id": "bambu-lab"
+    },
+    {
+      "handle": "cyberbrick-tower-crane",
+      "product_id": "804566469034729472",
+      "region": "uk",
+      "store_id": "",
+      "supplier_id": "bambu-lab"
+    },
+    {
+      "handle": "cyberbrick-tower-crane",
+      "product_id": "804564115996643328",
+      "region": "au",
+      "store_id": "",
+      "supplier_id": "bambu-lab"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/3a/3a68ce17f4efd4e5322d81da640e8bd5dc812ffbd4b32793e52d269ee080280c.png",
+      "id": "image-f5ec32b87446a937c995",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "Plain_BackGround_with_remote_1.png",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "3a68ce17f4efd4e5322d81da640e8bd5dc812ffbd4b32793e52d269ee080280c",
+      "size": 2415517,
+      "source_url": "https://store.bblcdn.com/s7/default/eb5c62609a4f460ebff8ce67325d9d2c/Plain_BackGround_with_remote_1.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/db/dbf229702bd74dd0199d39c38902ec5d920ba1e4be49da85a48ccded53dbfc38.png",
+      "id": "image-55dfae0fc4a330e4fee1",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "Plain_BackGround_with_remote_3.png",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "dbf229702bd74dd0199d39c38902ec5d920ba1e4be49da85a48ccded53dbfc38",
+      "size": 1209048,
+      "source_url": "https://store.bblcdn.com/s7/default/3a2ccf1dc97740eca917d357ca32cf84/Plain_BackGround_with_remote_3.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/1f/1fc2b7c9be784ecfef13011603b759f5931f5bb0d76be418872dabc4840054e2.png",
+      "id": "image-display-0210c9561fe27a0f827d",
+      "image_processing": {
+        "algorithm": "catalog-display-v1",
+        "crop_top": 0,
+        "output_height": 800,
+        "output_width": 800,
+        "source_height": 1600,
+        "source_sha256": "3a68ce17f4efd4e5322d81da640e8bd5dc812ffbd4b32793e52d269ee080280c",
+        "source_width": 1600
+      },
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "Plain_BackGround_with_remote_1.catalog.png",
+      "parent_asset_id": "image-f5ec32b87446a937c995",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "1fc2b7c9be784ecfef13011603b759f5931f5bb0d76be418872dabc4840054e2",
+      "size": 593397,
+      "source_url": "https://store.bblcdn.com/s7/default/eb5c62609a4f460ebff8ce67325d9d2c/Plain_BackGround_with_remote_1.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/29/296c5f9db2e7af7e3708f5b7d88a890730de77e87c6bbaa9f1e5b5a7a37d4dc2.png",
+      "id": "image-display-a5c435ee699c8e0c1c99",
+      "image_processing": {
+        "algorithm": "catalog-display-v1",
+        "crop_top": 0,
+        "output_height": 800,
+        "output_width": 800,
+        "source_height": 1050,
+        "source_sha256": "dbf229702bd74dd0199d39c38902ec5d920ba1e4be49da85a48ccded53dbfc38",
+        "source_width": 1050
+      },
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "Plain_BackGround_with_remote_3.catalog.png",
+      "parent_asset_id": "image-55dfae0fc4a330e4fee1",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "rights_status": "unknown",
+      "role": "other",
+      "sha256": "296c5f9db2e7af7e3708f5b7d88a890730de77e87c6bbaa9f1e5b5a7a37d4dc2",
+      "size": 670303,
+      "source_url": "https://store.bblcdn.com/s7/default/3a2ccf1dc97740eca917d357ca32cf84/Plain_BackGround_with_remote_3.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "linked_product_id": "zk003-cyberbrick-hardware-kit",
+      "name": "CyberBrick Beginner Hardware Kit - ZK004",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/cyberbrick-hardware-kit?id=593290263704776711",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "xa007-power-switch-module-with-2pin-xh2-54-connector-1pcs",
+      "name": "Extra Rechargeable Battery Upgrade Kit",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/power-switch-module-with-2pin-xh2-54-connector-1pcs?id=712516955017945090",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "xa009-single-axis-joystick-module-with-3pin-sh1-0-connector-1pcs",
+      "name": "Single-Axis Joystick Module with 3Pin SH1.0 Connector (1PCS) - XA009",
+      "quantity": "2",
+      "source_url": "https://us.store.bambulab.com/products/single-axis-joystick-module-with-3pin-sh1-0-connector-1pcs?id=592971445957537794",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "la002-n20-reduction-gear-motor",
+      "name": "N20 Reduction Gear Motor 150rpm (1PCS) - LA002",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/n20-reduction-gear-motor?id=42122646585480",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "la008-n20-single-shaft-worm-gear-motor",
+      "name": "N20 Single Shaft Worm Gear Motor 25rpm (1PCS) - LA008",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/n20-single-shaft-worm-gear-motor?id=42123577524360",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "bc001-torsion-spring",
+      "name": "0.8x5x3 mm 120 Degree Torsion Spring (10PCS) - BC006",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/torsion-spring?id=42739256492168",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "da004-brass-dowel-pin",
+      "name": "2x13 mm Brass Dowel Pin (20PCS) - DA004",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/brass-dowel-pin?id=42104554094728",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "da007-d2-stainless-steel-dowel-pin",
+      "name": "2x18 mm Stainless Steel Dowel Pin (20PCS) - DA001",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/d2-stainless-steel-dowel-pin?id=42394428539016",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "da007-d2-stainless-steel-dowel-pin",
+      "name": "2x25 mm Stainless Steel Dowel Pin (20PCS) - DA002",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/d2-stainless-steel-dowel-pin?id=42394428604552",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "da007-d2-stainless-steel-dowel-pin",
+      "name": "2x6 mm Stainless Steel Dowel Pin (20PCS) - DA007",
+      "quantity": "2",
+      "source_url": "https://us.store.bambulab.com/products/d2-stainless-steel-dowel-pin?id=42394428342408",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "ca001-round-magnet",
+      "name": "D5x3 mm Round Magnet (20PCS) - CA006",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/round-magnet?id=42424856346760",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "ca001-round-magnet",
+      "name": "D10x3 mm Round Magnet (20PCS) - CA009",
+      "quantity": "2",
+      "source_url": "https://us.store.bambulab.com/products/round-magnet?id=42424856543368",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "ab013-square-nut",
+      "name": "M2 Carbon Steel Square Nut (20PCS) - AB013",
+      "quantity": "5",
+      "source_url": "https://us.store.bambulab.com/products/square-nut?id=42410688512136",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "aa167-m2-5-button-head-cap-machine-screws-bhcs-1",
+      "name": "M2.5x5 BHCS Machine Screw (20PCS) - AA167",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/m2-5-button-head-cap-machine-screws-bhcs-1?id=48671486443868",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "aa162-m2-button-head-cap-machine-screws-bhcs",
+      "name": "M2x5 BHCS Machine Screw (20PCS) - AA163",
+      "quantity": "2",
+      "source_url": "https://us.store.bambulab.com/products/m2-button-head-cap-machine-screws-bhcs?id=48671485919580",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "aa162-m2-button-head-cap-machine-screws-bhcs",
+      "name": "M2x8 BHCS Machine Screw (20PCS) - AA044",
+      "quantity": "4",
+      "source_url": "https://us.store.bambulab.com/products/m2-button-head-cap-machine-screws-bhcs?id=48671485985116",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "aa191-bt2-socket-head-cap-self-tapping-screws-shcs-new",
+      "name": "BT2x5 SHCS Self Tapping Screw (20PCS) - AA191",
+      "quantity": "2",
+      "source_url": "https://us.store.bambulab.com/products/bt2-socket-head-cap-self-tapping-screws-shcs-new?id=48694574317916",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "ea003-micro-steel-deep-groove-ball-bearings",
+      "name": "MR52zz Steel Deep Groove Ball Bearings (6PCS) - EA003",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/micro-steel-deep-groove-ball-bearings?id=42504744304776",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "ea032-steel-deep-groove-ball-bearings-1",
+      "name": "6704zz Steel Deep Groove Ball Bearings (1PCS) - EA005",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/steel-deep-groove-ball-bearings-1?id=42504746139784",
+      "variant_quantities": []
+    },
+    {
+      "linked_product_id": "xc011-200mm-servo-extension-cable-3pin-2pcs",
+      "name": "200mm Servo Extension Cable 3Pin (2PCS) - XC011",
+      "quantity": "1",
+      "source_url": "https://us.store.bambulab.com/products/200mm-servo-extension-cable-3pin-2pcs?id=593328884969914371",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Maker's Supply Models"
+  ],
+  "category_assignments": [
+    {
+      "id": "models",
+      "label": "Maker's Supply Models",
+      "path": [
+        "Maker's Supply Models"
+      ],
+      "provenance": {
+        "kind": "classification_rule",
+        "reference": "config/categories.json:rules[0]"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "heading",
+      "text": "Real Crane Control"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Remote operation turns the build into a hands-on engineering project, not a shelf model. Three joystick modules, geared motors, and a 360° servo support crane-style lifting and positioning with satisfying mechanical feedback."
+    },
+    {
+      "kind": "heading",
+      "text": "Remote Control Instruction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "This model is designed to work with the CyberBrick Remote. The pre-configured settings have been uploaded for immediate play,"
+    },
+    {
+      "kind": "paragraph",
+      "text": "while the CyberBrick App allows full customization of controller functions to match your personal preferences."
+    },
+    {
+      "kind": "heading",
+      "text": "CyberBrick App Connection Tutorial"
+    },
+    {
+      "kind": "paragraph",
+      "text": "*The following is the App connection of CyberBrick Official SoccerBot as an example, which is similar to this model."
+    },
+    {
+      "kind": "heading",
+      "text": "Core Safety Rules"
+    },
+    {
+      "kind": "bullet",
+      "text": "This product is intended for users aged 14 and above. Users under the age of 14 must be under direct adult supervision throughout use."
+    },
+    {
+      "kind": "bullet",
+      "text": "DO NOT touch the moving parts while the device is operating to prevent pinching injuries."
+    },
+    {
+      "kind": "bullet",
+      "text": "Please use only official tools for any firmware operations. Flashing with third-party tools is not supported and may cause irreversible damage, which is not covered by warranty."
+    },
+    {
+      "kind": "bullet",
+      "text": "Before use, inspect all 3D-printed parts and sand down any sharp edges or burrs if present. Store the model and small parts in a location out of reach of children and pets to prevent choking hazards."
+    },
+    {
+      "kind": "heading",
+      "text": "Warning of Lithium Battery"
+    },
+    {
+      "kind": "bullet",
+      "text": "This product utilizes a replaceable rechargeable lithium battery."
+    },
+    {
+      "kind": "bullet",
+      "text": "Adult supervision is required when children are handling batteries or the charger. Do not operate the product while it is charging."
+    },
+    {
+      "kind": "bullet",
+      "text": "Ensure the battery is installed correctly. Improper installation may result in short circuits, overheating, or potential explosion."
+    },
+    {
+      "kind": "bullet",
+      "text": "Regularly inspect the charger’s cord, plug, housing, and other components for damage. If any damage is found, discontinue use immediately until the device is fully repaired."
+    },
+    {
+      "kind": "bullet",
+      "text": "Choking Hazard: Contains small parts; not suitable for children under 3 years of age."
+    },
+    {
+      "kind": "bullet",
+      "text": "Improper disposal of this product may harm the environment - please recycle responsibly."
+    },
+    {
+      "kind": "heading",
+      "text": "Charging Precautions"
+    },
+    {
+      "kind": "bullet",
+      "text": "Use only the officially supplied charger. The charger is not a toy."
+    },
+    {
+      "kind": "bullet",
+      "text": "The USB charger for this product only supports standard 5V 1-2A input. Please always use the original charger that meets the voltage/current requirements, or charge directly via a computer USB port. DO NOT use chargers with output higher than 5V or 2A (such as mobile fast chargers, 9V/12V adapters, etc.), as this may cause device damage, overheating, or even serious fire hazards."
+    },
+    {
+      "kind": "bullet",
+      "text": "DO NOT cover the device while charging, and keep it away from high temperature, humidity, or flammable environments. Never charge the device unattended."
+    },
+    {
+      "kind": "bullet",
+      "text": "DO NOT charge the battery pack if it is overheating. Allow it to cool down completely before recharging."
+    },
+    {
+      "kind": "bullet",
+      "text": "If the battery pack or charger becomes wet, ensure they are thoroughly dry before attempting to charge."
+    },
+    {
+      "kind": "heading",
+      "text": "Lithium Battery Safety Precautions"
+    },
+    {
+      "kind": "bullet",
+      "text": "DO NOT attempt to use or charge the battery pack if it shows any signs of leakage or corrosion."
+    },
+    {
+      "kind": "bullet",
+      "text": "DO NOT disassemble, crush, or mechanically abuse the battery pack."
+    },
+    {
+      "kind": "bullet",
+      "text": "DO NOT dispose of the battery pack in fire."
+    },
+    {
+      "kind": "bullet",
+      "text": "Exercise extreme caution when handling an overheated battery pack."
+    }
+  ],
+  "description_html": "<div class=\"pct pct_mc\">\n<div class=\"pct_tpc-ic\">\n<div class=\"pct_t-p\">\n<h2 class=\"pct_t\" style=\"margin-top: 20px; margin-bottom: 10px; font-size: 24px; text-align: center;\">Real Crane Control</h2>\n<p class=\"pct_p\" style=\"text-align: center; margin-bottom: 10px;\">Remote operation turns the build into a hands-on engineering project, not a shelf model. Three joystick modules, geared motors, and a 360° servo support crane-style lifting and positioning with satisfying mechanical feedback.</p>\n</div>\n</div>\n</div>\n<div class=\"pct pct_mc\">\n<div class=\"pct_ic\">\n<div class=\"pct pct_mc\">\n<div class=\"pct_tpc-ic\">\n<div class=\"pct_t-p\">\n<p></p>\n<h2 class=\"pct_t\" style=\"margin-top: 20px; font-size: 24px;\">Remote Control Instruction</h2>\n<p class=\"pct_p\" style=\"text-align: center;\">This model is designed to work with the CyberBrick Remote. The pre-configured settings have been uploaded for immediate play,</p>\n<p>while the CyberBrick App allows full customization of controller functions to match your personal preferences.</p>\n</div>\n</div>\n<style>\n        .image-container {\n            display: flex;\n            gap: 30px; \n            justify-content: center; \n            align-items: center; \n            height: auto; \n        }\n        .image-container img {\n            width: 650px;\n            height: flex;\n            object-fit: contain; \n        }\n    </style>\n<div class=\"image-container\"><img class=\"product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse aspect-video max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s1/default/6cd53468a4404e918e4635faac3d5597/Diagram_of_movement.png\" height=\"525\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\" width=\"735\"/> <a href=\"https://bambulab.com/en/download/cyberbrick-apps\" rel=\"noopener\" target=\"_blank\"><img class=\"product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse aspect-video max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s1/default/c822010a332c4bf6b9c6ec5db116a293/Frame_1123867487.jpg\" height=\"527\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\" width=\"735\"/></a></div>\n</div>\n</div>\n</div>\n<div class=\"pct pct_mc\">\n<div class=\"pct_tpc-ic\">\n<div class=\"pct_t-p\">\n<h2 class=\"pct_t\" style=\"margin-top: 20px; margin-bottom: 10px; font-size: 24px; text-align: center;\">CyberBrick App Connection Tutorial</h2>\n<p style=\"text-align: left; margin-top: 10px; margin-bottom: -40px;\"><span style=\"font-size: 14px;\"><em>*The following is the App connection of CyberBrick Official SoccerBot as an example, which is similar to this model.</em></span></p>\n</div>\n</div>\n</div>\n<div class=\"pct pct_mc\">\n<div class=\"pct_tpc-ic\">\n<div class=\"pct_t-p\">\n<h2 class=\"pct_t\" style=\"margin-top: 20px; font-size: 24px; text-align: center;\">In The Box</h2>\n</div>\n</div>\n</div>\n<div class=\"pct pct_mc\">\n<div class=\"pct_st-tbc\">\n<div class=\"pct_tbc\">\n<table class=\"pct_tb\" style=\"width: 100%; text-align: center; border-collapse: collapse; height: 103px;\">\n<thead class=\"pct_th\">\n<tr style=\"background-color: #333333; color: white;\">\n<td class=\"pct_td\" style=\"border: 1px solid #333333; padding: 10px; height: 26px;\"><strong>Item Name</strong></td>\n<td class=\"pct_td\" style=\"border: 1px solid #333333; padding: 10px; width: 20%; height: 26px;\"><strong>Qty</strong></td>\n</tr>\n</thead>\n<tbody>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/cyberbrick-hardware-kit?id=593290263704776711\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">CyberBrick Beginner Hardware Kit - ZK004</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/87d9af310b92481e92c2d6b817c3d6f2/B-ZK004.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/power-switch-module-with-2pin-xh2-54-connector-1pcs?id=712516955017945090\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">Extra Rechargeable Battery Upgrade Kit</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/48ac79d4d8944ec59acdf7175af2ef04/upgrade_kit.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/single-axis-joystick-module-with-3pin-sh1-0-connector-1pcs?id=592971445957537794\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">Single-Axis Joystick Module with 3Pin SH1.0 Connector (1PCS) - XA009 </a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s1/default/abd325ec416f416ba3cf0385287e0366/XA009-F.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">2</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/n20-reduction-gear-motor?id=42122646585480\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">N20 Reduction Gear Motor 150rpm (1PCS) - LA002</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/661802d04b874f4ea8b1073f660b3c6b/N20_150rpm_-_LA002.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/n20-single-shaft-worm-gear-motor?id=42123577524360\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">N20 Single Shaft Worm Gear Motor 25rpm (1PCS) - LA008</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/6d5b12c219464b1dab66060acd6ea565/N20_Single_Shaft_Worm_Gear_Motor.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/torsion-spring?id=42739256492168\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">0.8x5x3 mm 120 Degree Torsion Spring (10PCS) - BC006</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/285b31d39707405392ebf5198bd92f5e/FAC036-3_e0e3c405-423b-4ffb-bc79-e2c29a909bef.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/brass-dowel-pin?id=42104554094728\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">2x13 mm Brass Dowel Pin (20PCS) - DA004</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/7790b3688b864a07a1747e2926ccc63e/DA004.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/d2-stainless-steel-dowel-pin?id=42394428539016\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">2x18 mm Stainless Steel Dowel Pin (20PCS) - DA001</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/d0fb2cbaf0794410a84373b6ea3f0b3c/FAC036-12.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/d2-stainless-steel-dowel-pin?id=42394428604552\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">2x25 mm Stainless Steel Dowel Pin (20PCS) - DA002</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/81c7e8caadf349d29e143d2e7eb40708/da002_9ae7eb87-82ac-4b7a-935a-238eed1902be.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/d2-stainless-steel-dowel-pin?id=42394428342408\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">2x6 mm Stainless Steel Dowel Pin (20PCS) - DA007</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/057306d4f79c4f91a5fef01be37fa909/DA007.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">2</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/round-magnet?id=42424856346760\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">D5x3 mm Round Magnet (20PCS) - CA006</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/04924f22de464196b33b72ed4ae32bf9/FAC036-2_72d9dcee-5c72-4b26-881e-f1f446950846.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/round-magnet?id=42424856543368\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">D10x3 mm Round Magnet (20PCS) - CA009</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/fda9c2219f2540eda80fcf9e580ea4ed/FAC036-8.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">2</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/square-nut?id=42410688512136\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">M2 Carbon Steel Square Nut (20PCS) - AB013</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/898f980b0fc740c397b7b74d9a35085b/AB013.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">5</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/m2-5-button-head-cap-machine-screws-bhcs-1?id=48671486443868\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">M2.5x5 BHCS Machine Screw (20PCS) - AA167</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.eu/s8/default/e74f03199c7e41d8a95731f89f3c6d5d/Group_1123860873.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/m2-button-head-cap-machine-screws-bhcs?id=48671485919580\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">M2x5 BHCS Machine Screw (20PCS) - AA163</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.eu/s8/default/fcd0786e07224668a8f899cee62dfc39/Group_1123860862_340a77b9-d691-44bb-8798-82010c50b395.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">2</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/m2-button-head-cap-machine-screws-bhcs?id=48671485985116\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">M2x8 BHCS Machine Screw (20PCS) - AA044</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.eu/s8/default/aba5c19733014f4aa8c0fe980b5f485a/Group_1123860864_5363fc4b-6916-4e17-b9b8-49cecc7fb63d.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">4</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/bt2-socket-head-cap-self-tapping-screws-shcs-new?id=48694574317916\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">BT2x5 SHCS Self Tapping Screw (20PCS) - AA191</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.eu/s8/default/7b27d8323abc4d2197445b398b09281c/AA019-1_d983a97b-cacc-47c6-a196-dd72b40445f2.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">2</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/micro-steel-deep-groove-ball-bearings?id=42504744304776\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">MR52zz Steel Deep Groove Ball Bearings (6PCS) - EA003</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/2880ae492d8446a5963dab557e580b00/FAC036-1_627d6ee5-fbeb-4544-9b93-1f1e771e552d.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/steel-deep-groove-ball-bearings-1?id=42504746139784\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">6704zz Steel Deep Groove Ball Bearings (1PCS) - EA005</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/0ae32eaa70dd47109a0cc10cf694e312/FAC036-4_b67afac5-649f-46e8-8275-1e3ae41c6816.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n<tr class=\"pct_tr\" style=\"height: 19px;\">\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">\n<div class=\"hover-img-container\">\n<p style=\"margin: 0;\"><span style=\"color: #00ae42;\"><strong><a href=\"../../products/200mm-servo-extension-cable-3pin-2pcs?id=593328884969914371\" rel=\"noopener\" style=\"color: #00ae42;\" target=\"_blank\">200mm Servo Extension Cable 3Pin (2PCS) - XC011</a></strong></span></p>\n<img class=\"hover-img product-desc-lazy-media product-desc-lazy-media--image bg-bbl-white animate-pulse max-h-[400px]\" data-lazy=\"false\" data-src=\"https://store.bblcdn.com/s7/default/a781b7469ecd4b21972584789b7c9033/zhutu1.png\" src=\"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=\"/></div>\n</td>\n<td class=\"pct_td\" style=\"border: 1px solid #cccccc; padding: 10px; height: 50px;\">1</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</div>\n<div class=\"pct pct_mc\">\n<div class=\"pct_tpc-ic\">\n<h2 class=\"pct_t\" style=\"margin-top: 30px; font-size: 24px;\">Documentation</h2>\n</div>\n</div>\n<div class=\"pct pct_mc\">\n<div class=\"pct_tpc-ic\">\n<div class=\"pct_t-p\">\n<h2 class=\"pct_t\" style=\"font-size: 24px; margin-top: 40px; text-align: center;\">Important Notices</h2>\n<h2 style=\"margin-top: 20px; margin-bottom: 0px; font-size: 20px; text-align: left;\">Core Safety Rules</h2>\n<ul>\n<li style=\"text-align: left; font-size: 16px;\">This product is intended for users aged 14 and above. Users under the age of 14 must be under direct adult supervision throughout use.</li>\n<li style=\"text-align: left; font-size: 16px;\"><strong>DO NOT</strong> touch the moving parts while the device is operating to prevent pinching injuries.</li>\n<li style=\"text-align: left; font-size: 16px;\">Please use only official tools for any firmware operations. Flashing with third-party tools is not supported and may cause irreversible damage, which is not covered by warranty.</li>\n<li style=\"text-align: left; font-size: 16px;\">Before use, inspect all 3D-printed parts and sand down any sharp edges or burrs if present. Store the model and small parts in a location out of reach of children and pets to prevent choking hazards.</li>\n</ul>\n<h2 style=\"margin-top: 20px; margin-bottom: 0px; font-size: 20px; text-align: left;\">Warning of Lithium Battery</h2>\n<ul>\n<li style=\"text-align: left; font-size: 16px;\">This product utilizes a replaceable rechargeable lithium battery.</li>\n<li style=\"text-align: left; font-size: 16px;\">Adult supervision is required when children are handling batteries or the charger. Do not operate the product while it is charging.</li>\n<li style=\"text-align: left; font-size: 16px;\">Ensure the battery is installed correctly. Improper installation may result in short circuits, overheating, or potential explosion.</li>\n<li style=\"text-align: left; font-size: 16px;\">Regularly inspect the charger’s cord, plug, housing, and other components for damage. If any damage is found, discontinue use immediately until the device is fully repaired.</li>\n<li style=\"text-align: left; font-size: 16px;\">Choking Hazard: Contains small parts; not suitable for children under 3 years of age.</li>\n<li style=\"text-align: left; font-size: 16px;\">Improper disposal of this product may harm the environment - please recycle responsibly.</li>\n</ul>\n<h2 style=\"margin-top: 20px; margin-bottom: 0px; font-size: 20px; text-align: left;\">Charging Precautions</h2>\n<ul>\n<li style=\"text-align: left; font-size: 16px;\">Use only the officially supplied charger. The charger is not a toy.</li>\n<li style=\"text-align: left; font-size: 16px;\">The USB charger for this product only supports standard 5V 1-2A input. Please always use the original charger that meets the voltage/current requirements, or charge directly via a computer USB port. <strong>DO NOT</strong> use chargers with output higher than 5V or 2A (such as mobile fast chargers, 9V/12V adapters, etc.), as this may cause device damage, overheating, or even serious fire hazards.</li>\n<li style=\"text-align: left; font-size: 16px;\"><strong>DO NOT</strong> cover the device while charging, and keep it away from high temperature, humidity, or flammable environments. Never charge the device unattended.</li>\n<li style=\"text-align: left; font-size: 16px;\"><strong>DO NOT</strong> charge the battery pack if it is overheating. Allow it to cool down completely before recharging.</li>\n<li style=\"text-align: left; font-size: 16px;\">If the battery pack or charger becomes wet, ensure they are thoroughly dry before attempting to charge.</li>\n</ul>\n<h2 style=\"margin-top: 20px; margin-bottom: 0px; font-size: 20px; text-align: left;\">Lithium Battery Safety Precautions</h2>\n<ul>\n<li style=\"text-align: left; font-size: 16px;\"><strong>DO NOT</strong> attempt to use or charge the battery pack if it shows any signs of leakage or corrosion.</li>\n<li style=\"text-align: left; font-size: 16px;\"><strong>DO NOT</strong> disassemble, crush, or mechanically abuse the battery pack.</li>\n<li style=\"text-align: left; font-size: 16px;\"><strong>DO NOT</strong> dispose of the battery pack in fire.</li>\n<li style=\"text-align: left; font-size: 16px;\">Exercise extreme caution when handling an overheated battery pack.</li>\n</ul>\n</div>\n</div>\n</div>",
+  "description_text": "Remote operation turns the build into a hands-on engineering project, not a shelf model. Three joystick modules, geared motors, and a 360° servo support crane-style lifting and positioning with satisfying mechanical feedback.\n\nThis model is designed to work with the CyberBrick Remote. The pre-configured settings have been uploaded for immediate play,\n\nwhile the CyberBrick App allows full customization of controller functions to match your personal preferences.\n\n*The following is the App connection of CyberBrick Official SoccerBot as an example, which is similar to this model.\n\nThis product is intended for users aged 14 and above. Users under the age of 14 must be under direct adult supervision throughout use.\n\nDO NOT touch the moving parts while the device is operating to prevent pinching injuries.\n\nPlease use only official tools for any firmware operations. Flashing with third-party tools is not supported and may cause irreversible damage, which is not covered by warranty.\n\nBefore use, inspect all 3D-printed parts and sand down any sharp edges or burrs if present. Store the model and small parts in a location out of reach of children and pets to prevent choking hazards.\n\nThis product utilizes a replaceable rechargeable lithium battery.\n\nAdult supervision is required when children are handling batteries or the charger. Do not operate the product while it is charging.\n\nEnsure the battery is installed correctly. Improper installation may result in short circuits, overheating, or potential explosion.\n\nRegularly inspect the charger’s cord, plug, housing, and other components for damage. If any damage is found, discontinue use immediately until the device is fully repaired.\n\nChoking Hazard: Contains small parts; not suitable for children under 3 years of age.\n\nImproper disposal of this product may harm the environment - please recycle responsibly.\n\nUse only the officially supplied charger. The charger is not a toy.\n\nThe USB charger for this product only supports standard 5V 1-2A input. Please always use the original charger that meets the voltage/current requirements, or charge directly via a computer USB port. DO NOT use chargers with output higher than 5V or 2A (such as mobile fast chargers, 9V/12V adapters, etc.), as this may cause device damage, overheating, or even serious fire hazards.\n\nDO NOT cover the device while charging, and keep it away from high temperature, humidity, or flammable environments. Never charge the device unattended.\n\nDO NOT charge the battery pack if it is overheating. Allow it to cool down completely before recharging.\n\nIf the battery pack or charger becomes wet, ensure they are thoroughly dry before attempting to charge.\n\nDO NOT attempt to use or charge the battery pack if it shows any signs of leakage or corrosion.\n\nDO NOT disassemble, crush, or mechanically abuse the battery pack.\n\nDO NOT dispose of the battery pack in fire.\n\nExercise extreme caution when handling an overheated battery pack.",
+  "first_seen": "2026-12-02T10:40:39Z",
+  "id": "zl040-cyberbrick-tower-crane",
+  "last_seen": "2026-12-02T12:28:24Z",
+  "manufacturer": "Bambu Lab",
+  "measurements": [],
+  "name": "CyberBrick Tower Crane",
+  "offers": [
+    {
+      "available": false,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "109.99",
+      "region": "us",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "store_id": "",
+      "url": "https://us.store.bambulab.com/en/products/cyberbrick-tower-crane?skr=yes"
+    },
+    {
+      "available": false,
+      "currency": "CAD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "141.99",
+      "region": "ca",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "store_id": "",
+      "url": "https://ca.store.bambulab.com/en/products/cyberbrick-tower-crane?skr=yes"
+    },
+    {
+      "available": false,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "114.99",
+      "region": "eu",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "store_id": "",
+      "url": "https://eu.store.bambulab.com/en/products/cyberbrick-tower-crane?skr=yes"
+    },
+    {
+      "available": false,
+      "currency": "GBP",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "94.99",
+      "region": "uk",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "store_id": "",
+      "url": "https://uk.store.bambulab.com/en/products/cyberbrick-tower-crane?skr=yes"
+    },
+    {
+      "available": false,
+      "currency": "AUD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "187.99",
+      "region": "au",
+      "retrieved_at": "2026-12-02T10:40:39Z",
+      "store_id": "",
+      "url": "https://au.store.bambulab.com/en/products/cyberbrick-tower-crane?skr=yes"
+    }
+  ],
+  "part_numbers": [
+    "AA044",
+    "AA163",
+    "AA167",
+    "AA191",
+    "AB013",
+    "BC006",
+    "CA006",
+    "CA009",
+    "DA001",
+    "DA002",
+    "DA004",
+    "DA007",
+    "EA003",
+    "EA005",
+    "LA002",
+    "LA008",
+    "XA009",
+    "XC011",
+    "ZK004",
+    "ZL040"
+  ],
+  "related_links": [
+    {
+      "kind": "makerworld",
+      "title": "Download Model on MakerWorld ↗",
+      "url": "https://makerworld.com/en/models/1418133-tower-crane-cyberbrick?from=search#profileId-1473497"
+    }
+  ],
+  "schema_version": 4,
+  "skus": [
+    "804564116005031938",
+    "804566045988802562",
+    "804566469047312386",
+    "804566652401324034",
+    "804566873185230850"
+  ],
+  "source_tables": [
+    {
+      "caption": "In The Box",
+      "headers": [
+        "Item Name",
+        "Qty"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "table:0",
+        "source_url": "https://us.store.bambulab.com/products/cyberbrick-tower-crane?id=804566652401324034"
+      },
+      "rows": [
+        [
+          "CyberBrick Beginner Hardware Kit - ZK004",
+          "1"
+        ],
+        [
+          "Extra Rechargeable Battery Upgrade Kit",
+          "1"
+        ],
+        [
+          "Single-Axis Joystick Module with 3Pin SH1.0 Connector (1PCS) - XA009",
+          "2"
+        ],
+        [
+          "N20 Reduction Gear Motor 150rpm (1PCS) - LA002",
+          "1"
+        ],
+        [
+          "N20 Single Shaft Worm Gear Motor 25rpm (1PCS) - LA008",
+          "1"
+        ],
+        [
+          "0.8x5x3 mm 120 Degree Torsion Spring (10PCS) - BC006",
+          "1"
+        ],
+        [
+          "2x13 mm Brass Dowel Pin (20PCS) - DA004",
+          "1"
+        ],
+        [
+          "2x18 mm Stainless Steel Dowel Pin (20PCS) - DA001",
+          "1"
+        ],
+        [
+          "2x25 mm Stainless Steel Dowel Pin (20PCS) - DA002",
+          "1"
+        ],
+        [
+          "2x6 mm Stainless Steel Dowel Pin (20PCS) - DA007",
+          "2"
+        ],
+        [
+          "D5x3 mm Round Magnet (20PCS) - CA006",
+          "1"
+        ],
+        [
+          "D10x3 mm Round Magnet (20PCS) - CA009",
+          "2"
+        ],
+        [
+          "M2 Carbon Steel Square Nut (20PCS) - AB013",
+          "5"
+        ],
+        [
+          "M2.5x5 BHCS Machine Screw (20PCS) - AA167",
+          "1"
+        ],
+        [
+          "M2x5 BHCS Machine Screw (20PCS) - AA163",
+          "2"
+        ],
+        [
+          "M2x8 BHCS Machine Screw (20PCS) - AA044",
+          "4"
+        ],
+        [
+          "BT2x5 SHCS Self Tapping Screw (20PCS) - AA191",
+          "2"
+        ],
+        [
+          "MR52zz Steel Deep Groove Ball Bearings (6PCS) - EA003",
+          "1"
+        ],
+        [
+          "6704zz Steel Deep Groove Ball Bearings (1PCS) - EA005",
+          "1"
+        ],
+        [
+          "200mm Servo Extension Cable 3Pin (2PCS) - XC011",
+          "1"
+        ]
+      ]
+    }
+  ],
+  "specifications": {},
+  "supplier_id": "bambu-lab",
+  "tags": [],
+  "variants": [
+    {
+      "available": false,
+      "currency": "USD",
+      "image_url": "https://store.bblcdn.com/s7/default/eb5c62609a4f460ebff8ce67325d9d2c/Plain_BackGround_with_remote_1.png",
+      "part_number": "ZL040",
+      "price": "109.99",
+      "region": "us",
+      "sku": "804566652401324034",
+      "store_id": "",
+      "title": "CyberBrick Tower Crane - CyberBrick Tower Crane - Remote not included - ZL040",
+      "url": "https://us.store.bambulab.com/products/cyberbrick-tower-crane?id=804566652401324034",
+      "variant_id": "804566652401324034"
+    },
+    {
+      "available": false,
+      "currency": "CAD",
+      "image_url": "https://store.bblcdn.com/s5/default/9d357cb33b684dc2b46fc491e96df034/Plain_BackGround_with_remote_1.png",
+      "part_number": "ZL040",
+      "price": "141.99",
+      "region": "ca",
+      "sku": "804566045988802562",
+      "store_id": "",
+      "title": "CyberBrick Tower Crane - CyberBrick Tower Crane - Remote not included - ZL040",
+      "url": "https://ca.store.bambulab.com/products/cyberbrick-tower-crane?id=804566045988802562",
+      "variant_id": "804566045988802562"
+    },
+    {
+      "available": false,
+      "currency": "EUR",
+      "image_url": "https://store.bblcdn.eu/s8/default/57b16164cf1e4ad09d2bfc758f29e5fc/Plain_BackGround_with_remote_1.png",
+      "part_number": "ZL040",
+      "price": "114.99",
+      "region": "eu",
+      "sku": "804566873185230850",
+      "store_id": "",
+      "title": "CyberBrick Tower Crane - CyberBrick Tower Crane - Remote not included - ZL040",
+      "url": "https://eu.store.bambulab.com/products/cyberbrick-tower-crane?id=804566873185230850",
+      "variant_id": "804566873185230850"
+    },
+    {
+      "available": false,
+      "currency": "GBP",
+      "image_url": "https://store.bblcdn.eu/s4/default/5d926cae1cfc460baa5f6873a9b823ae/Plain_BackGround_with_remote_1.png",
+      "part_number": "ZL040",
+      "price": "94.99",
+      "region": "uk",
+      "sku": "804566469047312386",
+      "store_id": "",
+      "title": "CyberBrick Tower Crane - CyberBrick Tower Crane - Remote not included - ZL040",
+      "url": "https://uk.store.bambulab.com/products/cyberbrick-tower-crane?id=804566469047312386",
+      "variant_id": "804566469047312386"
+    },
+    {
+      "available": false,
+      "currency": "AUD",
+      "image_url": "https://store.bblcdn.com/s2/default/ff20f0a4097f436ebd03673889668b35/Plain_BackGround_with_remote_1.png",
+      "part_number": "ZL040",
+      "price": "187.99",
+      "region": "au",
+      "sku": "804564116005031938",
+      "store_id": "",
+      "title": "CyberBrick Tower Crane - CyberBrick Tower Crane - Remote not included - ZL040",
+      "url": "https://au.store.bambulab.com/products/cyberbrick-tower-crane?id=804564116005031938",
+      "variant_id": "804564116005031938"
+    }
+  ]
+}

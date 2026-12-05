@@ -1,41 +1,41 @@
 {
-  "acceptance_policy": "unchanged-repeat",
+  "acceptance_policy": "reviewed-live-changes",
   "full_blob_validation": true,
   "repeat_sync": {
     "assets_downloaded": 0,
     "assets_rejected": 1,
     "bytes_downloaded": 0,
-    "completed_at": "2026-11-19T07:34:58Z",
+    "completed_at": "2026-12-02T13:17:55Z",
     "metadata_only": false,
-    "products_written": 451,
+    "products_written": 453,
     "regions": [
       {
         "error": null,
-        "products_seen": 363,
+        "products_seen": 365,
         "region": "us",
         "success": true
       },
       {
         "error": null,
-        "products_seen": 362,
+        "products_seen": 364,
         "region": "ca",
         "success": true
       },
       {
         "error": null,
-        "products_seen": 363,
+        "products_seen": 365,
         "region": "eu",
         "success": true
       },
       {
         "error": null,
-        "products_seen": 361,
+        "products_seen": 363,
         "region": "uk",
         "success": true
       },
       {
         "error": null,
-        "products_seen": 338,
+        "products_seen": 340,
         "region": "au",
         "success": true
       },
@@ -53,17 +53,17 @@
       },
       {
         "error": null,
-        "products_seen": 345,
+        "products_seen": 346,
         "region": "asia",
         "success": true
       }
     ],
     "schema_version": 1,
-    "started_at": "2026-11-19T07:32:04Z",
+    "started_at": "2026-12-02T12:28:24Z",
     "supplier_ids": []
   },
-  "reviewed_changes_receipt": null,
-  "reviewed_changes_sha256": null,
+  "reviewed_changes_receipt": "release-1.4.1-live-availability-2026-12-05.json",
+  "reviewed_changes_sha256": "95d96b3d1d31b78c8b2e6a76b98872a741ddf2ccf3a536d780742df3b32282ca",
   "scan_options": {
     "dry_run": false,
     "max_products": null,
@@ -80,7 +80,7 @@
     ]
   },
   "schema_version": 2,
-  "snapshot_id": "a2a066e08fc9958945219e9faae217c1f3ddee1fb62d8e96c88ea47b57e5b08a",
-  "unchanged_repeat": true,
-  "verified_at": "2026-11-19T07:35:47.150845+00:00"
+  "snapshot_id": "65161804fe0fdc23d74e1931631637e4f6b799a540f65daafc2996eeed349af4",
+  "unchanged_repeat": false,
+  "verified_at": "2026-12-05T15:06:40.718206+00:00"
 }

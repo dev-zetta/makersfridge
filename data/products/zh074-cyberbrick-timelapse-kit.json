@@ -571,7 +571,7 @@
   "description_text": "This kit includes a Multi-Function Core Board and a Time-lapse Trigger Expansion Board. Just install the core board onto the expansion board, connect it to your printer with the Bambu Bus cable, and follow the wiki to quickly pair your camera. The core board comes preloaded with the required firmware, so you can start time-lapse photography right away.\n\n* The compatibility list is for reference only. Please verify compatibility with other brands/models yourself.\n\n1. Can't pair with \"BBL_SHUTTER\" device?\n\nPlease delete the paired \"BBL_SHUTTER\" device information from your phone and try pairing again.\n\n2. Can't the camera find the \"BBL_SHUTTER\" device?\n\nIf another device occupies the Bluetooth port, it may cause the Bluetooth connection to not be retrieved. Please disconnect the time-lapse photography kit from the printer for 2 seconds and then reconnect.\n\n3. Can't establish a Bluetooth connection with the paired time-lapse photography kit after restarting the camera?\n\nPress and hold the multifunction button for 2 seconds to try to reconnect the previously paired device. If you still can't connect, delete the camera pairing information and pair it again.\n\n4. Both the camera and the time-lapse photography kit have been powered off. The kit cannot be automatically connected after the camera is turned on?\n\nPress and hold the multifunction button for 2 seconds to reconnect the previously paired device.\n\n5. Frame dropping phenomenon occurs in the synthesized time-lapse photography video?\n\niOS device may miss files during photo transfer, please reconnect your phone to your computer to ensure that all photos are copied.\n\n6. How many shooting devices can be controlled at the same time?\n\nSupports up to 4 devices: connect 1 smartphone and 1 camera via Bluetooth, 1 camera via shutter cable, and 1 camera via mechanical servo.\n\n7. Why is it recommended to use the official cable to connect the kit with the printer?\n\nThis can avoid the time-lapse photography function not working due to invalid connection between devices to the greatest extent.\n\nFor security and stability, the CyberBrick Multi-Function Core Board only supports firmware updates through official tools. Flashing with third-party tools is not supported and may cause irreversible damage, which is not covered by warranty. Please use only official tools for any firmware operations. Thank you for your understanding!\n\nIf you have purchased the time-lapse photography shield and are using it together with the Cyberbrick core board, please refer to the wiki to flash the time-lapse photography firmware.\n\nThe company is not responsible for any device damage, malfunction, fire, or other losses resulting from failure to comply with the above requirements. Please strictly follow the safety instructions for this product.",
   "first_seen": "2026-08-23T00:23:31Z",
   "id": "zh074-cyberbrick-timelapse-kit",
-  "last_seen": "2026-11-19T06:49:00Z",
+  "last_seen": "2026-12-02T12:28:24Z",
   "manufacturer": "Bambu Lab",
   "measurements": [],
   "name": "CyberBrick Time-lapse Kit",
@@ -588,13 +588,13 @@
       "url": "https://us.store.bambulab.com/en/products/cyberbrick-timelapse-kit?skr=yes"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "listed": true,
       "missing_runs": 0,
       "price": "23.98",
       "region": "ca",
-      "retrieved_at": "2026-11-10T12:06:28Z",
+      "retrieved_at": "2026-12-02T10:40:39Z",
       "store_id": "",
       "url": "https://ca.store.bambulab.com/en/products/cyberbrick-timelapse-kit?skr=yes"
     },
@@ -925,7 +925,7 @@
       "region": "us",
       "sku": "722685315031048192",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / Yes / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / Yes / With 510mm 6 Pin Cable - ZH075",
       "url": "https://us.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722685315031048192",
       "variant_id": "722685315031048192"
     },
@@ -938,7 +938,7 @@
       "region": "us",
       "sku": "722685315035242499",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / No / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / No / With 510mm 6 Pin Cable - ZH075",
       "url": "https://us.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722685315035242499",
       "variant_id": "722685315035242499"
     },
@@ -1003,7 +1003,7 @@
       "region": "us",
       "sku": "645152574177898559",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - CyberBrick Time-lapse Kit - ZK005 / No / No",
+      "title": "CyberBrick Time-lapse Kit - Kit without cable - ZK005 / No / No",
       "url": "https://us.store.bambulab.com/products/cyberbrick-timelapse-kit?id=645152574177898559",
       "variant_id": "645152574177898559"
     },
@@ -1021,7 +1021,7 @@
       "variant_id": "645152574177898565"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/ad1ed1b2f5bf4a57b092a077c077527d/4_PIN.png",
       "part_number": "ZH074",
@@ -1034,7 +1034,7 @@
       "variant_id": "645042091502051342"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/ad1ed1b2f5bf4a57b092a077c077527d/4_PIN.png",
       "part_number": "ZH074",
@@ -1055,7 +1055,7 @@
       "region": "ca",
       "sku": "722684775818801152",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / Yes / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / Yes / With 510mm 6 Pin Cable - ZH075",
       "url": "https://ca.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722684775818801152",
       "variant_id": "722684775818801152"
     },
@@ -1068,7 +1068,7 @@
       "region": "ca",
       "sku": "722684775818801158",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / No / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / No / With 510mm 6 Pin Cable - ZH075",
       "url": "https://ca.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722684775818801158",
       "variant_id": "722684775818801158"
     },
@@ -1086,7 +1086,7 @@
       "variant_id": "645042091502051354"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/ad1ed1b2f5bf4a57b092a077c077527d/4_PIN.png",
       "part_number": "ZH074",
@@ -1138,7 +1138,7 @@
       "variant_id": "645042091502051366"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "CAD",
       "image_url": "https://store.bblcdn.com/s5/default/ad1ed1b2f5bf4a57b092a077c077527d/4_PIN.png",
       "part_number": "ZH074",
@@ -1159,7 +1159,7 @@
       "region": "ca",
       "sku": "645042091502051390",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - CyberBrick Time-lapse Kit - ZK005 / No / No",
+      "title": "CyberBrick Time-lapse Kit - Kit without cable - ZK005 / No / No",
       "url": "https://ca.store.bambulab.com/products/cyberbrick-timelapse-kit?id=645042091502051390",
       "variant_id": "645042091502051390"
     },
@@ -1211,7 +1211,7 @@
       "region": "eu",
       "sku": "722685443577311233",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / Yes / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / Yes / With 510mm 6 Pin Cable - ZH075",
       "url": "https://eu.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722685443577311233",
       "variant_id": "722685443577311233"
     },
@@ -1224,7 +1224,7 @@
       "region": "eu",
       "sku": "722685443577311241",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / No / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / No / With 510mm 6 Pin Cable - ZH075",
       "url": "https://eu.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722685443577311241",
       "variant_id": "722685443577311241"
     },
@@ -1289,7 +1289,7 @@
       "region": "eu",
       "sku": "645151926379536447",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - CyberBrick Time-lapse Kit - ZK005 / No / No",
+      "title": "CyberBrick Time-lapse Kit - Kit without cable - ZK005 / No / No",
       "url": "https://eu.store.bambulab.com/products/cyberbrick-timelapse-kit?id=645151926379536447",
       "variant_id": "645151926379536447"
     },
@@ -1341,7 +1341,7 @@
       "region": "uk",
       "sku": "722684851877814272",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / Yes / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / Yes / With 510mm 6 Pin Cable - ZH075",
       "url": "https://uk.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722684851877814272",
       "variant_id": "722684851877814272"
     },
@@ -1354,7 +1354,7 @@
       "region": "uk",
       "sku": "743327076594704384",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / Yes / With 1500mm 6Pin Cable - ZL021",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / Yes / With 1500mm 6Pin Cable - ZL021",
       "url": "https://uk.store.bambulab.com/products/cyberbrick-timelapse-kit?id=743327076594704384",
       "variant_id": "743327076594704384"
     },
@@ -1367,7 +1367,7 @@
       "region": "uk",
       "sku": "722684851877814278",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / No / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / No / With 510mm 6 Pin Cable - ZH075",
       "url": "https://uk.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722684851877814278",
       "variant_id": "722684851877814278"
     },
@@ -1380,7 +1380,7 @@
       "region": "uk",
       "sku": "743327076594704390",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / No / With 1500mm 6Pin Cable - ZL021",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / No / With 1500mm 6Pin Cable - ZL021",
       "url": "https://uk.store.bambulab.com/products/cyberbrick-timelapse-kit?id=743327076594704390",
       "variant_id": "743327076594704390"
     },
@@ -1471,7 +1471,7 @@
       "region": "uk",
       "sku": "645035710075301950",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - CyberBrick Time-lapse Kit - ZK005 / No / No",
+      "title": "CyberBrick Time-lapse Kit - Kit without cable - ZK005 / No / No",
       "url": "https://uk.store.bambulab.com/products/cyberbrick-timelapse-kit?id=645035710075301950",
       "variant_id": "645035710075301950"
     },
@@ -1515,7 +1515,7 @@
       "variant_id": "644832814817132564"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "AUD",
       "image_url": "https://store.bblcdn.com/s2/default/6815226de5294bdfa8ddbe0de483324a/6_PIN.png",
       "part_number": "ZH075",
@@ -1523,12 +1523,12 @@
       "region": "au",
       "sku": "722684614913695744",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / Yes / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / Yes / With 510mm 6 Pin Cable - ZH075",
       "url": "https://au.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722684614913695744",
       "variant_id": "722684614913695744"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "AUD",
       "image_url": "https://store.bblcdn.com/s2/default/6815226de5294bdfa8ddbe0de483324a/6_PIN.png",
       "part_number": "ZH075",
@@ -1536,7 +1536,7 @@
       "region": "au",
       "sku": "722684614913695750",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 Series / No / With 510mm 6 Pin Cable - ZH075",
+      "title": "CyberBrick Time-lapse Kit - H / X2 / A2 / P3 Series / No / With 510mm 6 Pin Cable - ZH075",
       "url": "https://au.store.bambulab.com/products/cyberbrick-timelapse-kit?id=722684614913695750",
       "variant_id": "722684614913695750"
     },
@@ -1567,7 +1567,7 @@
       "variant_id": "644832814817132576"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "AUD",
       "image_url": "https://store.bblcdn.com/s2/default/6815226de5294bdfa8ddbe0de483324a/6_PIN.png",
       "part_number": "ZH075",
@@ -1580,7 +1580,7 @@
       "variant_id": "687903193963773955"
     },
     {
-      "available": true,
+      "available": false,
       "currency": "AUD",
       "image_url": "https://store.bblcdn.com/s2/default/6815226de5294bdfa8ddbe0de483324a/6_PIN.png",
       "part_number": "ZH075",
@@ -1627,7 +1627,7 @@
       "region": "au",
       "sku": "644832814817132606",
       "store_id": "",
-      "title": "CyberBrick Time-lapse Kit - CyberBrick Time-lapse Kit - ZK005 / No / No",
+      "title": "CyberBrick Time-lapse Kit - Kit without cable - ZK005 / No / No",
       "url": "https://au.store.bambulab.com/products/cyberbrick-timelapse-kit?id=644832814817132606",
       "variant_id": "644832814817132606"
     },

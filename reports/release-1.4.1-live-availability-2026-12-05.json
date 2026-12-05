@@ -1,0 +1,114 @@
+{
+  "asset_records_unchanged": true,
+  "canonical_fields_changed": {
+    "last_seen": 148,
+    "offers": 5,
+    "variants": 5
+  },
+  "database_reproducible": true,
+  "full_blob_validation": true,
+  "review": "The maintainer approved merging the fetched catalog changes on 2026-12-05. The repeat changed EU stock availability for five products and observation timestamps. No product IDs or asset records changed between passes.",
+  "reviewed_variant_changes": [
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zh020-watch-stand-for-apple-samsung-galaxy",
+      "region": "eu",
+      "variant_id": "49354440048988"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zh138-flip-flop-dual-ams-stacker",
+      "region": "eu",
+      "variant_id": "724163042590941186"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zh170-mini-bird-bath-fountain-for-budgies",
+      "region": "eu",
+      "variant_id": "756759654100373506"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zl033-willy-s-cyberbrick-rc-jeep",
+      "region": "eu",
+      "variant_id": "759192081318019078"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zl033-willy-s-cyberbrick-rc-jeep",
+      "region": "eu",
+      "variant_id": "759192081318019085"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zl035-modular-truck-platform-cyberbrick-rc",
+      "region": "eu",
+      "variant_id": "785342868523843592"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zl035-modular-truck-platform-cyberbrick-rc",
+      "region": "eu",
+      "variant_id": "785342868523843599"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zl035-modular-truck-platform-cyberbrick-rc",
+      "region": "eu",
+      "variant_id": "785342868523843606"
+    },
+    {
+      "fields": {
+        "available": {
+          "after": true,
+          "before": false
+        }
+      },
+      "product_id": "zl035-modular-truck-platform-cyberbrick-rc",
+      "region": "eu",
+      "variant_id": "785342868523843613"
+    }
+  ],
+  "schema_version": 1,
+  "snapshot_id": "65161804fe0fdc23d74e1931631637e4f6b799a540f65daafc2996eeed349af4"
+}
