@@ -12,12 +12,11 @@ import tarfile
 from pathlib import Path
 
 from makersfridge import __version__
+from makersfridge.published_catalog import PLATFORMS, published_catalog_acceptance
 from makersfridge.release import PACK_LIMIT, ReleaseManifest, write_checksums
 from makersfridge.release_evidence import verify_acceptance
 from makersfridge.storage import atomic_write, snapshot_identity
 from makersfridge.validation import sha256_file
-
-PLATFORMS = {"linux-x86_64", "windows-x86_64", "macos-x86_64", "macos-arm64"}
 
 
 def gh_json(*args: str, optional: bool = False) -> object:
@@ -50,6 +49,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path, required=True)
     parser.add_argument("--evidence", type=Path, required=True)
+    parser.add_argument("--reuse-from", help="Previously published catalog release tag")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     revision = os.environ["GITHUB_SHA"]
@@ -68,7 +68,14 @@ def main() -> None:
         or release.snapshot_id != snapshot_identity(root)
     ):
         raise ValueError("shared data does not match the candidate commit")
-    verify_acceptance(root, directory / "release-validation.json")
+    acceptance = directory / "release-validation.json"
+    reused = None
+    if args.reuse_from is None:
+        verify_acceptance(root, acceptance)
+    else:
+        reused = published_catalog_acceptance(root, repository, args.reuse_from)
+        if json.loads(acceptance.read_bytes()) != reused:
+            raise ValueError("Catalog reuse evidence changed between verification and assembly")
     for pack in release.packs:
         path = directory / pack.name
         if path.name != pack.name or path.stat().st_size != pack.size:
@@ -99,6 +106,7 @@ def main() -> None:
                 "snapshot_id": release.snapshot_id,
                 "validation_run": os.environ["RELEASE_RUN_URL"],
                 "platforms": records,
+                **({"catalog_reuse": reused} if reused is not None else {}),
             },
             indent=2,
             sort_keys=True,
@@ -107,8 +115,17 @@ def main() -> None:
     )
     with tarfile.open(directory / "platform-evidence.tar.gz", "w:gz") as archive:
         archive.add(args.evidence, arcname="platform-evidence")
-    notes = root / "RELEASE.md"
-    atomic_write(directory / "RELEASE-NOTES.md", notes.read_text())
+    notes = (root / "RELEASE.md").read_text()
+    if reused is not None:
+        scan_date = str(reused["scan_completed_at"]).partition("T")[0]
+        notes += (
+            "\n## Bundled catalog\n\n"
+            f"This release reuses the catalog from **{args.reuse_from}**. "
+            f"The last complete catalog scan finished on {scan_date}. "
+            "The catalog files were verified and repackaged for this app release.\n"
+            f"[Source release](https://github.com/{repository}/releases/tag/{args.reuse_from})\n"
+        )
+    atomic_write(directory / "RELEASE-NOTES.md", notes)
     for path in directory.iterdir():
         if path.is_file() and path.stat().st_size >= 2 * 1024**3:
             raise ValueError(f"release asset exceeds GitHub's limit: {path.name}")

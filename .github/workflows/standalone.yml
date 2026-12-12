@@ -7,6 +7,9 @@ on:
       release_candidate:
         type: boolean
         default: false
+      catalog_reuse_from:
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -17,6 +20,7 @@ jobs:
     with:
       build_data_packs: true
       require_release_evidence: ${{ inputs.release_candidate || false }}
+      catalog_reuse_from: ${{ inputs.catalog_reuse_from }}
   build:
     needs: validate
     strategy:

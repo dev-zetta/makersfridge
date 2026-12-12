@@ -82,16 +82,25 @@ Electron 43.8.7 is pinned because the required Intel runner can initialize its
 software renderer; the tested 44/45 runtimes could not. Track its maintenance window
 in the [Electron support schedule](https://releases.electronjs.org/schedule).
 
-`reports/release-validation.json` records the acceptance policy and a fresh complete
-eight-region binary scan plus full blob validation for the exact snapshot, within
-seven days of assembly. The default policy requires an unchanged repeat.
+The workflow creates a **draft only**. All release candidates verify the catalog files,
+rebuild SQLite and matching data packs, and test the four desktop packages. Publication
+is a separate maintainer action.
 
-The historical v1.3.0 acceptance reused the v1.1.0 catalog and its approved
-commerce-change review. Its original evidence remains attached to that release.
+### Reuse an unchanged catalog
 
-Both policies require complete successful scans and all validation/platform checks.
-Failed scans, tests, or packaging checks block draft creation. Unexecuted checks remain
-pending. The workflow creates a **draft only**; publication is a separate maintainer action.
+For an app-only release, set `catalog_reuse_from` when dispatching **Prepare
+unpublished release candidate**. Supply the earlier stable release tag that verified
+the catalog with a complete scan. The workflow compares the current snapshot with
+that release's tag, manifest, original scan evidence, and checksummed build records.
+The draft records the source release and original scan date. Any change to the catalog
+source files requires fresh acceptance. For v1.6.0 the reuse source is `v1.5.0`.
+
+### Accept a refreshed catalog
+
+`reports/release-validation.json` records a successful eight-region binary scan and
+full blob validation of the exact snapshot. For a refreshed catalog the scan and
+verification must be within seven days of assembly. The default policy requires an
+unchanged repeat.
 
 After reviewing source changes, prepare the snapshot:
 
@@ -126,8 +135,9 @@ Before publishing, run the [SkillSpector review](skills/README.md#skillspector-r
 on the skill ZIP downloaded from the draft. Record the ZIP's SHA-256 with the
 review result so it can be matched to the published asset.
 
-Weekly catalog updates remain pull requests. Dispatch **Test** on the update branch
-to run full validation before merging; weekly sync also runs both Python suites.
+Refresh the catalog on demand, locally or through **Refresh catalog manually** in
+GitHub Actions. Review the catalog pull request and dispatch **Test** on its branch
+for full validation before merging.
 
 ## Public mirror distribution policy
 

@@ -221,6 +221,7 @@ the app.
 The reusable test workflow covers both Python suites, browser tests, lint and type checks,
 full catalog validation, LFS preflight, and container startup, backup, and restore. The
 candidate workflow tests four app targets against a shared snapshot and attaches checksums
-and evidence to an unpublished draft. Publication is a separate maintainer action. Weekly
-sync runs Sunday at 04:17 UTC and opens update proposals from `automation/catalog-sync` for
-review.
+and evidence to an unpublished draft. Publication is a separate maintainer action.
+Run **Refresh catalog manually** in GitHub Actions when you want to update the catalog.
+It opens an update pull request from `automation/catalog-sync` for review. App releases
+can reuse an unchanged, [previously verified catalog](../RELEASE.md#reuse-an-unchanged-catalog).

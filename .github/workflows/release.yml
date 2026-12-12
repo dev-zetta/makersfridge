@@ -8,6 +8,10 @@ on:
         type: string
         default: "1.6.0"
         required: true
+      catalog_reuse_from:
+        description: Earlier published tag for an unchanged catalog
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -21,6 +25,7 @@ jobs:
     uses: ./.github/workflows/standalone.yml
     with:
       release_candidate: true
+      catalog_reuse_from: ${{ inputs.catalog_reuse_from }}
   draft:
     needs: tested
     runs-on: ubuntu-22.04
@@ -59,5 +64,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_VERSION: ${{ inputs.version }}
+          CATALOG_REUSE_FROM: ${{ inputs.catalog_reuse_from }}
           RELEASE_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: uv run python scripts/prepare-draft.py --directory dist/release --evidence dist/evidence
+        run: |
+          args=(--directory dist/release --evidence dist/evidence)
+          if [[ -n "$CATALOG_REUSE_FROM" ]]; then args+=(--reuse-from "$CATALOG_REUSE_FROM"); fi
+          uv run python scripts/prepare-draft.py "${args[@]}"
