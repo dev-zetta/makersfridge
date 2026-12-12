@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.7.1
+
+- Show product photo previews from reviewed vendor sources in the desktop catalog and product gallery.
+- Cache loaded previews in the desktop profile for offline browsing and prefer bundled files when present.
+
 ## v1.7.0
 
 - Start the desktop app with a first-launch vendor picker, and install, update, or hide vendor catalogs in Settings.

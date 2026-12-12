@@ -7,13 +7,14 @@ from urllib.parse import urlencode
 
 import httpx
 import pytest
-from makersfridge_web import vendor_catalogs
+from makersfridge_web import vendor_catalogs, vendor_photos
 from makersfridge_web.app import create_app
 from makersfridge_web.config import DesktopAccess
 from makersfridge_web.security import token_hash
+from PIL import Image
 from test_catalog import make_settings
 
-from makersfridge.models import Product, utc_now
+from makersfridge.models import Asset, Product, utc_now
 from makersfridge.storage import Catalog
 from makersfridge.vendor_packs import REGISTRY_NAME, build_vendor_packs
 
@@ -37,6 +38,12 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
 ) -> None:
     source = Catalog(tmp_path / "source")
     timestamp = utc_now()
+    photo_url = "https://biqu.equipment/cdn/shop/files/controller.png"
+    photo_path = "/vendor-photos/btt-board/controller-photo"
+    photo = Asset(
+        id="controller-photo", kind="image", source_url=photo_url,
+        original_filename="controller.png", media_type="image/png",
+    )
     for product_id, vendor_id, name in (
         ("btt-board", "bigtreetech", "Workshop controller"),
         ("biqu-board", "biqu", "Printer expansion board"),
@@ -44,13 +51,17 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         source.write_product(Product(
             id=product_id, name=name, supplier_id=vendor_id,
             first_seen=timestamp, last_seen=timestamp,
+            assets=[photo] if vendor_id == "bigtreetech" else [],
         ))
     output = tmp_path / "packs"
     registry = build_vendor_packs(
         source, output, repository="dev-zetta/makersfridge-catalogs", tag="catalog-test",
     )
     requests: list[str] = []
+    photo_requests: list[str] = []
     offline = False
+    fixture_image = tmp_path / "controller.png"
+    Image.new("RGB", (40, 30), "teal").save(fixture_image)
 
     def download(request: httpx.Request) -> httpx.Response:
         requests.append(request.url.path)
@@ -60,6 +71,18 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
 
     monkeypatch.setattr(
         vendor_catalogs, "PublicNetworkTransport", lambda: httpx.MockTransport(download),
+    )
+
+    def download_photo(request: httpx.Request) -> httpx.Response:
+        photo_requests.append(str(request.url))
+        if offline:
+            raise httpx.ConnectError("Offline", request=request)
+        return httpx.Response(
+            200, headers={"Content-Type": "image/png"}, stream=FixtureStream(fixture_image),
+        )
+
+    monkeypatch.setattr(
+        vendor_photos, "PublicNetworkTransport", lambda: httpx.MockTransport(download_photo),
     )
     desktop = DesktopAccess(port=8000, token="d" * 64)
     hosted = make_settings(tmp_path / "desktop")
@@ -96,9 +119,19 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         installed = (await client.get("/settings/catalogs/status")).json()
         assert len(installed["installed"]) == 2
         assert not installed["jobs"]
-        assert "Workshop controller" in (await client.get("/")).text
+        catalog = (await client.get("/")).text
+        assert "Workshop controller" in catalog and f'src="{photo_path}"' in catalog
+        detail = (await client.get("/products/btt-board")).text
+        assert f'src="{photo_path}"' in detail
+        unauthorized = await client.get(photo_path, headers={"Authorization": "invalid"})
+        assert unauthorized.status_code == 401 and not photo_requests
+        response = await client.get(photo_path)
+        assert response.status_code == 200 and response.headers["content-type"] == "image/webp"
+        assert photo_requests == [photo_url]
 
         offline = True
+        assert (await client.get(photo_path)).content == response.content
+        assert photo_requests == [photo_url]
         refresh = await client.post("/settings/catalogs/refresh", data={"csrf": csrf})
         assert refresh.status_code == 202
         cached = (await client.get("/settings/catalogs/status")).json()
@@ -116,3 +149,4 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         transport=httpx.ASGITransport(app=create_app(hosted)), base_url="http://test",
     ) as client:
         assert (await client.get("/settings/catalogs")).status_code == 404
+        assert (await client.get(photo_path)).status_code == 404

@@ -18,6 +18,7 @@ from uuid import uuid4
 
 from fastapi import Depends, FastAPI, Form, HTTPException, Query, Request, status
 from fastapi.responses import (
+    FileResponse,
     HTMLResponse,
     JSONResponse,
     RedirectResponse,
@@ -74,7 +75,14 @@ from makersfridge_web.security import (
 )
 from makersfridge_web.state import connect, migrate
 from makersfridge_web.vendor_catalog_routes import vendor_catalog_router
-from makersfridge_web.vendor_catalogs import hidden_vendors, installed_vendors, setup_complete
+from makersfridge_web.vendor_catalogs import (
+    hidden_vendors,
+    installed_vendors,
+    is_vendor_product,
+    setup_complete,
+    vendor_product_ids,
+)
+from makersfridge_web.vendor_photos import vendor_photo
 
 PACKAGE = Path(__file__).parent
 REGION_COOKIE = "makersfridge_region"
@@ -368,6 +376,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             view=view if view in {"grid", "list", "compact"} else "grid",
             page=page,
             hidden_suppliers=excluded_suppliers(),
+            source_photo_products=(
+                vendor_product_ids(settings.state_db) if settings.local_mode else frozenset()
+            ),
         )
         products, total = search_products(catalog_db, filters)
         return products, total, replace(filters, page=filters.bounded_page(total))
@@ -490,7 +501,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> Any:
         region = selected_region(request, region)
-        product = product_detail(await user_catalog(str(user["id"])), product_id, region)
+        product = product_detail(
+            await user_catalog(str(user["id"])), product_id, region,
+            source_photos=settings.local_mode and is_vendor_product(settings.state_db, product_id),
+        )
         if product is None:
             raise HTTPException(404, "Product not found")
         editable_lists = [
@@ -511,6 +525,33 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 ),
             },
         )
+
+    if settings.local_mode:
+        @app.get("/vendor-photos/{product_id}/{asset_id}")
+        async def vendor_photo_file(
+            product_id: str,
+            asset_id: str,
+            user: sqlite3.Row = Depends(require_user),  # noqa: B008
+        ) -> FileResponse:
+            if not await run_in_threadpool(is_vendor_product, settings.state_db, product_id):
+                raise HTTPException(404, "Product photo is unavailable")
+            catalog_db = await user_catalog(str(user["id"]))
+            asset = asset_record(catalog_db, product_id, asset_id)
+            if (
+                not asset or asset["kind"] != "image" or asset["rejection_reason"]
+                or asset["parent_asset_id"] or asset["blob_path"]
+            ):
+                raise HTTPException(404, "Product photo is unavailable")
+            source = await run_in_threadpool(
+                vendor_photo, settings.state_db.parent, str(asset["source_url"]),
+            )
+            if source is None:
+                raise HTTPException(404, "Product photo is unavailable")
+            return FileResponse(
+                source,
+                media_type="image/webp",
+                headers={"Cache-Control": "private, max-age=86400"},
+            )
 
     @app.get("/assets/{product_id}/{asset_id}")
     async def asset_file(
