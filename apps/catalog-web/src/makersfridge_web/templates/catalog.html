@@ -10,9 +10,9 @@
     </a>
     {{ region_switcher() }}
   </div>
-  <nav aria-label="Account navigation">{{ theme_switcher() }}<a href="/models">Model library</a><a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
+  <nav aria-label="Account navigation">{{ theme_switcher() }}<a href="/custom-catalogs">Custom catalogs</a><a href="/models">Model library</a><a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
 </header>
-<main class="layout" id="catalog-layout">
+<main class="layout" id="catalog-layout" data-private-product-prefix="{{ private_product_prefix }}">
   <aside class="filters" aria-label="Catalog filters">
     <div class="filter-rail-header">
       <button class="sidebar-toggle" type="button" aria-expanded="true" aria-controls="filter-panel" title="Collapse filters"><span aria-hidden="true">☰</span><span class="sr-only">Toggle filters</span></button>
@@ -63,7 +63,7 @@
 </main>
 <dialog class="selection-drawer" id="selection-drawer" aria-labelledby="selection-title">
   <header><div><p class="section-label">Parts list builder</p><h2 id="selection-title">Selected hardware</h2><p class="muted"><span data-selection-count>0</span> products selected across your filtered results</p></div><button class="drawer-close" id="selection-close" type="button" aria-label="Close parts selection" autofocus>×</button></header>
-  <div class="selection-content"><div class="selection-empty" data-selection-empty><span aria-hidden="true">✓</span><p>Select products with the checkboxes in the catalog. Your selection stays while you search, filter, and change pages.</p></div><ol class="selection-items" id="selection-items"></ol></div>
+  <div class="selection-content"><div class="selection-empty" data-selection-empty><span aria-hidden="true">✓</span><p>Select products in the catalog to add them to a parts list.</p></div><ol class="selection-items" id="selection-items"></ol></div>
   <form method="post" action="/selection/add" id="catalog-selection-form" class="selection-form">
     <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
     <div id="selection-hidden-inputs"></div>

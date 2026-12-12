@@ -6,11 +6,13 @@ import re
 import tempfile
 import unicodedata
 import zipfile
+from io import BytesIO
 from pathlib import Path
-from typing import Any
+from typing import Any, BinaryIO
 
 from makersfridge_web.catalog import catalog_version, product_detail
 from makersfridge_web.config import Settings
+from makersfridge_web.custom_catalogs import ASSET_MARKER, PRODUCT_ID_PREFIX, read_asset
 from makersfridge_web.parts import export_list
 from makersfridge_web.security import now
 
@@ -52,6 +54,7 @@ def build_project_archive(
     selected_list: dict[str, Any],
     *,
     include_images: bool = False,
+    user_id: str | None = None,
 ) -> tempfile.SpooledTemporaryFile[bytes]:
     """Build on temporary storage, never writing to the catalog or source assets.
 
@@ -149,35 +152,51 @@ def build_project_archive(
                     if asset["rejection_reason"] or not blob_path:
                         entry["reason"] = asset["rejection_reason"] or "No local file recorded"
                         continue
+                    incoming: BinaryIO
                     relative = Path(str(blob_path))
-                    source = (root / relative).resolve()
-                    if (
-                        relative.is_absolute()
-                        or ".." in relative.parts
-                        or not source.is_relative_to(root)
-                        or not source.is_file()
+                    if product_id.startswith(PRODUCT_ID_PREFIX) and (
+                        str(blob_path).startswith(ASSET_MARKER)
                     ):
-                        entry["reason"] = "Local file is unavailable"
-                        continue
-                    package_path = unique_path(
-                        f"assets/{_segment(product_id)}/{FOLDERS.get(asset['kind'], 'Other')}",
-                        _segment(str(asset["original_filename"])),
-                    )
+                        data = (
+                            read_asset(
+                                settings.state_db, user_id, product_id, asset["id"],
+                                expected_sha256=asset["sha256"],
+                            )
+                            if user_id is not None
+                            else None
+                        )
+                        if data is None:
+                            entry["reason"] = "Imported file is unavailable"
+                            continue
+                        incoming = BytesIO(data)
+                    else:
+                        source = (root / relative).resolve()
+                        if (
+                            relative.is_absolute()
+                            or ".." in relative.parts
+                            or not source.is_relative_to(root)
+                            or not source.is_file()
+                        ):
+                            entry["reason"] = "Local file is unavailable"
+                            continue
+                        incoming = source.open("rb")
                     digest = hashlib.sha256()
                     size = 0
-                    with (
-                        source.open("rb") as stream,
-                        archive.open(package_path, "w", force_zip64=True) as target,
-                    ):
-                        while chunk := stream.read(1024 * 1024):
-                            total_bytes += len(chunk)
-                            size += len(chunk)
-                            if total_bytes > MAX_PROJECT_BYTES:
-                                raise ProjectExportError(
-                                    "Project files exceed 5 GiB. Export a smaller parts list."
-                                )
-                            digest.update(chunk)
-                            target.write(chunk)
+                    with incoming as stream:
+                        package_path = unique_path(
+                            f"assets/{_segment(product_id)}/{FOLDERS.get(asset['kind'], 'Other')}",
+                            _segment(str(asset["original_filename"])),
+                        )
+                        with archive.open(package_path, "w", force_zip64=True) as target:
+                            while chunk := stream.read(1024 * 1024):
+                                total_bytes += len(chunk)
+                                size += len(chunk)
+                                if total_bytes > MAX_PROJECT_BYTES:
+                                    raise ProjectExportError(
+                                        "Project files exceed 5 GiB. Export a smaller parts list."
+                                    )
+                                digest.update(chunk)
+                                target.write(chunk)
                     actual_hash = digest.hexdigest()
                     if (asset["sha256"] and actual_hash != asset["sha256"]) or (
                         asset["size"] is not None and size != asset["size"]

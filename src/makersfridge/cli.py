@@ -6,6 +6,7 @@ import typer
 
 from makersfridge.assets import materialize_product
 from makersfridge.backfill import CachedAssetBackfill
+from makersfridge.catalog_bundle import pack_catalog
 from makersfridge.config import STORES
 from makersfridge.database import build_database
 from makersfridge.diffing import diff_products
@@ -85,6 +86,26 @@ def import_model_submission_command(
         raise typer.Exit(1) from error
     typer.echo(f"Catalog product: {product.id}")
     typer.echo(f"Model blob: {product.assets[0].blob_path}")
+
+
+@app.command("pack-catalog")
+def pack_catalog_command(
+    catalog_id: Annotated[str, typer.Option("--id", help="Stable publisher catalog ID.")],
+    name: Annotated[str, typer.Option(help="Catalog display name.")],
+    output: Annotated[Path, typer.Option(dir_okay=False, help="New ZIP destination.")],
+    root: Annotated[Path, typer.Option(exists=True, file_okay=False)] = Path("."),
+    product_ids: Annotated[list[str] | None, typer.Option("--product-id")] = None,
+) -> None:
+    """Create a versioned catalog ZIP from canonical product records and blobs."""
+    try:
+        pack_catalog(
+            Catalog(root), output, catalog_id=catalog_id, name=name,
+            product_ids=tuple(product_ids or ()),
+        )
+    except (OSError, ValueError) as error:
+        typer.echo(str(error), err=True)
+        raise typer.Exit(1) from error
+    typer.echo(str(output))
 
 
 @app.command("enrich")

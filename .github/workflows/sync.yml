@@ -1,8 +1,6 @@
-name: Weekly catalog sync
+name: Refresh catalog manually
 
 on:
-  schedule:
-    - cron: "17 4 * * 0"
   workflow_dispatch:
     inputs:
       metadata_only:
@@ -79,6 +77,6 @@ jobs:
             gh pr edit "$BRANCH_NAME" --body-file reports/combined-sync.md
           else
             gh pr create --base main --head "$BRANCH_NAME" \
-              --title "data: weekly Maker's Fridge catalog update" \
+              --title "data: refresh Maker's Fridge catalog" \
               --body-file reports/combined-sync.md
           fi

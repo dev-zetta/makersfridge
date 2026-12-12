@@ -26,6 +26,8 @@ Windows x64, macOS (Apple Silicon or Intel), or Linux x64.
   and download available CAD files.
 - **Keep your own CAD library.** Import your models, publish them on your installation,
   or prepare a submission for a future Maker's Fridge release.
+- **Bring your own catalog.** Import your products and CAD references from a catalog ZIP
+  or a direct HTTPS link, then find them alongside the built-in products.
 - **Keep track of a build.** Save parts and quantities, add notes and checklists, and export
   a project ZIP with the list and available design files.
 

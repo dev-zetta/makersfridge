@@ -126,6 +126,8 @@ type SelectedProduct = {
 };
 
 const selectionKey = "makersfridge-selection-v1";
+const privateProductPrefix = document.querySelector<HTMLElement>("#catalog-layout")
+  ?.dataset.privateProductPrefix;
 const selectionDrawer = document.querySelector<HTMLDialogElement>("#selection-drawer");
 const selectionOpen = document.querySelector<HTMLButtonElement>("#selection-open");
 const selectionClose = document.querySelector<HTMLButtonElement>("#selection-close");
@@ -163,7 +165,10 @@ let selectedProducts = readSelection();
 
 function saveSelection(): void {
   try {
-    localStorage.setItem(selectionKey, JSON.stringify([...selectedProducts.values()]));
+    const publicSelection = [...selectedProducts.values()].filter(
+      (item) => !privateProductPrefix || !item.id.startsWith(privateProductPrefix),
+    );
+    localStorage.setItem(selectionKey, JSON.stringify(publicSelection));
   } catch {
     // The picker continues to work on the current page if storage is unavailable.
   }

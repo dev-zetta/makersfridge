@@ -119,12 +119,13 @@ def record_acceptance(root: Path, output: Path, *, reviewed_changes: Path | None
     )
 
 
-def verify_acceptance(root: Path, path: Path) -> None:
+def verify_acceptance(root: Path, path: Path, *, at: datetime | None = None) -> None:
     receipt = json.loads(path.read_text())
     manifest = RunManifest.model_validate(receipt["repeat_sync"])
     verified = datetime.fromisoformat(receipt["verified_at"])
-    age = datetime.now(UTC) - verified
-    scan_age = datetime.now(UTC) - manifest.completed_at
+    reference = at if at is not None else datetime.now(UTC)
+    age = reference - verified
+    scan_age = reference - manifest.completed_at
     schema = receipt.get("schema_version")
     policy = receipt.get("acceptance_policy", "unchanged-repeat")
     policy_valid = (

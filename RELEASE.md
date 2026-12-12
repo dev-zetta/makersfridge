@@ -1,13 +1,14 @@
-# Maker's Fridge v1.5.0
+# Maker's Fridge v1.6.0
 
-The desktop and web apps now have a Model Library. Import STEP, STP, STL, or 3MF
-files up to 32 MiB. Imports start private. Publish a model to share it with people
-who have access to your installation, or download a submission bundle for catalog
-maintainers to review for a future Maker's Fridge release.
+The desktop and web apps now support custom product catalogs. Upload a catalog ZIP
+up to 64 MiB or import it from a direct public HTTPS link. Search imported products
+alongside the built-in catalog, save them to private parts lists, and include their
+CAD files and images in project ZIP exports.
 
-The release includes the verified 453-product catalog snapshot and shared offline
-data packs. Models, publication settings, parts lists, and build progress stay with
-the app profile when you replace the app and data packs.
+Use `makersfridge pack-catalog` to build a bundle from product JSON and optional
+assets. Reimport a bundle with the same catalog and product IDs to refresh it and
+preserve references from saved lists. Your imported catalogs and assets stay with
+the app profile when you replace the app and shared offline data packs.
 
 ## Catalog and compatibility
 
@@ -37,7 +38,7 @@ with its license in `integrations/chili3d/`.
 ## Downloads and installation
 
 Choose one app archive: Linux x64, Windows x64, macOS Intel, or macOS Apple Silicon.
-Download **every** `makersfridge-data-1.5.0-*.zip` pack from the same release. Verify
+Download **every** `makersfridge-data-1.6.0-*.zip` pack from the same release. Verify
 `SHA256SUMS.txt`, then extract the app and every data ZIP into one directory. These
 archives contain matching root-relative paths; no file joining is needed. On Windows
 prefer a short directory such as `C:\MakersFridge` to avoid legacy path limits.
@@ -56,9 +57,10 @@ system security globally. Signing and notarization are deferred.
 ## Upgrade and recovery
 
 Extract each release into a fresh directory and retain the previous app/data until
-verified. Models, lists, and the local secret remain in the existing OS user-data
-directory. The migration adds the model library tables and preserves existing
-accounts and lists. Close the app before backing up or restoring the user-data directory.
+verified. Custom catalogs, models, lists, and the local secret remain in the existing
+OS user-data directory. The migration adds custom catalog tables and preserves
+existing accounts, models, and lists. Close the app before backing up or restoring
+the user-data directory.
 
 Hosted deployments must follow the online SQLite backup and paired image/state
 rollback instructions in `apps/catalog-web/README.md`. Release validation tests
@@ -68,8 +70,8 @@ container startup, online state backup, and restoration into a stopped service.
 
 The candidate workflow validates one immutable commit, builds shared data once, and
 checks all four delivered app archives using isolated state. Acceptance covers offline
-launch, search, STL/3MF previews, Unicode exports, list and model persistence, and
-sidecar shutdown.
+launch, search, STL/3MF previews, Unicode exports, list and model persistence,
+custom catalog import and persistence, and sidecar shutdown.
 `RELEASE-EVIDENCE.json` identifies the tested app hashes, snapshot, and validation run.
 Screenshots and platform receipts are included in `platform-evidence.tar.gz`.
 The GPU-less Linux and Intel macOS CI runners use Chromium's explicit SwANGLE graphics driver.
@@ -80,16 +82,25 @@ Electron 43.8.7 is pinned because the required Intel runner can initialize its
 software renderer; the tested 44/45 runtimes could not. Track its maintenance window
 in the [Electron support schedule](https://releases.electronjs.org/schedule).
 
-`reports/release-validation.json` records the acceptance policy and a fresh complete
-eight-region binary scan plus full blob validation for the exact snapshot, within
-seven days of assembly. The default policy requires an unchanged repeat.
+The workflow creates a **draft only**. All release candidates verify the catalog files,
+rebuild SQLite and matching data packs, and test the four desktop packages. Publication
+is a separate maintainer action.
 
-The historical v1.3.0 acceptance reused the v1.1.0 catalog and its approved
-commerce-change review. Its original evidence remains attached to that release.
+### Reuse an unchanged catalog
 
-Both policies require complete successful scans and all validation/platform checks.
-Failed scans, tests, or packaging checks block draft creation. Unexecuted checks remain
-pending. The workflow creates a **draft only**; publication is a separate maintainer action.
+For an app-only release, set `catalog_reuse_from` when dispatching **Prepare
+unpublished release candidate**. Supply the earlier stable release tag that verified
+the catalog with a complete scan. The workflow compares the current snapshot with
+that release's tag, manifest, original scan evidence, and checksummed build records.
+The draft records the source release and original scan date. Any change to the catalog
+source files requires fresh acceptance. For v1.6.0 the reuse source is `v1.5.0`.
+
+### Accept a refreshed catalog
+
+`reports/release-validation.json` records a successful eight-region binary scan and
+full blob validation of the exact snapshot. For a refreshed catalog the scan and
+verification must be within seven days of assembly. The default policy requires an
+unchanged repeat.
 
 After reviewing source changes, prepare the snapshot:
 
@@ -117,15 +128,16 @@ catalog changes cannot use this exception. Commit generated data and its accepta
 separately from source changes.
 
 Push the reviewed commit and run **Prepare unpublished release candidate**, version
-`1.5.0`, on that commit. Reruns may update the same draft only; they cannot replace a
+`1.6.0`, on that commit. Reruns may update the same draft only; they cannot replace a
 published release or reuse the version for a different commit. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
 Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)
 on the skill ZIP downloaded from the draft. Record the ZIP's SHA-256 with the
 review result so it can be matched to the published asset.
 
-Weekly catalog updates remain pull requests. Dispatch **Test** on the update branch
-to run full validation before merging; weekly sync also runs both Python suites.
+Refresh the catalog on demand, locally or through **Refresh catalog manually** in
+GitHub Actions. Review the catalog pull request and dispatch **Test** on its branch
+for full validation before merging.
 
 ## Public mirror distribution policy
 

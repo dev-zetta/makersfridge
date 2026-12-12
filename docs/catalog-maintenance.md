@@ -61,6 +61,29 @@ Switch to **All / Global** to search across storefronts.
 Sync rejects snapshots that lose existing product IDs. A database rebuild also refuses
 to replace an existing catalog when its canonical JSON is missing previous product IDs.
 
+## Package a custom catalog
+
+Use the same [product schema](../src/makersfridge/models.py) for imported products
+as for the built-in catalog. Place one record per product under `data/products/`
+and keep included files under `data/blobs/sha256/` with their size and SHA-256
+recorded in the product metadata. A product can also have source links and no bundled files.
+
+Run this from the repository root with a source directory containing your records:
+
+```bash
+uv run makersfridge pack-catalog --root ./workshop-source \
+  --id workshop-parts --name 'Workshop parts' --output ./workshop-parts.zip
+```
+
+Repeat `--product-id` to package a subset. Include any products referenced by a
+kit's included-item links. The resulting ZIP has a `manifest.json` with
+`schema_version`, `id`, and `name`, records at `products/<product-id>.json`,
+and any referenced files under `blobs/sha256/`.
+
+The bundle can include STEP, STP, STL, and 3MF models and JPEG, PNG, GIF, or WebP
+images. Files are limited to 32 MiB each. For PDFs or vendor download archives,
+retain the source link and omit the local blob metadata. [Import into the app](../apps/catalog-web/README.md#custom-catalogs)
+
 ## Import reviewed supplier records
 
 Choose suppliers explicitly, then rebuild the read-only catalog database. Omit `--region`
@@ -198,6 +221,7 @@ the app.
 The reusable test workflow covers both Python suites, browser tests, lint and type checks,
 full catalog validation, LFS preflight, and container startup, backup, and restore. The
 candidate workflow tests four app targets against a shared snapshot and attaches checksums
-and evidence to an unpublished draft. Publication is a separate maintainer action. Weekly
-sync runs Sunday at 04:17 UTC and opens update proposals from `automation/catalog-sync` for
-review.
+and evidence to an unpublished draft. Publication is a separate maintainer action.
+Run **Refresh catalog manually** in GitHub Actions when you want to update the catalog.
+It opens an update pull request from `automation/catalog-sync` for review. App releases
+can reuse an unchanged, [previously verified catalog](../RELEASE.md#reuse-an-unchanged-catalog).

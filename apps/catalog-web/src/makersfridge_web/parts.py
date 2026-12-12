@@ -12,6 +12,7 @@ from typing import Any
 
 from makersfridge_web.builds import build_view
 from makersfridge_web.catalog import connect_catalog
+from makersfridge_web.custom_catalogs import PRODUCT_ID_PREFIX
 from makersfridge_web.state import connect
 
 EXPECTED_CURRENCIES = {
@@ -130,6 +131,13 @@ def list_view(
                FROM list_items i LEFT JOIN list_item_progress p ON p.item_id=i.id
                WHERE i.list_id=? ORDER BY i.created_at, i.id""", (list_id,)
         ).fetchall()
+        selected_list["has_private_products"] = any(
+            item["product_id"].startswith(PRODUCT_ID_PREFIX) for item in state_items
+        )
+        if selected_list["owner_id"] != user_id:
+            state_items = [
+                item for item in state_items if not item["product_id"].startswith(PRODUCT_ID_PREFIX)
+            ]
         selected_list["build"] = build_view(
             connection, list_id, [dict(item) for item in state_items]
         )

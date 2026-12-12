@@ -30,7 +30,10 @@ def test_draft_lookup_rejects_invalid_or_ambiguous_listings(
 
 
 @pytest.mark.parametrize(
-    "case", ["published", "other-draft", "other-tag", "same-draft", "new-draft"]
+    "case", [
+        "published", "other-draft", "other-tag", "same-draft", "new-draft",
+        "reuse", "reuse-changed",
+    ]
 )
 def test_draft_guards_never_publish_or_replace_other_commits(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, case: str
@@ -105,18 +108,37 @@ def test_draft_guards_never_publish_or_replace_other_commits(
         ]
 
     monkeypatch.setattr(module, "gh_json", gh)
+    argv = [str(script), "--directory", str(packet), "--evidence", str(evidence)]
+    if case in {"reuse", "reuse-changed"}:
+        proof = {
+            "acceptance_policy": "reused-published-snapshot",
+            "snapshot_id": snapshot,
+            "scan_completed_at": "2026-12-02T13:17:55+00:00",
+        }
+        receipt = proof if case == "reuse" else {**proof, "snapshot_id": "different"}
+        (packet / "release-validation.json").write_text(json.dumps(receipt))
+        monkeypatch.setattr(module, "published_catalog_acceptance", lambda *_: proof)
+        argv.extend(["--reuse-from", "v1.5.0"])
     monkeypatch.setattr(
-        sys, "argv", [str(script), "--directory", str(packet), "--evidence", str(evidence)]
+        sys, "argv", argv,
     )
-    if case in {"same-draft", "new-draft"}:
+    if case in {"same-draft", "new-draft", "reuse"}:
         module.main()
         assert commands[-1][:3] == ["gh", "release", "upload"]
+        if case == "reuse":
+            evidence_text = json.loads((packet / "RELEASE-EVIDENCE.json").read_text())
+            assert evidence_text["catalog_reuse"] == proof
+            assert "v1.5.0" in (packet / "RELEASE-NOTES.md").read_text()
         if case == "new-draft":
             assert len(commands) == 2
             assert commands[0][:3] == ["gh", "release", "create"]
             assert "--draft" in commands[0]
         else:
             assert len(commands) == 1
+    elif case == "reuse-changed":
+        with pytest.raises(ValueError, match="changed between verification and assembly"):
+            module.main()
+        assert commands == []
     else:
         with pytest.raises(ValueError, match="refusing"):
             module.main()
