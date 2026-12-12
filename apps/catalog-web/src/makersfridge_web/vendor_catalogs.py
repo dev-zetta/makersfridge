@@ -113,6 +113,20 @@ def vendor_products(connection: sqlite3.Connection) -> Iterator[Product]:
         yield Product.model_validate_json(row[0])
 
 
+def vendor_product_ids(state_path: Path) -> frozenset[str]:
+    with connect(state_path) as connection:
+        return frozenset(row[0] for row in connection.execute(
+            "SELECT product_id FROM vendor_catalog_products"
+        ))
+
+
+def is_vendor_product(state_path: Path, product_id: str) -> bool:
+    with connect(state_path) as connection:
+        return connection.execute(
+            "SELECT 1 FROM vendor_catalog_products WHERE product_id=?", (product_id,),
+        ).fetchone() is not None
+
+
 def _release_url(url: httpx.URL) -> bool:
     return (
         url.scheme == "https" and url.host == "github.com" and url.port is None

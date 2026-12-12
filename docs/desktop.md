@@ -16,6 +16,9 @@ Builds with **Settings → Catalogs** let you pick vendors on first launch or sk
 Product downloads run in the background. Install, update, or hide catalogs in Settings and
 download optional offline files where available. Hiding a vendor leaves existing lists and
 their product links available. **Custom catalogs** accepts your own ZIPs and direct HTTPS links.
+Product photos bundled with a catalog are available offline. The desktop app can also
+load and cache previews from reviewed vendor sources as you browse, so those previews
+remain available offline after the first successful load.
 
 For a complete offline install, use every data ZIP from the same release. Check that
 `catalog.sqlite`, `catalog-manifest.json`, and `assets/` are next to the app. Startup checks

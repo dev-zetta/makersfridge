@@ -13,6 +13,7 @@ from typing import Any, cast
 from makersfridge.model_submission import COMMUNITY_MODELS_SUPPLIER
 from makersfridge.suppliers import SUPPLIERS
 from makersfridge_web.custom_catalogs import PRODUCT_ID_PREFIX
+from makersfridge_web.vendor_photos import photo_source_allowed
 
 SUPPLIER_LABELS = {**SUPPLIERS, COMMUNITY_MODELS_SUPPLIER: "Community models"}
 STORE_LABELS = {
@@ -36,6 +37,7 @@ class SearchFilters:
     page: int = 1
     page_size: int = 24
     hidden_suppliers: tuple[str, ...] = ()
+    source_photo_products: frozenset[str] = frozenset()
 
     def bounded_page(self, total: int) -> int:
         last_page = max(1, (total + self.page_size - 1) // self.page_size)
@@ -88,6 +90,26 @@ def _fts_query(value: str) -> str:
 def _supplier_visibility(alias: str, hidden_suppliers: tuple[str, ...]) -> str:
     placeholders = ",".join("?" for _ in hidden_suppliers)
     return f"({alias}.supplier_id NOT IN ({placeholders}) OR {alias}.id GLOB ?)"
+
+
+def _source_photo_ids(
+    connection: sqlite3.Connection, rows: list[sqlite3.Row], product_ids: frozenset[str],
+) -> dict[str, str]:
+    missing = [row["id"] for row in rows if not row["image_id"] and row["id"] in product_ids]
+    if not missing:
+        return {}
+    placeholders = ",".join("?" for _ in missing)
+    assets = connection.execute(
+        f"""SELECT product_id, id, source_url FROM assets WHERE product_id IN ({placeholders})
+            AND kind='image' AND parent_asset_id IS NULL AND rejection_reason IS NULL
+            AND blob_path IS NULL ORDER BY id""",  # noqa: S608
+        missing,
+    )
+    photos: dict[str, str] = {}
+    for product_id, asset_id, source_url in assets:
+        if product_id not in photos and photo_source_allowed(source_url):
+            photos[product_id] = asset_id
+    return photos
 
 
 def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, Any]], int]:
@@ -170,6 +192,7 @@ def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, 
                 {from_clause} ORDER BY p.name COLLATE NOCASE LIMIT ? OFFSET ?""",  # noqa: S608
             [*parameters, filters.page_size, (page - 1) * filters.page_size],
         ).fetchall()
+        source_photos = _source_photo_ids(connection, rows, filters.source_photo_products)
     products = [dict(row) for row in rows]
     for product in products:
         product["categories"] = json.loads(product["categories_json"])
@@ -177,6 +200,8 @@ def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, 
         product["supplier_label"] = SUPPLIER_LABELS.get(
             product["supplier_id"], product["supplier_id"]
         )
+        if product["id"] in source_photos:
+            product["source_photo_id"] = source_photos[product["id"]]
     return products, total
 
 
@@ -410,7 +435,7 @@ def _attach_image_variant_info(
 
 
 def product_detail(
-    path: Path, product_id: str, region: str = "global"
+    path: Path, product_id: str, region: str = "global", *, source_photos: bool = False,
 ) -> dict[str, Any] | None:
     with connect_catalog(path) as connection:
         row = connection.execute("SELECT * FROM products WHERE id = ?", (product_id,)).fetchone()
@@ -492,7 +517,13 @@ def product_detail(
             for asset in product["assets"]
             if asset["kind"] == "image"
             and asset["parent_asset_id"] is None
-            and asset["blob_path"] is not None
+            and (
+                asset["blob_path"] is not None
+                or (
+                    source_photos and not asset["rejection_reason"]
+                    and photo_source_allowed(asset["source_url"])
+                )
+            )
         ]
         display_by_parent = {
             asset["parent_asset_id"]: asset

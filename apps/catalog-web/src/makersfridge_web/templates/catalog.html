@@ -42,10 +42,11 @@
     <div class="product-grid view-{{ filters.view }}" data-view="{{ filters.view }}">
       {% for product in products %}
       <article class="product-card">
-        <label class="product-selector"><input type="checkbox" value="{{ product.id }}" data-product-select data-product-name="{{ product.name }}" data-product-price="{{ product.price or '' }}" data-product-currency="{{ product.currency or '' }}" data-product-image="{% if product.image_id %}/assets/{{ product.id }}/{{ product.image_id }}{% endif %}"><span>Select <span class="sr-only">{{ product.name }}</span></span></label>
+        {% set image_url = '/assets/' ~ product.id ~ '/' ~ product.image_id if product.image_id else '/vendor-photos/' ~ product.id ~ '/' ~ product.source_photo_id if product.source_photo_id else '' %}
+        <label class="product-selector"><input type="checkbox" value="{{ product.id }}" data-product-select data-product-name="{{ product.name }}" data-product-price="{{ product.price or '' }}" data-product-currency="{{ product.currency or '' }}" data-product-image="{{ image_url }}"><span>Select <span class="sr-only">{{ product.name }}</span></span></label>
         <a href="/products/{{ product.id }}?region={{ filters.region }}&amp;return_to={{ catalog_return_url|urlencode }}">
           <div class="product-media">
-            {% if product.image_id %}<img loading="lazy" decoding="async" src="/assets/{{ product.id }}/{{ product.image_id }}" alt="{{ product.name }}" data-image-fallback><div class="image-placeholder" hidden><span aria-hidden="true">◇</span><span>Image unavailable</span></div>{% else %}<div class="image-placeholder"><span aria-hidden="true">◇</span><span>No image published</span></div>{% endif %}
+            {% if image_url %}<img loading="lazy" decoding="async" src="{{ image_url }}" alt="{{ product.name }}" data-image-fallback><div class="image-placeholder" hidden><span aria-hidden="true">◇</span><span>Image unavailable</span></div>{% else %}<div class="image-placeholder"><span aria-hidden="true">◇</span><span>No product photo</span></div>{% endif %}
           </div>
           <div class="card-body">
             <div class="card-meta"><span class="meta-labels"><span class="eyebrow">{{ product.categories|join(' · ') or 'Uncategorized' }}</span>{% if 'kit' in product.tags %}<span class="type-badge">Kit</span>{% endif %}{% if 'generic-reference' in product.tags %}<span class="type-badge reference-badge">Generic reference</span>{% endif %}</span>{% if product.available %}<span class="status available">Available</span>{% elif product.available == 0 %}<span class="status unavailable">Unavailable</span>{% endif %}</div>
