@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Custom catalogs · Maker's Fridge{% endblock %}
+{% block body_class %}catalog-page{% endblock %}
+{% block shell %}
+{% include "_model_nav.html" %}
+<main class="model-library" id="custom-catalogs">
+  <section class="model-results" aria-labelledby="custom-catalogs-title">
+    <div class="custom-catalog-heading">
+      <h1 id="custom-catalogs-title">Custom catalogs</h1>
+      <a class="secondary-button" href="/?region={{ global_region }}">Browse hardware</a>
+    </div>
+    <p class="muted">Imported products are private to your account and appear in your hardware catalog.</p>
+    {% if error %}<p class="warning" role="alert">{{ error }}</p>{% endif %}
+    {% if imported_name %}
+      <p class="custom-catalog-status" role="status">Imported {{ imported_name }}.</p>
+    {% endif %}
+    <div class="list-grid">
+      {% for catalog in catalogs %}
+        <article class="list-card model-card">
+          <h2>{{ catalog.name }}</h2>
+          <p>{{ catalog.product_count }} {{ 'product' if catalog.product_count == 1 else 'products' }}</p>
+          <p class="muted">
+            Imported <time datetime="{{ catalog.updated_at }}">{{ catalog.updated_at|human_datetime }}</time>
+          </p>
+        </article>
+      {% else %}
+        <div class="empty-state"><p>Import a catalog ZIP to add products.</p></div>
+      {% endfor %}
+    </div>
+  </section>
+  <aside class="model-sidebar" aria-label="Catalog import options">
+    <section class="model-panel" id="import-catalog-zip">
+      <h2>Upload a catalog ZIP</h2>
+      <p class="muted" id="catalog-upload-help">Up to 64 MiB. Import an updated ZIP to refresh the same catalog.</p>
+      <form action="/custom-catalogs/upload" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        <label>Catalog ZIP <input type="file" name="file" accept=".zip,application/zip" required aria-describedby="catalog-upload-help"></label>
+        <button type="submit">Import ZIP</button>
+      </form>
+    </section>
+    <section class="model-panel" id="import-catalog-url">
+      <h2>Import from a URL</h2>
+      <p class="muted" id="catalog-url-help">Use a public HTTPS link directly to the catalog ZIP.</p>
+      <form action="/custom-catalogs/url" method="post">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        <label>Catalog URL <input type="url" name="url" maxlength="2048" required aria-describedby="catalog-url-help"></label>
+        <button type="submit">Import from URL</button>
+      </form>
+    </section>
+  </aside>
+</main>
+{% endblock %}

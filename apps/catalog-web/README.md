@@ -197,6 +197,24 @@ CAD files and their metadata are stored together in the app's state database. Ke
 same desktop profile or web state volume when upgrading. The state backup below includes
 both model bytes and publication settings.
 
+## Custom catalogs
+
+Open **Custom catalogs** from the hardware catalog. Upload a Maker's Fridge catalog ZIP
+or enter a direct public HTTPS link to the same ZIP. The URL must return the ZIP without
+redirecting. For hosts with redirects, download the file and use **Import ZIP**.
+
+Imported products appear in your catalog search, filters, and product pages. You can save
+them to your own private parts lists and include local assets in project ZIP exports.
+Imports belong to your account. Lists containing private catalog products stay private.
+
+Reimport a bundle with the same manifest ID to refresh that catalog. Use the same
+product IDs to retain links from saved lists. Products omitted from the new bundle
+become inactive and remain available to existing lists. The app stores imported products
+and assets in the state database, so the state backup and restore workflow includes them.
+
+The ZIP limit is 64 MiB. A bundle can contain up to 1,000 products and 128 MiB of
+uncompressed content. [Create a catalog ZIP](../../docs/catalog-maintenance.md#package-a-custom-catalog)
+
 ## Backup, restore, and upgrades
 
 Back up state with SQLite's online backup API from the running container volume:

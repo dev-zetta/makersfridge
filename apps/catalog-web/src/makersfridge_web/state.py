@@ -82,6 +82,38 @@ MIGRATIONS = [
       token_digest TEXT NOT NULL UNIQUE, expires_at TEXT NOT NULL
     );
     """,
+    """
+    CREATE TABLE custom_catalogs (
+      owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, id TEXT NOT NULL,
+      name TEXT NOT NULL, product_count INTEGER NOT NULL, updated_at TEXT NOT NULL,
+      PRIMARY KEY (owner_id, id)
+    );
+    CREATE TABLE custom_catalog_revisions (
+      owner_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE, revision TEXT NOT NULL
+    );
+    CREATE TABLE custom_catalog_products (
+      owner_id TEXT NOT NULL, catalog_id TEXT NOT NULL, product_id TEXT NOT NULL,
+      product_json TEXT NOT NULL, retired INTEGER NOT NULL DEFAULT 0,
+      PRIMARY KEY (owner_id, product_id),
+      FOREIGN KEY (owner_id, catalog_id) REFERENCES custom_catalogs(owner_id, id) ON DELETE CASCADE
+    );
+    CREATE INDEX custom_catalog_products_catalog ON custom_catalog_products(owner_id, catalog_id);
+    CREATE TABLE custom_catalog_blobs (
+      owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, sha256 TEXT NOT NULL,
+      data BLOB NOT NULL,
+      PRIMARY KEY (owner_id, sha256)
+    );
+    CREATE TABLE custom_catalog_assets (
+      owner_id TEXT NOT NULL, product_id TEXT NOT NULL, asset_id TEXT NOT NULL,
+      sha256 TEXT NOT NULL,
+      PRIMARY KEY (owner_id, product_id, asset_id),
+      FOREIGN KEY (owner_id, product_id)
+        REFERENCES custom_catalog_products(owner_id, product_id) ON DELETE CASCADE,
+      FOREIGN KEY (owner_id, sha256)
+        REFERENCES custom_catalog_blobs(owner_id, sha256) DEFERRABLE INITIALLY DEFERRED
+    );
+    CREATE INDEX custom_catalog_assets_blob ON custom_catalog_assets(owner_id, sha256);
+    """,
 ]
 
 

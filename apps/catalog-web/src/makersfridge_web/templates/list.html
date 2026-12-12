@@ -67,6 +67,9 @@
     {% else %}<p>No selected hardware yet. Browse the catalog and select products with the checkboxes.</p>{% endfor %}
   </section>
   {% if list.role != 'viewer' %}<section class="catalog-picker-callout"><p class="section-label">Add hardware</p><h2>Choose from the visual catalog</h2><p class="muted">Use the full catalog search and filters, select one or more products, then add them here from the selection panel.</p><a class="secondary-button" href="/region?region={{ list.region }}&amp;next=/?list_id={{ list.id }}">Browse and select products</a></section>{% endif %}
-  {% if list.role in ['owner','admin'] %}<section><h2>Sharing</h2><ul>{% for share in list.shares %}<li>{{ share.username }} — {{ share.role }}</li>{% else %}<li>Private — only you can access this list.</li>{% endfor %}</ul><form method="post" action="/lists/{{ list.id }}/share"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><label>Existing username <input name="username" required></label><label>Permission <select name="role"><option value="viewer">Viewer</option><option value="editor">Editor</option><option value="remove">Remove access</option></select></label><button>Update access</button></form></section>{% endif %}
+  {% if list.role in ['owner','admin'] %}<section><h2>Sharing</h2>
+    {% if list.has_private_products %}<p>This list contains private catalog products.</p>
+    {% else %}<ul>{% for share in list.shares %}<li>{{ share.username }} — {{ share.role }}</li>{% else %}<li>Private — only you can access this list.</li>{% endfor %}</ul><form method="post" action="/lists/{{ list.id }}/share"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><label>Existing username <input name="username" required></label><label>Permission <select name="role"><option value="viewer">Viewer</option><option value="editor">Editor</option><option value="remove">Remove access</option></select></label><button>Update access</button></form>{% endif %}
+  </section>{% endif %}
 </main>
 {% endblock %}

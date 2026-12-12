@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.6.0
+
+- Import private product catalogs from a ZIP upload or a direct public HTTPS link.
+- Browse imported products alongside the built-in catalog and include them in private parts lists and project exports.
+- Preserve product IDs and saved references when a custom catalog is reimported or the app is upgraded.
+- Add `makersfridge pack-catalog` to package product JSON and verified CAD and image assets.
+
 ## v1.5.0
 
 - Add a persistent Model Library to the web and desktop apps for STEP, STP, STL, and 3MF files.

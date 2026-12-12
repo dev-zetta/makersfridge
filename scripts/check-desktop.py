@@ -156,6 +156,7 @@ def main() -> None:
                         "Unicode exports",
                         "list persistence",
                         "model library persistence",
+                        "custom catalog persistence",
                         "sidecar shutdown",
                     ],
                 },

@@ -404,6 +404,8 @@ dialog::backdrop { background: var(--scrim); }
 .model-panel h2 { margin-top: 0; }
 .model-panel input, .model-panel textarea { min-width: 0; width: 100%; }
 .model-panel form button { justify-self: start; }
+.custom-catalog-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .75rem; }
+.custom-catalog-status { padding: .8rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 @media (max-width: 50rem) {
   .model-library { grid-template-columns: minmax(0, 1fr); padding: 1rem; }
 }

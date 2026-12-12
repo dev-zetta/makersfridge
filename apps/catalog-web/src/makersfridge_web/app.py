@@ -8,6 +8,7 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from dataclasses import replace
 from datetime import UTC, datetime, timedelta
+from io import BytesIO
 from pathlib import Path
 from tempfile import SpooledTemporaryFile
 from threading import BoundedSemaphore
@@ -42,6 +43,14 @@ from makersfridge_web.catalog import (
     suppliers,
 )
 from makersfridge_web.config import Settings
+from makersfridge_web.custom_catalog_routes import custom_catalog_router
+from makersfridge_web.custom_catalogs import (
+    ASSET_MARKER,
+    PRODUCT_ID_PREFIX,
+    CustomCatalogError,
+    catalog_for,
+    read_asset,
+)
 from makersfridge_web.model_routes import SKILL_IMPORT_PATH, model_router
 from makersfridge_web.parts import (
     accessible_lists,
@@ -87,24 +96,36 @@ PRIVATE_NO_STORE = {"Cache-Control": "private, no-store"}
 INVITE_HEADERS = {**PRIVATE_NO_STORE, "Referrer-Policy": "no-referrer"}
 
 
-class ProjectArchiveResponse(StreamingResponse):
+class LimitedFileResponse(StreamingResponse):
     def __init__(
-        self, archive: SpooledTemporaryFile[bytes], slot: BoundedSemaphore, headers: dict[str, str]
+        self, stream: SpooledTemporaryFile[bytes] | BytesIO, slot: BoundedSemaphore,
+        headers: dict[str, str], *, media_type: str, status_code: int = 200,
+        length: int | None = None,
     ) -> None:
-        self.archive = archive
+        self.stream = stream
         self.slot = slot
-        super().__init__(self.content(), media_type="application/zip", headers=headers)
+        self.length = length
+        super().__init__(
+            self.content(), media_type=media_type, status_code=status_code, headers=headers,
+        )
 
     async def content(self) -> AsyncIterator[bytes]:
-        while chunk := await run_in_threadpool(self.archive.read, 64 * 1024):
+        remaining = self.length
+        while remaining is None or remaining > 0:
+            limit = 64 * 1024 if remaining is None else min(remaining, 64 * 1024)
+            chunk = await run_in_threadpool(self.stream.read, limit)
+            if not chunk:
+                break
             yield chunk
+            if remaining is not None:
+                remaining -= len(chunk)
 
     async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
         try:
             await super().__call__(scope, receive, send)
         finally:
             try:
-                self.archive.close()
+                self.stream.close()
             finally:
                 self.slot.release()
 
@@ -161,6 +182,7 @@ templates.env.filters["human_datetime"] = human_datetime
 def create_app(settings: Settings | None = None) -> FastAPI:
     settings = settings or Settings.from_environment()
     project_export_slot = BoundedSemaphore()
+    custom_asset_slots = BoundedSemaphore(4)
     login_cookie = "__Host-makersfridge-login" if settings.secure_cookies else "makersfridge_login"
 
     @asynccontextmanager
@@ -259,6 +281,15 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise HTTPException(status.HTTP_403_FORBIDDEN, "Invalid CSRF token")
 
     app.include_router(model_router(settings, templates, require_user, check_csrf))
+    app.include_router(custom_catalog_router(settings, templates, require_user, check_csrf))
+
+    async def user_catalog(user_id: str) -> Path:
+        try:
+            return await run_in_threadpool(
+                catalog_for, settings.catalog_db, settings.state_db, user_id,
+            )
+        except (CustomCatalogError, OSError, sqlite3.Error) as error:
+            raise HTTPException(503, "Catalog is unavailable") from error
 
     @app.get("/healthz")
     async def health() -> dict[str, str]:
@@ -291,6 +322,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         return response
 
     def browse_context(
+        catalog_db: Path,
         query: str,
         category: str,
         supplier_id: str,
@@ -316,7 +348,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             view=view if view in {"grid", "list", "compact"} else "grid",
             page=page,
         )
-        products, total = search_products(settings.catalog_db, filters)
+        products, total = search_products(catalog_db, filters)
         return products, total, replace(filters, page=filters.bounded_page(total))
 
     @app.get("/", response_class=HTMLResponse)
@@ -337,13 +369,14 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         list_id: str = "",
     ) -> Any:
         region = selected_region(request, region)
+        catalog_db = await user_catalog(str(user["id"]))
         try:
             products, total, filters = browse_context(
-                q, category, supplier_id, region, availability, asset_kind, lifecycle,
+                catalog_db, q, category, supplier_id, region, availability, asset_kind, lifecycle,
                 min_price, max_price, view, page
             )
-            category_items = categories(settings.catalog_db, region, supplier_id)
-            supplier_items = suppliers(settings.catalog_db)
+            category_items = categories(catalog_db, region, supplier_id)
+            supplier_items = suppliers(catalog_db)
         except (FileNotFoundError, sqlite3.Error) as error:
             raise HTTPException(503, str(error)) from error
         editable_lists = [
@@ -385,6 +418,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 "suppliers": supplier_items,
                 "editable_lists": editable_lists,
                 "local_mode": settings.local_mode,
+                "private_product_prefix": PRODUCT_ID_PREFIX,
                 "target_list_id": target_list_id,
                 "catalog_return_url": f"/?{urlencode({**query_values, 'page': filters.page})}",
                 "previous_url": page_url(filters.page - 1) if filters.page > 1 else None,
@@ -416,10 +450,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         view: str = "grid",
         page: int = 1,
     ) -> JSONResponse:
-        del user
         region = selected_region(request, region)
         products, total, filters = browse_context(
-            q, category, supplier_id, region, availability, asset_kind, lifecycle,
+            await user_catalog(str(user["id"])), q, category, supplier_id, region,
+            availability, asset_kind, lifecycle,
             min_price, max_price, view, page
         )
         return JSONResponse({"items": products, "total": total, "page": filters.page})
@@ -433,7 +467,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> Any:
         region = selected_region(request, region)
-        product = product_detail(settings.catalog_db, product_id, region)
+        product = product_detail(await user_catalog(str(user["id"])), product_id, region)
         if product is None:
             raise HTTPException(404, "Product not found")
         editable_lists = [
@@ -463,20 +497,28 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
         download: Annotated[bool, Query()] = False,
     ) -> StreamingResponse:
-        del user
-        asset = asset_record(settings.catalog_db, product_id, asset_id)
+        user_id = str(user["id"])
+        asset = asset_record(await user_catalog(user_id), product_id, asset_id)
         if asset is None or not asset["blob_path"] or asset["rejection_reason"]:
             raise HTTPException(404, "Asset is unavailable")
-        root = settings.root.resolve()
-        path = (root / str(asset["blob_path"])).resolve()
-        if not path.is_relative_to(root) or not path.is_file():
-            raise HTTPException(404, "Asset blob is unavailable")
+        blob_path = str(asset["blob_path"])
+        custom = product_id.startswith(PRODUCT_ID_PREFIX) and blob_path.startswith(ASSET_MARKER)
+        if custom:
+            path = None
+            size = int(asset["size"])
+            suffix = Path(str(asset["original_filename"])).suffix.casefold()
+        else:
+            root = settings.root.resolve()
+            path = (root / blob_path).resolve()
+            if not path.is_relative_to(root) or not path.is_file():
+                raise HTTPException(404, "Asset blob is unavailable")
+            if is_lfs_pointer(path):
+                raise HTTPException(404, "Asset blob needs to be downloaded with Git LFS")
+            size = path.stat().st_size
+            suffix = path.suffix.casefold()
         inline = asset["kind"] == "image" or (
-            asset["kind"] == "model" and path.suffix.casefold() in {".stl", ".3mf"}
+            asset["kind"] == "model" and suffix in {".stl", ".3mf"}
         )
-        size = path.stat().st_size
-        if is_lfs_pointer(path):
-            raise HTTPException(404, "Asset blob needs to be downloaded with Git LFS")
         start, end, status_code = 0, max(size - 1, 0), 200
         requested_range = request.headers.get("range", "")
         if requested_range.startswith("bytes=") and "," not in requested_range:
@@ -493,8 +535,41 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             except ValueError as error:
                 raise HTTPException(416, "Requested range is not satisfiable") from error
 
+        length = end - start + 1
+        filename = quote(str(asset["original_filename"]), safe="")
+        disposition = (
+            "inline" if inline and not download else f"attachment; filename*=UTF-8''{filename}"
+        )
+        headers = {
+            "Accept-Ranges": "bytes",
+            "Content-Length": str(length),
+            "Content-Disposition": disposition,
+        }
+        if status_code == 206:
+            headers["Content-Range"] = f"bytes {start}-{end}/{size}"
+
+        if path is None:
+            if not custom_asset_slots.acquire(blocking=False):
+                raise HTTPException(503, "Catalog downloads are busy. Try again shortly.")
+            try:
+                data = await run_in_threadpool(
+                    read_asset, settings.state_db, user_id, product_id, asset_id,
+                    expected_sha256=asset["sha256"],
+                )
+                if data is None or len(data) != size:
+                    raise HTTPException(404, "Asset blob is unavailable")
+                stream = BytesIO(data)
+                stream.seek(start)
+                return LimitedFileResponse(
+                    stream, custom_asset_slots, {**headers, **PRIVATE_NO_STORE},
+                    media_type=str(asset["media_type"]), status_code=status_code, length=length,
+                )
+            except BaseException:
+                custom_asset_slots.release()
+                raise
+
         async def content() -> AsyncIterator[bytes]:
-            remaining = end - start + 1
+            remaining = length
             with path.open("rb") as stream:
                 stream.seek(start)
                 while remaining:
@@ -504,18 +579,6 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                     remaining -= len(chunk)
                     yield chunk
 
-        disposition = "inline" if inline and not download else "attachment"
-        headers = {
-            "Accept-Ranges": "bytes",
-            "Content-Length": str(end - start + 1),
-            "Content-Disposition": (
-                disposition
-                if disposition == "inline"
-                else f"attachment; filename*=UTF-8''{quote(str(asset['original_filename']))}"
-            ),
-        }
-        if status_code == 206:
-            headers["Content-Range"] = f"bytes {start}-{end}/{size}"
         return StreamingResponse(
             content(),
             status_code=status_code,
@@ -533,6 +596,15 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         if selected["role"] not in allowed:
             raise HTTPException(403, "This list is read-only")
         return selected
+
+    def require_private_list(connection: sqlite3.Connection, list_id: str, user_id: str) -> None:
+        private_list = connection.execute(
+            """SELECT 1 FROM lists WHERE id=? AND owner_id=?
+               AND NOT EXISTS (SELECT 1 FROM list_acl WHERE list_id=lists.id AND user_id!=?)""",
+            (list_id, user_id, user_id),
+        ).fetchone()
+        if private_list is None:
+            raise HTTPException(409, "Add private catalog products to a list only you own and use.")
 
     @app.get("/lists", response_class=HTMLResponse)
     async def lists_page(
@@ -571,7 +643,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> Any:
         selected = list_view(
-            settings.state_db, settings.catalog_db, list_id, str(user["id"]),
+            settings.state_db, await user_catalog(str(user["id"])), list_id, str(user["id"]),
             is_admin=bool(user["is_admin"]),
         )
         if selected is None:
@@ -612,7 +684,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise HTTPException(422, "Select at least one product")
         if len(normalized_ids) > 250:
             raise HTTPException(422, "Select no more than 250 products at once")
-        known_ids = existing_product_ids(settings.catalog_db, normalized_ids)
+        catalog_db = await user_catalog(str(user["id"]))
+        known_ids = existing_product_ids(catalog_db, normalized_ids)
         missing = [product_id for product_id in normalized_ids if product_id not in known_ids]
         if missing:
             raise HTTPException(404, f"Product not found: {missing[0]}")
@@ -633,12 +706,16 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
         prices = {
             product_id: current_price(
-                settings.catalog_db, product_id, destination_region, None
+                catalog_db, product_id, destination_region, None
             )[:2]
             for product_id in normalized_ids
         }
         timestamp = now().isoformat()
+        has_private_products = any(value.startswith(PRODUCT_ID_PREFIX) for value in normalized_ids)
         with connect(settings.state_db) as connection, connection:
+            if not create_new and has_private_products:
+                connection.execute("BEGIN IMMEDIATE")
+                require_private_list(connection, destination_id, str(user["id"]))
             if create_new:
                 connection.execute(
                     "INSERT INTO lists VALUES (?, ?, ?, ?, ?, ?)",
@@ -704,7 +781,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         selected = permission(list_id, user)
         if quantity < 1 or quantity > 100000:
             raise HTTPException(422, "Quantity must be between 1 and 100000")
-        product = product_detail(settings.catalog_db, product_id, str(selected["region"]))
+        catalog_db = await user_catalog(str(user["id"]))
+        product = product_detail(catalog_db, product_id, str(selected["region"]))
         if product is None:
             raise HTTPException(404, "Product not found")
         normalized_variant = variant_id or None
@@ -715,10 +793,13 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         ):
             raise HTTPException(422, "Variant is not available in the list region")
         price, currency, _ = current_price(
-            settings.catalog_db, product_id, str(selected["region"]), normalized_variant
+            catalog_db, product_id, str(selected["region"]), normalized_variant
         )
         timestamp = now().isoformat()
         with connect(settings.state_db) as connection, connection:
+            if product_id.startswith(PRODUCT_ID_PREFIX):
+                connection.execute("BEGIN IMMEDIATE")
+                require_private_list(connection, list_id, str(user["id"]))
             existing = connection.execute(
                 """SELECT id, quantity FROM list_items WHERE list_id=? AND product_id=?
                    AND variant_id IS ?""",
@@ -878,14 +959,20 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         selected = permission(list_id, user)
+        user_id = str(user["id"])
+        catalog_db = await user_catalog(user_id)
         with connect(settings.state_db) as connection:
             items = connection.execute(
                 "SELECT * FROM list_items WHERE list_id=?", (list_id,)
             ).fetchall()
             with connection:
                 for item in items:
+                    if item["product_id"].startswith(PRODUCT_ID_PREFIX) and (
+                        selected["owner_id"] != user_id
+                    ):
+                        continue
                     price, currency, _ = current_price(
-                        settings.catalog_db, item["product_id"], selected["region"],
+                        catalog_db, item["product_id"], selected["region"],
                         item["variant_id"],
                     )
                     connection.execute(
@@ -907,6 +994,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         if role not in {"viewer", "editor", "remove"}:
             raise HTTPException(422, "Invalid sharing role")
         with connect(settings.state_db) as connection, connection:
+            connection.execute("BEGIN IMMEDIATE")
             target = connection.execute(
                 "SELECT id FROM users WHERE username=? COLLATE NOCASE AND active=1", (username,)
             ).fetchone()
@@ -917,6 +1005,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                     "DELETE FROM list_acl WHERE list_id=? AND user_id=?", (list_id, target["id"])
                 )
             else:
+                private_product = connection.execute(
+                    "SELECT 1 FROM list_items WHERE list_id=? AND product_id GLOB ? LIMIT 1",
+                    (list_id, PRODUCT_ID_PREFIX + "*"),
+                ).fetchone()
+                if private_product:
+                    raise HTTPException(409, "This list contains private catalog products.")
                 connection.execute(
                     """INSERT INTO list_acl VALUES (?, ?, ?)
                        ON CONFLICT(list_id,user_id) DO UPDATE SET role=excluded.role""",
@@ -931,11 +1025,13 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         include_images: bool = False,
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> Response:
+        user_id = str(user["id"])
+        catalog_db = await user_catalog(user_id)
         selected = list_view(
             settings.state_db,
-            settings.catalog_db,
+            catalog_db,
             list_id,
-            str(user["id"]),
+            user_id,
             is_admin=bool(user["is_admin"]),
         )
         if selected is None:
@@ -959,7 +1055,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             try:
                 try:
                     archive = await run_in_threadpool(
-                        build_project_archive, settings, selected, include_images=include_images
+                        build_project_archive, replace(settings, catalog_db=catalog_db), selected,
+                        include_images=include_images, user_id=user_id,
                     )
                 except ProjectExportError as error:
                     raise HTTPException(409, str(error)) from error
@@ -974,7 +1071,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             except BaseException:
                 project_export_slot.release()
                 raise
-            return ProjectArchiveResponse(archive, project_export_slot, headers)
+            return LimitedFileResponse(
+                archive, project_export_slot, headers, media_type="application/zip",
+            )
         try:
             content, media_type = export_list(selected, format)
         except ValueError as error:

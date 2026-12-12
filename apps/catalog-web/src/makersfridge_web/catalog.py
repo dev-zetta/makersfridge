@@ -12,6 +12,7 @@ from typing import Any, cast
 
 from makersfridge.model_submission import COMMUNITY_MODELS_SUPPLIER
 from makersfridge.suppliers import SUPPLIERS
+from makersfridge_web.custom_catalogs import PRODUCT_ID_PREFIX
 
 SUPPLIER_LABELS = {**SUPPLIERS, COMMUNITY_MODELS_SUPPLIER: "Community models"}
 STORE_LABELS = {
@@ -44,7 +45,7 @@ class SearchFilters:
 def connect_catalog(path: Path) -> Iterator[sqlite3.Connection]:
     if not path.is_file():
         raise FileNotFoundError(f"catalog database not found: {path}")
-    connection = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
+    connection = sqlite3.connect(f"{path.resolve().as_uri()}?mode=ro", uri=True)
     connection.row_factory = sqlite3.Row
     try:
         # Older packaged catalogs remain readable without modifying their snapshots.
@@ -100,9 +101,10 @@ def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, 
             ORDER BY (candidate.region=?) DESC, candidate.listed DESC,
                      candidate.rowid LIMIT 1
         )"""
-        parameters = [filters.region, filters.region]
+        parameters = [filters.region, filters.region, PRODUCT_ID_PREFIX + "*"]
         where = [
-            "(o.product_id IS NOT NULL OR (p.supplier_id != 'bambu-lab' AND NOT EXISTS "
+            "(o.product_id IS NOT NULL OR ((p.supplier_id != 'bambu-lab' OR p.id GLOB ?) "
+            "AND NOT EXISTS "
             "(SELECT 1 FROM offers reference_offer WHERE reference_offer.product_id=p.id)))"
         ]
     joins = [offer_join, "LEFT JOIN category_assignments c ON c.product_id = p.id"]
@@ -188,11 +190,12 @@ def categories(
         if region != "global":
             conditions.append(
                 "(EXISTS (SELECT 1 FROM offers offer WHERE offer.product_id=category.product_id "
-                "AND offer.region IN (?, 'global')) OR (product.supplier_id != 'bambu-lab' "
+                "AND offer.region IN (?, 'global')) OR "
+                "((product.supplier_id != 'bambu-lab' OR product.id GLOB ?) "
                 "AND NOT EXISTS (SELECT 1 FROM offers reference_offer "
                 "WHERE reference_offer.product_id=category.product_id)))"
             )
-            parameters.append(region)
+            parameters.extend([region, PRODUCT_ID_PREFIX + "*"])
         if supplier_id:
             conditions.append("product.supplier_id=?")
             parameters.append(supplier_id)

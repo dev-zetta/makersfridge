@@ -1,10 +1,11 @@
 import {
-  _electron as electron, expect, test, type ElectronApplication, type Locator,
+  _electron as electron, expect, test, type ElectronApplication, type Locator, type Page,
 } from "@playwright/test";
 import { copyFile, mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { spawnSync, type ChildProcess } from "node:child_process";
+import { crc32 } from "node:zlib";
 
 type DownloadState = { filename: string; state: string } | null;
 type DownloadGlobal = { catalogDownload: DownloadState };
@@ -13,6 +14,68 @@ type NativeDownload = {
   getFilename(): string;
   once(event: "done", callback: (event: unknown, state: string) => void): void;
 };
+
+const customCatalogName = "Desktop workshop";
+const customProductName = "Workshop motor bracket";
+
+function customCatalogFixture(): Buffer {
+  const entries = {
+    "manifest.json": { schema_version: 1, id: "desktop-workshop", name: customCatalogName },
+    "products/desktop-bracket.json": {
+      id: "desktop-bracket",
+      name: customProductName,
+      part_numbers: ["LA024"],
+      first_seen: "2026-01-01T00:00:00Z",
+      last_seen: "2026-01-01T00:00:00Z",
+    },
+  };
+  // Store two entries without compression. The app validates both headers and CRCs.
+  const files: Buffer[] = [];
+  const directory: Buffer[] = [];
+  let fileOffset = 0;
+  for (const [filename, value] of Object.entries(entries)) {
+    const name = Buffer.from(filename);
+    const data = Buffer.from(JSON.stringify(value));
+    const checksum = crc32(data);
+    const local = Buffer.alloc(30);
+    local.writeUInt32LE(0x04034b50, 0);
+    local.writeUInt16LE(20, 4);
+    local.writeUInt32LE(checksum, 14);
+    local.writeUInt32LE(data.length, 18);
+    local.writeUInt32LE(data.length, 22);
+    local.writeUInt16LE(name.length, 26);
+    files.push(local, name, data);
+
+    const central = Buffer.alloc(46);
+    central.writeUInt32LE(0x02014b50, 0);
+    central.writeUInt16LE(20, 4);
+    central.writeUInt16LE(20, 6);
+    central.writeUInt32LE(checksum, 16);
+    central.writeUInt32LE(data.length, 20);
+    central.writeUInt32LE(data.length, 24);
+    central.writeUInt16LE(name.length, 28);
+    central.writeUInt32LE(fileOffset, 42);
+    directory.push(central, name);
+    fileOffset += local.length + name.length + data.length;
+  }
+  const index = Buffer.concat(directory);
+  const end = Buffer.alloc(22);
+  end.writeUInt32LE(0x06054b50, 0);
+  end.writeUInt16LE(Object.keys(entries).length, 8);
+  end.writeUInt16LE(Object.keys(entries).length, 10);
+  end.writeUInt32LE(index.length, 12);
+  end.writeUInt32LE(fileOffset, 16);
+  return Buffer.concat([...files, index, end]);
+}
+
+async function expectStockAndCustomSearch(page: Page): Promise<void> {
+  await page.getByRole("searchbox").fill("LA024");
+  await page.getByRole("button", { name: "Apply filters" }).click();
+  await expect(page.getByRole("heading", { name: customProductName, exact: true })).toBeVisible();
+  await expect(
+    page.locator('.product-card a[href^="/products/la024-030-micro-dc-motor-with-sh1-0?"]'),
+  ).toBeVisible();
+}
 
 async function saveDownload(
   app: ElectronApplication, destination: string, filename: string, link: Locator,
@@ -45,7 +108,7 @@ async function cleanup(app: ElectronApplication | undefined, child: ChildProcess
   }
 }
 
-test("delivered offline app preserves lists and CAD imports, previews models, exports, and stops its sidecar", async () => {
+test("delivered offline app preserves lists, CAD and catalogs, previews models, exports, and stops its sidecar", async () => {
   const executablePath = process.env.E2E_DESKTOP_EXECUTABLE;
   if (!executablePath) throw new Error("E2E_DESKTOP_EXECUTABLE must identify the extracted app");
   const state = await mkdtemp(path.join(tmpdir(), "catalog-state-Ž-"));
@@ -176,6 +239,14 @@ test("delivered offline app preserves lists and CAD imports, previews models, ex
       }
     }
     await page.goto(origin);
+    await page.getByRole("link", { name: "Custom catalogs", exact: true }).click();
+    await page.getByLabel("Catalog ZIP", { exact: true }).setInputFiles({
+      name: "desktop-workshop.zip", mimeType: "application/zip", buffer: customCatalogFixture(),
+    });
+    await page.getByRole("button", { name: "Import ZIP", exact: true }).click();
+    await expect(page.getByRole("status")).toHaveText(`Imported ${customCatalogName}.`);
+    await page.getByRole("link", { name: "Browse hardware", exact: true }).click();
+    await expectStockAndCustomSearch(page);
     await page.getByRole("link", { name: "Model library", exact: true }).click();
     await page.getByLabel("CAD file").setInputFiles({
       name: importedFilename, mimeType: "model/stl", buffer: importedBytes,
@@ -202,6 +273,7 @@ test("delivered offline app preserves lists and CAD imports, previews models, ex
     await expect(theme).toHaveValue("dark");
     await expect(page.locator("body")).toHaveCSS("background-color", "rgb(17, 25, 35)");
     await theme.selectOption("system");
+    await expectStockAndCustomSearch(page);
     await page.getByRole("link", { name: "Model library", exact: true }).click();
     await page.getByRole("link", { name: "Published models", exact: true }).click();
     await page.getByRole("link", { name: new RegExp(importedName) }).click();
