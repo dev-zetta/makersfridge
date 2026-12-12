@@ -17,8 +17,10 @@ from makersfridge.database import SCHEMA, insert_product
 from makersfridge.models import Product
 from makersfridge_web.security import now
 from makersfridge_web.state import connect
+from makersfridge_web.vendor_catalogs import vendor_products, vendor_revision
 
 ASSET_MARKER = "custom-catalog/"
+VENDOR_ASSET_MARKER = "vendor-assets/"
 PRODUCT_ID_PREFIX = "local-catalog-"
 MAX_STORAGE_BYTES = 512 * 1024**2
 MAX_PRODUCTS = 20_000
@@ -277,7 +279,7 @@ def _revision(connection: sqlite3.Connection, owner_id: str) -> str | None:
     return cast(str, row[0]) if row else None
 
 
-def _fingerprint(base_path: Path, revision: str) -> str:
+def _fingerprint(base_path: Path, revisions: tuple[str | None, str | None]) -> str:
     def file_state(path: Path) -> tuple[int, ...]:
         stat = path.stat()
         return (stat.st_dev, stat.st_ino, stat.st_mtime_ns, stat.st_ctime_ns, stat.st_size)
@@ -288,7 +290,7 @@ def _fingerprint(base_path: Path, revision: str) -> str:
     except FileNotFoundError:
         wal_state = ()
     return json.dumps([
-        CACHE_VERSION, SCHEMA_DIGEST, str(base_path), file_state(base_path), wal_state, revision,
+        CACHE_VERSION, SCHEMA_DIGEST, str(base_path), file_state(base_path), wal_state, revisions,
     ])
 
 
@@ -318,8 +320,28 @@ def _replace_cache(replacement: Path, cache: Path) -> None:
     replacement.replace(cache)
 
 
-def _merge_base(connection: sqlite3.Connection, base_path: Path) -> None:
+def _merge_base(
+    connection: sqlite3.Connection, base_path: Path, overrides: list[Product],
+) -> None:
     connection.execute("ATTACH DATABASE ? AS base", (_read_only_uri(base_path),))
+    connection.execute(
+        "CREATE TEMP TABLE vendor_overrides (id TEXT PRIMARY KEY, supplier_id TEXT NOT NULL)"
+    )
+    connection.executemany(
+        "INSERT INTO vendor_overrides VALUES (?, ?)",
+        [(product.id, product.supplier_id) for product in overrides],
+    )
+    base_product_columns = {
+        row[1] for row in connection.execute("PRAGMA base.table_info(products)")
+    }
+    supplier = "original.supplier_id" if "supplier_id" in base_product_columns else "'bambu-lab'"
+    conflict = connection.execute(
+        f"""SELECT original.id FROM base.products original
+            JOIN vendor_overrides override ON override.id=original.id
+            WHERE {supplier} != override.supplier_id LIMIT 1""",  # noqa: S608
+    ).fetchone()
+    if conflict is not None:
+        raise CustomCatalogError("A vendor product conflicts with the installed catalog", 503)
     # Copy in schema order and match by name, allowing older releases to use current defaults.
     tables = connection.execute(
         """SELECT name FROM main.sqlite_schema WHERE type = 'table'
@@ -333,21 +355,69 @@ def _merge_base(connection: sqlite3.Connection, base_path: Path) -> None:
             row[1] for row in connection.execute(f"PRAGMA main.table_info({table})")
             if row[1] in columns
         )
-        connection.execute(
-            f"INSERT INTO main.{table} ({shared}) SELECT {shared} FROM base.{table} ORDER BY rowid"
+        key = "id" if table == "products" else "product_id"
+        condition = (
+            f"WHERE {key} NOT IN (SELECT id FROM vendor_overrides)" if key in columns else ""
         )
+        connection.execute(
+            f"INSERT INTO main.{table} ({shared}) SELECT {shared} FROM base.{table} "
+            f"{condition} ORDER BY rowid"
+        )
+    # Keep old references resolvable even if a vendor's first published pack omits them.
+    connection.execute(
+        """UPDATE products SET active=0
+           WHERE supplier_id IN (SELECT supplier_id FROM vendor_overrides)"""
+    )
 
 
-def catalog_for(base_path: Path, state_path: Path, owner_id: str) -> Path:
+def _vendor_product(
+    connection: sqlite3.Connection, product: Product, profile: Path,
+) -> Product:
+    identities = {
+        (asset.id, str(asset.source_url), asset.original_filename) for asset in product.assets
+    }
+    legacy = {
+        asset_id: (digest, size, path)
+        for asset_id, digest, size, path, source, filename in connection.execute(
+            """SELECT id, sha256, size, blob_path, source_url, original_filename
+               FROM base.assets WHERE product_id=? AND blob_path IS NOT NULL
+               AND sha256 IS NOT NULL AND rejection_reason IS NULL""",
+            (product.id,),
+        )
+        if (asset_id, source, filename) in identities
+    }
+    assets = []
+    for asset in product.assets:
+        path = asset.blob_path
+        if path is not None and (profile / path).is_file():
+            assets.append(asset)
+            continue
+        previous = legacy.get(asset.id)
+        if previous is not None and asset.sha256 in {None, previous[0]}:
+            digest, size, path = previous
+            asset = asset.model_copy(update={"sha256": digest, "size": size, "blob_path": path})
+        else:
+            asset = asset.model_copy(update={"blob_path": None})
+        assets.append(asset)
+    return product.model_copy(update={"assets": assets})
+
+
+def catalog_for(
+    base_path: Path, state_path: Path, owner_id: str, *, include_vendors: bool = False,
+) -> Path:
     base = base_path.resolve()
     state_path = state_path.resolve()
     owner_digest = sha256(owner_id.encode()).hexdigest()
     lock = CACHE_LOCKS[int(owner_digest[:2], 16) % len(CACHE_LOCKS)]
+
+    def revisions(source: sqlite3.Connection) -> tuple[str | None, str | None]:
+        return _revision(source, owner_id), vendor_revision(source) if include_vendors else None
+
     with lock, connect(state_path) as source:
         for _ in range(3):
             source.execute("BEGIN")
-            revision = _revision(source, owner_id)
-            if revision is None:
+            revision = revisions(source)
+            if revision == (None, None):
                 return base_path
             fingerprint = _fingerprint(base, revision)
             directory = state_path.parent / f".{state_path.name}.catalog-cache"
@@ -360,7 +430,10 @@ def catalog_for(base_path: Path, state_path: Path, owner_id: str) -> Path:
                 temporary.touch(mode=0o600)
                 with closing(sqlite3.connect(temporary, uri=True)) as merged, merged:
                     merged.executescript(SCHEMA)
-                    _merge_base(merged, base)
+                    official_products = list(vendor_products(source)) if revision[1] else []
+                    _merge_base(merged, base, official_products)
+                    for product in official_products:
+                        insert_product(merged, _vendor_product(merged, product, state_path.parent))
                     for row in source.execute(
                         """SELECT product_json FROM custom_catalog_products
                            WHERE owner_id = ? ORDER BY product_id""",
@@ -374,7 +447,7 @@ def catalog_for(base_path: Path, state_path: Path, owner_id: str) -> Path:
                 source.rollback()
                 with source:
                     source.execute("BEGIN IMMEDIATE")
-                    if _revision(source, owner_id) != revision or (
+                    if revisions(source) != revision or (
                         _fingerprint(base, revision) != fingerprint
                     ):
                         continue

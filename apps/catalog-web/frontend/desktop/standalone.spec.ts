@@ -239,7 +239,12 @@ test("delivered offline app preserves lists, CAD and catalogs, previews models, 
       }
     }
     await page.goto(origin);
-    await page.getByRole("link", { name: "Custom catalogs", exact: true }).click();
+    await page.route("**/settings/catalogs/refresh", (route) => route.fulfill({
+      status: 202, json: { checking: false },
+    }), { times: 1 });
+    await page.getByRole("link", { name: "Catalog settings", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "Catalog settings", exact: true })).toBeVisible();
+    await page.getByRole("link", { name: "Import a custom catalog", exact: true }).click();
     await page.getByLabel("Catalog ZIP", { exact: true }).setInputFiles({
       name: "desktop-workshop.zip", mimeType: "application/zip", buffer: customCatalogFixture(),
     });

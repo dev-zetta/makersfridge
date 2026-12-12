@@ -31,14 +31,37 @@ receipt, check **My models** before trying again.
 | Archive checkout | `data/products/*.json` (preferred over a generated DB) | Checkout root |
 | Portable data directory | `catalog.sqlite` | Directory containing the database |
 | SQLite file | The named database, opened read-only | Directory containing the database |
+| Downloaded vendor catalog | Verified `data/products/*.json` | Vendor cache entry |
 
 Use a portable database with the assets from the same release. A repository-generated
 `dist/makersfridge.sqlite` has paths relative to the checkout, so point the helper
 at the checkout itself. Use public product data for lookup and keep private
 parts-list and build progress in the app. These catalog commands work offline.
-Asset paths must stay within the checkout's blob store or the portable asset
-directory. A catalog record's hash checks the file against that record. To verify
-the provenance of the catalog itself, use the release checksums.
+Asset paths stay within the checkout, portable directory, or vendor cache. A
+catalog record's hash checks the file against that record. To verify
+the provenance of a local archive, use the release checksums.
+
+## Download a vendor catalog
+
+When a product or CAD file is missing locally, list the official vendors and download
+the relevant one. Use the record's `supplier_id` when known. Fetch metadata first if
+you only need to search, then add offline files if the exact part needs a CAD reference.
+
+```bash
+python "$SKILL_DIR/scripts/catalog.py" vendors
+python "$SKILL_DIR/scripts/catalog.py" fetch-vendor freecad-library
+python "$SKILL_DIR/scripts/catalog.py" fetch-vendor freecad-library --assets
+```
+
+The first command reports metadata and optional asset sizes. Pass the fetch receipt's
+`catalog` path as `--catalog` to `search`, `show`, and `export`. Packs are verified
+against the official registry, and their product IDs remain stable. Downloads use a
+persistent cache separate from the desktop app. Set `--cache` to choose another
+directory. Cached catalogs work offline through the existing `--catalog` commands.
+
+After fetching assets, check `show` again for the exact product, variant, and model
+ID. The public catalog includes source links when files cannot be redistributed.
+Keep those links and any included `NOTICE.txt` with the handoff.
 
 ## Search and inspect
 

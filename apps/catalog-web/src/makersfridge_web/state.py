@@ -114,6 +114,25 @@ MIGRATIONS = [
     );
     CREATE INDEX custom_catalog_assets_blob ON custom_catalog_assets(owner_id, sha256);
     """,
+    """
+    CREATE TABLE vendor_catalogs (
+      id TEXT PRIMARY KEY, name TEXT NOT NULL, version TEXT NOT NULL,
+      product_count INTEGER NOT NULL CHECK(product_count >= 0),
+      offline INTEGER NOT NULL CHECK(offline IN (0, 1))
+    );
+    CREATE TABLE vendor_catalog_products (
+      product_id TEXT PRIMARY KEY, vendor_id TEXT NOT NULL REFERENCES vendor_catalogs(id),
+      product_json TEXT NOT NULL, retired INTEGER NOT NULL CHECK(retired IN (0, 1))
+    );
+    CREATE INDEX vendor_catalog_products_vendor ON vendor_catalog_products(vendor_id);
+    CREATE TABLE hidden_vendor_catalogs (vendor_id TEXT PRIMARY KEY);
+    CREATE TABLE vendor_catalog_settings (
+      singleton INTEGER PRIMARY KEY CHECK(singleton=1),
+      setup_complete INTEGER NOT NULL DEFAULT 0 CHECK(setup_complete IN (0, 1)),
+      revision TEXT, registry_json BLOB
+    );
+    INSERT INTO vendor_catalog_settings(singleton) VALUES (1);
+    """,
 ]
 
 

@@ -35,6 +35,7 @@ class SearchFilters:
     view: str = "grid"
     page: int = 1
     page_size: int = 24
+    hidden_suppliers: tuple[str, ...] = ()
 
     def bounded_page(self, total: int) -> int:
         last_page = max(1, (total + self.page_size - 1) // self.page_size)
@@ -84,6 +85,11 @@ def _fts_query(value: str) -> str:
     return " AND ".join(f'"{token}"*' for token in tokens)
 
 
+def _supplier_visibility(alias: str, hidden_suppliers: tuple[str, ...]) -> str:
+    placeholders = ",".join("?" for _ in hidden_suppliers)
+    return f"({alias}.supplier_id NOT IN ({placeholders}) OR {alias}.id GLOB ?)"
+
+
 def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, Any]], int]:
     if filters.region == "global":
         offer_join = """LEFT JOIN offers o ON o.rowid = (
@@ -118,6 +124,9 @@ def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, 
     if filters.supplier_id:
         where.append("p.supplier_id = ?")
         parameters.append(filters.supplier_id)
+    if filters.hidden_suppliers:
+        where.append(_supplier_visibility("p", filters.hidden_suppliers))
+        parameters.extend((*filters.hidden_suppliers, PRODUCT_ID_PREFIX + "*"))
     if filters.availability == "available":
         where.append("o.available = 1 AND o.listed = 1")
     elif filters.availability == "unavailable":
@@ -171,10 +180,17 @@ def search_products(path: Path, filters: SearchFilters) -> tuple[list[dict[str, 
     return products, total
 
 
-def suppliers(path: Path) -> list[dict[str, Any]]:
+def suppliers(path: Path, hidden_suppliers: tuple[str, ...] = ()) -> list[dict[str, Any]]:
+    predicate = ""
+    parameters: tuple[str, ...] = ()
+    if hidden_suppliers:
+        predicate = "WHERE " + _supplier_visibility("product", hidden_suppliers)
+        parameters = (*hidden_suppliers, PRODUCT_ID_PREFIX + "*")
     with connect_catalog(path) as connection:
         rows = connection.execute(
-            "SELECT supplier_id id, COUNT(*) count FROM products GROUP BY supplier_id"
+            f"""SELECT supplier_id id, COUNT(*) count FROM products product
+                {predicate} GROUP BY supplier_id""",  # noqa: S608
+            parameters,
         ).fetchall()
     return sorted(
         [{**dict(row), "label": SUPPLIER_LABELS.get(row["id"], row["id"])} for row in rows],
@@ -183,7 +199,8 @@ def suppliers(path: Path) -> list[dict[str, Any]]:
 
 
 def categories(
-    path: Path, region: str = "global", supplier_id: str = ""
+    path: Path, region: str = "global", supplier_id: str = "",
+    hidden_suppliers: tuple[str, ...] = (),
 ) -> list[dict[str, Any]]:
     with connect_catalog(path) as connection:
         conditions, parameters = [], []
@@ -199,6 +216,9 @@ def categories(
         if supplier_id:
             conditions.append("product.supplier_id=?")
             parameters.append(supplier_id)
+        if hidden_suppliers:
+            conditions.append(_supplier_visibility("product", hidden_suppliers))
+            parameters.extend((*hidden_suppliers, PRODUCT_ID_PREFIX + "*"))
         predicate = "WHERE " + " AND ".join(conditions) if conditions else ""
         rows = connection.execute(
             f"""SELECT category.category_id id, category.label,

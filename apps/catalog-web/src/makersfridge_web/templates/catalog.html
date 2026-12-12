@@ -10,7 +10,7 @@
     </a>
     {{ region_switcher() }}
   </div>
-  <nav aria-label="Account navigation">{{ theme_switcher() }}<a href="/custom-catalogs">Custom catalogs</a><a href="/models">Model library</a><a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
+  <nav aria-label="Account navigation">{{ theme_switcher() }}{% if local_mode %}<a href="/settings/catalogs">Catalog settings</a>{% else %}<a href="/custom-catalogs">Custom catalogs</a>{% endif %}<a href="/models">Model library</a><a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
 </header>
 <main class="layout" id="catalog-layout" data-private-product-prefix="{{ private_product_prefix }}">
   <aside class="filters" aria-label="Catalog filters">
@@ -56,7 +56,7 @@
           </div>
         </a>
       </article>
-      {% else %}<div class="empty-state"><span aria-hidden="true">⌕</span><h3>No products found</h3><p class="muted">Try clearing a filter or using a broader search.</p><a class="secondary-button" href="/">Reset filters</a></div>{% endfor %}
+      {% else %}<div class="empty-state"><span aria-hidden="true">⌕</span><h3>No products found</h3>{% if local_mode and not suppliers %}<p class="muted">Add a vendor catalog to start browsing hardware.</p><a class="secondary-button" href="/settings/catalogs">Choose catalogs</a>{% else %}<p class="muted">Try clearing a filter or using a broader search.</p><a class="secondary-button" href="/">Reset filters</a>{% endif %}</div>{% endfor %}
     </div>
     {% if total %}<nav class="pagination" aria-label="Pagination" data-pagination>{% if previous_url %}<a class="secondary-button" href="{{ previous_url }}" data-previous-page>← Previous</a>{% else %}<span></span>{% endif %}<span data-page-status>Page {{ filters.page }} of {{ ((total - 1) // filters.page_size) + 1 }}</span>{% if next_url %}<a class="secondary-button" href="{{ next_url }}" data-next-page>Next →</a>{% else %}<span></span>{% endif %}</nav><p class="infinite-status muted" data-infinite-status role="status" aria-live="polite"></p>{% endif %}
   </section>

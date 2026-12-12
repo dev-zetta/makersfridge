@@ -1,8 +1,8 @@
 # Agent skills
 
 [`makersfridge-cad`](makersfridge-cad/SKILL.md) connects a local Maker's Fridge
-Archive catalog to an agent's CAD workflow. It includes offline JSON search and
-product inspection, verified file exports, model library imports, a BOM handoff, and guidance
+Archive catalog to an agent's CAD workflow. It includes official vendor downloads,
+offline product search, verified file exports, model library imports, a BOM handoff, and guidance
 for Chili3D, SolidCraft, Extrudo, build123d, CadQuery, FreeCAD, and OpenSCAD.
 
 The same skill folder follows the [Agent Skills format](https://agentskills.io/specification).
@@ -13,11 +13,10 @@ the asset files, and CAD tools are installed separately.
 
 ## Install
 
-Build the skill from this checkout to use model library imports. The
-[reviewed CAD skill v1.4.1](https://github.com/dev-zetta/makersfridge/releases/tag/makersfridge-cad-v1.4.1)
-supports offline lookup and export. Scan the ZIP before
-installation. Extract its `makersfridge-cad` directory, including its helper
-and reference guide, into your agent's skills directory.
+Download `makersfridge-cad.zip` from the
+[Maker's Fridge app release](https://github.com/dev-zetta/makersfridge/releases/latest),
+or build it from this checkout. Scan the ZIP before installation. Extract its complete
+`makersfridge-cad` directory into your agent's skills directory.
 
 | Agent | Per-project destination | Personal destination |
 | --- | --- | --- |
@@ -40,8 +39,8 @@ the folder with Explorer or PowerShell. Some older Codex clients use
 See the official [Codex skill locations](https://developers.openai.com/codex/skills)
 and [Claude Code skill locations](https://code.claude.com/docs/en/skills).
 
-Cloud agents need the catalog and CAD runtime mounted in their execution environment;
-copying the skill alone does not provide access to files on your computer.
+Cloud agents can download official vendor packs in their execution environment.
+Mount any private CAD files or local catalogs they need, along with the CAD runtime.
 
 ## Use
 
@@ -68,13 +67,17 @@ manifest to a new output directory after checking their hashes and sizes.
 Import saves a selected CAD file as a draft in the running app.
 [Model import instructions](makersfridge-cad/references/catalog-workflow.md#import-a-model)
 
+Run `catalog.py fetch-vendor VENDOR_ID --assets` to get an official vendor catalog
+and its available offline files when a CAD reference is missing locally.
+[Vendor download instructions](makersfridge-cad/references/catalog-workflow.md#download-a-vendor-catalog)
+
 ## Maintain and validate
 
 Run the skill and CAD integration tests from the repository:
 
 ```bash
-uv run python -B -m pytest tests/test_agent_catalog.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
-uv run ruff check skills integrations/cad tests/test_agent_catalog.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
+uv run python -B -m pytest tests/test_agent_catalog.py tests/test_skill_vendor_download.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
+uv run ruff check skills integrations/cad tests/test_agent_catalog.py tests/test_skill_vendor_download.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
 python scripts/build-agent-skills.py
 ```
 
