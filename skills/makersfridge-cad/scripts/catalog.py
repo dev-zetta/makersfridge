@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find and export catalog references or import a CAD model into Maker's Fridge."""
+"""Find, fetch and export catalog references or import a model into Maker's Fridge."""
 
 from __future__ import annotations
 
@@ -162,7 +162,7 @@ def _asset_path(root: Path, asset: dict[str, Any]) -> Path | None:
     relative = Path(raw)
     if relative.is_absolute() or ".." in relative.parts:
         raise CatalogError("Unsafe asset path")
-    for asset_dir in (Path("data/blobs"), Path("assets")):
+    for asset_dir in (Path("data/blobs"), Path("assets"), Path("vendor-assets")):
         if relative != asset_dir and relative.is_relative_to(asset_dir):
             return _contained_path(root / relative, root / asset_dir)
     raise CatalogError("Unsafe asset path")
@@ -508,12 +508,27 @@ def main(argv: list[str] | None = None) -> int:
     import_parser.add_argument("--app-url", required=True, help="Maker's Fridge app origin")
     import_parser.add_argument("--name", default="")
     import_parser.add_argument("--description", default="")
+    commands.add_parser("vendors", help="List official vendor catalogs and download sizes")
+    fetch_parser = commands.add_parser("fetch-vendor", help="Download and verify a vendor catalog")
+    fetch_parser.add_argument("vendor_id")
+    fetch_parser.add_argument("--assets", action="store_true", help="Include offline files")
+    fetch_parser.add_argument("--cache", type=Path, help="Vendor catalog cache directory")
     args = parser.parse_args(argv)
-    if args.command != "import" and args.catalog is None:
+    if args.command in {"search", "show", "export"} and args.catalog is None:
         parser.error("--catalog is required for search, show and export")
     try:
         if args.command == "import":
             result = import_model(args.app_url, args.file, args.name, args.description)
+        elif args.command in {"vendors", "fetch-vendor"}:
+            from vendor_download import VendorDownloadError, fetch_vendor, list_vendors
+
+            try:
+                result = (
+                    list_vendors() if args.command == "vendors"
+                    else fetch_vendor(args.vendor_id, args.cache, assets=args.assets)
+                )
+            except VendorDownloadError as error:
+                raise CatalogError(str(error)) from error
         else:
             root, products = load_catalog(args.catalog)
             if args.command == "search":

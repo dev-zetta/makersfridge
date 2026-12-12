@@ -1,14 +1,20 @@
-# Maker's Fridge v1.6.0
+# Maker's Fridge v1.7.0
 
-The desktop and web apps now support custom product catalogs. Upload a catalog ZIP
-up to 64 MiB or import it from a direct public HTTPS link. Search imported products
-alongside the built-in catalog, save them to private parts lists, and include their
-CAD files and images in project ZIP exports.
+Choose vendor catalogs when the desktop app first opens, or skip setup and manage them
+later in **Settings → Catalogs**. Downloads run in the background. Install, update, and
+hide vendors independently, and download optional files for offline use where available.
+Existing saved-list references continue to work when their vendor is hidden.
 
-Use `makersfridge pack-catalog` to build a bundle from product JSON and optional
-assets. Reimport a bundle with the same catalog and product IDs to refresh it and
-preserve references from saved lists. Your imported catalogs and assets stay with
-the app profile when you replace the app and shared offline data packs.
+The official registry points to checksummed packs for 21 vendors. Vendor metadata and
+downloadable files are released separately from the desktop app. Files without recorded
+redistribution grants remain linked to their original sources.
+[Official vendor catalogs](https://github.com/dev-zetta/makersfridge-catalogs/releases)
+
+The CAD skill can fetch official vendor catalogs and available offline files into an agent
+cache when a local reference is missing. The existing search, inspection, and verified export
+commands work against the fetched catalog. The skill also imports user-selected models into
+the running app with a one-time code.
+[CAD skill download and review instructions](skills/README.md)
 
 ## Catalog and compatibility
 
@@ -26,29 +32,23 @@ The project now uses `makersfridge` for packages, commands, and build artifacts.
 The app discovers existing Maker's Supply Archive profiles during upgrade. Earlier
 versions are available on the [GitHub releases page](https://github.com/dev-zetta/makersfridge/releases).
 
-The bundled Maker's Fridge CAD skill v1.5.0 imports models into the running app with
-a one-time code. Offline JSON and SQLite lookup and verified CAD reference export
-remain available. Extract the complete skill folder into the agent's skill directory.
-The helper requires Python 3.10+.
-[CAD skill download and review instructions](skills/README.md)
+Extract the complete CAD skill folder into the agent's skill directory. The helper
+requires Python 3.10+.
 The repository's `integrations/cad/cad-tools.md` describes the developer-run Chili3D,
 Extrudo, and SolidCraft examples. The separate Chili3D app patch is AGPL-3.0,
 with its license in `integrations/chili3d/`.
 
 ## Downloads and installation
 
-Choose one app archive: Linux x64, Windows x64, macOS Intel, or macOS Apple Silicon.
-Download **every** `makersfridge-data-1.6.0-*.zip` pack from the same release. Verify
-`SHA256SUMS.txt`, then extract the app and every data ZIP into one directory. These
-archives contain matching root-relative paths; no file joining is needed. On Windows
-prefer a short directory such as `C:\MakersFridge` to avoid legacy path limits.
+Choose the app archive for Linux x64, Windows x64, macOS Intel, or macOS Apple Silicon.
+Verify it against `SHA256SUMS.txt`, extract it, and launch the app. You can start offline
+and choose vendors later. The desktop app needs no Python, Node.js, Docker, or account.
 
-The directory must contain the app executable (or macOS `.app`), `catalog.sqlite`,
-`catalog-manifest.json`, and `assets/`. Launch the application normally. No Python,
-Node.js, Docker, account, or network connection is required. Missing or mismatched data
-produces an actionable installation error. Startup checks the app/data build identity
-and hashes every payload file; allow up to two minutes on slower storage. Do not mix
-app/data from different releases.
+For a complete offline catalog, download every `makersfridge-data-1.7.0-*.zip` pack and
+extract them beside the app. Keep the packs together so `catalog.sqlite`,
+`catalog-manifest.json`, and `assets/` resolve from that directory. On Windows prefer a
+short path such as `C:\MakersFridge`. Startup verifies the archived files and can take up
+to two minutes on slower storage.
 
 These builds have no trusted publisher signature or notarization. Expect the OS's
 normal unknown-publisher prompt. Verify the source and checksums; do not disable
@@ -57,10 +57,9 @@ system security globally. Signing and notarization are deferred.
 ## Upgrade and recovery
 
 Extract each release into a fresh directory and retain the previous app/data until
-verified. Custom catalogs, models, lists, and the local secret remain in the existing
-OS user-data directory. The migration adds custom catalog tables and preserves
-existing accounts, models, and lists. Close the app before backing up or restoring
-the user-data directory.
+verified. Custom catalogs, models, lists, vendor installs, and the local secret use the
+existing OS user-data directory. Close the app before backing up or restoring the whole
+profile so the backup includes optional vendor files as well as the database.
 
 Hosted deployments must follow the online SQLite backup and paired image/state
 rollback instructions in `apps/catalog-web/README.md`. Release validation tests
@@ -69,8 +68,8 @@ container startup, online state backup, and restoration into a stopped service.
 ## Acceptance and provenance
 
 The candidate workflow validates one immutable commit, builds shared data once, and
-checks all four delivered app archives using isolated state. Acceptance covers offline
-launch, search, STL/3MF previews, Unicode exports, list and model persistence,
+checks all four delivered app archives using isolated state. Acceptance covers app-only
+startup, full offline launch, search, STL/3MF previews, Unicode exports, list and model persistence,
 custom catalog import and persistence, and sidecar shutdown.
 `RELEASE-EVIDENCE.json` identifies the tested app hashes, snapshot, and validation run.
 Screenshots and platform receipts are included in `platform-evidence.tar.gz`.
@@ -93,7 +92,7 @@ unpublished release candidate**. Supply the earlier stable release tag that veri
 the catalog with a complete scan. The workflow compares the current snapshot with
 that release's tag, manifest, original scan evidence, and checksummed build records.
 The draft records the source release and original scan date. Any change to the catalog
-source files requires fresh acceptance. For v1.6.0 the reuse source is `v1.5.0`.
+source files requires fresh acceptance. For v1.7.0 the original scan evidence comes from `v1.5.0`.
 
 ### Accept a refreshed catalog
 
@@ -128,8 +127,8 @@ catalog changes cannot use this exception. Commit generated data and its accepta
 separately from source changes.
 
 Push the reviewed commit and run **Prepare unpublished release candidate**, version
-`1.6.0`, on that commit. Reruns may update the same draft only; they cannot replace a
-published release or reuse the version for a different commit. **Build and test
+`1.7.0`, on that commit. Rerun the same tag on the same commit to update its draft.
+Use a new version for a different commit or a new release. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
 Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)
 on the skill ZIP downloaded from the draft. Record the ZIP's SHA-256 with the

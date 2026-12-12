@@ -5,13 +5,16 @@ import argparse
 import json
 import platform
 import shutil
+import sqlite3
 import struct
 import subprocess
 import sys
 import tempfile
+from contextlib import closing
 from pathlib import Path
 
 from makersfridge import __version__
+from makersfridge.database import build_database
 from makersfridge.portable import build_portable_catalog
 from makersfridge.release import INSTALLATION, write_bundled_manifest, write_checksums
 from makersfridge.storage import Catalog, atomic_write
@@ -166,6 +169,10 @@ def main() -> None:
             if args.layout == "bundled"
             else None
         )
+        reference = workspace / "catalog-reference.sqlite"
+        build_database(Catalog(root), reference)
+        with closing(sqlite3.connect(reference)) as connection, connection:
+            connection.execute("UPDATE assets SET blob_path = NULL")
         pyinstaller_dist = workspace / "pyinstaller-dist"
         PyInstaller.__main__.run(
             [
@@ -181,6 +188,8 @@ def main() -> None:
                 str(project_root / "apps/catalog-web/src"),
                 "--collect-data",
                 "makersfridge_web",
+                "--add-data",
+                f"{reference}:makersfridge_web",
                 "--distpath",
                 str(pyinstaller_dist),
                 "--workpath",
@@ -224,10 +233,10 @@ def main() -> None:
             "application window. No Docker installation, account, password, or internet "
             "connection is required.\n"
             "\n"
-            "Keep catalog.sqlite and the assets folder in this directory. Assets are ordinary "
-            "files grouped by product ID, then into shallow Images, Models, Archives, "
-            "Documents, and Other folders. They retain their original filenames. Closing the "
-            "app window also stops its private local service.\n",
+            "Choose vendors on first launch or in Settings → Catalogs. Catalog downloads are "
+            "saved in your app profile. For a full offline install, extract the complete shared "
+            "data packs beside the app. See INSTALL.txt. Closing the app window also stops "
+            "its private local service.\n",
         )
 
     archive: Path | None = None

@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.7.0
+
+- Start the desktop app with a first-launch vendor picker, and install, update, or hide vendor catalogs in Settings.
+- Publish checksummed vendor catalogs independently of app releases, with optional offline files where available.
+- Keep downloaded vendors and assets in the desktop profile and preserve existing product IDs and saved-list references.
+- Let the CAD skill fetch official vendor catalogs and available offline CAD files when local references are missing.
+
 ## v1.6.0
 
 - Import private product catalogs from a ZIP upload or a direct public HTTPS link.

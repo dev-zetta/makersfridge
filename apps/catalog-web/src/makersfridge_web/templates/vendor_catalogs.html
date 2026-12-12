@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}{{ "Choose vendor catalogs" if setup else "Catalog settings" }} · Maker's Fridge{% endblock %}
+{% block body_class %}catalog-page{% endblock %}
+{% block shell %}
+<header class="topbar">
+  <div class="topbar-primary">
+    {% if setup %}<span class="brand">Maker's Fridge</span>
+    {% else %}<a class="brand" href="/">Maker's Fridge</a>{% endif %}
+  </div>
+  <nav aria-label="Account navigation">
+    {{ theme_switcher() }}
+    {% if not setup %}<a href="/">Browse hardware</a>{% endif %}
+  </nav>
+</header>
+
+<main class="vendor-settings" data-catalog-settings data-setup="{{ 'true' if setup else 'false' }}">
+  <header class="vendor-settings-heading">
+    <div>
+      <h1>{{ "Choose vendor catalogs" if setup else "Catalog settings" }}</h1>
+      <p class="muted">Choose the vendors you want to browse. Download their CAD and other files separately for offline use.</p>
+    </div>
+    <button class="secondary-button" type="button" data-refresh-catalogs hidden>Check for updates</button>
+  </header>
+
+  <p data-catalog-message role="status" aria-live="polite"></p>
+  <p class="warning" data-catalog-error role="alert" hidden></p>
+  <noscript><p class="warning">Enable JavaScript to download and manage vendor catalogs.</p></noscript>
+
+  <section class="vendor-settings-section" data-installed-section aria-labelledby="installed-catalogs-title" hidden>
+    <h2 id="installed-catalogs-title">Installed</h2>
+    <ul class="vendor-catalog-list" data-installed-catalogs></ul>
+  </section>
+
+  <form data-vendor-install-form aria-labelledby="available-catalogs-title" hidden>
+    <section class="vendor-settings-section">
+      <h2 id="available-catalogs-title">Available to install</h2>
+      <ul class="vendor-catalog-list" data-available-catalogs></ul>
+      <div class="vendor-settings-actions">
+        <button type="submit" data-install-catalogs disabled>Install selected</button>
+        <span class="muted" data-selected-download></span>
+      </div>
+    </section>
+  </form>
+
+  <footer class="vendor-settings-footer">
+    {% if setup %}
+    <form method="post" action="/settings/catalogs/skip" data-skip-catalog-setup>
+      <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+      <button class="secondary-button" type="submit">Skip for now</button>
+    </form>
+    <a class="secondary-button" href="/" data-complete-catalog-setup hidden>Browse hardware</a>
+    {% else %}
+    <a href="/custom-catalogs">Import a custom catalog</a>
+    <a href="/lists">Parts lists</a>
+    {% endif %}
+  </footer>
+  {% if not setup %}<input type="hidden" name="csrf" value="{{ user.csrf_token }}">{% endif %}
+</main>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ url_for('static', path='/vendor-catalogs.js') }}"></script>
+{% endblock %}

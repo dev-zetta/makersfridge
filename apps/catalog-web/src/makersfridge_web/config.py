@@ -32,6 +32,7 @@ class Settings:
     secret_key: str
     secure_cookies: bool = True
     desktop_access: DesktopAccess | None = None
+    desktop_reference_only: bool = False
 
     @property
     def local_mode(self) -> bool:

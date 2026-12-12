@@ -18,25 +18,25 @@ from makersfridge.storage import Catalog, atomic_write, snapshot_identity
 from makersfridge.validation import sha256_file
 
 PACK_LIMIT = 1_800_000_000
-INSTALLATION = """Maker's Fridge — offline installation
+INSTALLATION = """Maker's Fridge — desktop installation
 
-Download the app archive for your operating system and ALL makersfridge-data-*.zip
-packs from the same release. Verify downloads against SHA256SUMS.txt. Extract the app
-and every data ZIP into ONE directory (on Windows prefer C:\\MakersFridge to avoid
-legacy path-length limits). There is no numbered-file concatenation step.
+Download the app archive for your operating system, verify it against SHA256SUMS.txt,
+and extract it. Start the app and choose vendors to download, or skip and manage them
+later in Settings → Catalogs. No Python, Node.js, Docker, or account is required.
 
-That directory must contain the app, catalog.sqlite, catalog-manifest.json, and
-assets/. On macOS keep the .app beside those data files. Start the app normally.
-No Python, Node.js, Docker, account, or network connection is required.
+For a complete offline install, also download every makersfridge-data-*.zip from the
+release. Extract all ZIPs beside the app so catalog.sqlite, catalog-manifest.json,
+and assets/ share the directory. On Windows prefer C:\\MakersFridge to avoid legacy
+path-length limits. There is no numbered-file concatenation step.
 
 These portable builds have no trusted publisher signature/notarization. Your OS may
 show its normal unknown-publisher prompt. Only open downloads whose source and
 checksums you trust; do not disable system security globally.
 
-Keep user-state backups when upgrading. Extract a new release into a fresh directory,
-never mix its app/data packs with another release. Lists remain in your OS user-state
-directory. Source assets retain their original filenames and rights metadata remains
-unknown unless an affirmative license is recorded. See NOTICE.md.
+Keep user-state backups when upgrading. Lists, imported models, and installed vendor
+catalogs use your OS user-state directory. Keep each complete set of optional offline ZIPs
+together. Source assets retain their original filenames and rights metadata remains unknown
+unless an affirmative license is recorded. See NOTICE.md.
 """
 
 
@@ -215,7 +215,9 @@ def build_data_packs(
     return release
 
 
-def verify_installed_catalog(root: Path, *, full_hash: bool = True) -> DataManifest:
+def verify_installed_catalog(
+    root: Path, *, full_hash: bool = True, match_application: bool = True,
+) -> DataManifest:
     root = root.resolve()
     instructions = "Extract every data pack from the same release beside the app."
     path = root / "catalog-manifest.json"
@@ -223,12 +225,12 @@ def verify_installed_catalog(root: Path, *, full_hash: bool = True) -> DataManif
         manifest = DataManifest.model_validate_json(path.read_bytes())
     except (OSError, ValueError) as error:
         raise ValueError(f"Catalog manifest is missing or invalid. {instructions}") from error
-    if manifest.app_version != __version__:
+    if match_application and manifest.app_version != __version__:
         raise ValueError(
             f"Catalog data is for {manifest.app_version}; app is {__version__}. " + instructions
         )
     build_path = root / "app-build.json"
-    if build_path.exists():
+    if match_application and build_path.exists():
         try:
             build = json.loads(build_path.read_bytes())
             matches = (

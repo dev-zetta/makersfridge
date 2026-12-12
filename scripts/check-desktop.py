@@ -15,13 +15,32 @@ import tempfile
 import time
 import urllib.request
 import zipfile
+from http.client import HTTPConnection
 from pathlib import Path
 
 from makersfridge.storage import atomic_write
 from makersfridge.validation import sha256_file
 
 
-def check_backend(installed: Path) -> None:
+def check_first_launch(port: int, token: str) -> None:
+    connection = HTTPConnection("127.0.0.1", port, timeout=5)
+    headers = {"Authorization": f"Bearer {token}"}
+    try:
+        connection.request("GET", "/", headers=headers)
+        response = connection.getresponse()
+        target = response.getheader("Location")
+        response.read()
+        if response.status != 303 or target != "/settings/catalogs?setup=1":
+            raise RuntimeError(f"app-only startup did not open vendor setup ({response.status})")
+        connection.request("GET", target, headers=headers)
+        response = connection.getresponse()
+        if response.status != 200 or b"Choose vendor catalogs" not in response.read():
+            raise RuntimeError(f"vendor setup is unavailable ({response.status})")
+    finally:
+        connection.close()
+
+
+def check_backend(installed: Path, *, app_only: bool = False) -> None:
     if sys.platform == "darwin":
         backend = next(installed.glob("*.app/Contents/Resources/backend/makersfridge-backend"))
     else:
@@ -71,6 +90,8 @@ def check_backend(installed: Path) -> None:
                     request = urllib.request.Request(f"http://127.0.0.1:{port}/healthz")
                     request.add_unredirected_header("Authorization", f"Bearer {token}")
                     with urllib.request.urlopen(request, timeout=1):
+                        if app_only:
+                            check_first_launch(port, token)
                         print("packaged sidecar preflight passed", flush=True)
                         return
                 except OSError:
@@ -98,6 +119,8 @@ def main() -> None:
         else:
             with tarfile.open(args.app_archive) as archive:
                 archive.extractall(installed, filter="data")
+        # A fresh app must start without any shared catalog packs or network access.
+        check_backend(installed, app_only=True)
         subprocess.run(
             [
                 sys.executable,
@@ -149,6 +172,7 @@ def main() -> None:
                     "app_archive": args.app_archive.name,
                     "app_sha256": sha256_file(args.app_archive),
                     "checks": [
+                        "app-only vendor setup",
                         "offline launch",
                         "search",
                         "STL",

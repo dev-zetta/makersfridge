@@ -5,18 +5,21 @@
 1. Open the [latest release](https://github.com/dev-zetta/makersfridge/releases/latest) and
    choose the archive for your computer. On a Mac, choose Apple Silicon or Intel. Windows
    and Linux builds are for x64.
-2. Download every shared data ZIP from the same release. v1.4.0 has four packs named
-   `makersfridge-data-1.4.0-001.zip` through `makersfridge-data-1.4.0-004.zip`.
-3. Check the downloads against the release's `SHA256SUMS.txt`, then extract the app and
-   every data ZIP into the same folder. On Windows, use a short path such as
+2. Verify the download against the release's `SHA256SUMS.txt`, then extract the archive.
+   For version 1.6.0 and earlier, also extract every shared `makersfridge-data-*.zip` pack
+   from the same release into that folder. On Windows, use a short path such as
    `C:\MakersFridge`.
-4. Launch the app. Windows uses `makersfridge.exe`, macOS uses the `.app`, and Linux uses
+3. Launch the app. Windows uses `makersfridge.exe`, macOS uses the `.app`, and Linux uses
    `makersfridge`.
 
-The app works offline without an account and ships with everything it needs. Its startup
-check can take up to two minutes on slower storage. If the app reports missing or mismatched
-data, look for `catalog.sqlite`, `catalog-manifest.json`, and `assets/` beside the app and
-check that all archives came from the same release.
+Builds with **Settings → Catalogs** let you pick vendors on first launch or skip setup.
+Product downloads run in the background. Install, update, or hide catalogs in Settings and
+download optional offline files where available. Hiding a vendor leaves existing lists and
+their product links available. **Custom catalogs** accepts your own ZIPs and direct HTTPS links.
+
+For a complete offline install, use every data ZIP from the same release. Check that
+`catalog.sqlite`, `catalog-manifest.json`, and `assets/` are next to the app. Startup checks
+the archived files, which can take up to two minutes on slower storage.
 
 These builds are unsigned, so your operating system may show an unknown-publisher prompt.
 Verify the source and checksums before opening the app and leave your system-wide
@@ -26,8 +29,9 @@ protections enabled.
 
 Close the app and back up its user data before upgrading. Extract the new release into a
 fresh folder and keep your previous app and data packs until you've checked your saved lists
-and models. Lists, build progress, and imported CAD files live together in the OS user's
-application data, outside the folder you extract. Close the app before restoring a backup.
+and models. Lists, build progress, and imported CAD files live in the OS user's application
+data. Back up the entire profile to include installed vendor catalogs and downloads.
+Close the app before restoring a backup.
 
 Open [Model library](../apps/catalog-web/README.md#model-library) from the catalog to import
 your own CAD files, publish them on your installation, or prepare a release submission.

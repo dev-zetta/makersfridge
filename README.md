@@ -10,10 +10,10 @@ parts list and build progress together in one offline app.
 [**Download Maker's Fridge**](https://github.com/dev-zetta/makersfridge/releases/latest) for
 Windows x64, macOS (Apple Silicon or Intel), or Linux x64.
 
-1. Download the app archive for your computer and **all `makersfridge-data-*.zip` files**
-   from the same release.
-2. Extract the app archive and the data ZIPs into the same folder.
-3. Open Maker's Fridge. The catalog works offline and needs no account.
+1. Download and extract the app archive for your computer.
+2. Open Maker's Fridge and select vendors to install, or skip setup and choose them later.
+3. For a full offline install, extract all `makersfridge-data-*.zip` packs from the release
+   beside the app.
 
 [Desktop installation and upgrades](docs/desktop.md)
 
@@ -28,6 +28,8 @@ Windows x64, macOS (Apple Silicon or Intel), or Linux x64.
   or prepare a submission for a future Maker's Fridge release.
 - **Bring your own catalog.** Import your products and CAD references from a catalog ZIP
   or a direct HTTPS link, then find them alongside the built-in products.
+- **Choose which vendors to install.** Download vendor product catalogs independently from
+  **Settings → Catalogs** on desktop and add available CAD files for offline use.
 - **Keep track of a build.** Save parts and quantities, add notes and checklists, and export
   a project ZIP with the list and available design files.
 

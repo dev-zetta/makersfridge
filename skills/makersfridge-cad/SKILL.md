@@ -1,9 +1,9 @@
 ---
 name: makersfridge-cad
-description: Find Maker's Fridge hardware, inspect exact variants and dimensions, export verified CAD reference files, or import user-selected CAD files into the Maker's Fridge model library. Use when designing around catalog parts, preparing a hardware BOM, or saving a CAD model to Maker's Fridge.
+description: Find Maker's Fridge hardware, download official vendor packs when a reference is missing locally, export verified CAD files, or import user-selected models into Maker's Fridge. Use when designing around catalog parts, preparing a hardware BOM, or saving a CAD model to Maker's Fridge.
 license: MIT
 metadata:
-  version: "1.5.0"
+  version: "1.7.0"
   requires-python: "3.10+"
 ---
 
@@ -25,10 +25,10 @@ link from the receipt. Publishing is a separate action in the app.
 ## Locate the catalog
 
 Use the archive checkout or portable catalog selected by the user or project.
-If its location is unknown, check the working project for a Maker's Fridge catalog
-or ask for its location. Use canonical product JSON for a checkout or the
-portable SQLite catalog with its matching assets. Keep private build progress in
-the app's user state.
+If its location is unknown, check the working project for a Maker's Fridge catalog.
+When a needed product or model is missing locally, [fetch its official vendor
+pack](references/catalog-workflow.md#download-a-vendor-catalog) into the skill cache
+and use that pack for lookup and export. Keep private build progress in the app.
 
 Follow the [catalog command guide](references/catalog-workflow.md) to run
 [the bundled helper](scripts/catalog.py) for search, inspection, and verified export.
@@ -59,9 +59,9 @@ Export only the chosen files to a new directory under the user's CAD project.
 The helper verifies SHA-256 and size while copying and records provenance, rights,
 and archive ancestry. Use the emitted `package_path` for the CAD handoff.
 
-If files are missing or are Git LFS pointers, report which references are unavailable
-and continue with the available metadata. A hydrated copy from the same archive
-snapshot can supply the files.
+When an asset is missing or is a Git LFS pointer, check the official vendor's
+offline pack for the exact part and asset before exporting. A pack may provide a
+source link only. Preserve that link and report any file still unavailable.
 
 ## Hand off to CAD
 

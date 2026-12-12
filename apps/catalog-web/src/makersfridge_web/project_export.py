@@ -12,7 +12,12 @@ from typing import Any, BinaryIO
 
 from makersfridge_web.catalog import catalog_version, product_detail
 from makersfridge_web.config import Settings
-from makersfridge_web.custom_catalogs import ASSET_MARKER, PRODUCT_ID_PREFIX, read_asset
+from makersfridge_web.custom_catalogs import (
+    ASSET_MARKER,
+    PRODUCT_ID_PREFIX,
+    VENDOR_ASSET_MARKER,
+    read_asset,
+)
 from makersfridge_web.parts import export_list
 from makersfridge_web.security import now
 
@@ -170,11 +175,17 @@ def build_project_archive(
                             continue
                         incoming = BytesIO(data)
                     else:
-                        source = (root / relative).resolve()
+                        asset_root = (
+                            settings.state_db.parent.resolve()
+                            if settings.local_mode
+                            and str(blob_path).startswith(VENDOR_ASSET_MARKER)
+                            else root
+                        )
+                        source = (asset_root / relative).resolve()
                         if (
                             relative.is_absolute()
                             or ".." in relative.parts
-                            or not source.is_relative_to(root)
+                            or not source.is_relative_to(asset_root)
                             or not source.is_file()
                         ):
                             entry["reason"] = "Local file is unavailable"

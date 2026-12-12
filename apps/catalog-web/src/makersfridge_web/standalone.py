@@ -76,10 +76,15 @@ def main() -> None:
     data_dir = args.data_dir.resolve()
     database = data_dir / "catalog.sqlite"
     assets = data_dir / "assets"
-    if not database.is_file() or not assets.is_dir():
-        parser.error(f"catalog.sqlite and assets/ were not found beside the app: {data_dir}")
+    reference = Path(__file__).with_name("catalog-reference.sqlite")
+    reference_only = not (database.is_file() and assets.is_dir())
+    if reference_only:
+        database = reference
+        if not database.is_file():
+            parser.error(f"No catalog data or built-in reference database was found in {data_dir}")
     try:
-        verify_installed_catalog(data_dir)
+        if not reference_only:
+            verify_installed_catalog(data_dir, match_application=not reference.is_file())
         catalog_version(database)
     except (ValueError, sqlite3.Error) as error:
         parser.error(str(error))
@@ -97,6 +102,7 @@ def main() -> None:
             secret_key=local_secret(state),
             secure_cookies=False,
             desktop_access=DesktopAccess(port=port, token=token),
+            desktop_reference_only=reference_only,
         )
         DesktopServer(
             uvicorn.Config(

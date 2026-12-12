@@ -97,9 +97,11 @@ Use `git lfs pull` to download the whole asset archive for a portable build.
 
 ## Portable standalone build
 
-Official downloads use a platform app plus shared ZIP data packs. Extract the app and
-all packs from the same release into one directory. New bundles include
-`catalog-manifest.json`; startup checks identify missing or mismatched data. See
+Official downloads include optional shared ZIP data packs for a complete offline install.
+Extract the app and all packs from the same release into one directory. Builds with
+**Settings → Catalogs** also start with just the app. Choose vendors at first launch or
+install them later. The complete offline packs include `catalog-manifest.json`, and
+startup checks verify their contents. See
 [the release guide](../../RELEASE.md) for installation, checksums, unsigned-build
 prompts, and acceptance. Local builds remain bundled unless `--layout split` is used.
 

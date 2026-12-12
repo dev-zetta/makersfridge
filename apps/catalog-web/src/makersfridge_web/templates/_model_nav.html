@@ -5,7 +5,7 @@
     <a href="/?region={{ global_region }}">Catalog</a>
     <a href="/lists">Parts lists</a>
     {% if local_mode %}
-      <span class="muted">Local app</span>
+      <a href="/settings/catalogs">Catalog settings</a>
     {% else %}
       <form method="post" action="/logout">
         <input type="hidden" name="csrf" value="{{ user.csrf_token }}">

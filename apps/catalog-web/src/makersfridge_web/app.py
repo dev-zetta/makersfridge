@@ -47,6 +47,7 @@ from makersfridge_web.custom_catalog_routes import custom_catalog_router
 from makersfridge_web.custom_catalogs import (
     ASSET_MARKER,
     PRODUCT_ID_PREFIX,
+    VENDOR_ASSET_MARKER,
     CustomCatalogError,
     catalog_for,
     read_asset,
@@ -72,6 +73,8 @@ from makersfridge_web.security import (
     verify_password,
 )
 from makersfridge_web.state import connect, migrate
+from makersfridge_web.vendor_catalog_routes import vendor_catalog_router
+from makersfridge_web.vendor_catalogs import hidden_vendors, installed_vendors, setup_complete
 
 PACKAGE = Path(__file__).parent
 REGION_COOKIE = "makersfridge_region"
@@ -282,11 +285,28 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     app.include_router(model_router(settings, templates, require_user, check_csrf))
     app.include_router(custom_catalog_router(settings, templates, require_user, check_csrf))
+    if settings.local_mode:
+        app.include_router(vendor_catalog_router(settings, templates, require_user, check_csrf))
+
+    reference_vendors = (
+        {str(entry["id"]) for entry in suppliers(settings.catalog_db)}
+        if settings.desktop_reference_only else set()
+    )
+
+    def excluded_suppliers() -> tuple[str, ...]:
+        if not settings.local_mode:
+            return ()
+        hidden = set(hidden_vendors(settings.state_db))
+        if reference_vendors:
+            installed = {vendor.id for vendor in installed_vendors(settings.state_db)}
+            hidden.update(reference_vendors - installed)
+        return tuple(sorted(hidden))
 
     async def user_catalog(user_id: str) -> Path:
         try:
             return await run_in_threadpool(
                 catalog_for, settings.catalog_db, settings.state_db, user_id,
+                include_vendors=settings.local_mode,
             )
         except (CustomCatalogError, OSError, sqlite3.Error) as error:
             raise HTTPException(503, "Catalog is unavailable") from error
@@ -347,6 +367,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             maximum_price=decimal_filter(maximum_price),
             view=view if view in {"grid", "list", "compact"} else "grid",
             page=page,
+            hidden_suppliers=excluded_suppliers(),
         )
         products, total = search_products(catalog_db, filters)
         return products, total, replace(filters, page=filters.bounded_page(total))
@@ -368,6 +389,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         page: int = 1,
         list_id: str = "",
     ) -> Any:
+        if settings.desktop_reference_only and not setup_complete(settings.state_db):
+            return RedirectResponse("/settings/catalogs?setup=1", status_code=303)
         region = selected_region(request, region)
         catalog_db = await user_catalog(str(user["id"]))
         try:
@@ -375,8 +398,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 catalog_db, q, category, supplier_id, region, availability, asset_kind, lifecycle,
                 min_price, max_price, view, page
             )
-            category_items = categories(catalog_db, region, supplier_id)
-            supplier_items = suppliers(catalog_db)
+            category_items = categories(catalog_db, region, supplier_id, filters.hidden_suppliers)
+            supplier_items = suppliers(catalog_db, filters.hidden_suppliers)
         except (FileNotFoundError, sqlite3.Error) as error:
             raise HTTPException(503, str(error)) from error
         editable_lists = [
@@ -508,7 +531,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             size = int(asset["size"])
             suffix = Path(str(asset["original_filename"])).suffix.casefold()
         else:
-            root = settings.root.resolve()
+            root = (
+                settings.state_db.parent
+                if settings.local_mode and blob_path.startswith(VENDOR_ASSET_MARKER)
+                else settings.root
+            ).resolve()
             path = (root / blob_path).resolve()
             if not path.is_relative_to(root) or not path.is_file():
                 raise HTTPException(404, "Asset blob is unavailable")
