@@ -514,20 +514,32 @@ document.querySelectorAll<HTMLButtonElement>(".preview-button").forEach((button)
 });
 
 const listSelector = document.querySelector<HTMLSelectElement>("#target-list");
+const sourceSelector = document.querySelector<HTMLSelectElement>("#target-price-source");
 const variantSelector = document.querySelector<HTMLSelectElement>("#target-variant");
 const addForm = document.querySelector<HTMLFormElement>("#add-to-list");
 function selectList(): void {
-  if (!listSelector || !variantSelector || !addForm) return;
-  const selected = listSelector.selectedOptions[0];
-  const region = selected?.dataset.region;
+  if (!listSelector || !addForm) return;
   addForm.action = `/lists/${listSelector.value}/items`;
-  for (const option of variantSelector.options) {
+}
+
+function selectSource(): void {
+  if (!sourceSelector || !variantSelector) return;
+  const region = sourceSelector.value;
+  const options = Array.from(variantSelector.options);
+  const regionalVariants = new Set(
+    options.filter((option) => option.dataset.region === region).map((option) => option.value),
+  );
+  for (const option of options) {
+    const optionRegion = option.dataset.region;
     option.hidden = Boolean(
-      option.dataset.region && option.dataset.region !== "global" && option.dataset.region !== region,
+      optionRegion && optionRegion !== region &&
+      (optionRegion !== "global" || regionalVariants.has(option.value)),
     );
     option.disabled = option.hidden;
   }
   if (variantSelector.selectedOptions[0]?.hidden) variantSelector.value = "";
 }
 listSelector?.addEventListener("change", selectList);
+sourceSelector?.addEventListener("change", selectSource);
 selectList();
+selectSource();

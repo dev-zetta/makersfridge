@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_region_switcher.html" import region_switcher with context %}
+{% from "_part_price_source.html" import part_price_source, part_destination with context %}
 {% block body_class %}catalog-page{% endblock %}
 {% block shell %}
 <header class="topbar">
@@ -10,7 +11,7 @@
     </a>
     {{ region_switcher() }}
   </div>
-  <nav aria-label="Account navigation">{{ theme_switcher() }}{% if local_mode %}<a href="/settings/catalogs">Catalog settings</a>{% else %}<a href="/custom-catalogs">Custom catalogs</a>{% endif %}<a href="/models">Model library</a><a href="/lists">Parts lists</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
+  <nav aria-label="Account navigation">{{ theme_switcher() }}{% if local_mode %}<a href="/settings/catalogs">Catalog settings</a>{% else %}<a href="/custom-catalogs">Custom catalogs</a>{% endif %}<a href="/models">Model library</a><a href="/lists">Parts lists</a><a href="/projects">Projects</a>{% if local_mode %}<span class="muted">Local app</span>{% else %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ user.csrf_token }}"><button class="link-button">Sign out</button></form>{% endif %}</nav>
 </header>
 <main class="layout" id="catalog-layout" data-private-product-prefix="{{ private_product_prefix }}">
   <aside class="filters" aria-label="Catalog filters">
@@ -44,7 +45,7 @@
       <article class="product-card">
         {% set image_url = '/assets/' ~ product.id ~ '/' ~ product.image_id if product.image_id else '/vendor-photos/' ~ product.id ~ '/' ~ product.source_photo_id if product.source_photo_id else '' %}
         <label class="product-selector"><input type="checkbox" value="{{ product.id }}" data-product-select data-product-name="{{ product.name }}" data-product-price="{{ product.price or '' }}" data-product-currency="{{ product.currency or '' }}" data-product-image="{{ image_url }}"><span>Select <span class="sr-only">{{ product.name }}</span></span></label>
-        <a href="/products/{{ product.id }}?region={{ filters.region }}&amp;return_to={{ catalog_return_url|urlencode }}">
+        <a href="/products/{{ product.id }}?region={{ filters.region }}&amp;return_to={{ catalog_return_url|urlencode }}{% if target_list_id %}&amp;list_id={{ target_list_id }}{% endif %}">
           <div class="product-media">
             {% if image_url %}<img loading="lazy" decoding="async" src="{{ image_url }}" alt="{{ product.name }}" data-image-fallback><div class="image-placeholder" hidden><span aria-hidden="true">◇</span><span>Image unavailable</span></div>{% else %}<div class="image-placeholder"><span aria-hidden="true">◇</span><span>No product photo</span></div>{% endif %}
           </div>
@@ -68,8 +69,14 @@
   <form method="post" action="/selection/add" id="catalog-selection-form" class="selection-form">
     <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
     <div id="selection-hidden-inputs"></div>
-    <label>Parts list<select name="list_id" id="selection-list" required>{% for list in editable_lists %}<option value="{{ list.id }}" data-region="{{ list.region }}" {% if target_list_id == list.id %}selected{% endif %}>{{ list.name }} ({{ list.region|upper }}, {{ list.item_count }} items)</option>{% endfor %}<option value="__new__" {% if not editable_lists %}selected{% endif %}>Create a new list…</option></select></label>
-    <div class="new-list-fields" id="new-list-fields" {% if editable_lists %}hidden{% endif %}><label>New list name<input name="list_name" id="selection-list-name" maxlength="120" placeholder="e.g. Robot arm prototype"></label><label>Store region<select name="region">{% for value, label in [('us','USA'),('eu','EU'),('uk','UK'),('ca','Canada'),('au','Australia'),('jp','Japan'),('kr','Korea'),('asia','Asia')] %}<option value="{{ value }}" {% if filters.region == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label></div>
+    <label>Parts list or project
+      <select name="list_id" id="selection-list" required>
+        {% for list in editable_lists %}<option value="{{ list.id }}" {% if target_list_id == list.id %}selected{% endif %}>{{ part_destination(list) }} · {{ list.item_count }} items</option>{% endfor %}
+        <option value="__new__" {% if not editable_lists %}selected{% endif %}>Create a new list…</option>
+      </select>
+    </label>
+    <div id="new-list-fields" {% if editable_lists %}hidden{% endif %}><label>New list name<input name="list_name" id="selection-list-name" maxlength="120" placeholder="e.g. Robot arm prototype"></label></div>
+    {{ part_price_source("selection-price-source") }}
     <label>Quantity for each product<input type="number" name="quantity" min="1" max="100000" value="1" required></label>
     <div class="selection-form-actions"><button type="button" class="link-button selection-clear" id="selection-clear">Clear selection</button><button type="submit" id="selection-submit" disabled>Add selected products</button></div>
   </form>

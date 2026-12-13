@@ -33,7 +33,7 @@ protections enabled.
 
 Close the app and back up its user data before upgrading. Extract the new release into a
 fresh folder and keep your previous app and data packs until you've checked your saved lists
-and models. Lists, build progress, and imported CAD files live in the OS user's application
+and models. Projects, lists, build progress, and imported CAD files live in the OS user's application
 data. Back up the entire profile to include installed vendor catalogs and downloads.
 Close the app before restoring a backup.
 

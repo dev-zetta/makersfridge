@@ -1,0 +1,14 @@
+{% macro part_price_source(id) -%}
+<label>Price source
+  <select name="source_region" id="{{ id }}">
+    <option value="global">No regional store</option>
+    {% for value, label in global_region_options if value != "global" %}
+    <option value="{{ value }}">{{ label }}</option>
+    {% endfor %}
+  </select>
+</label>
+{%- endmacro %}
+
+{% macro part_destination(list) -%}
+{{ list.project_name ~ ' (project)' if list.project_name else list.name }}
+{%- endmacro %}

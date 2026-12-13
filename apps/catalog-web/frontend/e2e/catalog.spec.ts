@@ -347,44 +347,56 @@ test("fits mobile screens and keeps filters accessible", async ({ page }) => {
   await expect(page.locator("#filter-panel")).toBeVisible();
 });
 
-test("creates a regional parts list", async ({ page }) => {
+test("creates a parts list without choosing a region", async ({ page }) => {
   await page.getByRole("link", { name: "Parts lists" }).click();
   await page.getByLabel("Name").fill("Browser test BOM");
-  await page.getByLabel("Store region").selectOption("eu");
+  await expect(page.getByLabel("Store region", { exact: true })).toHaveCount(0);
   await page.getByRole("button", { name: "Create list" }).click();
   await expect(page.getByRole("heading", { name: "Browser test BOM" })).toBeVisible();
   await expect(page.getByText("Taxes, shipping, and currency conversion are not included.")).toBeVisible();
 });
 
-test("offers variants from the destination list’s region", async ({ page }) => {
+test("adds variants from two price sources to the same parts list", async ({ page }) => {
   await page.goto("/lists");
   await page.getByLabel("Name", { exact: true }).fill("Cross-region destination");
-  await page.getByLabel("Store region").selectOption("eu");
   await page.getByRole("button", { name: "Create list" }).click();
+  const listPath = new URL(page.url()).pathname;
   await expect(page.getByRole("heading", { name: "Cross-region destination" })).toBeVisible();
 
   await page.goto("/products/bb001-compression-spring?region=us");
   await expect(page.getByRole("heading", { name: "USA variants and pricing" })).toBeVisible();
-  await page.getByLabel("Add to list").selectOption({ label: "Cross-region destination (EU)" });
+  await page.getByLabel("Add to list or project").selectOption({ label: "Cross-region destination" });
+  const source = page.getByRole("combobox", { name: "Price source", exact: true });
+  await expect(source).toHaveValue("global");
   const variants = page.getByRole("combobox", { name: "Variant", exact: true });
   const euOption = variants.locator('option[data-region="eu"]').first();
+  await expect(euOption).toHaveJSProperty("disabled", true);
+  await source.selectOption("eu");
   await expect(euOption).toHaveJSProperty("disabled", false);
   await expect(variants.locator('option[data-region="us"]').first()).toHaveJSProperty(
     "disabled", true,
   );
-  const euVariant = (await euOption.getAttribute("value"))!;
-  await variants.selectOption(euVariant);
+  await variants.selectOption({ label: await euOption.innerText() });
   await page.getByRole("button", { name: "Add item" }).click();
   await expect(page.getByRole("heading", { name: "Cross-region destination" })).toBeVisible();
-  await expect(page.locator(".line-item")).toContainText(euVariant);
+  await expect(page.locator('.line-item a[href$="region=eu"]')).toHaveCount(1);
+
+  await page.goto(`/products/bb001-compression-spring?region=eu&list_id=${listPath.split("/").pop()}`);
+  await source.selectOption("us");
+  const usOption = variants.locator('option[data-region="us"]').first();
+  await expect(usOption).toHaveJSProperty("disabled", false);
+  await variants.selectOption({ label: await usOption.innerText() });
+  await page.getByRole("button", { name: "Add item" }).click();
+  await expect(page.locator(".line-item")).toHaveCount(2);
+  await expect(page.locator('.line-item a[href$="region=us"]')).toHaveCount(1);
 });
 
 test("saves build progress across reloads and exports a project ZIP", async ({ page }) => {
   await page.locator("[data-product-select]").first().check();
   await page.getByRole("button", { name: /Selected 1/ }).click();
-  await page.getByLabel("Parts list").selectOption("__new__");
+  await page.getByLabel("Parts list or project").selectOption("__new__");
   await page.getByLabel("New list name").fill("Build progress browser test");
-  await page.getByLabel("Store region").selectOption("eu");
+  await page.getByLabel("Price source").selectOption("eu");
   await page.getByLabel("Quantity for each product").fill("3");
   await page.getByRole("button", { name: "Add selected products" }).click();
   await page.getByLabel("Build status").selectOption("in_progress");
@@ -423,7 +435,6 @@ test("saves build progress across reloads and exports a project ZIP", async ({ p
 test("keeps the add-to-list form inside a narrow product card", async ({ page }) => {
   await page.getByRole("link", { name: "Parts lists" }).click();
   await page.getByLabel("Name").fill("Responsive product form");
-  await page.getByLabel("Store region").selectOption("us");
   await page.getByRole("button", { name: "Create list" }).click();
   await page.setViewportSize({ width: 1365, height: 768 });
   await page.goto("/products/clock-components-kit-011");
@@ -474,13 +485,61 @@ test("selects filtered catalog products into a new parts list", async ({ page })
   await page.locator("[data-product-select]").first().check();
   await page.getByRole("button", { name: /Selected 1/ }).click();
   await expect(page.getByRole("heading", { name: "Selected hardware" })).toBeVisible();
-  await page.getByLabel("Parts list").selectOption("__new__");
+  await page.getByLabel("Parts list or project").selectOption("__new__");
   await page.getByLabel("New list name").fill("Catalog picker BOM");
-  await page.getByLabel("Store region").selectOption("us");
+  await expect(page.getByLabel("Price source")).toHaveValue("global");
   await page.getByRole("button", { name: "Add selected products" }).click();
   await expect(page.getByRole("heading", { name: "Catalog picker BOM" })).toBeVisible();
   await expect(page.locator(".line-item")).toHaveCount(1);
+  await expect(page.locator(".line-item")).toContainText("No regional store");
   await expect(page.getByRole("link", { name: "Browse and select products" })).toBeVisible();
+});
+
+test("tracks a maker project with a live catalog parts list", async ({ page }) => {
+  await page.getByRole("link", { name: "Projects", exact: true }).click();
+  await page.getByLabel("Name", { exact: true }).fill("Printer enclosure");
+  await page.getByLabel("Description").fill("Fit a controller and check cable clearance.");
+  await page.getByRole("button", { name: "Create project" }).click();
+  const projectPath = new URL(page.url()).pathname;
+  await expect(page.getByRole("heading", { name: "Printer enclosure" })).toBeVisible();
+  await page.getByText("Edit project details", { exact: true }).click();
+  await page.getByLabel("Private notes").fill("Measure the cable bend radius.");
+  await page.getByLabel("Printer", { exact: true }).fill("Prusa MK4");
+  await page.getByLabel("Material", { exact: true }).fill("PETG");
+  await page.getByLabel("Reference links").fill("https://example.com/design");
+  await page.getByRole("button", { name: "Save project" }).click();
+
+  await page.getByRole("link", { name: "Add parts from catalog" }).click();
+  await page.locator("[data-product-select]").first().check();
+  await page.getByRole("button", { name: /Selected 1/ }).click();
+  await expect(page.getByLabel("Parts list or project").locator("option:checked"))
+    .toContainText("Printer enclosure (project)");
+  await page.getByRole("button", { name: "Add selected products" }).click();
+  const listPath = new URL(page.url()).pathname;
+  await page.getByRole("link", { name: "Back to project" }).click();
+  await expect(page).toHaveURL(new RegExp(`${projectPath}$`));
+  await expect(page.locator(".line-item")).toHaveCount(1);
+  await page.getByLabel("Build status").selectOption("in_progress");
+  await page.getByRole("button", { name: "Save build" }).click();
+  await expect(page).toHaveURL(new RegExp(`${projectPath}#build-progress$`));
+  await page.getByLabel("New build step").fill("Check enclosure fit");
+  await page.getByRole("button", { name: "Add step" }).click();
+  await page.getByRole("button", { name: "Mark done: Check enclosure fit" }).click();
+  await page.reload();
+  await expect(page.getByRole("paragraph").filter({ hasText: "Measure the cable bend radius." }))
+    .toBeVisible();
+  await expect(page.getByText("Prusa MK4", { exact: true })).toBeVisible();
+  await expect(page.getByText("PETG", { exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "https://example.com/design" })).toBeVisible();
+  await expect(page.getByLabel("Build status")).toHaveValue("in_progress");
+  await expect(page.getByRole("button", { name: "Reopen: Check enclosure fit" })).toBeVisible();
+
+  await page.getByText("Delete project", { exact: true }).click();
+  await page.getByRole("button", { name: "Delete project details" }).click();
+  await expect(page.getByRole("heading", { name: "Projects", exact: true })).toBeVisible();
+  await page.goto(listPath);
+  await expect(page.locator(".line-item")).toHaveCount(1);
+  await expect(page.getByRole("button", { name: "Reopen: Check enclosure fit" })).toBeVisible();
 });
 
 test("selection drawer keeps keyboard focus and restores it when closed", async ({ page }) => {
@@ -490,7 +549,7 @@ test("selection drawer keeps keyboard focus and restores it when closed", async 
   const drawer = page.getByRole("dialog", { name: "Selected hardware" });
   await expect(drawer.getByRole("button", { name: "Close parts selection" })).toBeFocused();
   await page.keyboard.press("Tab");
-  const list = drawer.getByLabel("Parts list");
+  const list = drawer.getByLabel("Parts list or project");
   await expect(list).toBeFocused();
   await page.locator("#selection-open").evaluate((element: HTMLButtonElement) => element.focus());
   await expect(list).toBeFocused();

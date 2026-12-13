@@ -30,8 +30,9 @@ Windows x64, macOS (Apple Silicon or Intel), or Linux x64.
   or a direct HTTPS link, then find them alongside the built-in products.
 - **Choose which vendors to install.** Download vendor product catalogs independently from
   **Settings → Catalogs** on desktop and add available CAD files for offline use.
-- **Keep track of a build.** Save parts and quantities, add notes and checklists, and export
-  a project ZIP with the list and available design files.
+- **Keep track of a build.** Start a project with a parts list that can include multiple
+  stores. Save printer and material details, reference links, notes, and checklist progress.
+  Export the parts list and available design files as a ZIP.
 
 ![Maker's Fridge catalog showing the USA region, supplier filters, and product cards](docs/images/catalog-gallery.png)
 

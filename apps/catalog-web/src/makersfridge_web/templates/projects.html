@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Projects · Maker's Fridge{% endblock %}
+{% block body_class %}catalog-page{% endblock %}
+{% block shell %}
+{% include "_model_nav.html" %}
+<main class="model-library" id="projects">
+  <section class="model-results" aria-labelledby="projects-title">
+    <h1 id="projects-title">Projects</h1>
+    <div class="list-grid">
+      {% for project in projects %}
+      <a class="list-card model-card" href="/projects/{{ project.id }}">
+        <h2>{{ project.name }}</h2>
+        <p class="muted">{{ build_statuses[project.build_status] }} · {{ project.list_name }}</p>
+        {% if project.description %}<p class="clamp">{{ project.description }}</p>{% endif %}
+      </a>
+      {% else %}
+      <p class="muted">Create a project to organize parts and track a build.</p>
+      {% endfor %}
+    </div>
+  </section>
+  <aside class="model-panel" id="new-project" aria-labelledby="new-project-title">
+    <h2 id="new-project-title">New project</h2>
+    {% if error %}<p class="warning" role="alert">{{ error }}</p>{% endif %}
+    <form method="post" action="/projects">
+      <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+      <label>Name <input name="name" maxlength="120" value="{{ draft.name if draft else '' }}" required></label>
+      <label>Description <textarea name="description" rows="3" maxlength="4000">{{ draft.description if draft else '' }}</textarea></label>
+      {% if available_lists %}
+      <label>Parts list
+        <select name="list_id">
+          <option value="">Create an empty parts list</option>
+          {% for list in available_lists %}
+          <option value="{{ list.id }}"{% if list.id == (draft.list_id if draft else initial_list_id) %} selected{% endif %}>{{ list.name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      {% endif %}
+      <button type="submit">Create project</button>
+    </form>
+  </aside>
+</main>
+{% endblock %}

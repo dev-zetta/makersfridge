@@ -249,7 +249,6 @@ button:hover { border-color: var(--primary-strong); background: var(--primary-st
 .selection-remove { width: 2.25rem; min-height: 2.25rem; padding: 0; border-color: transparent; background: transparent; color: var(--muted); font-size: 1.3rem; }
 .selection-remove:hover { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
 .selection-form { max-height: 48dvh; overflow-y: auto; padding: 1.2rem; border-top: 1px solid var(--line); background: var(--surface-muted); }
-.new-list-fields { display: grid; grid-template-columns: 1fr 9rem; gap: .65rem; }
 .selection-form-actions { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
 .selection-form-actions .link-button { color: var(--danger); }
 .selection-form button:disabled, #model-rotation:disabled { border-color: var(--line); background: var(--surface-inset); color: var(--muted); cursor: not-allowed; }
@@ -300,14 +299,10 @@ button:hover { border-color: var(--primary-strong); background: var(--primary-st
 .fact-list { display: grid; grid-template-columns: minmax(8rem, .7fr) minmax(0, 1.5fr); gap: .55rem 1rem; }
 dt { font-weight: 700; }
 dd { min-width: 0; margin: 0; overflow-wrap: anywhere; }
-.add-to-list { display: grid; width: 100%; min-width: 0; grid-template-columns: minmax(7rem, .8fr) minmax(10rem, 2fr) minmax(4.5rem, .45fr) max-content; align-items: end; margin-top: 1.25rem; padding: 1rem; border-radius: .5rem; background: var(--primary-soft); }
+.add-to-list { display: grid; width: 100%; min-width: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; margin-top: 1.25rem; padding: 1rem; border-radius: .5rem; background: var(--primary-soft); }
 .add-to-list label, .add-to-list select, .add-to-list input { min-width: 0; max-width: 100%; }
 .add-to-list select, .add-to-list input { width: 100%; }
-
-@container (max-width: 42rem) {
-  .add-to-list { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .add-to-list button { justify-self: start; }
-}
+.add-to-list button { justify-self: start; }
 
 @container (max-width: 27rem) {
   .add-to-list { grid-template-columns: minmax(0, 1fr); }
@@ -439,6 +434,7 @@ dialog::backdrop { background: var(--scrim); }
 .inline-form { display: inline-flex; margin-left: 1rem; }
 .line-item { display: grid; grid-template-columns: 5rem 1fr minmax(15rem, auto); align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
 .line-item img { width: 5rem; aspect-ratio: 1; object-fit: contain; }
+.line-item > div:first-child { grid-column: 1 / 3; }
 .line-item h3 { margin: 0; }
 .line-item form { display: flex; align-items: end; }
 .line-item mark, .line-item .error { display: block; width: fit-content; margin-top: .25rem; }
@@ -450,6 +446,7 @@ dialog::backdrop { background: var(--scrim); }
 .build-progress { grid-column: 1 / -1; scroll-margin-top: 5rem; }
 .build-progress progress { width: 100%; height: .8rem; accent-color: var(--success); }
 .build-form { grid-template-columns: minmax(10rem, 1fr) 3fr auto; align-items: end; margin-block: 1rem; }
+.build-form > small { grid-column: 1 / -1; }
 .build-notes { white-space: pre-wrap; }
 .build-steps { display: grid; gap: .5rem; padding-left: 1.5rem; scroll-margin-top: 5rem; }
 .build-steps li { padding: .6rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
@@ -483,7 +480,6 @@ dialog::backdrop { background: var(--scrim); }
   .layout { grid-template-columns: minmax(15rem, 17rem) minmax(0, 1fr); }
   .view-label { display: none; }
   .product-detail { grid-template-columns: 1fr 1fr; }
-  .add-to-list { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 50rem) {
@@ -515,7 +511,6 @@ dialog::backdrop { background: var(--scrim); }
   .view-switcher > span { display: none; }
   .view-option { padding-inline: .5rem; }
   .selection-drawer { width: 100%; }
-  .new-list-fields { grid-template-columns: 1fr; }
   .view-list .product-card > a { grid-template-columns: 7rem minmax(0, 1fr); }
   .view-list .product-media { min-height: 8rem; }
   .view-list .card-body { min-height: 8rem; padding: .75rem; }
@@ -536,3 +531,19 @@ dialog::backdrop { background: var(--scrim); }
 }
 
 .supplier-label { font-size: .78rem; color: var(--muted); margin: 0 0 .4rem; }
+
+.project-page h1 { margin-top: 0; }
+.project-management { grid-column: 1 / -1; }
+.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+.project-text { white-space: pre-wrap; max-width: 70ch; }
+.project-facts { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
+.project-facts div { min-width: 0; overflow-wrap: anywhere; }
+.project-facts dt { color: var(--muted); }
+.project-facts dd { margin: 0; font-weight: 600; }
+.project-links { padding-inline-start: 1.25rem; overflow-wrap: anywhere; }
+.project-editor { margin-top: 1.25rem; }
+.project-page summary { cursor: pointer; font-weight: 600; }
+.project-page details form { max-width: 42rem; margin-top: 1rem; }
+.project-page details button { justify-self: start; }
+.project-field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .9rem; }
+.project-field-row input { min-width: 0; width: 100%; }

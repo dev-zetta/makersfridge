@@ -1,0 +1,36 @@
+<section class="list-items"><h2>Selected hardware</h2>
+  {% for item in list['items'] %}
+  <article class="line-item" id="item-{{ item.id }}">
+    {% if item.image_id %}<img loading="lazy" src="/assets/{{ item.product_id }}/{{ item.image_id }}" alt="">{% endif %}
+    <div>
+      <a href="/products/{{ item.product_id }}?region={{ item.source_region }}"><h3>{{ item.name }}</h3></a>
+      {% set source = 'No regional store' if item.source_region == 'global' else dict(global_region_options).get(item.source_region, item.source_region|upper) %}
+      <p>
+        {{ item.variant_id or 'Default offer' }} · {{ source }} · {{ item.current_price or 'Price unknown' }} {{ item.current_currency or '' }}
+        {% if item.price_changed %}<mark>Price changed from {{ item.captured_price }} {{ item.captured_currency }}</mark>{% endif %}
+        {% if item.current_available == false %}<span class="error">Unavailable</span>{% endif %}
+      </p>
+    </div>
+    {% if list.role != 'viewer' %}
+    <div class="item-controls">
+      <form method="post" action="/lists/{{ list.id }}/items/{{ item.id }}">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        {% if project_return_id %}<input type="hidden" name="project_id" value="{{ project_return_id }}">{% endif %}
+        <label>Qty <input type="number" name="quantity" min="1" max="100000" value="{{ item.quantity }}"></label>
+        <label>Notes <input name="notes" value="{{ item.notes }}"></label>
+        <button>Update</button><button class="danger" name="remove" value="true">Remove</button>
+      </form>
+      <form method="post" action="/lists/{{ list.id }}/items/{{ item.id }}/progress" class="item-progress-form">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        {% if project_return_id %}<input type="hidden" name="project_id" value="{{ project_return_id }}">{% endif %}
+        <label>Completed quantity<span class="sr-only"> for {{ item.name }}</span>
+          <input type="number" name="completed_quantity" min="0" max="{{ item.quantity }}" value="{{ item.completed_quantity }}">
+        </label>
+        <span class="muted">of {{ item.quantity }}</span>
+        <button class="secondary-button">Save progress</button>
+      </form>
+    </div>
+    {% else %}<p><strong>× {{ item.quantity }}</strong><br>{{ item.completed_quantity }} completed</p>{% endif %}
+  </article>
+  {% else %}<p>No selected hardware yet. Browse the catalog and select products with the checkboxes.</p>{% endfor %}
+</section>
