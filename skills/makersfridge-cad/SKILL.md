@@ -3,7 +3,7 @@ name: makersfridge-cad
 description: Find Maker's Fridge hardware, download official vendor packs when a reference is missing locally, export verified CAD files, or import user-selected models into Maker's Fridge. Use when designing around catalog parts, preparing a hardware BOM, or saving a CAD model to Maker's Fridge.
 license: MIT
 metadata:
-  version: "1.7.0"
+  version: "1.8.0"
   requires-python: "3.10+"
 ---
 
