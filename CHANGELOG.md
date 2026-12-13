@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.7.2
+
+- Use copy-on-write reflinks on Linux filesystems that support them when materializing portable catalog assets for standalone builds.
+- Add portable cross-agent workspace configuration, multi-machine project guidance, and consolidated SkillSpector audit records.
+
 ## v1.7.1
 
 - Show product photo previews from reviewed vendor sources in the desktop catalog and product gallery.

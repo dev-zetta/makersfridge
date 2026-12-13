@@ -1,4 +1,10 @@
-# Maker's Fridge v1.7.1
+# Maker's Fridge v1.7.2
+
+Portable catalog builds now use copy-on-write reflinks on Linux CoW filesystems when
+materializing asset trees, avoiding redundant multi-gigabyte disk writes during local
+standalone packaging. The repository also includes cross-agent workspace discovery
+(`.agents/skills.json`), portable MCP setup guidance, and consolidated SkillSpector
+audit records.
 
 The desktop catalog displays product photos from reviewed vendor sources on cards and
 in product galleries. After a successful load, the preview stays in the app profile and
@@ -48,7 +54,7 @@ Choose the app archive for Linux x64, Windows x64, macOS Intel, or macOS Apple S
 Verify it against `SHA256SUMS.txt`, extract it, and launch the app. You can start offline
 and choose vendors later. The desktop app needs no Python, Node.js, Docker, or account.
 
-For a complete offline catalog, download every `makersfridge-data-1.7.1-*.zip` pack and
+For a complete offline catalog, download every `makersfridge-data-1.7.2-*.zip` pack and
 extract them beside the app. Keep the packs together so `catalog.sqlite`,
 `catalog-manifest.json`, and `assets/` resolve from that directory. On Windows prefer a
 short path such as `C:\MakersFridge`. Startup verifies the archived files and can take up
@@ -96,7 +102,7 @@ unpublished release candidate**. Supply the earlier stable release tag that veri
 the catalog with a complete scan. The workflow compares the current snapshot with
 that release's tag, manifest, original scan evidence, and checksummed build records.
 The draft records the source release and original scan date. Any change to the catalog
-source files requires fresh acceptance. For v1.7.1 the original scan evidence comes from `v1.5.0`.
+source files requires fresh acceptance. For v1.7.2 the original scan evidence comes from `v1.5.0`.
 
 ### Accept a refreshed catalog
 
@@ -131,7 +137,7 @@ catalog changes cannot use this exception. Commit generated data and its accepta
 separately from source changes.
 
 Push the reviewed commit and run **Prepare unpublished release candidate**, version
-`1.7.1`, on that commit. Rerun the same tag on the same commit to update its draft.
+`1.7.2`, on that commit. Rerun the same tag on the same commit to update its draft.
 Use a new version for a different commit or a new release. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
 Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)

@@ -6,7 +6,7 @@ on:
       version:
         description: Version matching all package metadata (without v)
         type: string
-        default: "1.7.1"
+        default: "1.7.2"
         required: true
       catalog_reuse_from:
         description: Earlier published tag for an unchanged catalog
