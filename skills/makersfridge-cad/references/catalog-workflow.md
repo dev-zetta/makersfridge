@@ -24,6 +24,13 @@ the app to publish to that installation or use the app's upstream submission
 workflow. Each code can authorize one import. If the connection fails without a
 receipt, check **My models** before trying again.
 
+When adding a mechanical reference for physical hardware to the product catalog,
+include the CAD file and a clear photo in the same custom catalog product record.
+Choose a manufacturer or retailer image of the matching variant and record its
+source URL and rights. Label the photo as representative if the exact board or
+part cannot be verified. Import the ZIP through **Catalog settings**, then check
+that the product card shows the photo and the product page offers the CAD file.
+
 ## Catalog layouts
 
 | Input to `--catalog` | Metadata source | Asset base |
@@ -53,11 +60,12 @@ python "$SKILL_DIR/scripts/catalog.py" fetch-vendor freecad-library
 python "$SKILL_DIR/scripts/catalog.py" fetch-vendor freecad-library --assets
 ```
 
-The first command reports metadata and optional asset sizes. Pass the fetch receipt's
-`catalog` path as `--catalog` to `search`, `show`, and `export`. Packs are verified
-against the official registry, and their product IDs remain stable. Downloads use a
-persistent cache separate from the desktop app. Set `--cache` to choose another
-directory. Cached catalogs work offline through the existing `--catalog` commands.
+The first command reports catalog version numbers, changelogs, and download sizes.
+Pass the fetch receipt's `catalog` path as `--catalog` to `search`, `show`, and
+`export`. Packs are verified against the official registry, and their product IDs remain
+stable. Downloads use a persistent cache separate from the desktop app. Set
+`--cache` to choose another directory. Cached catalogs work offline through the
+existing `--catalog` commands.
 
 After fetching assets, check `show` again for the exact product, variant, and model
 ID. The public catalog includes source links when files cannot be redistributed.

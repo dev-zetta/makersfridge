@@ -23,6 +23,7 @@ from urllib.parse import urljoin, urlsplit
 
 RELEASE_PATH = "/dev-zetta/makersfridge-catalogs/releases"
 REGISTRY_URL = f"https://github.com{RELEASE_PATH}/latest/download/vendor-registry.json"
+NUMBERED_REGISTRY_URL = f"https://github.com{RELEASE_PATH}/latest/download/vendor-registry-v2.json"
 ASSET_HOSTS = {"release-assets.githubusercontent.com", "objects.githubusercontent.com"}
 VERSIONED_RELEASE = re.compile(rf"{RELEASE_PATH}/download/[a-zA-Z0-9][a-zA-Z0-9._-]*/[^/]+")
 STABLE_ID = r"[a-z0-9][a-z0-9-]{2,127}"
@@ -50,6 +51,10 @@ class VendorDownloadError(ValueError):
     """The official vendor catalog could not be downloaded or verified."""
 
 
+class _DownloadNotFound(VendorDownloadError):
+    """The requested official release asset is absent."""
+
+
 @dataclass(frozen=True)
 class Pack:
     url: str
@@ -61,17 +66,28 @@ class Pack:
 class Vendor:
     id: str
     name: str
-    version: str
+    version: int | str
+    content_id: str
     product_count: int
     metadata: Pack
     assets: tuple[Pack, ...]
+    changelog: tuple[dict[str, Any], ...]
 
-    def summary(self) -> dict[str, Any]:
+    def cache_summary(self) -> dict[str, Any]:
+        # Keep the original receipt format so previously downloaded packs stay reusable.
         return {
-            "id": self.id, "name": self.name, "version": self.version,
+            "id": self.id, "name": self.name, "version": self.content_id,
             "product_count": self.product_count, "metadata_bytes": self.metadata.size,
             "asset_bytes": sum(pack.size for pack in self.assets),
         }
+
+    def summary(self) -> dict[str, Any]:
+        result = self.cache_summary()
+        if isinstance(self.version, int):
+            result.update(
+                version=self.version, content_id=self.content_id, changelog=list(self.changelog),
+            )
+        return result
 
 
 def _official_release_url(value: str) -> bool:
@@ -93,7 +109,7 @@ def _official_target(url: str) -> tuple[str, str]:
     except ValueError as error:
         raise VendorDownloadError("Invalid official download URL") from error
     if not (
-        url == REGISTRY_URL or _official_release_url(url) or (
+        url in {REGISTRY_URL, NUMBERED_REGISTRY_URL} or _official_release_url(url) or (
             parts.scheme == "https" and parts.netloc in ASSET_HOSTS and not parts.fragment
             and parts.path.startswith("/github-production-release-asset/")
         )
@@ -119,6 +135,8 @@ def _response(url: str) -> Iterator[http.client.HTTPResponse]:
                     raise VendorDownloadError("GitHub returned a redirect with no location")
                 url = urljoin(url, location)
                 continue
+            if response.status == 404:
+                raise _DownloadNotFound("GitHub vendor download failed (HTTP 404)")
             if response.status != 200 or response.getheader("Content-Encoding", "identity") not in {
                 "identity", "",
             }:
@@ -156,14 +174,50 @@ def _pack(record: Any, filename: str, limit: int) -> Pack:
     return Pack(url, size, digest)
 
 
-def _registry() -> dict[str, Vendor]:
-    with _response(REGISTRY_URL) as response:
+def _read_registry(url: str) -> dict[str, Any]:
+    with _response(url) as response:
         raw = response.read(MAX_REGISTRY + 1)
     if len(raw) > MAX_REGISTRY:
         raise VendorDownloadError("The official vendor registry is too large")
-    registry = _object(raw)
+    return _object(raw)
+
+
+def _changelog(changes: Any, version: int, content_id: str) -> tuple[dict[str, Any], ...]:
+    if not isinstance(changes, list) or not changes:
+        raise VendorDownloadError("The numbered vendor catalog is missing its changelog")
+    previous_version = version + 1
+    entries = []
+    for change in changes:
+        if not isinstance(change, dict):
+            raise VendorDownloadError("Invalid vendor changelog entry")
+        number, summary, digest = (
+            change.get("version"), change.get("summary"), change.get("content_id"),
+        )
+        if (
+            type(number) is not int or not 1 <= number < previous_version
+            or not isinstance(summary, str) or not summary.strip() or not summary.isprintable()
+            or not isinstance(digest, str) or not re.fullmatch(DIGEST, digest)
+        ):
+            raise VendorDownloadError("Invalid vendor changelog entry")
+        entries.append({"version": number, "content_id": digest, "summary": summary})
+        previous_version = number
+    if entries[0]["version"] != version or entries[0]["content_id"] != content_id:
+        raise VendorDownloadError("Vendor changelog is missing the current version")
+    return tuple(entries)
+
+
+def _registry() -> dict[str, Vendor]:
+    try:
+        registry = _read_registry(NUMBERED_REGISTRY_URL)
+        schema = 2
+    except _DownloadNotFound:
+        registry = _read_registry(REGISTRY_URL)
+        schema = 1
     entries = registry.get("vendors")
-    if registry.get("schema_version") != 1 or not isinstance(entries, list) or len(entries) > 512:
+    if (
+        type(registry.get("schema_version")) is not int or registry["schema_version"] != schema
+        or not isinstance(entries, list) or len(entries) > 512
+    ):
         raise VendorDownloadError("Unsupported official vendor registry")
     vendors = {}
     for entry in entries:
@@ -171,22 +225,27 @@ def _registry() -> dict[str, Vendor]:
             raise VendorDownloadError("Invalid vendor entry in the registry")
         vendor_id, name, version = entry.get("id"), entry.get("name"), entry.get("version")
         count, offline = entry.get("product_count"), entry.get("assets", [])
+        content_id = entry.get("content_id") if schema == 2 else version
         if (
             not isinstance(vendor_id, str) or not re.fullmatch(STABLE_ID, vendor_id)
             or vendor_id in vendors or not isinstance(name, str)
             or not 1 <= len(name) <= 120 or not name.isprintable()
-            or not isinstance(version, str) or not re.fullmatch(DIGEST, version)
+            or not isinstance(content_id, str) or not re.fullmatch(DIGEST, content_id)
+            or (schema == 2 and (type(version) is not int or version < 1))
             or type(count) is not int or not 0 < count < MAX_ENTRIES
             or not isinstance(offline, list) or len(offline) > 32
         ):
             raise VendorDownloadError("Invalid or duplicate vendor entry in the registry")
-        prefix = f"/makersfridge-vendor-{vendor_id}-{version}"
+        changelog = _changelog(entry.get("changelog"), version, content_id) if schema == 2 else ()
+        prefix = f"/makersfridge-vendor-{vendor_id}-{content_id}"
         metadata = _pack(entry.get("metadata"), f"{prefix}-metadata.zip", MAX_METADATA)
         packs = tuple(
             _pack(item, f"{prefix}-assets-{number:03}.zip", MAX_ASSET_PACK)
             for number, item in enumerate(offline, start=1)
         )
-        vendors[vendor_id] = Vendor(vendor_id, name, version, count, metadata, packs)
+        vendors[vendor_id] = Vendor(
+            vendor_id, name, version, content_id, count, metadata, packs, changelog,
+        )
     return vendors
 
 
@@ -321,7 +380,7 @@ def _extract_pack(
             if "manifest.json" not in index:
                 raise VendorDownloadError("Vendor ZIP manifest is missing")
             manifest = _object(_read_entry(archive, index.pop("manifest.json"), 4 * 1024))
-            if manifest != {"schema_version": 1, "id": vendor.id, "version": vendor.version}:
+            if manifest != {"schema_version": 1, "id": vendor.id, "version": vendor.content_id}:
                 raise VendorDownloadError("Vendor ZIP does not match the selected catalog")
             if "NOTICE.txt" in index:
                 notice = _read_entry(archive, index.pop("NOTICE.txt"), MAX_DIRECTORY)
@@ -390,9 +449,10 @@ def fetch_vendor(vendor_id: str, cache: Path | None, *, assets: bool) -> dict[st
         )
     packs = (vendor.metadata, *(vendor.assets if assets else ()))
     receipt = {
-        **vendor.summary(), "packs": [pack.sha256 for pack in packs],
+        **vendor.cache_summary(), "packs": [pack.sha256 for pack in packs],
         "offline_assets": bool(assets and vendor.assets),
     }
+    summary = {**receipt, **vendor.summary()}
     raw_receipt = json.dumps(receipt, sort_keys=True).encode("utf-8")
     cache = (cache if cache is not None else _default_cache()).expanduser().resolve()
     cache.mkdir(parents=True, exist_ok=True)
@@ -400,7 +460,7 @@ def fetch_vendor(vendor_id: str, cache: Path | None, *, assets: bool) -> dict[st
     target = cache / key
     for candidate in (target, *sorted(cache.glob(f"{key}-*"))):
         if _cache_available(candidate, receipt):
-            return {**receipt, "catalog": str(candidate), "cached": True}
+            return {**summary, "catalog": str(candidate), "cached": True}
     if target.exists() or target.is_symlink():
         # Leave any incomplete generation readable while publishing its replacement.
         target = cache / f"{key}-{secrets.token_hex(6)}"
@@ -431,4 +491,4 @@ def fetch_vendor(vendor_id: str, cache: Path | None, *, assets: bool) -> dict[st
         except OSError:
             if not _cache_available(target, receipt):
                 raise
-    return {**receipt, "catalog": str(target), "cached": False}
+    return {**summary, "catalog": str(target), "cached": False}
