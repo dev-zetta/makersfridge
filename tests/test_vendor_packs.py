@@ -14,7 +14,11 @@ from makersfridge.storage import Catalog
 from makersfridge.validation import sha256_file
 from makersfridge.vendor_packs import (
     DEFAULT_REPOSITORY,
+    NUMBERED_REGISTRY_NAME,
+    REGISTRY_NAME,
+    NumberedVendorRegistry,
     VendorManifest,
+    VendorRegistry,
     build_vendor_packs,
     extract_vendor_assets,
     read_vendor_metadata,
@@ -89,6 +93,78 @@ def test_official_pack_preserves_product_identity_and_separates_asset_downloads(
     assert (profile / model_asset.blob_path).read_bytes() == b"ISO-10303-21;\n"
     with ZipFile(assets) as zipped:
         assert b"https://example.org/license" in zipped.read("NOTICE.txt")
+
+
+def test_numbered_versions_retire_hash_labels_without_changing_existing_pack_references(
+    tmp_path: Path,
+) -> None:
+    catalog = Catalog(tmp_path / "source")
+    timestamp = utc_now()
+
+    def product(product_id: str, supplier: str, name: str) -> Product:
+        return Product(
+            id=product_id, name=name, supplier_id=supplier,
+            first_seen=timestamp, last_seen=timestamp,
+        )
+
+    catalog.write_products((
+        product("board-older", "bigtreetech", "Older board"),
+        product("board-current", "bigtreetech", "Current board"),
+        product("fan-other", "noctua", "Fan"),
+    ))
+    published = tmp_path / "published"
+    legacy = build_vendor_packs(catalog, published, repository=DEFAULT_REPOSITORY, tag="first")
+
+    migrated = tmp_path / "migrated"
+    migrated_legacy = build_vendor_packs(
+        catalog, migrated, repository=DEFAULT_REPOSITORY, tag="numbered",
+        previous_registry=legacy,
+    )
+    first = NumberedVendorRegistry.model_validate_json(
+        (migrated / NUMBERED_REGISTRY_NAME).read_bytes()
+    )
+    assert legacy == migrated_legacy == first.legacy()
+    assert {path.name for path in migrated.iterdir()} == {REGISTRY_NAME, NUMBERED_REGISTRY_NAME}
+    board, fan = first.vendors
+    assert board.version == fan.version == 1
+    assert board.content_id == legacy.vendors[0].version == board.changelog[0].content_id
+    assert board.changelog[0].summary == "First numbered release with 2 products."
+    assert set(board.product_digests) == {"board-current", "board-older"}
+
+    catalog.product_path("board-older").unlink()
+    catalog.write_products((
+        product("board-current", "bigtreetech", "Improved board"),
+        product("board-new", "bigtreetech", "New board"),
+    ))
+    release = tmp_path / "next"
+    upgraded = build_vendor_packs(
+        catalog, release, repository=DEFAULT_REPOSITORY, tag="next", supplier_ids=["bigtreetech"],
+        previous_registry=first,
+    )
+    second_path = release / NUMBERED_REGISTRY_NAME
+    second = NumberedVendorRegistry.model_validate_json(second_path.read_bytes())
+    updated, carried = second.vendors
+    assert updated.version == 2 and updated.content_id != board.content_id
+    assert [entry.version for entry in updated.changelog] == [2, 1]
+    assert updated.changelog[0].summary == "Added 1 product. Updated 1 product. Removed 1 product."
+    assert updated.changelog[1] == board.changelog[0]
+    assert updated.metadata.url.endswith(f"{updated.content_id}-metadata.zip")
+    assert carried == fan
+    assert upgraded == second.legacy() == VendorRegistry.model_validate_json(
+        (release / REGISTRY_NAME).read_bytes()
+    )
+    contents = release / updated.metadata.url.rsplit("/", 1)[1]
+    assert sha256_file(contents) == updated.metadata.sha256
+    with ZipFile(contents) as archive:
+        manifest = VendorManifest.model_validate_json(archive.read("manifest.json"))
+    assert manifest.version == updated.content_id
+
+    repeat = tmp_path / "repeat"
+    build_vendor_packs(
+        catalog, repeat, repository=DEFAULT_REPOSITORY, tag="repeat", previous_registry=second,
+    )
+    assert (repeat / NUMBERED_REGISTRY_NAME).read_bytes() == second_path.read_bytes()
+    assert {path.name for path in repeat.iterdir()} == {REGISTRY_NAME, NUMBERED_REGISTRY_NAME}
 
 
 @pytest.mark.parametrize("bad_member", ["../escape.txt", "invalid-sha256"])

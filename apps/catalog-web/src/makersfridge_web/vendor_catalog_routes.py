@@ -14,7 +14,7 @@ from fastapi.templating import Jinja2Templates
 from starlette.concurrency import run_in_threadpool
 from starlette.exceptions import HTTPException
 
-from makersfridge.vendor_packs import Vendor
+from makersfridge.vendor_packs import NumberedVendor, Vendor
 from makersfridge_web.catalog import suppliers
 from makersfridge_web.config import Settings
 from makersfridge_web.model_routes import User
@@ -98,17 +98,34 @@ def vendor_catalog_router(
             except VendorCatalogError:
                 registry = None
             available: list[dict[str, object]] = []
+            numbered: dict[str, NumberedVendor] = {}
             if registry is not None:
-                available = [
-                    {
-                        "id": vendor.id, "name": vendor.name, "version": vendor.version,
+                for vendor in registry.vendors:
+                    release = vendor if isinstance(vendor, NumberedVendor) else None
+                    if release is not None:
+                        numbered[vendor.id] = release
+                    available.append({
+                        "id": vendor.id, "name": vendor.name,
+                        "version": release.version if release is not None else None,
+                        "content_id": release.content_id if release is not None else vendor.version,
                         "product_count": vendor.product_count,
                         "metadata_size": vendor.metadata.size,
                         "offline_size": sum(asset.size for asset in vendor.assets),
-                    }
-                    for vendor in registry.vendors
-                ]
-            return available, installed_catalogs()
+                        "changelog": [
+                            {"version": change.version, "summary": change.summary}
+                            for change in release.changelog
+                        ] if release is not None else [],
+                    })
+            installed = installed_catalogs()
+            for catalog in installed:
+                content_id = catalog["version"]
+                release = numbered.get(str(catalog["id"]))
+                catalog["content_id"] = content_id
+                catalog["version"] = next((
+                    change.version for change in release.changelog
+                    if change.content_id == content_id
+                ), None) if release is not None else None
+            return available, installed
 
         # A concurrent download that finishes while reading the database needs one more poll.
         current_jobs = jobs.copy()
@@ -195,7 +212,8 @@ def vendor_catalog_router(
                 if job is not None and job.state != "failed":
                     continue
                 jobs[vendor.id] = InstallJob("queued", offline)
-                background.add_task(install, vendor, offline)
+                pack = vendor.legacy() if isinstance(vendor, NumberedVendor) else vendor
+                background.add_task(install, pack, offline)
         return {"queued": list(selected)}
 
     @router.post("/settings/catalogs/visibility")
