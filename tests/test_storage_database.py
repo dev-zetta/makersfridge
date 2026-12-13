@@ -157,6 +157,10 @@ def test_portable_catalog_uses_named_asset_files(tmp_path: Path) -> None:
     named_asset = portable.assets / "ia005-power-board/Models/Power board.step"
     assert portable.file_count == 1
     assert named_asset.read_bytes() == b"ISO-10303-21;"
+    assert named_asset.stat().st_mtime == 0
+    # Mutating the materialized copy must never alter the canonical blob.
+    named_asset.write_bytes(b"modified")
+    assert blob.read_bytes() == b"ISO-10303-21;"
     with sqlite3.connect(portable.database) as connection:
         assert connection.execute("SELECT blob_path FROM assets").fetchone() == (
             "assets/ia005-power-board/Models/Power board.step",

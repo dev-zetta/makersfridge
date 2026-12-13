@@ -4,6 +4,7 @@ import os
 import re
 import shutil
 import sqlite3
+import sys
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
@@ -129,6 +130,25 @@ def _portable_asset_paths(assets: list[Asset]) -> dict[str, Path]:
     return paths
 
 
+_FICLONE = 0x40049409
+
+
+def _clone_or_copy_file(source: Path, target: Path) -> None:
+    """Create a copy-on-write reflink on Linux CoW filesystems, falling back to a byte copy."""
+    if sys.platform == "linux":
+        import fcntl
+
+        with source.open("rb") as src, target.open("xb") as dst:
+            try:
+                fcntl.ioctl(dst.fileno(), _FICLONE, src.fileno())
+                return
+            except OSError:
+                shutil.copyfileobj(src, dst, length=1024 * 1024)
+                return
+    with source.open("rb") as src, target.open("xb") as dst:
+        shutil.copyfileobj(src, dst, length=1024 * 1024)
+
+
 def build_portable_catalog(catalog: Catalog, output: Path) -> PortableCatalog:
     """Build a catalog whose database points at ordinary, named asset files."""
     output = output.resolve()
@@ -146,7 +166,7 @@ def build_portable_catalog(catalog: Catalog, output: Path) -> PortableCatalog:
         target.parent.mkdir(parents=True, exist_ok=True)
         if target.exists():
             raise FileExistsError(f"portable asset path collision: {item.relative}")
-        shutil.copyfile(item.source, target)
+        _clone_or_copy_file(item.source, target)
         os.utime(target, (0, 0))
         file_count += 1
 
