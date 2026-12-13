@@ -40,5 +40,20 @@ owns the document; save before closing. Server state/logs live in
 `~/.local/state/makersfridge/chili3d-0.8.0/`. Stop the bridge with
 `chili3d-mcp stop`; it is started on demand rather than at login.
 
+To expose the local bridge to Antigravity, Claude Code, or another MCP client,
+register `chili3d-mcp` in your client's MCP configuration (use the full path
+`~/.local/bin/chili3d-mcp` if `~/.local/bin` is not on the client's `PATH`):
+
+```json
+{
+  "mcpServers": {
+    "chili3d": {
+      "command": "chili3d-mcp",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
 The [Chili3D integration guide](../cad/chili3d.md) covers the developer-run example
 with both unmodified upstream installations and this optional transfer route.

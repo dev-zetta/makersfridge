@@ -20,9 +20,15 @@ or build it from this checkout. Scan the ZIP before installation. Extract its co
 
 | Agent | Per-project destination | Personal destination |
 | --- | --- | --- |
-| Codex | `<cad-project>/.agents/skills/makersfridge-cad` | `~/.agents/skills/makersfridge-cad` |
+| Antigravity | `<cad-project>/.agents/skills/makersfridge-cad` (auto-enabled in this checkout via `.agents/skills.json`) | `~/.agents/skills/makersfridge-cad` |
 | Claude Code | `<cad-project>/.claude/skills/makersfridge-cad` | `~/.claude/skills/makersfridge-cad` |
-| Other Agent Skills clients | Follow the client's skill-directory setting | Extract the same complete folder |
+| Other Agent Skills clients | `<cad-project>/.agents/skills/makersfridge-cad` or client skill directory | `~/.agents/skills/makersfridge-cad` |
+
+When you open this repository directly in Antigravity, `.agents/skills.json`
+exposes `skills/makersfridge-cad` automatically on any machine without copying
+files. To make the skill available in separate CAD repositories on a machine,
+extract the scanned ZIP (or symlink `skills/makersfridge-cad`) into your
+personal skills directory.
 
 For example, to install a locally built ZIP for a new Claude Code project on
 Linux or macOS, run from this repository after the scan:
@@ -32,11 +38,12 @@ mkdir -p /path/to/cad-project/.claude/skills
 unzip -n dist/agent-skills/makersfridge-cad.zip -d /path/to/cad-project/.claude/skills
 ```
 
-For Codex use `.agents/skills` in the same commands. For an upgrade, replace
-the old skill directory as a unit to remove obsolete scripts. On Windows, extract
-the folder with Explorer or PowerShell. Some older Codex clients use
-`~/.codex/skills`. Start a new session to discover the installed skill.
-See the official [Codex skill locations](https://developers.openai.com/codex/skills)
+For Antigravity or other `.agents/skills` clients, use `~/.agents/skills` or
+`<cad-project>/.agents/skills` in the same commands. For an upgrade, replace
+the old skill directory as a unit (and remove any legacy `makers-supply-cad`
+copy) so obsolete scripts do not remain. On Windows, extract the folder with
+Explorer or PowerShell. Start a new session to discover a newly installed skill.
+See the [Agent Skills specification](https://agentskills.io/specification)
 and [Claude Code skill locations](https://code.claude.com/docs/en/skills).
 
 Cloud agents can download official vendor packs in their execution environment.
@@ -44,7 +51,8 @@ Mount any private CAD files or local catalogs they need, along with the CAD runt
 
 ## Use
 
-In Codex, invoke `$makersfridge-cad`. In Claude Code, invoke `/makersfridge-cad`.
+Ask your agent to use `makersfridge-cad` (or invoke `/makersfridge-cad` in
+Claude Code).
 For example:
 
 > Use makersfridge-cad with the catalog at /path/to/archive. Find the EA028 bearing,
@@ -88,12 +96,19 @@ in the source checkout.
 
 ### SkillSpector review
 
-The v1.4.1 skill's source and rebuilt ZIP received `SAFE` with 100% coverage
-in the static review of offline catalog lookup and verified local export.
-[NVIDIA SkillSpector v2.13.7](https://github.com/NVIDIA/SkillSpector/releases/tag/v2.13.7)
+Both `skills/makersfridge-cad` (`v1.7.0`) and the rebuilt
+`dist/agent-skills/makersfridge-cad.zip` received `SAFE` (score `7`, `LOW`) with
+100% static analysis coverage and zero suppressed findings in
+[NVIDIA SkillSpector v2.13.7](https://github.com/NVIDIA/SkillSpector/releases/tag/v2.13.7),
+continuing the earlier `v1.4.1` standalone review
+([audit summary](../reports/makersfridge-cad-skillspector-review-2026-12-13.md)).
 
-That scan reports one permissions advisory (`LP3`) for the helper's local file
-access. Normal client approvals apply, and the skill grants no tool preapprovals.
+The scan reports one permissions advisory (`LP3`) for detected `env`,
+`file_read`, `file_write`, and `network` capabilities (used for local catalog
+reads, verified reference exports, the one-time token environment variable for
+Model Library draft imports, and checksummed official vendor pack downloads).
+Normal client approvals apply, and the skill grants no `allowed-tools`
+preapprovals.
 
 Before installation or publication, scan the exact ZIP you intend to use.
 

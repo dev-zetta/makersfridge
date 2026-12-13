@@ -14,6 +14,8 @@ uv run makersfridge validate
 
 Keep source fixes, collector changes, and generated data in separate commits. Never
 commit credentials, cookies, `.staging/`, partial downloads, or generated SQLite files.
+See [`AGENTS.md`](AGENTS.md) and [`docs/project-memory.md`](docs/project-memory.md) for
+multi-machine agent setup, CAD skill security scanning, and historical engineering notes.
 
 ## CAD model contributions
 
