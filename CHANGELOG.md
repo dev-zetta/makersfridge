@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.8.0
+
+- Create a private maker project with a new or existing parts list. Save a description, notes, printer, material, and reference links alongside build progress.
+- Create lists without selecting a region. Mix store offers on one list and include each item's price source in exports.
+- Show a version number and changelog for each official vendor catalog. Keep existing installations and verify downloads by their content hashes.
+- Update the CAD skill to read the numbered registry and reuse matching verified downloads.
+
 ## v1.7.2
 
 - Use copy-on-write reflinks on Linux filesystems that support them when materializing portable catalog assets for standalone builds.

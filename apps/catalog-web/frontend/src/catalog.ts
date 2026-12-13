@@ -214,8 +214,8 @@ function renderSelection(): void {
       name.textContent = product.name;
       const price = document.createElement("small");
       price.textContent = product.price
-        ? `${product.price} ${product.currency}`
-        : "Price unavailable";
+        ? `Catalog price ${product.price} ${product.currency}`
+        : "Catalog price unavailable";
       details.append(name, price);
       const remove = document.createElement("button");
       remove.type = "button";

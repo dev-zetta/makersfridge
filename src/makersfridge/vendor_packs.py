@@ -6,6 +6,7 @@ import re
 import stat
 from collections import defaultdict
 from hashlib import sha256
+from itertools import pairwise
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import IO, Annotated, Literal
@@ -13,7 +14,14 @@ from urllib.parse import urlsplit
 from zipfile import ZIP_DEFLATED, ZIP_STORED, BadZipFile, ZipFile, ZipInfo
 from zlib import error as ZlibError
 
-from pydantic import BaseModel, ConfigDict, Field, StringConstraints, field_validator
+from pydantic import (
+    BaseModel,
+    ConfigDict,
+    Field,
+    StringConstraints,
+    field_validator,
+    model_validator,
+)
 
 from makersfridge.catalog_bundle import (
     MAX_MANIFEST_BYTES,
@@ -33,6 +41,7 @@ from makersfridge.validation import sha256_file, validate_product
 
 DEFAULT_REPOSITORY = "dev-zetta/makersfridge-catalogs"
 REGISTRY_NAME = "vendor-registry.json"
+NUMBERED_REGISTRY_NAME = "vendor-registry-v2.json"
 MANIFEST_NAME = "manifest.json"
 NOTICE_NAME = "NOTICE.txt"
 ASSET_PREFIX = "vendor-assets/"
@@ -62,6 +71,8 @@ ALLOWED_MEDIA = {
 PREVIEW_FORMATS = {
     ".png": "PNG", ".jpg": "JPEG", ".jpeg": "JPEG", ".gif": "GIF", ".webp": "WEBP",
 }
+VendorName = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)]
+CatalogVersion = Annotated[int, Field(gt=0, le=2**53 - 1)]
 
 
 class PackFile(BaseModel):
@@ -87,7 +98,7 @@ class Vendor(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
 
     id: StableId
-    name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)]
+    name: VendorName
     version: Sha256
     product_count: int = Field(gt=0, lt=MAX_ENTRIES)
     metadata: PackFile
@@ -124,6 +135,65 @@ class VendorRegistry(BaseModel):
     @field_validator("vendors")
     @classmethod
     def unique_vendors(cls, values: list[Vendor]) -> list[Vendor]:
+        if len({vendor.id for vendor in values}) != len(values):
+            raise ValueError("Vendor registry contains duplicate IDs")
+        return values
+
+
+class CatalogChange(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+
+    version: CatalogVersion
+    content_id: Sha256
+    summary: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=512)]
+
+
+class NumberedVendor(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+
+    id: StableId
+    name: VendorName
+    version: CatalogVersion
+    content_id: Sha256
+    product_count: int
+    metadata: PackFile
+    assets: list[PackFile] = Field(default_factory=list, max_length=32)
+    changelog: list[CatalogChange] = Field(min_length=1)
+    product_digests: dict[StableId, Sha256] = Field(
+        default_factory=dict, max_length=MAX_ENTRIES - 1,
+    )
+
+    def legacy(self) -> Vendor:
+        return Vendor(
+            id=self.id, name=self.name, version=self.content_id, product_count=self.product_count,
+            metadata=self.metadata, assets=self.assets,
+        )
+
+    @model_validator(mode="after")
+    def validate_history(self) -> NumberedVendor:
+        self.legacy()
+        latest = self.changelog[0]
+        if (latest.version, latest.content_id) != (self.version, self.content_id):
+            raise ValueError("The latest changelog entry must match the vendor catalog")
+        if any(newer.version <= older.version for newer, older in pairwise(self.changelog)):
+            raise ValueError("Catalog changelog versions must be unique and newest first")
+        if self.product_digests and len(self.product_digests) != self.product_count:
+            raise ValueError("Catalog product digests must match the catalog product count")
+        return self
+
+
+class NumberedVendorRegistry(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+
+    schema_version: Literal[2] = 2
+    vendors: list[NumberedVendor] = Field(max_length=512)
+
+    def legacy(self) -> VendorRegistry:
+        return VendorRegistry(vendors=[vendor.legacy() for vendor in self.vendors])
+
+    @field_validator("vendors")
+    @classmethod
+    def unique_vendors(cls, values: list[NumberedVendor]) -> list[NumberedVendor]:
         if len({vendor.id for vendor in values}) != len(values):
             raise ValueError("Vendor registry contains duplicate IDs")
         return values
@@ -423,11 +493,48 @@ def _pack_file(path: Path, base_url: str) -> PackFile:
     )
 
 
+def _product_quantity(count: int) -> str:
+    noun = "product" if count == 1 else "products"
+    return f"{count} {noun}"
+
+
+def _record_version(
+    vendor: Vendor, product_digests: dict[str, str], previous: NumberedVendor | None,
+) -> NumberedVendor:
+    if previous is None:
+        version = 1
+        summary = f"First numbered release with {_product_quantity(vendor.product_count)}."
+        history = []
+    else:
+        version = previous.version + 1
+        history = previous.changelog
+        if not previous.product_digests:
+            summary = f"Updated the catalog to {_product_quantity(vendor.product_count)}."
+        else:
+            old = previous.product_digests
+            added = len(product_digests.keys() - old.keys())
+            updated = sum(old[key] != product_digests[key] for key in old.keys() & product_digests)
+            removed = len(old.keys() - product_digests.keys())
+            summary = " ".join(
+                f"{label} {_product_quantity(count)}."
+                for label, count in (("Added", added), ("Updated", updated), ("Removed", removed))
+                if count
+            ) or "Updated catalog assets or attribution."
+    change = CatalogChange(version=version, content_id=vendor.version, summary=summary)
+    return NumberedVendor(
+        id=vendor.id, name=vendor.name, version=version, content_id=vendor.version,
+        product_count=vendor.product_count, metadata=vendor.metadata, assets=vendor.assets,
+        changelog=[change, *history],
+        product_digests=product_digests,
+    )
+
+
 def _build_vendor(
     catalog: Catalog, output: Path, base_url: str, vendor_id: str, products: list[Product],
-    max_pack_bytes: int,
-) -> Vendor:
+    max_pack_bytes: int, previous: NumberedVendor | None,
+) -> NumberedVendor:
     records = {}
+    product_digests = {}
     blobs: dict[str, Path] = {}
     previews: set[str] = set()
     for product in sorted(products, key=lambda record: record.id):
@@ -444,6 +551,7 @@ def _build_vendor(
         if len(encoded) > MAX_PRODUCT_BYTES:
             raise ValueError(f"Vendor product metadata is too large: {record.id}")
         records[name] = encoded
+        product_digests[record.id] = sha256(encoded).hexdigest()
         blobs.update(asset_sources)
         candidates = sorted(
             asset.blob_path for asset in record.assets
@@ -458,13 +566,17 @@ def _build_vendor(
         digest.update(name.encode())
         digest.update(b"\0")
         digest.update(content)
-    version = digest.hexdigest()
-    manifest = VendorManifest(schema_version=1, id=vendor_id, version=version)
+    content_id = digest.hexdigest()
+    if previous is not None and previous.content_id == content_id:
+        if previous.product_count != len(records):
+            raise ValueError(f"Previous registry product count does not match {vendor_id}")
+        return previous.model_copy(update={"product_digests": product_digests})
+    manifest = VendorManifest(schema_version=1, id=vendor_id, version=content_id)
     manifest_bytes = manifest.model_dump_json().encode()
     common = {MANIFEST_NAME: manifest_bytes}
     if notice:
         common[NOTICE_NAME] = notice
-    metadata = output / f"makersfridge-vendor-{vendor_id}-{version}-metadata.zip"
+    metadata = output / f"makersfridge-vendor-{vendor_id}-{content_id}-metadata.zip"
     preview_files = {name: blobs[name] for name in sorted(previews)}
     if sum(map(len, records.values())) + sum(
         path.stat().st_size for path in preview_files.values()
@@ -475,19 +587,22 @@ def _build_vendor(
     overhead = 22 + sum(len(data) + 128 + 2 * len(name) for name, data in common.items())
     assets = []
     for number, group in enumerate(_archives(offline, overhead, max_pack_bytes), start=1):
-        path = output / f"makersfridge-vendor-{vendor_id}-{version}-assets-{number:03}.zip"
+        path = output / f"makersfridge-vendor-{vendor_id}-{content_id}-assets-{number:03}.zip"
         _write_archive(path, common, group, limit=max_pack_bytes)
         assets.append(_pack_file(path, base_url))
-    return Vendor(
-        id=vendor_id, name=SUPPLIERS.get(vendor_id, products[0].manufacturer), version=version,
+    vendor = Vendor(
+        id=vendor_id, name=SUPPLIERS.get(vendor_id, products[0].manufacturer), version=content_id,
         product_count=len(records), metadata=_pack_file(metadata, base_url), assets=assets,
     )
+    return _record_version(vendor, product_digests, previous)
 
 
 def build_vendor_packs(
     catalog: Catalog, output: Path, *, repository: str, tag: str,
     supplier_ids: list[str] | None = None, max_pack_bytes: int = PACK_LIMIT,
+    previous_registry: VendorRegistry | NumberedVendorRegistry | None = None,
 ) -> VendorRegistry:
+    """Write new packs and both registries, reusing unchanged published pack references."""
     if not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", repository):
         raise ValueError("Expected a GitHub owner/repository")
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}", tag):
@@ -505,13 +620,25 @@ def build_vendor_packs(
     output.mkdir(parents=True, exist_ok=True)
     if any(output.iterdir()):
         raise FileExistsError(f"vendor pack output must be empty: {output}")
+    previous = {}
+    if isinstance(previous_registry, VendorRegistry):
+        previous = {
+            vendor.id: _record_version(vendor, {}, None) for vendor in previous_registry.vendors
+        }
+    elif previous_registry is not None:
+        previous = {vendor.id: vendor for vendor in previous_registry.vendors}
     with TemporaryDirectory(prefix=".build-vendors-", dir=output) as work:
         staging = Path(work)
-        registry = VendorRegistry(vendors=[
-            _build_vendor(catalog, staging, base_url, vendor, vendors[vendor], max_pack_bytes)
-            for vendor in sorted(requested)
-        ])
+        for vendor_id in sorted(requested):
+            previous[vendor_id] = _build_vendor(
+                catalog, staging, base_url, vendor_id, vendors[vendor_id], max_pack_bytes,
+                previous.get(vendor_id),
+            )
+        numbered = NumberedVendorRegistry(vendors=[previous[key] for key in sorted(previous)])
+        registry = numbered.legacy()
         atomic_write(staging / REGISTRY_NAME, registry.model_dump_json(indent=2) + "\n")
-        for item in sorted(staging.iterdir(), key=lambda path: path.name == REGISTRY_NAME):
+        atomic_write(staging / NUMBERED_REGISTRY_NAME, numbered.model_dump_json(indent=2) + "\n")
+        registry_files = {REGISTRY_NAME, NUMBERED_REGISTRY_NAME}
+        for item in sorted(staging.iterdir(), key=lambda path: path.name in registry_files):
             item.replace(output / item.name)
     return registry

@@ -133,6 +133,45 @@ MIGRATIONS = [
     );
     INSERT INTO vendor_catalog_settings(singleton) VALUES (1);
     """,
+    """
+    CREATE TABLE list_items_regional (
+      id TEXT PRIMARY KEY, list_id TEXT NOT NULL REFERENCES lists(id) ON DELETE CASCADE,
+      product_id TEXT NOT NULL, variant_id TEXT, source_region TEXT NOT NULL,
+      quantity INTEGER NOT NULL CHECK(quantity > 0),
+      notes TEXT NOT NULL DEFAULT '', captured_price TEXT, captured_currency TEXT,
+      captured_at TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL,
+      UNIQUE(list_id, product_id, source_region, variant_id)
+    );
+    INSERT INTO list_items_regional
+      (id, list_id, product_id, variant_id, source_region, quantity, notes, captured_price,
+       captured_currency, captured_at, created_at, updated_at)
+      SELECT i.id, i.list_id, i.product_id, i.variant_id, l.region, i.quantity, i.notes,
+             i.captured_price, i.captured_currency, i.captured_at, i.created_at, i.updated_at
+      FROM list_items i JOIN lists l ON l.id=i.list_id;
+
+    -- Preserve progress while replacing the table it references.
+    CREATE TEMP TABLE saved_list_item_progress AS SELECT * FROM list_item_progress;
+    DROP TABLE list_item_progress;
+    DROP TABLE list_items;
+    ALTER TABLE list_items_regional RENAME TO list_items;
+    CREATE INDEX list_items_list ON list_items(list_id);
+    CREATE TABLE list_item_progress (
+      item_id TEXT PRIMARY KEY REFERENCES list_items(id) ON DELETE CASCADE,
+      completed_quantity INTEGER NOT NULL DEFAULT 0 CHECK(completed_quantity >= 0),
+      updated_at TEXT NOT NULL
+    );
+    INSERT INTO list_item_progress SELECT * FROM saved_list_item_progress;
+    DROP TABLE saved_list_item_progress;
+    """,
+    """
+    CREATE TABLE projects (
+      id TEXT PRIMARY KEY, list_id TEXT NOT NULL UNIQUE REFERENCES lists(id) ON DELETE CASCADE,
+      name TEXT NOT NULL, description TEXT NOT NULL DEFAULT '',
+      notes TEXT NOT NULL DEFAULT '', printer TEXT NOT NULL DEFAULT '',
+      material TEXT NOT NULL DEFAULT '',
+      links_json TEXT NOT NULL DEFAULT '[]', created_at TEXT NOT NULL, updated_at TEXT NOT NULL
+    );
+    """,
 ]
 
 

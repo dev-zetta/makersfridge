@@ -124,6 +124,7 @@ def build_project_archive(
                                 "id": item["id"],
                                 "product_id": item["product_id"],
                                 "variant_id": item["variant_id"],
+                                "source_region": item["source_region"],
                                 "quantity": item["quantity"],
                                 "completed_quantity": item["completed_quantity"],
                                 "progress_updated_at": item["progress_updated_at"],

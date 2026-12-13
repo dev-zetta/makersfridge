@@ -62,6 +62,11 @@ from makersfridge_web.parts import (
     list_view,
 )
 from makersfridge_web.project_export import ProjectExportError, build_project_archive
+from makersfridge_web.project_routes import (
+    list_mutation_destination,
+    owned_list_project_id,
+    project_router,
+)
 from makersfridge_web.security import (
     LEGACY_SESSION_COOKIE,
     PASSWORDS,
@@ -319,6 +324,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         except (CustomCatalogError, OSError, sqlite3.Error) as error:
             raise HTTPException(503, "Catalog is unavailable") from error
 
+    app.include_router(project_router(settings, templates, require_user, check_csrf, user_catalog))
+
     @app.get("/healthz")
     async def health() -> dict[str, str]:
         try:
@@ -498,6 +505,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         product_id: str,
         region: str | None = None,
         return_to: str = "",
+        list_id: str = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> Any:
         region = selected_region(request, region)
@@ -518,6 +526,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 "user": user,
                 "product": product,
                 "editable_lists": editable_lists,
+                "target_list_id": list_id if any(
+                    item["id"] == list_id for item in editable_lists
+                ) else "",
                 "local_mode": settings.local_mode,
                 "catalog_return_url": (
                     return_to if return_to == "/" or return_to.startswith("/?")
@@ -689,11 +700,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     @app.post("/lists")
     async def create_list(
-        request: Request, name: Annotated[str, Form()], region: Annotated[str, Form()],
-        csrf: Annotated[str, Form()], user: sqlite3.Row = Depends(require_user),  # noqa: B008
+        request: Request, name: Annotated[str, Form()], csrf: Annotated[str, Form()],
+        region: Annotated[str, Form()] = "global",
+        user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
-        if region not in {"us", "eu", "uk", "ca", "au", "jp", "kr", "asia"}:
+        if region not in REGION_LABELS:
             raise HTTPException(422, "Invalid region")
         if not name.strip() or len(name.strip()) > 120:
             raise HTTPException(422, "List name must contain 1–120 characters")
@@ -710,8 +722,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         request: Request, list_id: str,
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> Any:
+        user_id = str(user["id"])
         selected = list_view(
-            settings.state_db, await user_catalog(str(user["id"])), list_id, str(user["id"]),
+            settings.state_db, await user_catalog(user_id), list_id, user_id,
             is_admin=bool(user["is_admin"]),
         )
         if selected is None:
@@ -725,6 +738,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 "build_statuses": BUILD_STATUSES,
                 "local_mode": settings.local_mode,
                 "selection_added": request.query_params.get("selection_added") == "1",
+                "owned_project_id": (
+                    owned_list_project_id(settings.state_db, list_id, user_id)
+                    if selected["role"] == "owner" else None
+                ),
             },
         )
 
@@ -736,7 +753,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         quantity: Annotated[int, Form()] = 1,
         list_id: Annotated[str, Form()] = "",
         list_name: Annotated[str, Form()] = "",
-        region: Annotated[str, Form()] = "us",
+        region: Annotated[str, Form()] = "global",
+        source_region: Annotated[str, Form()] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         """Add catalog selections to an editable list, creating it when requested."""
@@ -760,7 +778,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
         create_new = not list_id or list_id == "__new__"
         if create_new:
-            if region not in {"us", "eu", "uk", "ca", "au", "jp", "kr", "asia"}:
+            if region not in REGION_LABELS:
                 raise HTTPException(422, "Invalid region")
             normalized_name = list_name.strip()
             if not normalized_name or len(normalized_name) > 120:
@@ -772,17 +790,18 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             destination_id = list_id
             destination_region = str(selected["region"])
 
+        item_region = source_region or destination_region
+        if item_region not in REGION_LABELS:
+            raise HTTPException(422, "Invalid source region")
         prices = {
-            product_id: current_price(
-                catalog_db, product_id, destination_region, None
-            )[:2]
+            product_id: current_price(catalog_db, product_id, item_region, None)[:2]
             for product_id in normalized_ids
         }
         timestamp = now().isoformat()
         has_private_products = any(value.startswith(PRODUCT_ID_PREFIX) for value in normalized_ids)
         with connect(settings.state_db) as connection, connection:
+            connection.execute("BEGIN IMMEDIATE")
             if not create_new and has_private_products:
-                connection.execute("BEGIN IMMEDIATE")
                 require_private_list(connection, destination_id, str(user["id"]))
             if create_new:
                 connection.execute(
@@ -800,8 +819,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 price, currency = prices[product_id]
                 existing = connection.execute(
                     """SELECT id, quantity FROM list_items WHERE list_id=? AND product_id=?
-                       AND variant_id IS NULL""",
-                    (destination_id, product_id),
+                       AND source_region=? AND variant_id IS NULL
+                       ORDER BY created_at, id LIMIT 1""",
+                    (destination_id, product_id, item_region),
                 ).fetchone()
                 if existing:
                     connection.execute(
@@ -818,11 +838,15 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                     )
                 else:
                     connection.execute(
-                        "INSERT INTO list_items VALUES (?, ?, ?, NULL, ?, '', ?, ?, ?, ?, ?)",
+                        """INSERT INTO list_items
+                           (id, list_id, product_id, source_region, quantity, captured_price,
+                            captured_currency, captured_at, created_at, updated_at)
+                           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                         (
                             str(uuid4()),
                             destination_id,
                             product_id,
+                            item_region,
                             quantity,
                             price,
                             currency,
@@ -843,35 +867,39 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         request: Request, list_id: str, product_id: Annotated[str, Form()],
         csrf: Annotated[str, Form()], quantity: Annotated[int, Form()] = 1,
         variant_id: Annotated[str, Form()] = "", notes: Annotated[str, Form()] = "",
+        source_region: Annotated[str, Form()] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         selected = permission(list_id, user)
         if quantity < 1 or quantity > 100000:
             raise HTTPException(422, "Quantity must be between 1 and 100000")
+        item_region = source_region or str(selected["region"])
+        if item_region not in REGION_LABELS:
+            raise HTTPException(422, "Invalid source region")
         catalog_db = await user_catalog(str(user["id"]))
-        product = product_detail(catalog_db, product_id, str(selected["region"]))
+        product = product_detail(catalog_db, product_id, item_region)
         if product is None:
             raise HTTPException(404, "Product not found")
         normalized_variant = variant_id or None
         if normalized_variant and not any(
             item["variant_id"] == normalized_variant
-            and item["region"] in {selected["region"], "global"}
+            and item["region"] in {item_region, "global"}
             for item in product["variants"]
         ):
-            raise HTTPException(422, "Variant is not available in the list region")
+            raise HTTPException(422, "Variant is not available in the selected store region")
         price, currency, _ = current_price(
-            catalog_db, product_id, str(selected["region"]), normalized_variant
+            catalog_db, product_id, item_region, normalized_variant
         )
         timestamp = now().isoformat()
         with connect(settings.state_db) as connection, connection:
+            connection.execute("BEGIN IMMEDIATE")
             if product_id.startswith(PRODUCT_ID_PREFIX):
-                connection.execute("BEGIN IMMEDIATE")
                 require_private_list(connection, list_id, str(user["id"]))
             existing = connection.execute(
                 """SELECT id, quantity FROM list_items WHERE list_id=? AND product_id=?
-                   AND variant_id IS ?""",
-                (list_id, product_id, normalized_variant),
+                   AND source_region=? AND variant_id IS ? ORDER BY created_at, id LIMIT 1""",
+                (list_id, product_id, item_region, normalized_variant),
             ).fetchone()
             if existing:
                 connection.execute(
@@ -882,9 +910,15 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 )
             else:
                 connection.execute(
-                    "INSERT INTO list_items VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                    (str(uuid4()), list_id, product_id, normalized_variant, quantity, notes,
-                     price, currency, timestamp if price else None, timestamp, timestamp),
+                    """INSERT INTO list_items
+                       (id, list_id, product_id, variant_id, source_region, quantity, notes,
+                        captured_price, captured_currency, captured_at, created_at, updated_at)
+                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                    (
+                        str(uuid4()), list_id, product_id, normalized_variant, item_region,
+                        quantity, notes, price, currency, timestamp if price else None,
+                        timestamp, timestamp,
+                    ),
                 )
             connection.execute(
                 "UPDATE lists SET updated_at=? WHERE id=?", (timestamp, list_id)
@@ -896,10 +930,14 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         request: Request, list_id: str, item_id: str, csrf: Annotated[str, Form()],
         quantity: Annotated[int, Form()], notes: Annotated[str, Form()] = "",
         remove: Annotated[bool, Form()] = False,
+        project_id: Annotated[str, Form(max_length=100)] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         permission(list_id, user)
+        destination = list_mutation_destination(
+            settings.state_db, list_id, str(user["id"]), project_id,
+        )
         if not remove and (quantity < 1 or quantity > 100000):
             raise HTTPException(422, "Quantity must be between 1 and 100000")
         with connect(settings.state_db) as connection, connection:
@@ -923,16 +961,20 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             connection.execute(
                 "UPDATE lists SET updated_at=? WHERE id=?", (now().isoformat(), list_id)
             )
-        return RedirectResponse(f"/lists/{list_id}", status_code=303)
+        return RedirectResponse(destination, status_code=303)
 
     @app.post("/lists/{list_id}/build")
     async def update_build(
         request: Request, list_id: str, csrf: Annotated[str, Form()],
         build_status: Annotated[str, Form()], notes: Annotated[str, Form()] = "",
+        project_id: Annotated[str, Form(max_length=100)] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         permission(list_id, user)
+        destination = list_mutation_destination(
+            settings.state_db, list_id, str(user["id"]), project_id,
+        )
         if build_status not in BUILD_STATUSES or len(notes) > 10000:
             raise HTTPException(422, "Invalid build status or notes exceed 10000 characters")
         timestamp = now().isoformat()
@@ -944,16 +986,20 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 (list_id, build_status, notes, timestamp),
             )
             connection.execute("UPDATE lists SET updated_at=? WHERE id=?", (timestamp, list_id))
-        return RedirectResponse(f"/lists/{list_id}#build-progress", status_code=303)
+        return RedirectResponse(f"{destination}#build-progress", status_code=303)
 
     @app.post("/lists/{list_id}/items/{item_id}/progress")
     async def update_item_progress(
         request: Request, list_id: str, item_id: str, csrf: Annotated[str, Form()],
         completed_quantity: Annotated[int, Form()],
+        project_id: Annotated[str, Form(max_length=100)] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         permission(list_id, user)
+        destination = list_mutation_destination(
+            settings.state_db, list_id, str(user["id"]), project_id,
+        )
         timestamp = now().isoformat()
         with connect(settings.state_db) as connection, connection:
             connection.execute("BEGIN IMMEDIATE")
@@ -974,16 +1020,20 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 (item_id, completed_quantity, timestamp),
             )
             connection.execute("UPDATE lists SET updated_at=? WHERE id=?", (timestamp, list_id))
-        return RedirectResponse(f"/lists/{list_id}#item-{item_id}", status_code=303)
+        return RedirectResponse(f"{destination}#item-{item_id}", status_code=303)
 
     @app.post("/lists/{list_id}/steps")
     async def add_build_step(
         request: Request, list_id: str, csrf: Annotated[str, Form()],
         label: Annotated[str, Form()],
+        project_id: Annotated[str, Form(max_length=100)] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         permission(list_id, user)
+        destination = list_mutation_destination(
+            settings.state_db, list_id, str(user["id"]), project_id,
+        )
         if not 1 <= len(label.strip()) <= 240:
             raise HTTPException(422, "Step must contain 1–240 characters")
         timestamp = now().isoformat()
@@ -993,16 +1043,20 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 (str(uuid4()), list_id, label.strip(), timestamp, timestamp),
             )
             connection.execute("UPDATE lists SET updated_at=? WHERE id=?", (timestamp, list_id))
-        return RedirectResponse(f"/lists/{list_id}#build-steps", status_code=303)
+        return RedirectResponse(f"{destination}#build-steps", status_code=303)
 
     @app.post("/lists/{list_id}/steps/{step_id}")
     async def update_build_step(
         request: Request, list_id: str, step_id: str, csrf: Annotated[str, Form()],
         completed: Annotated[bool, Form()] = False, remove: Annotated[bool, Form()] = False,
+        project_id: Annotated[str, Form(max_length=100)] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         permission(list_id, user)
+        destination = list_mutation_destination(
+            settings.state_db, list_id, str(user["id"]), project_id,
+        )
         timestamp = now().isoformat()
         with connect(settings.state_db) as connection, connection:
             if remove:
@@ -1018,16 +1072,18 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             if cursor.rowcount != 1:
                 raise HTTPException(404, "Build step not found")
             connection.execute("UPDATE lists SET updated_at=? WHERE id=?", (timestamp, list_id))
-        return RedirectResponse(f"/lists/{list_id}#build-steps", status_code=303)
+        return RedirectResponse(f"{destination}#build-steps", status_code=303)
 
     @app.post("/lists/{list_id}/refresh-prices")
     async def refresh_prices(
         request: Request, list_id: str, csrf: Annotated[str, Form()],
+        project_id: Annotated[str, Form(max_length=100)] = "",
         user: sqlite3.Row = Depends(require_user),  # noqa: B008
     ) -> RedirectResponse:
         check_csrf(request, csrf, user)
         selected = permission(list_id, user)
         user_id = str(user["id"])
+        destination = list_mutation_destination(settings.state_db, list_id, user_id, project_id)
         catalog_db = await user_catalog(user_id)
         with connect(settings.state_db) as connection:
             items = connection.execute(
@@ -1040,7 +1096,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                     ):
                         continue
                     price, currency, _ = current_price(
-                        catalog_db, item["product_id"], selected["region"],
+                        catalog_db, item["product_id"], item["source_region"],
                         item["variant_id"],
                     )
                     connection.execute(
@@ -1049,7 +1105,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                         (price, currency, now().isoformat() if price else None,
                          now().isoformat(), item["id"]),
                     )
-        return RedirectResponse(f"/lists/{list_id}", status_code=303)
+        return RedirectResponse(destination, status_code=303)
 
     @app.post("/lists/{list_id}/share")
     async def share_list(

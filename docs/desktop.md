@@ -16,6 +16,7 @@ Builds with **Settings → Catalogs** let you pick vendors on first launch or sk
 Product downloads run in the background. Install, update, or hide catalogs in Settings and
 download optional offline files where available. Hiding a vendor leaves existing lists and
 their product links available. **Custom catalogs** accepts your own ZIPs and direct HTTPS links.
+Vendor entries display their numbered version and provide a changelog in Catalog settings.
 Product photos bundled with a catalog are available offline. The desktop app can also
 load and cache previews from reviewed vendor sources as you browse, so those previews
 remain available offline after the first successful load.
@@ -32,7 +33,7 @@ protections enabled.
 
 Close the app and back up its user data before upgrading. Extract the new release into a
 fresh folder and keep your previous app and data packs until you've checked your saved lists
-and models. Lists, build progress, and imported CAD files live in the OS user's application
+and models. Projects, lists, build progress, and imported CAD files live in the OS user's application
 data. Back up the entire profile to include installed vendor catalogs and downloads.
 Close the app before restoring a backup.
 

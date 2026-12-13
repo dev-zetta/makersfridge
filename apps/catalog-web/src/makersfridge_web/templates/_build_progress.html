@@ -1,0 +1,36 @@
+<section class="build-progress" id="build-progress" aria-labelledby="build-title">
+  <div class="section-heading"><h2 id="build-title">Build progress</h2><span class="type-badge">{{ build_statuses[list.build.status] }}</span></div>
+  <p><strong>{{ list.build.completed_quantity }} of {{ list.build.required_quantity }} parts completed</strong> · {{ list.build.completed_steps }} of {{ list.build.total_steps }} steps done</p>
+  <progress value="{{ list.build.percent }}" max="100" aria-label="Parts completed">{{ list.build.percent }}%</progress>
+  {% if list.role != 'viewer' %}
+  <form method="post" action="/lists/{{ list.id }}/build" class="build-form">
+    <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+    {% if project_return_id %}<input type="hidden" name="project_id" value="{{ project_return_id }}">{% endif %}
+    <label>Build status<select name="build_status">{% for value, label in build_statuses.items() %}<option value="{{ value }}" {% if list.build.status == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+    <label>Build notes
+      <textarea name="notes" maxlength="10000" rows="3"{% if project_return_id and list.shares %} aria-describedby="shared-build-notes"{% endif %}>{{ list.build.notes }}</textarea>
+    </label>
+    <button>Save build</button>
+    {% if project_return_id and list.shares %}<small class="muted" id="shared-build-notes">People with access to this parts list can read build notes.</small>{% endif %}
+  </form>
+  {% elif list.build.notes %}<p class="build-notes">{{ list.build.notes }}</p>{% endif %}
+  <h3>Build checklist</h3>
+  <ol class="build-steps" id="build-steps">
+    {% for step in list.build.steps %}
+    <li{% if step.completed %} class="step-completed"{% endif %}>
+      <span><span class="sr-only">{{ 'Completed: ' if step.completed else 'Pending: ' }}</span>{{ step.label }}</span>
+      {% if list.role != 'viewer' %}<form method="post" action="/lists/{{ list.id }}/steps/{{ step.id }}">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        {% if project_return_id %}<input type="hidden" name="project_id" value="{{ project_return_id }}">{% endif %}
+        <button class="secondary-button" name="completed" value="{{ 'false' if step.completed else 'true' }}" aria-label="{{ 'Reopen' if step.completed else 'Mark done' }}: {{ step.label }}">{{ 'Reopen' if step.completed else 'Mark done' }}</button>
+        <button class="link-button" name="remove" value="true" aria-label="Remove step: {{ step.label }}">Remove</button>
+      </form>{% endif %}
+    </li>
+    {% else %}<li class="muted">Add steps for printing, assembly, testing or finishing.</li>{% endfor %}
+  </ol>
+  {% if list.role != 'viewer' %}<form method="post" action="/lists/{{ list.id }}/steps" class="add-step-form">
+    <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+    {% if project_return_id %}<input type="hidden" name="project_id" value="{{ project_return_id }}">{% endif %}
+    <label>New build step<input name="label" maxlength="240" required placeholder="e.g. Print enclosure and check fit"></label><button>Add step</button>
+  </form>{% endif %}
+</section>

@@ -14,12 +14,15 @@ from typing import BinaryIO, cast
 from uuid import uuid4
 
 import httpx
+from pydantic import TypeAdapter
 
 from makersfridge.http import DestinationDeniedError, PublicNetworkTransport
 from makersfridge.models import Product, utc_now
 from makersfridge.vendor_packs import (
     DEFAULT_REPOSITORY,
+    NUMBERED_REGISTRY_NAME,
     REGISTRY_NAME,
+    NumberedVendorRegistry,
     PackFile,
     Vendor,
     VendorRegistry,
@@ -30,18 +33,28 @@ from makersfridge_web.state import connect
 
 CATALOG_REPOSITORY = DEFAULT_REPOSITORY
 REGISTRY_URL = f"https://github.com/{CATALOG_REPOSITORY}/releases/latest/download/{REGISTRY_NAME}"
+NUMBERED_REGISTRY_URL = (
+    f"https://github.com/{CATALOG_REPOSITORY}/releases/latest/download/{NUMBERED_REGISTRY_NAME}"
+)
 MAX_REGISTRY_BYTES = 2 * 1024**2
 REGISTRY_TIMEOUT = 20
 PACK_TIMEOUT = 2 * 60 * 60
 RELEASE_PATH = re.compile(
     rf"/{re.escape(CATALOG_REPOSITORY)}/releases/download/[A-Za-z0-9][A-Za-z0-9._-]*/"
-    rf"(?:{re.escape(REGISTRY_NAME)}|makersfridge-vendor-[a-z0-9-]+\.zip)"
+    rf"(?:{re.escape(REGISTRY_NAME)}|{re.escape(NUMBERED_REGISTRY_NAME)}"
+    r"|makersfridge-vendor-[a-z0-9-]+\.zip)"
 )
 ASSET_HOSTS = frozenset({"release-assets.githubusercontent.com", "objects.githubusercontent.com"})
+CatalogRegistry = VendorRegistry | NumberedVendorRegistry
+REGISTRY_ADAPTER: TypeAdapter[CatalogRegistry] = TypeAdapter(CatalogRegistry)
 
 
 class VendorCatalogError(ValueError):
     """An official catalog operation failed with a message suitable for the user."""
+
+
+class NumberedRegistryMissing(VendorCatalogError):
+    """The latest catalog release uses the original registry format."""
 
 
 @dataclass(frozen=True)
@@ -136,7 +149,7 @@ def _release_url(url: httpx.URL) -> bool:
 
 
 def _allowed_download(url: httpx.URL) -> bool:
-    return str(url) == REGISTRY_URL or _release_url(url) or (
+    return str(url) in {REGISTRY_URL, NUMBERED_REGISTRY_URL} or _release_url(url) or (
         url.scheme == "https" and url.host in ASSET_HOSTS and url.port is None
         and not url.userinfo and not url.fragment
         and url.path.startswith(("/github-production-release-asset/",
@@ -161,6 +174,8 @@ def _official_response(url: str, deadline: float) -> Iterator[httpx.Response]:
                     if response.next_request is not None:
                         request = response.next_request
                         continue
+                    if response.status_code == 404 and url == NUMBERED_REGISTRY_URL:
+                        raise NumberedRegistryMissing("The numbered catalog index is unavailable.")
                     if response.status_code != 200:
                         raise VendorCatalogError(
                             f"The official catalog download failed (HTTP {response.status_code})."
@@ -201,9 +216,9 @@ def _transfer(
         raise VendorCatalogError("The catalog download failed its checksum. Try again.")
 
 
-def _validated_registry(raw: str | bytes) -> VendorRegistry:
+def _validated_registry(raw: str | bytes) -> CatalogRegistry:
     try:
-        registry = VendorRegistry.model_validate_json(raw)
+        registry = REGISTRY_ADAPTER.validate_json(raw)
         for vendor in registry.vendors:
             if any(
                 not _release_url(httpx.URL(str(pack.url)))
@@ -215,7 +230,7 @@ def _validated_registry(raw: str | bytes) -> VendorRegistry:
     return registry
 
 
-def cached_registry(state_path: Path) -> VendorRegistry | None:
+def cached_registry(state_path: Path) -> CatalogRegistry | None:
     with connect(state_path) as connection:
         row = connection.execute(
             "SELECT registry_json FROM vendor_catalog_settings WHERE singleton=1"
@@ -223,9 +238,14 @@ def cached_registry(state_path: Path) -> VendorRegistry | None:
     return _validated_registry(row[0]) if row[0] is not None else None
 
 
-def refresh_registry(state_path: Path) -> VendorRegistry:
+def refresh_registry(state_path: Path) -> CatalogRegistry:
     with BytesIO() as data:
-        _transfer(REGISTRY_URL, data, limit=MAX_REGISTRY_BYTES, timeout=REGISTRY_TIMEOUT)
+        try:
+            _transfer(
+                NUMBERED_REGISTRY_URL, data, limit=MAX_REGISTRY_BYTES, timeout=REGISTRY_TIMEOUT,
+            )
+        except NumberedRegistryMissing:
+            _transfer(REGISTRY_URL, data, limit=MAX_REGISTRY_BYTES, timeout=REGISTRY_TIMEOUT)
         raw = data.getvalue()
     registry = _validated_registry(raw)
     with connect(state_path) as connection, connection:

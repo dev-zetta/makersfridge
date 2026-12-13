@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}{{ project.name }} · Maker's Fridge{% endblock %}
+{% block body_class %}catalog-page{% endblock %}
+{% block shell %}
+{% include "_model_nav.html" %}
+<main class="list-page project-page" id="project">
+  <section class="list-heading" aria-labelledby="project-title">
+    <h1 id="project-title">{{ project.name }}</h1>
+    {% if project.description %}<p class="project-text">{{ project.description }}</p>{% endif %}
+    <div class="project-actions">
+      <a class="secondary-button" href="/?list_id={{ list.id }}">Add parts from catalog</a>
+      <a href="/lists/{{ list.id }}">Open parts list</a>
+      <a href="/lists/{{ list.id }}/export?format=zip">Export parts and build ZIP</a>
+    </div>
+    {% if project.printer or project.material %}
+    <dl class="project-facts">
+      {% if project.printer %}<div><dt>Printer</dt><dd>{{ project.printer }}</dd></div>{% endif %}
+      {% if project.material %}<div><dt>Material</dt><dd>{{ project.material }}</dd></div>{% endif %}
+    </dl>
+    {% endif %}
+    {% if project.notes %}
+    <h2>Private notes</h2>
+    <p class="project-text">{{ project.notes }}</p>
+    {% endif %}
+    {% if project.links %}
+    <h2>Reference links</h2>
+    <ul class="project-links">
+      {% for link in project.links %}
+      <li><a href="{{ link }}" target="_blank" rel="noopener noreferrer">{{ link }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    <details class="project-editor"{% if error %} open{% endif %}>
+      <summary>Edit project details</summary>
+      {% if error %}<p class="warning" role="alert">{{ error }}</p>{% endif %}
+      {% set fields = draft if draft else project %}
+      <form method="post" action="/projects/{{ project.id }}">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        <label>Name <input name="name" maxlength="120" value="{{ fields.name }}" required></label>
+        <label>Description <textarea name="description" rows="3" maxlength="4000">{{ fields.description }}</textarea></label>
+        <label>Private notes <textarea name="notes" rows="4" maxlength="8000">{{ fields.notes }}</textarea></label>
+        <div class="project-field-row">
+          <label>Printer <input name="printer" maxlength="120" value="{{ fields.printer }}"></label>
+          <label>Material <input name="material" maxlength="120" value="{{ fields.material }}"></label>
+        </div>
+        <label>Reference links
+          <textarea name="links" rows="3" aria-describedby="reference-links-help">{{ draft.links if draft else project.links|join('\n') }}</textarea>
+        </label>
+        <small class="muted" id="reference-links-help">Enter one HTTP or HTTPS link per line.</small>
+        <button type="submit">Save project</button>
+      </form>
+    </details>
+  </section>
+  {% with project_return_id = project.id %}
+    {% include "_build_progress.html" %}
+    {% include "_list_items.html" %}
+  {% endwith %}
+  <section class="project-management" aria-label="Project management">
+    <details>
+      <summary>Delete project</summary>
+      <form method="post" action="/projects/{{ project.id }}/delete">
+        <input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+        <button class="danger" type="submit">Delete project details</button>
+      </form>
+    </details>
+  </section>
+</main>
+{% endblock %}

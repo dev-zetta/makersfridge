@@ -26,8 +26,14 @@ parts lists, captured prices, and the model library in a separate writable SQLit
 - Select products directly from the searchable catalog with checkboxes, keep the
   selection across filters and pages, and add it to a populated list picker or create
   a new list from the selection drawer.
-- Manage region-specific parts lists with variants, quantities, notes, price snapshots,
-  CSV/JSON exports, and named-user viewer/editor sharing.
+- Create parts lists with just a name. Add variants from different stores to the same
+  list and choose a price source per item or batch. With no regional source, only a global
+  offer is used. Each export includes the price source for each line. Lists also support
+  quantities, notes, saved price snapshots, and named-user viewer/editor sharing.
+- Open **Projects** to start a build with an empty list or use an existing list you own.
+  Add a description, private notes, printer, material, and reference links. Project
+  details are private to the owner. The parts list and build tracker keep their sharing
+  permissions. Deleting a project keeps its list and build progress.
 - Track a build on each parts list with a status (planned, in progress, paused or
   completed), build notes, checklist steps, and completed quantities for individual
   hardware lines. Progress saves in the user-state database and survives reloads and
@@ -118,8 +124,8 @@ The end user extracts the generated archive and runs `makersfridge` (or
 `makersfridge.exe`), or opens the macOS app bundle. No Docker, Python
 installation, account, password, or internet connection is needed. Electron presents
 the catalog in its own window and manages a private service bound only to `127.0.0.1`.
-Parts lists belong automatically to the local user and are saved in the OS-specific
-user state directory.
+Projects and parts lists belong automatically to the local user and are saved in the
+OS-specific user state directory.
 
 Portable assets are normal files under `assets/<product-id>/`, organized into shallow
 `Images`, `Models`, `Archives`, `Documents`, and `Other` folders. Original filenames

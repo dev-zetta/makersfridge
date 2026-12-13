@@ -19,6 +19,7 @@ from makersfridge.storage import Catalog
 from makersfridge.vendor_packs import DEFAULT_REPOSITORY, REGISTRY_NAME, build_vendor_packs
 
 CONTENT = b"ISO-10303-21;\nENDSEC;\n"
+NUMBERED_REGISTRY_NAME = "vendor-registry-v2.json"
 
 
 @pytest.fixture
@@ -37,12 +38,15 @@ def release(
     output = tmp_path / "release"
     build_vendor_packs(source, output, repository=DEFAULT_REPOSITORY, tag="fixture")
     files = {path.name: path.read_bytes() for path in output.iterdir()}
+    files.pop(NUMBERED_REGISTRY_NAME, None)
     requests: list[str] = []
 
     @contextmanager
     def respond(url: str) -> Iterator[BytesIO]:
         filename = url.rsplit("/", 1)[-1]
         requests.append(filename)
+        if filename not in files:
+            raise downloader._DownloadNotFound("GitHub vendor download failed (HTTP 404)")
         yield BytesIO(files[filename])
 
     monkeypatch.setattr(downloader, "_response", respond)
@@ -85,12 +89,54 @@ def test_fetch_downloads_and_repairs_models_for_normal_search_and_export(
 
     requests.clear()
     assert run(*fetch, "--assets")["cached"]
-    assert requests == [REGISTRY_NAME]
+    assert requests == [NUMBERED_REGISTRY_NAME, REGISTRY_NAME]
     Path(model["local_path"]).unlink()
     repaired = run(*fetch, "--assets")
     assert repaired["catalog"] != offline["catalog"]
     assert Path(repaired["catalog"], model["blob_path"]).read_bytes() == CONTENT
     assert run(*fetch, "--assets")["catalog"] == repaired["catalog"]
+
+
+def test_numbered_catalog_reports_changelog_and_reuses_legacy_cache(
+    tmp_path: Path, release: tuple[Any, dict[str, bytes], list[str]],
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    _, files, requests = release
+
+    def run(*arguments: str) -> dict[str, Any]:
+        assert agent_catalog.main(list(arguments)) == 0
+        return json.loads(capsys.readouterr().out)
+
+    fetch = ("fetch-vendor", "bigtreetech", "--assets", "--cache", str(tmp_path / "cache"))
+    legacy = run(*fetch)
+    previous, = json.loads(files[REGISTRY_NAME])["vendors"]
+    content_id = previous["version"]
+    changelog = [
+        {"version": 2, "content_id": content_id, "summary": "Updated 1 product."},
+        {"version": 1, "content_id": "0" * 64, "summary": "Initial numbered catalog."},
+    ]
+    files[NUMBERED_REGISTRY_NAME] = json.dumps({
+        "schema_version": 2,
+        "vendors": [{**previous, "version": 2, "content_id": content_id, "changelog": changelog}],
+    }).encode()
+    requests.clear()
+    numbered, = run("vendors")["vendors"]
+    fetched = run(*fetch)
+    for data in (numbered, fetched):
+        assert data["version"] == 2 and data["changelog"] == changelog
+        assert data["content_id"] == legacy["version"] == content_id
+    assert fetched["cached"] and fetched["catalog"] == legacy["catalog"]
+    assert requests == [NUMBERED_REGISTRY_NAME, NUMBERED_REGISTRY_NAME]
+
+
+def test_invalid_numbered_registry_does_not_fall_back_to_legacy(
+    release: tuple[Any, dict[str, bytes], list[str]], capsys: pytest.CaptureFixture[str],
+) -> None:
+    _, files, requests = release
+    files[NUMBERED_REGISTRY_NAME] = files[REGISTRY_NAME]
+    assert agent_catalog.main(["vendors"]) == 1
+    assert "Unsupported official vendor registry" in capsys.readouterr().err
+    assert requests == [NUMBERED_REGISTRY_NAME]
 
 
 def test_corrupt_pack_does_not_publish_a_catalog(
@@ -119,7 +165,7 @@ def test_git_release_redirect_does_not_connect_to_another_host(
     monkeypatch.setattr(downloader.http.client, "HTTPSConnection", create_connection)
     with (
         pytest.raises(downloader.VendorDownloadError, match="GitHub release hosts"),
-        downloader._response(downloader.REGISTRY_URL),
+        downloader._response(downloader.NUMBERED_REGISTRY_URL),
     ):
         pytest.fail("A redirected response was accepted")
     create_connection.assert_called_once_with("github.com", timeout=30)

@@ -1,4 +1,8 @@
+import csv
+import io
+import json
 import sqlite3
+import zipfile
 from pathlib import Path
 from urllib.parse import unquote
 from uuid import uuid4
@@ -9,7 +13,7 @@ from makersfridge_web.app import create_app
 from makersfridge_web.config import Settings
 from makersfridge_web.parts import current_price, list_view
 from makersfridge_web.security import PASSWORDS, now
-from makersfridge_web.state import connect
+from makersfridge_web.state import MIGRATIONS, connect, migrate
 from test_auth import submit_login
 from test_catalog import authenticated_client, make_settings
 
@@ -155,14 +159,14 @@ async def test_catalog_picker_populates_lists_and_bulk_adds_selection(tmp_path: 
 
     assert catalog.status_code == 200
     assert 'data-product-select data-product-name="Power Distribution Board"' in catalog.text
-    assert f'<option value="{list_id}" data-region="us" selected>' in catalog.text
+    assert f'<option value="{list_id}" selected>' in catalog.text
     assert f'name="list_id" value="{list_id}"' in catalog.text
     assert added.status_code == 303
     assert added.headers["location"] == f"/lists/{list_id}?selection_added=1"
     assert 'name="quantity" min="1" max="100000" value="2"' in detail.text
     assert "/assets/ia005-power-board/normalized-image" in detail.text
     assert "Add by product ID" not in detail.text
-    assert f'href="/region?region=us&amp;next=/?list_id={list_id}"' in detail.text
+    assert f'href="/?list_id={list_id}"' in detail.text
 
 
 @pytest.mark.anyio
@@ -266,3 +270,108 @@ def test_mismatched_regional_currency_is_not_totaled(tmp_path: Path) -> None:
     assert price is None
     assert currency == "EUR"
     assert available is None
+
+
+def test_list_region_migration_preserves_rows_and_progress(tmp_path: Path) -> None:
+    database = tmp_path / "old-state.sqlite"
+    with connect(database) as connection, connection:
+        connection.executescript("\n".join(MIGRATIONS[:5]))
+        connection.execute("PRAGMA user_version=5")
+        connection.execute("INSERT INTO users VALUES ('u', 'owner', 'hash', 1, 1, 'created')")
+        connection.execute("INSERT INTO users VALUES ('e', 'editor', 'hash', 0, 1, 'created')")
+        connection.execute(
+            "INSERT INTO lists VALUES ('list', 'u', 'Robot', 'eu', 'created', 'old')"
+        )
+        connection.execute("INSERT INTO list_acl VALUES ('list', 'e', 'editor')")
+        connection.execute(
+            """INSERT INTO list_items VALUES
+               ('line', 'list', 'board', NULL, 3, 'fasten first', '12.30', 'EUR',
+                'captured', 'created', 'old'),
+               ('other', 'list', 'board', NULL, 1, '', NULL, NULL, NULL, 'created', 'old')"""
+        )
+        connection.execute("INSERT INTO list_item_progress VALUES ('line', 2, 'built')")
+
+    migrate(database)
+    with connect(database) as connection, connection:
+        items = connection.execute(
+            """SELECT id, source_region, quantity, notes, captured_price, captured_currency,
+                      captured_at, created_at, updated_at
+               FROM list_items ORDER BY id"""
+        ).fetchall()
+        assert [tuple(item) for item in items] == [
+            ("line", "eu", 3, "fasten first", "12.30", "EUR", "captured", "created", "old"),
+            ("other", "eu", 1, "", None, None, None, "created", "old"),
+        ]
+        progress = connection.execute("SELECT * FROM list_item_progress").fetchone()
+        assert tuple(progress) == ("line", 2, "built")
+        assert connection.execute("SELECT role FROM list_acl").fetchone()[0] == "editor"
+        assert connection.execute("PRAGMA foreign_key_check").fetchall() == []
+        connection.execute("DELETE FROM list_items WHERE id='line'")
+        assert connection.execute("SELECT * FROM list_item_progress").fetchall() == []
+
+
+@pytest.mark.anyio
+async def test_mixed_region_list_prices_and_exports_use_line_region(tmp_path: Path) -> None:
+    settings = make_settings(tmp_path)
+    client = await authenticated_client(settings)
+    try:
+        token = csrf(settings)
+        create = await client.post(
+            "/lists", data={"name": "Mixed parts", "csrf": token}, follow_redirects=False
+        )
+        assert create.status_code == 303
+        list_url = create.headers["location"]
+        list_id = list_url.rsplit("/", 1)[-1]
+        product_id = "ia005-power-board"
+        for region in ("us", "eu"):
+            added = await client.post(
+                f"{list_url}/items",
+                data={"product_id": product_id, "source_region": region, "csrf": token},
+                follow_redirects=False,
+            )
+            assert added.status_code == 303
+        bulk_data = {"product_ids": product_id, "list_id": list_id, "csrf": token}
+        for data in (bulk_data | {"source_region": "eu"}, bulk_data):
+            added = await client.post("/selection/add", data=data, follow_redirects=False)
+            assert added.status_code == 303
+        invalid = await client.post(
+            f"{list_url}/items",
+            data={
+                "product_id": product_id, "variant_id": "us-standard",
+                "source_region": "eu", "csrf": token,
+            },
+        )
+        assert invalid.status_code == 422
+
+        with sqlite3.connect(settings.catalog_db) as catalog:
+            catalog.execute(
+                """UPDATE offers SET price=CASE region WHEN 'us' THEN '6.29' ELSE '3.99' END
+                   WHERE product_id=?""",
+                (product_id,),
+            )
+        refreshed = await client.post(f"{list_url}/refresh-prices", data={"csrf": token})
+        assert refreshed.status_code == 303
+        exported = await client.get(f"{list_url}/export?format=json")
+        assert exported.status_code == 200
+        view = exported.json()
+        assert view["region"] == "global"
+        assert view["current_totals"] == view["captured_totals"] == {"USD": "6.29", "EUR": "7.98"}
+        items = {item["source_region"]: item for item in view["items"]}
+        assert set(items) == {"us", "eu", "global"}
+        assert items["eu"]["quantity"] == 2
+        assert items["global"]["captured_price"] is None
+
+        exported_csv = await client.get(f"{list_url}/export?format=csv")
+        assert {item["region"] for item in csv.DictReader(io.StringIO(exported_csv.text))} == {
+            "us", "eu", "global",
+        }
+        exported_zip = await client.get(f"{list_url}/export?format=zip")
+        assert exported_zip.status_code == 200
+        with zipfile.ZipFile(io.BytesIO(exported_zip.content)) as archive:
+            manifest = json.loads(archive.read("manifest.json"))
+            assert manifest["region"] == "global"
+            assert len(manifest["products"]) == 1
+            progress = json.loads(archive.read("build-progress.json"))
+            assert {item["source_region"] for item in progress["items"]} == {"us", "eu", "global"}
+    finally:
+        await client.aclose()

@@ -116,7 +116,12 @@ def test_additive_migration_preserves_legacy_list_data_and_is_atomic(tmp_path: P
     assert migrate(database) == len(state.MIGRATIONS)
     assert migrate(database) == len(state.MIGRATIONS)
     with connect(database) as connection:
-        assert [tuple(row) for row in connection.execute("SELECT * FROM list_items")] == before
+        preserved = connection.execute(
+            """SELECT id, list_id, product_id, variant_id, quantity, notes, captured_price,
+                      captured_currency, captured_at, created_at, updated_at FROM list_items""",
+        ).fetchall()
+        assert [tuple(row) for row in preserved] == before
+        assert connection.execute("SELECT source_region FROM list_items").fetchone()[0] == "eu"
         assert connection.execute("PRAGMA user_version").fetchone()[0] == len(state.MIGRATIONS)
         assert connection.execute("SELECT COUNT(*) FROM list_item_progress").fetchone()[0] == 0
         assert connection.execute("SELECT region FROM lists").fetchone()[0] == "eu"

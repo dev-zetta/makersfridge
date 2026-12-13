@@ -96,6 +96,10 @@ in the source checkout.
 
 ### SkillSpector review
 
+For v1.8.0, SkillSpector completed static analysis of the source and rebuilt ZIP
+with a `SAFE` recommendation, one `LP3` advisory, and zero suppressed findings.
+The ZIP SHA-256 is `0f4094a35527ccce0c054a8d9401158a97c1b46bf9c6bd394bc530844ea2be59`.
+
 Both `skills/makersfridge-cad` (`v1.7.0`) and the rebuilt
 `dist/agent-skills/makersfridge-cad.zip` received `SAFE` (score `7`, `LOW`) with
 100% static analysis coverage and zero suppressed findings in

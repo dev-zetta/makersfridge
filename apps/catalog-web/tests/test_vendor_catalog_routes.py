@@ -16,7 +16,11 @@ from test_catalog import make_settings
 
 from makersfridge.models import Asset, Product, utc_now
 from makersfridge.storage import Catalog
-from makersfridge.vendor_packs import REGISTRY_NAME, build_vendor_packs
+from makersfridge.vendor_packs import (
+    NUMBERED_REGISTRY_NAME,
+    NumberedVendorRegistry,
+    build_vendor_packs,
+)
 
 
 class FixtureStream(httpx.SyncByteStream):
@@ -57,6 +61,7 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
     registry = build_vendor_packs(
         source, output, repository="dev-zetta/makersfridge-catalogs", tag="catalog-test",
     )
+    active_registry = output
     requests: list[str] = []
     photo_requests: list[str] = []
     offline = False
@@ -67,7 +72,11 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         requests.append(request.url.path)
         if offline:
             raise httpx.ConnectError("Offline", request=request)
-        return httpx.Response(200, stream=FixtureStream(output / request.url.path.split("/")[-1]))
+        filename = request.url.path.rsplit("/", 1)[-1]
+        pack = active_registry / filename
+        return httpx.Response(
+            200, stream=FixtureStream(pack if pack.is_file() else output / filename),
+        )
 
     monkeypatch.setattr(
         vendor_catalogs, "PublicNetworkTransport", lambda: httpx.MockTransport(download),
@@ -108,6 +117,8 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         assert refresh.status_code == 202
         status = (await client.get("/settings/catalogs/status")).json()
         assert {vendor["id"] for vendor in status["available"]} == {"bigtreetech", "biqu"}
+        assert all(vendor["version"] == 1 for vendor in status["available"])
+        assert all(vendor["changelog"][0]["version"] == 1 for vendor in status["available"])
         assert status["installed"] == []
 
         chosen = [("csrf", csrf), *(("vendor_ids", vendor.id) for vendor in registry.vendors)]
@@ -118,6 +129,7 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         assert install.status_code == 202
         installed = (await client.get("/settings/catalogs/status")).json()
         assert len(installed["installed"]) == 2
+        assert all(vendor["version"] == 1 for vendor in installed["installed"])
         assert not installed["jobs"]
         catalog = (await client.get("/")).text
         assert "Workshop controller" in catalog and f'src="{photo_path}"' in catalog
@@ -129,6 +141,26 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         assert response.status_code == 200 and response.headers["content-type"] == "image/webp"
         assert photo_requests == [photo_url]
 
+        previous = NumberedVendorRegistry.model_validate_json(
+            (output / NUMBERED_REGISTRY_NAME).read_bytes(),
+        )
+        updated_board = source.load_product("btt-board")
+        updated_board.description_text = "Updated product information"
+        source.write_product(updated_board)
+        active_registry = tmp_path / "updated-packs"
+        build_vendor_packs(
+            source, active_registry, repository="dev-zetta/makersfridge-catalogs",
+            tag="catalog-update", supplier_ids=["bigtreetech"], previous_registry=previous,
+        )
+        refresh = await client.post("/settings/catalogs/refresh", data={"csrf": csrf})
+        assert refresh.status_code == 202
+        updated_status = (await client.get("/settings/catalogs/status")).json()
+        newest = next(x for x in updated_status["available"] if x["id"] == "bigtreetech")
+        unchanged = next(x for x in updated_status["installed"] if x["id"] == "bigtreetech")
+        assert newest["version"] == 2 and unchanged["version"] == 1
+        assert newest["content_id"] != unchanged["content_id"]
+        assert [change["version"] for change in newest["changelog"]] == [2, 1]
+
         offline = True
         assert (await client.get(photo_path)).content == response.content
         assert photo_requests == [photo_url]
@@ -136,14 +168,14 @@ async def test_desktop_setup_can_install_several_vendors_and_manage_them_offline
         assert refresh.status_code == 202
         cached = (await client.get("/settings/catalogs/status")).json()
         assert cached["registry_error"]
-        assert cached["available"] == status["available"]
+        assert cached["available"] == updated_status["available"]
         hidden = await client.post("/settings/catalogs/visibility", data={
             "vendor_id": "bigtreetech", "csrf": csrf, "hidden": "true",
         })
         assert hidden.json() == {"hidden": True}
         assert "Workshop controller" not in (await client.get("/")).text
         assert "Workshop controller" in (await client.get("/products/btt-board")).text
-        assert any(path.endswith(REGISTRY_NAME) for path in requests)
+        assert any(path.endswith(NUMBERED_REGISTRY_NAME) for path in requests)
 
     async with httpx.AsyncClient(
         transport=httpx.ASGITransport(app=create_app(hosted)), base_url="http://test",

@@ -84,23 +84,33 @@ The bundle can include STEP, STP, STL, and 3MF models and JPEG, PNG, GIF, or Web
 images. Files are limited to 32 MiB each. For PDFs or vendor download archives,
 retain the source link and omit the local blob metadata. [Import into the app](../apps/catalog-web/README.md#custom-catalogs)
 
+For a CAD model of physical hardware, include a clear product photo for the exact board or
+part in the same record as the CAD asset. Use a manufacturer or retailer image, preserve its
+original URL and recorded terms, and identify the CAD file as a separate mechanical reference.
+If the exact manufacturer is unknown, describe a matching variant photo as representative.
+
 ## Publish a vendor catalog update
 
 Build packs from the reviewed, materialized snapshot. The official GitHub repository
-publishes a single registry with separate versioned metadata and optional offline asset ZIPs
-per vendor. Only assets with recorded redistribution terms are included as files.
+publishes vendor metadata ZIPs and optional offline asset ZIPs. Each vendor starts at
+Version 1 and advances independently when its catalog content changes. The numbered
+registry carries a changelog for every vendor, with the newest version first.
+Only assets with recorded redistribution terms are included as files.
 
 ```bash
 uv run python scripts/build-vendor-packs.py --root . --output ./dist/vendor-packs \
-  --repo dev-zetta/makersfridge-catalogs --tag catalogs-YYYY-MM-DD
+  --repo dev-zetta/makersfridge-catalogs --tag catalogs-YYYY-MM-DD \
+  --previous-registry ./vendor-registry-v2.json
 ```
 
-For an individual update, pass `--supplier <supplier-id>` and `--previous-registry <path>`
-with the current published `vendor-registry.json`. Repeat `--supplier` to update more than one
-vendor. The generated registry retains the other vendors' existing release URLs and hashes.
-Keep product IDs stable so installed versions and saved lists can resolve the same products.
+Pass the current published `vendor-registry-v2.json` as the baseline for each update so
+version numbers and changelogs carry forward. For the first numbered release, use the
+original `vendor-registry.json`. Pass `--supplier <supplier-id>` to update one vendor, or
+repeat it to select several. Unchanged catalogs keep their version and pack URLs. Keep
+product IDs stable so saved lists can resolve the same products after updates.
 
-Attach the generated registry and ZIPs to a draft at the specified tag. Compare the uploaded
+Attach both generated registries and any new ZIPs to a draft at the specified tag. The original
+registry serves older app and CAD skill releases. Compare the uploaded
 asset sizes and SHA-256 digests with the local files, then publish the release as latest.
 The app reads the latest registry when Settings checks for available catalogs. Earlier pack
 releases remain available for the registry entries that still reference them.

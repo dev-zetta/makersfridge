@@ -199,7 +199,6 @@ test("delivered offline app preserves lists, CAD and catalogs, previews models, 
     }
     await page.goto(`${origin}/lists`);
     await page.getByLabel("Name", { exact: true }).fill("Žluťoučký 🔩");
-    await page.getByLabel("Store region").selectOption("eu");
     await page.getByRole("button", { name: "Create list" }).click();
     const listPath = new URL(page.url()).pathname;
     await page.getByRole("link", { name: "Browse and select products" }).click();
@@ -208,6 +207,7 @@ test("delivered offline app preserves lists, CAD and catalogs, previews models, 
     await expect(page.locator(".product-card").first()).toBeVisible();
     await page.locator("[data-product-select]").first().check();
     await page.getByRole("button", { name: /Selected 1/ }).click();
+    await page.getByRole("combobox", { name: "Price source", exact: true }).selectOption("eu");
     await page.getByRole("button", { name: "Add selected products" }).click();
     await expect(page.locator(".line-item")).toHaveCount(1);
     await page.getByLabel("Build status").selectOption("in_progress");
@@ -238,6 +238,13 @@ test("delivered offline app preserves lists, CAD and catalogs, previews models, 
         await copyFile(destination, "test-results/desktop/project-export.zip");
       }
     }
+    await page.getByRole("link", { name: "Create project from this list" }).click();
+    await page.getByLabel("Name", { exact: true }).fill("Enclosure upgrade");
+    await page.getByLabel("Description").fill("Reuse the saved hardware and checklist.");
+    await page.getByRole("button", { name: "Create project" }).click();
+    const projectPath = new URL(page.url()).pathname;
+    await expect(page.getByRole("heading", { name: "Enclosure upgrade" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Reopen: Print enclosure" })).toBeVisible();
     await page.goto(origin);
     await page.route("**/settings/catalogs/refresh", (route) => route.fulfill({
       status: 202, json: { checking: false },
@@ -301,6 +308,11 @@ test("delivered offline app preserves lists, CAD and catalogs, previews models, 
       path: "test-results/desktop/retained-build-progress.png",
     });
     await page.screenshot({ path: "test-results/desktop/retained-list.png" });
+    await page.goto(new URL(projectPath, page.url()).href);
+    await expect(page.getByRole("heading", { name: "Enclosure upgrade" })).toBeVisible();
+    await expect(page.getByRole("paragraph").filter({ hasText: "Reuse the saved hardware and checklist." }))
+      .toBeVisible();
+    await expect(page.getByRole("button", { name: "Reopen: Print enclosure" })).toBeVisible();
     const restartedOrigin = new URL(page.url()).origin;
     await page.close();
     await expect.poll(async () => {

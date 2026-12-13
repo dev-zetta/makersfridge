@@ -129,6 +129,8 @@ def test_registry_cache_survives_disallowed_redirect_and_pack_digest_mismatch(
     redirect_to = release_asset
 
     def serve(request: httpx.Request) -> httpx.Response:
+        if str(request.url) == store.NUMBERED_REGISTRY_URL:
+            return httpx.Response(404)
         if str(request.url) == store.REGISTRY_URL:
             return httpx.Response(302, headers={"Location": redirect_to})
         if str(request.url) == release_asset:

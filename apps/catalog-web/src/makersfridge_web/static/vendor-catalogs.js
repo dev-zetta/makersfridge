@@ -61,21 +61,33 @@ function jobText(job) {
   return ""
 }
 
+function showChangelog(container, vendor) {
+  if (!vendor?.changelog?.length) return
+  const details = append(container, "details", "", "vendor-catalog-changelog")
+  append(details, "summary", "Changelog")
+  const entries = append(details, "ol")
+  for (const change of vendor.changelog) {
+    const entry = append(entries, "li")
+    append(entry, "strong", `Version ${change.version}`)
+    append(entry, "p", change.summary)
+  }
+}
+
 function drawInstalled(vendor, available, job) {
   const row = document.createElement("li")
   const info = append(row, "div")
   append(info, "h3", vendor.name)
   const details = [productCount(vendor.product_count)]
-  if (vendor.version) details.push(`Version ${vendor.version.slice(0, 20)}`)
-  else details.push("Bundled")
+  if (vendor.version) details.push(`Version ${vendor.version}`)
+  else if (!vendor.content_id) details.push("Bundled")
   if (vendor.hidden) details.push("Hidden from browsing")
-  if (vendor.version && vendor.offline) details.push("Offline files downloaded")
-  const detail = append(info, "p", details.join(" · "), "muted")
-  if (vendor.version) detail.title = `Installed version ${vendor.version}`
+  if (vendor.content_id && vendor.offline) details.push("Offline files downloaded")
+  append(info, "p", details.join(" · "), "muted")
+  showChangelog(info, available)
   if (job) append(info, "p", jobText(job), job.state === "failed" ? "error" : "muted").dataset.vendorState = ""
 
   const actions = append(row, "div", "", "vendor-catalog-actions")
-  const hasUpdate = available && vendor.version !== available.version
+  const hasUpdate = available && vendor.content_id !== available.content_id
   if (!job || job.state === "failed") {
     if (available && job?.state === "failed") {
       addButton(actions, vendor, "retry", "Retry download", () => submitInstall([vendor.id], job.offline))
@@ -114,7 +126,9 @@ function drawAvailable(vendor, job) {
   })
   const details = append(label, "span")
   append(details, "strong", vendor.name)
-  append(details, "small", `${productCount(vendor.product_count)} · ${sizeLabel(vendor.metadata_size)}`)
+  const version = vendor.version ? `Version ${vendor.version} · ` : ""
+  append(details, "small", `${version}${productCount(vendor.product_count)} · ${sizeLabel(vendor.metadata_size)}`)
+  showChangelog(info, vendor)
   if (job) append(info, "p", jobText(job), job.state === "failed" ? "error" : "muted").dataset.vendorState = ""
   if (job?.state === "failed") {
     addButton(row, vendor, "retry", "Retry download", () => submitInstall([vendor.id], job.offline))

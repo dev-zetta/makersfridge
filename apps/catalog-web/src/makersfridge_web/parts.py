@@ -28,21 +28,24 @@ def accessible_lists(
         if is_admin:
             rows = connection.execute(
                 """SELECT l.*, CASE WHEN l.owner_id=? THEN 'owner' ELSE 'admin' END role,
-                          COUNT(i.id) item_count FROM lists l
-                   LEFT JOIN list_items i ON i.list_id=l.id GROUP BY l.id
+                          COUNT(i.id) item_count, p.id project_id, p.name project_name
+                   FROM lists l LEFT JOIN list_items i ON i.list_id=l.id
+                   LEFT JOIN projects p ON p.list_id=l.id AND l.owner_id=?
+                   GROUP BY l.id
                    ORDER BY l.updated_at DESC""",
-                (user_id,),
+                (user_id, user_id),
             ).fetchall()
         else:
             rows = connection.execute(
-            """SELECT l.*, CASE WHEN l.owner_id=? THEN 'owner' ELSE acl.role END role,
-                      COUNT(i.id) item_count
-               FROM lists l LEFT JOIN list_acl acl ON acl.list_id=l.id AND acl.user_id=?
-               LEFT JOIN list_items i ON i.list_id=l.id
-               WHERE l.owner_id=? OR acl.user_id=?
-               GROUP BY l.id ORDER BY l.updated_at DESC""",
-            (user_id, user_id, user_id, user_id),
-        ).fetchall()
+                """SELECT l.*, CASE WHEN l.owner_id=? THEN 'owner' ELSE acl.role END role,
+                          COUNT(i.id) item_count, p.id project_id, p.name project_name
+                   FROM lists l LEFT JOIN list_acl acl ON acl.list_id=l.id AND acl.user_id=?
+                   LEFT JOIN list_items i ON i.list_id=l.id
+                   LEFT JOIN projects p ON p.list_id=l.id AND l.owner_id=?
+                   WHERE l.owner_id=? OR acl.user_id=?
+                   GROUP BY l.id ORDER BY l.updated_at DESC""",
+                (user_id, user_id, user_id, user_id, user_id),
+            ).fetchall()
     return [dict(row) for row in rows]
 
 
@@ -87,8 +90,7 @@ def current_price(
             if not variants:
                 return None, None, False if offer is not None and not offer["listed"] else None
             variant = variants[0]
-            # Legacy list state stores a variant ID, not a storefront. Do not silently
-            # choose between different storefronts publishing the same identifier.
+            # A variant ID can be shared by multiple storefronts in the same region.
             if sum(item["region"] == variant["region"] for item in variants) > 1:
                 return None, None, None
             offer = connection.execute(
@@ -172,7 +174,7 @@ def list_view(
             else:
                 name, image_id = str(product["name"]), product["image_id"]
             price, currency, available = current_price(
-                catalog_db, str(state_item["product_id"]), str(selected_list["region"]),
+                catalog_db, str(state_item["product_id"]), str(state_item["source_region"]),
                 state_item["variant_id"],
             )
             quantity = int(state_item["quantity"])
@@ -248,7 +250,7 @@ def export_list(selected_list: dict[str, Any], output_format: str) -> tuple[str,
     for item in selected_list["items"]:
         row = (
             item["product_id"], item["name"], item["variant_id"], item["quantity"],
-            item["notes"], selected_list["region"], item["captured_price"],
+            item["notes"], item["source_region"], item["captured_price"],
             item["captured_currency"], item["current_price"], item["current_currency"],
         )
         writer.writerow(_csv_cell(value) for value in row)
