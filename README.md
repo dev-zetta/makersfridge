@@ -40,8 +40,9 @@ Windows x64, macOS (Apple Silicon or Intel), or Linux x64.
 
 - [Catalog coverage and sources](docs/catalog-sources.md)
 - [Self-host the web app or build from source](apps/catalog-web/README.md)
-- The Maker's Fridge CAD skill was optimized for offline catalog access and reviewed
-  with NVIDIA SkillSpector. [Install the CAD skill and reproduce the scan](skills/README.md).
+- [Install the agent skills](skills/README.md) for verified hardware references and
+  organic modeling. [Connect Blender](integrations/cad/blender.md) to shape a printable
+  grip around a catalog bearing, inspect the fit and keep the editable design.
 - [Maintain the archive](docs/catalog-maintenance.md) · [Contribute](CONTRIBUTING.md)
 
 [Changelog](CHANGELOG.md) · [Third-party notices](NOTICE.md)

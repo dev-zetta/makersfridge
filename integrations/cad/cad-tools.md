@@ -20,6 +20,7 @@ version before use.
 
 | Tool | Verified upstream surface | Useful catalog handoff |
 | --- | --- | --- |
+| [Blender](blender.md) | Local Rust MCP bridge, editable meshes, modifiers, rendering and STL export | Shape an organic grip around a verified reference. Keep fit surfaces separate and inspect the exported mesh in millimeters. |
 | [Chili3D](https://github.com/xiangechen/chili3d) | Browser app + official local MCP bridge, dynamic tools and modeling skills | Import verified STEP, build an editable feature tree, save `.cd`, and verify exporter bytes. |
 | [SolidCraft](https://github.com/tangency-labs/solidcraft) | Built-in stdio MCP, vendor skills and JSON command scripts | Insert verified STEP as a component, inspect world placement, build a parametric housing, and save a native `.sc` design. |
 | [Extrudo](https://github.com/zoltanf/extrudo) | Desktop MCP, its own agent skill, TypeScript document API | Supply verified dimensions and product IDs to the running design; follow its vendor skill for modeling. |

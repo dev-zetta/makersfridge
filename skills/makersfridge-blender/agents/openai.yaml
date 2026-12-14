@@ -1,0 +1,10 @@
+interface:
+  display_name: "Maker's Fridge Blender"
+  short_description: "Shape organic parts and verify printable Blender meshes"
+  default_prompt: "Use $makersfridge-blender to design an ergonomic grip around my hardware, save an editable Blender project, and check the printable STL."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "blender"
+      description: "Local rust-blender-mcp server for Blender modeling and inspection"
+      transport: "stdio"

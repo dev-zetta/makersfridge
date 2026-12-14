@@ -3,20 +3,28 @@
 [`makersfridge-cad`](makersfridge-cad/SKILL.md) connects a local Maker's Fridge
 Archive catalog to an agent's CAD workflow. It includes official vendor downloads,
 offline product search, verified file exports, model library imports, a BOM handoff, and guidance
-for Chili3D, SolidCraft, Extrudo, build123d, CadQuery, FreeCAD, and OpenSCAD.
+for Chili3D, SolidCraft, Extrudo, Blender, build123d, CadQuery, FreeCAD, and OpenSCAD.
 
-The same skill folder follows the [Agent Skills format](https://agentskills.io/specification).
-It requires Python 3.10+. Offline lookup and export use a checkout's `data/products/`
+[`makersfridge-blender`](makersfridge-blender/SKILL.md) guides organic modeling,
+mesh repair, inspection and printable exports through a [local Blender MCP
+connection](../integrations/cad/blender.md). It can work independently. Add
+`makersfridge-cad` for hardware references and private Model Library imports.
+
+Both use the [Agent Skills format](https://agentskills.io/specification).
+The CAD helper requires Python 3.10+. Offline lookup and export use a checkout's `data/products/`
 or a portable `catalog.sqlite` with matching `assets/`. Import uses a running app
 with the model library. Metadata-only checkouts work for lookup. Exporting requires
 the asset files, and CAD tools are installed separately.
 
 ## Install
 
-Download `makersfridge-cad.zip` from the
-[Maker's Fridge app release](https://github.com/dev-zetta/makersfridge/releases/latest),
-or build it from this checkout. Scan the ZIP before installation. Extract its complete
-`makersfridge-cad` directory into your agent's skills directory.
+Download `makersfridge-blender.zip` and `makersfridge-cad.zip` from the
+[v1.8.1 app release](https://github.com/dev-zetta/makersfridge/releases/tag/v1.8.1)
+or build them from this checkout with `python scripts/build-agent-skills.py`.
+[Scan the source and ZIPs](#skillspector-review)
+before installation. Extract each complete skill folder into your agent's skills
+directory. The table shows the CAD paths. Use `makersfridge-blender` as the final
+directory name for the Blender skill.
 
 | Agent | Per-project destination | Personal destination |
 | --- | --- | --- |
@@ -25,10 +33,8 @@ or build it from this checkout. Scan the ZIP before installation. Extract its co
 | Other Agent Skills clients | `<cad-project>/.agents/skills/makersfridge-cad` or client skill directory | `~/.agents/skills/makersfridge-cad` |
 
 When you open this repository directly in Antigravity, `.agents/skills.json`
-exposes `skills/makersfridge-cad` automatically on any machine without copying
-files. To make the skill available in separate CAD repositories on a machine,
-extract the scanned ZIP (or symlink `skills/makersfridge-cad`) into your
-personal skills directory.
+exposes both skills automatically without copying files. For separate CAD
+repositories, extract the scanned ZIPs into your personal skills directory.
 
 For example, to install a locally built ZIP for a new Claude Code project on
 Linux or macOS, run from this repository after the scan:
@@ -36,6 +42,7 @@ Linux or macOS, run from this repository after the scan:
 ```bash
 mkdir -p /path/to/cad-project/.claude/skills
 unzip -n dist/agent-skills/makersfridge-cad.zip -d /path/to/cad-project/.claude/skills
+unzip -n dist/agent-skills/makersfridge-blender.zip -d /path/to/cad-project/.claude/skills
 ```
 
 For Antigravity or other `.agents/skills` clients, use `~/.agents/skills` or
@@ -59,9 +66,13 @@ For example:
 > prepare its STEP reference, and use my connected Extrudo to design a parametric
 > housing. Keep the bearing source and rights information in the hardware BOM.
 
+> Use makersfridge-blender to shape a three-lobed grip around the verified
+> bearing. Preserve my open Blender scene. Save a new editable project,
+> render both sides and check the grip-only STL.
+
 Use your configured CAD tool to import verified references into the intended
 design. The [developer CAD guides](../integrations/cad/cad-tools.md) document
-the tested Chili3D, SolidCraft, and Extrudo examples kept in the source checkout.
+the tested Blender, Chili3D, SolidCraft, and Extrudo examples kept in the source checkout.
 
 You can also run the helper directly, from any directory:
 
@@ -84,17 +95,27 @@ and its available offline files when a CAD reference is missing locally.
 Run the skill and CAD integration tests from the repository:
 
 ```bash
-uv run python -B -m pytest tests/test_agent_catalog.py tests/test_skill_vendor_download.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
-uv run ruff check skills integrations/cad tests/test_agent_catalog.py tests/test_skill_vendor_download.py tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py
+uv run python -B -m pytest tests/test_agent_catalog.py tests/test_skill_vendor_download.py \
+  tests/test_chili3d_adapter.py tests/test_solidcraft_adapter.py tests/test_solidcraft_desktop.py \
+  tests/test_blender_reference.py tests/test_blender_housing.py
+uv run ruff check skills integrations/cad tests
 python scripts/build-agent-skills.py
 ```
 
-The build command writes the installable ZIP under `dist/agent-skills/`.
-It contains the skill instructions, catalog helper, reference guide, and license.
+The build command writes one installable ZIP per skill under `dist/agent-skills/`.
+Only the CAD skill includes the catalog helper.
 Catalog data comes in its own release archives. The developer examples live
 in the source checkout.
 
 ### SkillSpector review
+
+Skill versions are independent of the desktop version. The v1.8.1 scans of
+both source directories and ZIPs completed with `SAFE` and zero suppressed findings.
+
+| Skill | ZIP SHA-256 | Findings |
+| --- | --- | --- |
+| makersfridge-blender | `e31aceb8cb6b588a94204f5e0d499007507d40afa5411494bd59c4e8f79d7100` | None |
+| makersfridge-cad | `32dd9751054254a256b39f065e65a27c3002fe2f08fba9d9a092133da88c821b` | LP3 permissions advisory |
 
 For v1.8.0, SkillSpector completed static analysis of the source and rebuilt ZIP
 with a `SAFE` recommendation, one `LP3` advisory, and zero suppressed findings.
@@ -114,17 +135,20 @@ Model Library draft imports, and checksummed official vendor pack downloads).
 Normal client approvals apply, and the skill grants no `allowed-tools`
 preapprovals.
 
-Before installation or publication, scan the exact ZIP you intend to use.
+Before installation or publication, scan each source and the exact ZIP you intend to use.
 
 ```bash
-skillspector scan --no-llm --format json --fail-on-incomplete -- dist/agent-skills/makersfridge-cad.zip
+for skill in makersfridge-cad makersfridge-blender; do
+  skillspector scan --no-llm --format json --fail-on-incomplete -- "skills/$skill"
+  skillspector scan --no-llm --format json --fail-on-incomplete -- "dist/agent-skills/$skill.zip"
+done
 ```
 
 Check that `execution_successful` is true, `analysis_completeness.status` is
 `complete`, and `risk_assessment.recommendation` is `SAFE`. Review any entries
-in `issues` before using the bundle.
+in `issues` and the `suppressed_count` before using the bundle.
 
 The CAD reference records upstream research separately from local verification.
 Check the installed CAD version's schema and capabilities before use. Update source
-links and guidance when upstream interfaces change. The skill is MIT licensed;
-mirrored third-party models and documents retain their own recorded rights.
+links and guidance when upstream interfaces change. Both skills are MIT licensed.
+Mirrored third-party models and documents retain their own recorded rights.
