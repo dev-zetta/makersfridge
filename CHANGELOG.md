@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.8.1
+
+- Add the optional Blender skill for organic modeling, mesh repair, inspection, and printable exports with a local Blender MCP server.
+- Update the CAD skill to hand off verified hardware dimensions to Blender and import exported models into the private Model Library.
+- Include a reproducible EA028 bearing housing example with geometry checks and setup instructions.
+
 ## v1.8.0
 
 - Create a private maker project with a new or existing parts list. Save a description, notes, printer, material, and reference links alongside build progress.

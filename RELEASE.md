@@ -1,4 +1,21 @@
-# Maker's Fridge v1.8.0
+# Maker's Fridge v1.8.1
+
+## New in v1.8.1
+
+Use the new **Blender skill** to shape organic parts, repair meshes, and check
+printable exports. The updated **CAD skill** can supply verified hardware
+references and import your finished model into the private Model Library.
+Try the [EA028 bearing housing example](https://github.com/dev-zetta/makersfridge/blob/v1.8.1/integrations/cad/blender.md#reproduce-the-bearing-example)
+to build a three-lobed grip around a circular bearing seat.
+
+Download [makersfridge-blender.zip](https://github.com/dev-zetta/makersfridge/releases/download/v1.8.1/makersfridge-blender.zip)
+and [makersfridge-cad.zip](https://github.com/dev-zetta/makersfridge/releases/download/v1.8.1/makersfridge-cad.zip)
+below. Install either skill independently or use both together.
+Blender and its local MCP server are optional, separate downloads.
+The [connection guide](https://github.com/dev-zetta/makersfridge/blob/v1.8.1/integrations/cad/blender.md)
+covers the setup tested with Blender 5.3.1 and rust-blender-mcp v0.5.5 on Apple Silicon.
+
+## Projects and catalogs
 
 Open **Projects** to plan a build with a new or existing parts list. Save a description,
 printer, material, reference links, and private notes. Sharing the list keeps project
@@ -30,7 +47,7 @@ The CAD skill can fetch official vendor catalogs and available offline files int
 cache when a local reference is missing. The existing search, inspection, and verified export
 commands work against the fetched catalog. The skill also imports user-selected models into
 the running app with a one-time code.
-[CAD skill download and review instructions](skills/README.md)
+[Skill installation and review instructions](https://github.com/dev-zetta/makersfridge/blob/v1.8.1/skills/README.md)
 
 ## Catalog and compatibility
 
@@ -48,8 +65,8 @@ The project now uses `makersfridge` for packages, commands, and build artifacts.
 The app discovers existing Maker's Supply Archive profiles during upgrade. Earlier
 versions are available on the [GitHub releases page](https://github.com/dev-zetta/makersfridge/releases).
 
-Extract the complete CAD skill folder into the agent's skill directory. The helper
-requires Python 3.10+.
+Extract each complete skill folder into the agent's skills directory. The CAD
+helper requires Python 3.10+.
 The repository's `integrations/cad/cad-tools.md` describes the developer-run Chili3D,
 Extrudo, and SolidCraft examples. The separate Chili3D app patch is AGPL-3.0,
 with its license in `integrations/chili3d/`.
@@ -60,7 +77,7 @@ Choose the app archive for Linux x64, Windows x64, macOS Intel, or macOS Apple S
 Verify it against `SHA256SUMS.txt`, extract it, and launch the app. You can start offline
 and choose vendors later. The desktop app needs no Python, Node.js, Docker, or account.
 
-For a complete offline catalog, download every `makersfridge-data-1.8.0-*.zip` pack and
+For a complete offline catalog, download every `makersfridge-data-1.8.1-*.zip` pack and
 extract them beside the app. Keep the packs together so `catalog.sqlite`,
 `catalog-manifest.json`, and `assets/` resolve from that directory. On Windows prefer a
 short path such as `C:\MakersFridge`. Startup verifies the archived files and can take up
@@ -108,7 +125,7 @@ unpublished release candidate**. Supply the earlier stable release tag that veri
 the catalog with a complete scan. The workflow compares the current snapshot with
 that release's tag, manifest, original scan evidence, and checksummed build records.
 The draft records the source release and original scan date. Any change to the catalog
-source files requires fresh acceptance. For v1.8.0 the original scan evidence comes from `v1.5.0`.
+source files requires fresh acceptance. For v1.8.1 the original scan evidence comes from `v1.5.0`.
 
 ### Accept a refreshed catalog
 
@@ -143,12 +160,12 @@ catalog changes cannot use this exception. Commit generated data and its accepta
 separately from source changes.
 
 Push the reviewed commit and run **Prepare unpublished release candidate**, version
-`1.8.0`, on that commit. Rerun the same tag on the same commit to update its draft.
+`1.8.1`, on that commit. Rerun the same tag on the same commit to update its draft.
 Use a new version for a different commit or a new release. **Build and test
 standalone apps** can validate portable artifacts without creating any release.
 Before publishing, run the [SkillSpector review](skills/README.md#skillspector-review)
-on the skill ZIP downloaded from the draft. Record the ZIP's SHA-256 with the
-review result so it can be matched to the published asset.
+on both skill source directories and each ZIP downloaded from the draft.
+Record each ZIP's SHA-256 with the review result so it can be matched to the published asset.
 
 Refresh the catalog on demand, locally or through **Refresh catalog manually** in
 GitHub Actions. Review the catalog pull request and dispatch **Test** on its branch
