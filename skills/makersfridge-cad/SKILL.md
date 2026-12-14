@@ -3,7 +3,7 @@ name: makersfridge-cad
 description: Find Maker's Fridge hardware, download official vendor packs when a reference is missing locally, export verified CAD files, or import user-selected models into Maker's Fridge. Use when designing around catalog parts, preparing a hardware BOM, or saving a CAD model to Maker's Fridge.
 license: MIT
 metadata:
-  version: "1.8.0"
+  version: "1.8.1"
   requires-python: "3.10+"
 ---
 
@@ -69,6 +69,12 @@ Deliver the verified file paths, dimensions, and BOM to the user's chosen CAD
 workflow. When the user asks for modeling and the tool is already configured,
 use its available CAD operations in the intended project. If no tool is set up,
 provide the handoff files and dimensions for import.
+
+For organic shapes or ergonomic surfaces, use `makersfridge-blender` when
+available. Keep precise interfaces in parametric CAD. Tessellate a verified
+copy of STEP geometry for Blender and confirm its scale and placement.
+Keep the editable `.blend` in the project. For a requested Model Library
+import, use the checked STL of the authored part alone.
 
 For Chili3D, check baked reference placement and actual export bytes. Its shape
 queries may ignore display transforms. For SolidCraft, verify the imported
