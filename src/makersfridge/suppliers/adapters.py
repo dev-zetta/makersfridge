@@ -131,6 +131,7 @@ def reference_product(spec: PilotProduct, now: datetime) -> Product:
         assets=_assets(spec),
         tags=[spec.supplier_id, *spec.tags],
         specifications={**spec.specifications, "Source review": spec.review_status},
+        measurements=spec.measurements,
         aliases=[
             SourceAlias(
                 supplier_id=spec.supplier_id,
@@ -145,6 +146,7 @@ def reference_product(spec: PilotProduct, now: datetime) -> Product:
                 RelatedLink(title="Official documentation", url=url, kind="documentation")
                 for url in spec.documentation_urls
             ],
+            *spec.related_links,
         ],
         first_seen=now,
         last_seen=now,

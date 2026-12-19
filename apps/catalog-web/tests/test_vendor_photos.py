@@ -58,10 +58,15 @@ def test_vendor_photo_caches_resized_webp_by_full_url(
     "https://user@store.bblcdn.com/product.png",
     "https://store.bblcdn.com:8443/product.png",
     "https://store.bblcdn.com.example.com/product.png",
+    "https://www.meanwellaustralia.com.au.example.org/product.jpg",
     "https://127.0.0.1/product.png",
 ])
 def test_vendor_photo_source_requires_reviewed_https_origin(url: str) -> None:
     assert photos.photo_source_allowed(SOURCE)
+    assert photos.photo_source_allowed(
+        "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/"
+        "public/2024-09/MEAN%20WELL%20LRS-150.jpg?itok=CPaarGuc"
+    )
     assert not photos.photo_source_allowed(url)
 
 

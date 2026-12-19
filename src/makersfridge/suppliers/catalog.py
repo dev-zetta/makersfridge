@@ -8,7 +8,7 @@ from urllib.parse import unquote, urlsplit
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, model_validator
 
-from makersfridge.models import Asset, AssetKind, RightsStatus, StableId
+from makersfridge.models import Asset, AssetKind, Measurement, RelatedLink, RightsStatus, StableId
 from makersfridge.suppliers import SUPPLIERS
 
 
@@ -79,9 +79,11 @@ class PilotProduct(BaseModel):
     store_id: str = ""
     product_url: HttpUrl
     documentation_urls: list[HttpUrl] = Field(default_factory=list)
+    related_links: list[RelatedLink] = Field(default_factory=list)
     categories: list[str] = Field(default_factory=list)
     tags: list[str] = Field(default_factory=list)
     specifications: dict[str, str] = Field(default_factory=dict)
+    measurements: list[Measurement] = Field(default_factory=list)
     skus: list[str] = Field(default_factory=list)
     part_numbers: list[str] = Field(default_factory=list)
     selected_skus: list[str] = Field(default_factory=list)
