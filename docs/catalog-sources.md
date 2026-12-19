@@ -38,6 +38,13 @@ records omit unconfirmed variant SKUs, reseller price, and stock. Any published 
 offer outside Bambu's regional catalog retains the source currency and represents the global
 storefront. Local taxes and shipping depend on the seller.
 
+## Enclosed power supplies
+
+The [MEAN WELL LRS review](mean-well.md) covers 20 power supplies across
+seven families, with nominal mounting models for offline use and links to the
+manufacturer's detailed STEP files. Use the complete part number for electrical
+ratings. Several voltages share a mechanical reference.
+
 ## PC and NAS parts
 
 - **Noctua fans.** Official STEP models cover the NF-A6x25 PWM (60 mm), NF-A9 PWM (92 mm),
