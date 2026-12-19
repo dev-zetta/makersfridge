@@ -4,42 +4,6 @@
   "notes": "Reviewed starter references for power supplies, conversion, battery holders, fuse holders and sensors. Asset coverage follows exact vendor or family files, with published dimensions and drawings linked where applicable.",
   "products": [
     {
-      "id": "mean-well-lrs-150-24",
-      "supplier_id": "mean-well",
-      "manufacturer": "MEAN WELL",
-      "name": "MEAN WELL LRS-150-24 enclosed power supply",
-      "source_kind": "reference",
-      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-150",
-      "documentation_urls": [
-        "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF",
-        "https://www.meanwell.com/upload/pdf/LRS-150/LRS-150-3D.zip"
-      ],
-      "categories": [
-        "Power & Battery Hardware"
-      ],
-      "tags": [
-        "ac-dc",
-        "power-supply",
-        "24v",
-        "enclosed-psu"
-      ],
-      "part_numbers": [
-        "LRS-150-24"
-      ],
-      "skus": [],
-      "description": "Single-output enclosed AC-DC supply for 24 V projects. The data sheet includes mounting geometry.",
-      "specifications": {
-        "Rated output": "24 V DC, 6.5 A, 156 W",
-        "Case dimensions (L x W x H)": "159 x 97 x 30 mm",
-        "Manufacturer case": "241A",
-        "CAD coverage": "Manufacturer LRS-150 series enclosure outline, via external download link"
-      },
-      "compatibility_notes": "Use the shared LRS-150 outline for case fit and the LRS-150-24 column of the data sheet for electrical specifications.",
-      "review_status": "reviewed-reference",
-      "reviewed_at": "2026-11-18",
-      "assets": []
-    },
-    {
       "id": "pololu-d24v22f5",
       "supplier_id": "pololu",
       "manufacturer": "Pololu",

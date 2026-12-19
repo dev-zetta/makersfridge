@@ -1,0 +1,2953 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-19",
+  "notes": "Per-voltage ratings from MEAN WELL specification tables. Photos and mounting references are shared by series. Source hashes and detailed STEP inspection in docs/mean-well-sources.json.",
+  "products": [
+    {
+      "id": "mean-well-lrs-35-5",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-35-5 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-35",
+      "related_links": [
+        {
+          "title": "LRS-35 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-35 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-35/LRS-35-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-35 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-35.jpg?itok=nGw6FFcz",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "5v",
+        "enclosed-psu",
+        "lrs-35"
+      ],
+      "part_numbers": [
+        "LRS-35-5"
+      ],
+      "skus": [
+        "LRS-35-5"
+      ],
+      "description": "5 V DC, 7 A, 35 W. Single-output enclosed AC-DC supply in a 99 × 82 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-35 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm.",
+      "specifications": {
+        "Rated output": "5 V DC, 7 A, 35 W",
+        "Case dimensions (L x W x H)": "99 × 82 × 30 mm",
+        "Manufacturer case": "239A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 40.5), (75.5, 40.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-35.stp · 99 × 82 × 31.4 mm overall. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "82 mm",
+          "numeric_value": "82",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "5 V",
+          "numeric_value": "5",
+          "unit": "V",
+          "applies_to": "LRS-35-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "7 A",
+          "numeric_value": "7",
+          "unit": "A",
+          "applies_to": "LRS-35-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "35 W",
+          "numeric_value": "35",
+          "unit": "W",
+          "applies_to": "LRS-35-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-35.jpg?itok=nGw6FFcz",
+          "filename": "LRS-35-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-35-mounting.step",
+          "filename": "MakersFridge-LRS-35-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-35-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-35-12",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-35-12 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-35",
+      "related_links": [
+        {
+          "title": "LRS-35 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-35 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-35/LRS-35-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-35 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-35.jpg?itok=nGw6FFcz",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "12v",
+        "enclosed-psu",
+        "lrs-35"
+      ],
+      "part_numbers": [
+        "LRS-35-12"
+      ],
+      "skus": [
+        "LRS-35-12"
+      ],
+      "description": "12 V DC, 3 A, 36 W. Single-output enclosed AC-DC supply in a 99 × 82 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-35 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm.",
+      "specifications": {
+        "Rated output": "12 V DC, 3 A, 36 W",
+        "Case dimensions (L x W x H)": "99 × 82 × 30 mm",
+        "Manufacturer case": "239A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 40.5), (75.5, 40.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-35.stp · 99 × 82 × 31.4 mm overall. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "82 mm",
+          "numeric_value": "82",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "12 V",
+          "numeric_value": "12",
+          "unit": "V",
+          "applies_to": "LRS-35-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "3 A",
+          "numeric_value": "3",
+          "unit": "A",
+          "applies_to": "LRS-35-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "36 W",
+          "numeric_value": "36",
+          "unit": "W",
+          "applies_to": "LRS-35-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-35.jpg?itok=nGw6FFcz",
+          "filename": "LRS-35-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-35-mounting.step",
+          "filename": "MakersFridge-LRS-35-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-35-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-35-24",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-35-24 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-35",
+      "related_links": [
+        {
+          "title": "LRS-35 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-35 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-35/LRS-35-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-35 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-35.jpg?itok=nGw6FFcz",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "24v",
+        "enclosed-psu",
+        "lrs-35"
+      ],
+      "part_numbers": [
+        "LRS-35-24"
+      ],
+      "skus": [
+        "LRS-35-24"
+      ],
+      "description": "24 V DC, 1.5 A, 36 W. Single-output enclosed AC-DC supply in a 99 × 82 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-35 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm.",
+      "specifications": {
+        "Rated output": "24 V DC, 1.5 A, 36 W",
+        "Case dimensions (L x W x H)": "99 × 82 × 30 mm",
+        "Manufacturer case": "239A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 40.5), (75.5, 40.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-35.stp · 99 × 82 × 31.4 mm overall. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "82 mm",
+          "numeric_value": "82",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-35",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "24 V",
+          "numeric_value": "24",
+          "unit": "V",
+          "applies_to": "LRS-35-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "1.5 A",
+          "numeric_value": "1.5",
+          "unit": "A",
+          "applies_to": "LRS-35-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "36 W",
+          "numeric_value": "36",
+          "unit": "W",
+          "applies_to": "LRS-35-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-35 datasheet (2026-12-15), p. 2, LRS-35-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-35/LRS-35-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-35.jpg?itok=nGw6FFcz",
+          "filename": "LRS-35-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-35-mounting.step",
+          "filename": "MakersFridge-LRS-35-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-35-24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-50-5",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-50-5 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-50",
+      "related_links": [
+        {
+          "title": "LRS-50 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-50 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-50/LRS-50-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-50 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-50.jpg?itok=nPx5l61w",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "5v",
+        "enclosed-psu",
+        "lrs-50"
+      ],
+      "part_numbers": [
+        "LRS-50-5"
+      ],
+      "skus": [
+        "LRS-50-5"
+      ],
+      "description": "5 V DC, 10 A, 50 W. Single-output enclosed AC-DC supply in a 99 × 82 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-50 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm.",
+      "specifications": {
+        "Rated output": "5 V DC, 10 A, 50 W",
+        "Case dimensions (L x W x H)": "99 × 82 × 30 mm",
+        "Manufacturer case": "239A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 40.5), (75.5, 40.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-50.stp · 99 × 82 × 31.4 mm overall. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "82 mm",
+          "numeric_value": "82",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "5 V",
+          "numeric_value": "5",
+          "unit": "V",
+          "applies_to": "LRS-50-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "10 A",
+          "numeric_value": "10",
+          "unit": "A",
+          "applies_to": "LRS-50-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "50 W",
+          "numeric_value": "50",
+          "unit": "W",
+          "applies_to": "LRS-50-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-50.jpg?itok=nPx5l61w",
+          "filename": "LRS-50-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-50-mounting.step",
+          "filename": "MakersFridge-LRS-50-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-50-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-50-12",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-50-12 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-50",
+      "related_links": [
+        {
+          "title": "LRS-50 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-50 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-50/LRS-50-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-50 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-50.jpg?itok=nPx5l61w",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "12v",
+        "enclosed-psu",
+        "lrs-50"
+      ],
+      "part_numbers": [
+        "LRS-50-12"
+      ],
+      "skus": [
+        "LRS-50-12"
+      ],
+      "description": "12 V DC, 4.2 A, 50.4 W. Single-output enclosed AC-DC supply in a 99 × 82 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-50 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm.",
+      "specifications": {
+        "Rated output": "12 V DC, 4.2 A, 50.4 W",
+        "Case dimensions (L x W x H)": "99 × 82 × 30 mm",
+        "Manufacturer case": "239A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 40.5), (75.5, 40.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-50.stp · 99 × 82 × 31.4 mm overall. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "82 mm",
+          "numeric_value": "82",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "12 V",
+          "numeric_value": "12",
+          "unit": "V",
+          "applies_to": "LRS-50-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "4.2 A",
+          "numeric_value": "4.2",
+          "unit": "A",
+          "applies_to": "LRS-50-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "50.4 W",
+          "numeric_value": "50.4",
+          "unit": "W",
+          "applies_to": "LRS-50-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-50.jpg?itok=nPx5l61w",
+          "filename": "LRS-50-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-50-mounting.step",
+          "filename": "MakersFridge-LRS-50-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-50-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-50-24",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-50-24 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-50",
+      "related_links": [
+        {
+          "title": "LRS-50 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-50 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-50/LRS-50-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-50 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-50.jpg?itok=nPx5l61w",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "24v",
+        "enclosed-psu",
+        "lrs-50"
+      ],
+      "part_numbers": [
+        "LRS-50-24"
+      ],
+      "skus": [
+        "LRS-50-24"
+      ],
+      "description": "24 V DC, 2.2 A, 52.8 W. Single-output enclosed AC-DC supply in a 99 × 82 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-50 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm.",
+      "specifications": {
+        "Rated output": "24 V DC, 2.2 A, 52.8 W",
+        "Case dimensions (L x W x H)": "99 × 82 × 30 mm",
+        "Manufacturer case": "239A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 40.5), (75.5, 40.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-50.stp · 99 × 82 × 31.4 mm overall. A modeled component extends 1.4 mm below the 30 mm case base. Full STEP height is 31.4 mm."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "82 mm",
+          "numeric_value": "82",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-50",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 4, case 239A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "24 V",
+          "numeric_value": "24",
+          "unit": "V",
+          "applies_to": "LRS-50-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "2.2 A",
+          "numeric_value": "2.2",
+          "unit": "A",
+          "applies_to": "LRS-50-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "52.8 W",
+          "numeric_value": "52.8",
+          "unit": "W",
+          "applies_to": "LRS-50-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-50 datasheet (2026-12-15), p. 2, LRS-50-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-50/LRS-50-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-50.jpg?itok=nPx5l61w",
+          "filename": "LRS-50-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-50-mounting.step",
+          "filename": "MakersFridge-LRS-50-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-50-24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-75-5",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-75-5 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-75",
+      "related_links": [
+        {
+          "title": "LRS-75 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-75 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-75/LRS-75-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-75 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-75.jpg?itok=37f-hL9h",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "5v",
+        "enclosed-psu",
+        "lrs-75"
+      ],
+      "part_numbers": [
+        "LRS-75-5"
+      ],
+      "skus": [
+        "LRS-75-5"
+      ],
+      "description": "5 V DC, 14 A, 70 W. Single-output enclosed AC-DC supply in a 99 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-75 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. Manufacturer STEP has an invalid housing face. Base X centers measure 20.62 and 75.64 mm. Use the drawing values of 20.5 and 75.5 mm for mounting.",
+      "specifications": {
+        "Rated output": "5 V DC, 14 A, 70 W",
+        "Case dimensions (L x W x H)": "99 × 97 × 30 mm",
+        "Manufacturer case": "240A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 45.5), (75.5, 45.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-75-3D.stp · 99 × 97 × 30 mm overall. Manufacturer STEP has an invalid housing face. Base X centers measure 20.62 and 75.64 mm. Use the drawing values of 20.5 and 75.5 mm for mounting."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "5 V",
+          "numeric_value": "5",
+          "unit": "V",
+          "applies_to": "LRS-75-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "14 A",
+          "numeric_value": "14",
+          "unit": "A",
+          "applies_to": "LRS-75-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "70 W",
+          "numeric_value": "70",
+          "unit": "W",
+          "applies_to": "LRS-75-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-75.jpg?itok=37f-hL9h",
+          "filename": "LRS-75-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-75-mounting.step",
+          "filename": "MakersFridge-LRS-75-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-75-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-75-12",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-75-12 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-75",
+      "related_links": [
+        {
+          "title": "LRS-75 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-75 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-75/LRS-75-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-75 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-75.jpg?itok=37f-hL9h",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "12v",
+        "enclosed-psu",
+        "lrs-75"
+      ],
+      "part_numbers": [
+        "LRS-75-12"
+      ],
+      "skus": [
+        "LRS-75-12"
+      ],
+      "description": "12 V DC, 6 A, 72 W. Single-output enclosed AC-DC supply in a 99 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-75 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. Manufacturer STEP has an invalid housing face. Base X centers measure 20.62 and 75.64 mm. Use the drawing values of 20.5 and 75.5 mm for mounting.",
+      "specifications": {
+        "Rated output": "12 V DC, 6 A, 72 W",
+        "Case dimensions (L x W x H)": "99 × 97 × 30 mm",
+        "Manufacturer case": "240A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 45.5), (75.5, 45.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-75-3D.stp · 99 × 97 × 30 mm overall. Manufacturer STEP has an invalid housing face. Base X centers measure 20.62 and 75.64 mm. Use the drawing values of 20.5 and 75.5 mm for mounting."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "12 V",
+          "numeric_value": "12",
+          "unit": "V",
+          "applies_to": "LRS-75-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "6 A",
+          "numeric_value": "6",
+          "unit": "A",
+          "applies_to": "LRS-75-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "72 W",
+          "numeric_value": "72",
+          "unit": "W",
+          "applies_to": "LRS-75-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-75.jpg?itok=37f-hL9h",
+          "filename": "LRS-75-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-75-mounting.step",
+          "filename": "MakersFridge-LRS-75-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-75-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-75-24",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-75-24 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-75",
+      "related_links": [
+        {
+          "title": "LRS-75 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-75 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-75/LRS-75-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-75 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-75.jpg?itok=37f-hL9h",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "24v",
+        "enclosed-psu",
+        "lrs-75"
+      ],
+      "part_numbers": [
+        "LRS-75-24"
+      ],
+      "skus": [
+        "LRS-75-24"
+      ],
+      "description": "24 V DC, 3.2 A, 76.8 W. Single-output enclosed AC-DC supply in a 99 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-75 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. Manufacturer STEP has an invalid housing face. Base X centers measure 20.62 and 75.64 mm. Use the drawing values of 20.5 and 75.5 mm for mounting.",
+      "specifications": {
+        "Rated output": "24 V DC, 3.2 A, 76.8 W",
+        "Case dimensions (L x W x H)": "99 × 97 × 30 mm",
+        "Manufacturer case": "240A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (20.5, 45.5), (75.5, 45.5) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (10, 15), (84, 15) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-75-3D.stp · 99 × 97 × 30 mm overall. Manufacturer STEP has an invalid housing face. Base X centers measure 20.62 and 75.64 mm. Use the drawing values of 20.5 and 75.5 mm for mounting."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "99 mm",
+          "numeric_value": "99",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-75",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 4, case 240A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "24 V",
+          "numeric_value": "24",
+          "unit": "V",
+          "applies_to": "LRS-75-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "3.2 A",
+          "numeric_value": "3.2",
+          "unit": "A",
+          "applies_to": "LRS-75-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "76.8 W",
+          "numeric_value": "76.8",
+          "unit": "W",
+          "applies_to": "LRS-75-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-75 datasheet (2026-12-15), p. 2, LRS-75-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-75.jpg?itok=37f-hL9h",
+          "filename": "LRS-75-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-75-mounting.step",
+          "filename": "MakersFridge-LRS-75-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-75-24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-100-5",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-100-5 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-100",
+      "related_links": [
+        {
+          "title": "LRS-100 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-100 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-100/LRS-100-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-100 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-100.jpg?itok=rPxVm0ei",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "5v",
+        "enclosed-psu",
+        "lrs-100"
+      ],
+      "part_numbers": [
+        "LRS-100-5"
+      ],
+      "skus": [
+        "LRS-100-5"
+      ],
+      "description": "5 V DC, 18 A, 90 W. Single-output enclosed AC-DC supply in a 129 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-100 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. N2 model. Verify the revision on the unit.",
+      "specifications": {
+        "Rated output": "5 V DC, 18 A, 90 W",
+        "Case dimensions (L x W x H)": "129 × 97 × 30 mm",
+        "Manufacturer case": "238A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (78, 34), (78, 67) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (32, 15), (109, 6), (109, 24) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-100(N2)-3D.stp · 129 × 97 × 30 mm overall. N2 model. Verify the revision on the unit."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "129 mm",
+          "numeric_value": "129",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "5 V",
+          "numeric_value": "5",
+          "unit": "V",
+          "applies_to": "LRS-100-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "18 A",
+          "numeric_value": "18",
+          "unit": "A",
+          "applies_to": "LRS-100-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "90 W",
+          "numeric_value": "90",
+          "unit": "W",
+          "applies_to": "LRS-100-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-100.jpg?itok=rPxVm0ei",
+          "filename": "LRS-100-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-100-mounting.step",
+          "filename": "MakersFridge-LRS-100-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-100-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-100-12",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-100-12 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-100",
+      "related_links": [
+        {
+          "title": "LRS-100 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-100 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-100/LRS-100-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-100 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-100.jpg?itok=rPxVm0ei",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "12v",
+        "enclosed-psu",
+        "lrs-100"
+      ],
+      "part_numbers": [
+        "LRS-100-12"
+      ],
+      "skus": [
+        "LRS-100-12"
+      ],
+      "description": "12 V DC, 8.5 A, 102 W. Single-output enclosed AC-DC supply in a 129 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-100 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. N2 model. Verify the revision on the unit.",
+      "specifications": {
+        "Rated output": "12 V DC, 8.5 A, 102 W",
+        "Case dimensions (L x W x H)": "129 × 97 × 30 mm",
+        "Manufacturer case": "238A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (78, 34), (78, 67) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (32, 15), (109, 6), (109, 24) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-100(N2)-3D.stp · 129 × 97 × 30 mm overall. N2 model. Verify the revision on the unit."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "129 mm",
+          "numeric_value": "129",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "12 V",
+          "numeric_value": "12",
+          "unit": "V",
+          "applies_to": "LRS-100-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "8.5 A",
+          "numeric_value": "8.5",
+          "unit": "A",
+          "applies_to": "LRS-100-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "102 W",
+          "numeric_value": "102",
+          "unit": "W",
+          "applies_to": "LRS-100-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-100.jpg?itok=rPxVm0ei",
+          "filename": "LRS-100-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-100-mounting.step",
+          "filename": "MakersFridge-LRS-100-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-100-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-100-24",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-100-24 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-100",
+      "related_links": [
+        {
+          "title": "LRS-100 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-100 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-100/LRS-100-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-100 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-100.jpg?itok=rPxVm0ei",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "24v",
+        "enclosed-psu",
+        "lrs-100"
+      ],
+      "part_numbers": [
+        "LRS-100-24"
+      ],
+      "skus": [
+        "LRS-100-24"
+      ],
+      "description": "24 V DC, 4.5 A, 108 W. Single-output enclosed AC-DC supply in a 129 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-100 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. N2 model. Verify the revision on the unit.",
+      "specifications": {
+        "Rated output": "24 V DC, 4.5 A, 108 W",
+        "Case dimensions (L x W x H)": "129 × 97 × 30 mm",
+        "Manufacturer case": "238A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (78, 34), (78, 67) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (32, 15), (109, 6), (109, 24) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-100(N2)-3D.stp · 129 × 97 × 30 mm overall. N2 model. Verify the revision on the unit."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "129 mm",
+          "numeric_value": "129",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-100",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 4, case 238A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "24 V",
+          "numeric_value": "24",
+          "unit": "V",
+          "applies_to": "LRS-100-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "4.5 A",
+          "numeric_value": "4.5",
+          "unit": "A",
+          "applies_to": "LRS-100-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "108 W",
+          "numeric_value": "108",
+          "unit": "W",
+          "applies_to": "LRS-100-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-100 datasheet (2026-12-15), p. 2, LRS-100-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-100/LRS-100-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-100.jpg?itok=rPxVm0ei",
+          "filename": "LRS-100-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-100-mounting.step",
+          "filename": "MakersFridge-LRS-100-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-100-24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-150-12",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-150-12 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-150",
+      "related_links": [
+        {
+          "title": "LRS-150 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-150 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-150/LRS-150-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-150 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-150.jpg?itok=CPaarGuc",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "12v",
+        "enclosed-psu",
+        "lrs-150"
+      ],
+      "part_numbers": [
+        "LRS-150-12"
+      ],
+      "skus": [
+        "LRS-150-12"
+      ],
+      "description": "12 V DC, 12.5 A, 150 W. Single-output enclosed AC-DC supply in a 159 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-150 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring.",
+      "specifications": {
+        "Rated output": "12 V DC, 12.5 A, 150 W",
+        "Case dimensions (L x W x H)": "159 × 97 × 30 mm",
+        "Manufacturer case": "241A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (24, 32), (102, 32) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (22, 15), (139, 6), (139, 24) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-150(230808).stp · 159 × 97 × 30 mm overall."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "159 mm",
+          "numeric_value": "159",
+          "unit": "mm",
+          "applies_to": "LRS-150",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 4, case 241A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-150",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 4, case 241A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-150",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 4, case 241A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "12 V",
+          "numeric_value": "12",
+          "unit": "V",
+          "applies_to": "LRS-150-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 2, LRS-150-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "12.5 A",
+          "numeric_value": "12.5",
+          "unit": "A",
+          "applies_to": "LRS-150-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 2, LRS-150-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "150 W",
+          "numeric_value": "150",
+          "unit": "W",
+          "applies_to": "LRS-150-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 2, LRS-150-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-150.jpg?itok=CPaarGuc",
+          "filename": "LRS-150-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-150-mounting.step",
+          "filename": "MakersFridge-LRS-150-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-150-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-150-24",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-150-24 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-150",
+      "related_links": [
+        {
+          "title": "LRS-150 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-150 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-150/LRS-150-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-150 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-150.jpg?itok=CPaarGuc",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "24v",
+        "enclosed-psu",
+        "lrs-150"
+      ],
+      "part_numbers": [
+        "LRS-150-24"
+      ],
+      "skus": [
+        "LRS-150-24"
+      ],
+      "description": "24 V DC, 6.5 A, 156 W. Single-output enclosed AC-DC supply in a 159 × 97 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-150 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring.",
+      "specifications": {
+        "Rated output": "24 V DC, 6.5 A, 156 W",
+        "Case dimensions (L x W x H)": "159 × 97 × 30 mm",
+        "Manufacturer case": "241A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the top in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M3, L = 3 mm at (24, 32), (102, 32) mm",
+        "Side mounting (X, Z)": "M3, L = 5 mm at (22, 15), (139, 6), (139, 24) mm on Y = 0 side",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-150(230808).stp · 159 × 97 × 30 mm overall."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "159 mm",
+          "numeric_value": "159",
+          "unit": "mm",
+          "applies_to": "LRS-150",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 4, case 241A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "97 mm",
+          "numeric_value": "97",
+          "unit": "mm",
+          "applies_to": "LRS-150",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 4, case 241A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-150",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 4, case 241A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "24 V",
+          "numeric_value": "24",
+          "unit": "V",
+          "applies_to": "LRS-150-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 2, LRS-150-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "6.5 A",
+          "numeric_value": "6.5",
+          "unit": "A",
+          "applies_to": "LRS-150-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 2, LRS-150-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "156 W",
+          "numeric_value": "156",
+          "unit": "W",
+          "applies_to": "LRS-150-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-150 datasheet (2026-12-15), p. 2, LRS-150-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-150.jpg?itok=CPaarGuc",
+          "filename": "LRS-150-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-150-mounting.step",
+          "filename": "MakersFridge-LRS-150-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-150-24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-200-5",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-200-5 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200",
+      "related_links": [
+        {
+          "title": "LRS-200 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-200 detailed STEP (RAR archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-200/LRS-200-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-200 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-200.jpg?itok=-nUQxVLT",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "5v",
+        "enclosed-psu",
+        "lrs-200"
+      ],
+      "part_numbers": [
+        "LRS-200-5"
+      ],
+      "skus": [
+        "LRS-200-5"
+      ],
+      "description": "5 V DC, 40 A, 200 W. Single-output enclosed AC-DC supply in a 215 × 115 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-200 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. The manufacturer archive is RAR despite its ZIP extension. The four mounting feet extend 16 mm per side beyond the case.",
+      "specifications": {
+        "Rated output": "5 V DC, 40 A, 200 W",
+        "Case dimensions (L x W x H)": "215 × 115 × 30 mm",
+        "Manufacturer case": "207",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the bottom in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M4, L = 3 mm at (32.5, 32.5), (32.5, 82.5), (182.5, 32.5), (182.5, 82.5) mm",
+        "Side mounting (X, Z)": "M4, L = 5 mm at (32.5, 12.5), (182.5, 12.5) mm on both sides",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-200-3D.stp · 215 × 147 × 30 mm overall. The manufacturer archive is RAR despite its ZIP extension. The four mounting feet extend 16 mm per side beyond the case.",
+        "Optional mounting feet": "Slot centers 150 × 135 mm apart. Check whether feet are fitted."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "215 mm",
+          "numeric_value": "215",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "115 mm",
+          "numeric_value": "115",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "5 V",
+          "numeric_value": "5",
+          "unit": "V",
+          "applies_to": "LRS-200-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "40 A",
+          "numeric_value": "40",
+          "unit": "A",
+          "applies_to": "LRS-200-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "200 W",
+          "numeric_value": "200",
+          "unit": "W",
+          "applies_to": "LRS-200-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-200.jpg?itok=-nUQxVLT",
+          "filename": "LRS-200-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-200-mounting.step",
+          "filename": "MakersFridge-LRS-200-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-200-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-200-12",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-200-12 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200",
+      "related_links": [
+        {
+          "title": "LRS-200 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-200 detailed STEP (RAR archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-200/LRS-200-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-200 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-200.jpg?itok=-nUQxVLT",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "12v",
+        "enclosed-psu",
+        "lrs-200"
+      ],
+      "part_numbers": [
+        "LRS-200-12"
+      ],
+      "skus": [
+        "LRS-200-12"
+      ],
+      "description": "12 V DC, 17 A, 204 W. Single-output enclosed AC-DC supply in a 215 × 115 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-200 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. The manufacturer archive is RAR despite its ZIP extension. The four mounting feet extend 16 mm per side beyond the case.",
+      "specifications": {
+        "Rated output": "12 V DC, 17 A, 204 W",
+        "Case dimensions (L x W x H)": "215 × 115 × 30 mm",
+        "Manufacturer case": "207",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the bottom in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M4, L = 3 mm at (32.5, 32.5), (32.5, 82.5), (182.5, 32.5), (182.5, 82.5) mm",
+        "Side mounting (X, Z)": "M4, L = 5 mm at (32.5, 12.5), (182.5, 12.5) mm on both sides",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-200-3D.stp · 215 × 147 × 30 mm overall. The manufacturer archive is RAR despite its ZIP extension. The four mounting feet extend 16 mm per side beyond the case.",
+        "Optional mounting feet": "Slot centers 150 × 135 mm apart. Check whether feet are fitted."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "215 mm",
+          "numeric_value": "215",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "115 mm",
+          "numeric_value": "115",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "12 V",
+          "numeric_value": "12",
+          "unit": "V",
+          "applies_to": "LRS-200-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "17 A",
+          "numeric_value": "17",
+          "unit": "A",
+          "applies_to": "LRS-200-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "204 W",
+          "numeric_value": "204",
+          "unit": "W",
+          "applies_to": "LRS-200-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-200.jpg?itok=-nUQxVLT",
+          "filename": "LRS-200-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-200-mounting.step",
+          "filename": "MakersFridge-LRS-200-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-200-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-200-24",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-200-24 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200",
+      "related_links": [
+        {
+          "title": "LRS-200 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-200 detailed STEP (RAR archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-200/LRS-200-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-200 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-200.jpg?itok=-nUQxVLT",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "24v",
+        "enclosed-psu",
+        "lrs-200"
+      ],
+      "part_numbers": [
+        "LRS-200-24"
+      ],
+      "skus": [
+        "LRS-200-24"
+      ],
+      "description": "24 V DC, 8.8 A, 211.2 W. Single-output enclosed AC-DC supply in a 215 × 115 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-200 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. The manufacturer archive is RAR despite its ZIP extension. The four mounting feet extend 16 mm per side beyond the case.",
+      "specifications": {
+        "Rated output": "24 V DC, 8.8 A, 211.2 W",
+        "Case dimensions (L x W x H)": "215 × 115 × 30 mm",
+        "Manufacturer case": "207",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the bottom in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M4, L = 3 mm at (32.5, 32.5), (32.5, 82.5), (182.5, 32.5), (182.5, 82.5) mm",
+        "Side mounting (X, Z)": "M4, L = 5 mm at (32.5, 12.5), (182.5, 12.5) mm on both sides",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-200-3D.stp · 215 × 147 × 30 mm overall. The manufacturer archive is RAR despite its ZIP extension. The four mounting feet extend 16 mm per side beyond the case.",
+        "Optional mounting feet": "Slot centers 150 × 135 mm apart. Check whether feet are fitted."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "215 mm",
+          "numeric_value": "215",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "115 mm",
+          "numeric_value": "115",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-200",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 4, case 207",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "24 V",
+          "numeric_value": "24",
+          "unit": "V",
+          "applies_to": "LRS-200-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "8.8 A",
+          "numeric_value": "8.8",
+          "unit": "A",
+          "applies_to": "LRS-200-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "211.2 W",
+          "numeric_value": "211.2",
+          "unit": "W",
+          "applies_to": "LRS-200-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-200 datasheet (2025-09-12), p. 2, LRS-200-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-200.jpg?itok=-nUQxVLT",
+          "filename": "LRS-200-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-200-mounting.step",
+          "filename": "MakersFridge-LRS-200-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-200-24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-350-5",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-350-5 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-350",
+      "related_links": [
+        {
+          "title": "LRS-350 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-350 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-350/LRS-350-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-350 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-350.jpg?itok=xOGPfESa",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "5v",
+        "enclosed-psu",
+        "lrs-350"
+      ],
+      "part_numbers": [
+        "LRS-350-5"
+      ],
+      "skus": [
+        "LRS-350-5"
+      ],
+      "description": "5 V DC, 60 A, 300 W. Single-output enclosed AC-DC supply in a 215 × 115 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-350 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. N2 model. One part extends 0.9 mm below the case. The STEP omits the optional feet shown on the drawing.",
+      "specifications": {
+        "Rated output": "5 V DC, 60 A, 300 W",
+        "Case dimensions (L x W x H)": "215 × 115 × 30 mm",
+        "Manufacturer case": "207A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the bottom in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M4, L = 3 mm at (32.5, 32.5), (32.5, 82.5), (182.5, 32.5), (182.5, 82.5) mm",
+        "Side mounting (X, Z)": "M4, L = 5 mm at (32.5, 12.5), (182.5, 12.5) mm on both sides",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-350(N2).stp · 215 × 115 × 30.9 mm overall. N2 model. One part extends 0.9 mm below the case. The STEP omits the optional feet shown on the drawing.",
+        "Optional mounting feet": "Slot centers 150 × 135 mm apart. Check whether feet are fitted."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "215 mm",
+          "numeric_value": "215",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "115 mm",
+          "numeric_value": "115",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "5 V",
+          "numeric_value": "5",
+          "unit": "V",
+          "applies_to": "LRS-350-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "60 A",
+          "numeric_value": "60",
+          "unit": "A",
+          "applies_to": "LRS-350-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "300 W",
+          "numeric_value": "300",
+          "unit": "W",
+          "applies_to": "LRS-350-5",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-5",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-350.jpg?itok=xOGPfESa",
+          "filename": "LRS-350-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-350-mounting.step",
+          "filename": "MakersFridge-LRS-350-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-350-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-350-12",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-350-12 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-350",
+      "related_links": [
+        {
+          "title": "LRS-350 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-350 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-350/LRS-350-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-350 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-350.jpg?itok=xOGPfESa",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "12v",
+        "enclosed-psu",
+        "lrs-350"
+      ],
+      "part_numbers": [
+        "LRS-350-12"
+      ],
+      "skus": [
+        "LRS-350-12"
+      ],
+      "description": "12 V DC, 29 A, 348 W. Single-output enclosed AC-DC supply in a 215 × 115 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-350 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. N2 model. One part extends 0.9 mm below the case. The STEP omits the optional feet shown on the drawing.",
+      "specifications": {
+        "Rated output": "12 V DC, 29 A, 348 W",
+        "Case dimensions (L x W x H)": "215 × 115 × 30 mm",
+        "Manufacturer case": "207A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the bottom in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M4, L = 3 mm at (32.5, 32.5), (32.5, 82.5), (182.5, 32.5), (182.5, 82.5) mm",
+        "Side mounting (X, Z)": "M4, L = 5 mm at (32.5, 12.5), (182.5, 12.5) mm on both sides",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-350(N2).stp · 215 × 115 × 30.9 mm overall. N2 model. One part extends 0.9 mm below the case. The STEP omits the optional feet shown on the drawing.",
+        "Optional mounting feet": "Slot centers 150 × 135 mm apart. Check whether feet are fitted."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "215 mm",
+          "numeric_value": "215",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "115 mm",
+          "numeric_value": "115",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "12 V",
+          "numeric_value": "12",
+          "unit": "V",
+          "applies_to": "LRS-350-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "29 A",
+          "numeric_value": "29",
+          "unit": "A",
+          "applies_to": "LRS-350-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "348 W",
+          "numeric_value": "348",
+          "unit": "W",
+          "applies_to": "LRS-350-12",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-12",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-350.jpg?itok=xOGPfESa",
+          "filename": "LRS-350-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-350-mounting.step",
+          "filename": "MakersFridge-LRS-350-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-350-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mean-well-lrs-350-24",
+      "supplier_id": "mean-well",
+      "manufacturer": "MEAN WELL",
+      "name": "MEAN WELL LRS-350-24 enclosed power supply",
+      "source_kind": "reference",
+      "product_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-350",
+      "related_links": [
+        {
+          "title": "LRS-350 datasheet and mounting drawing (page 4)",
+          "url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF",
+          "kind": "documentation"
+        },
+        {
+          "title": "MEAN WELL LRS-350 detailed STEP (ZIP archive)",
+          "url": "https://www.meanwell.com/upload/pdf/LRS-350/LRS-350-3D.zip",
+          "kind": "documentation"
+        },
+        {
+          "title": "LRS-350 representative product photo · MEAN WELL Australia",
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-350.jpg?itok=xOGPfESa",
+          "kind": "other"
+        }
+      ],
+      "categories": [
+        "Power & Battery Hardware"
+      ],
+      "tags": [
+        "ac-dc",
+        "power-supply",
+        "24v",
+        "enclosed-psu",
+        "lrs-350"
+      ],
+      "part_numbers": [
+        "LRS-350-24"
+      ],
+      "skus": [
+        "LRS-350-24"
+      ],
+      "description": "24 V DC, 14.6 A, 350.4 W. Single-output enclosed AC-DC supply in a 215 × 115 × 30 mm case.",
+      "compatibility_notes": "The photo and mounting model represent the LRS-350 family. Check the voltage on the label. The offline STEP shows mounting centers and the nominal case only. Allow for protrusions, terminals, ventilation and wiring. N2 model. One part extends 0.9 mm below the case. The STEP omits the optional feet shown on the drawing.",
+      "specifications": {
+        "Rated output": "24 V DC, 14.6 A, 350.4 W",
+        "Case dimensions (L x W x H)": "215 × 115 × 30 mm",
+        "Manufacturer case": "207A",
+        "Mounting datum": "Terminals at X = 0. Pin 1 at the bottom in the datasheet top view. Origin at the lower left. X right, Y up the page, Z above the base. Drawing tolerance ±1 mm.",
+        "Base mounting (X, Y)": "M4, L = 3 mm at (32.5, 32.5), (32.5, 82.5), (182.5, 32.5), (182.5, 82.5) mm",
+        "Side mounting (X, Z)": "M4, L = 5 mm at (32.5, 12.5), (182.5, 12.5) mm on both sides",
+        "Mounting reference": "MakersFridge nominal case with 1 mm deep axis marks. L is the drawing callout. Verify screw engagement on the actual unit.",
+        "Manufacturer CAD": "LRS-350(N2).stp · 215 × 115 × 30.9 mm overall. N2 model. One part extends 0.9 mm below the case. The STEP omits the optional feet shown on the drawing.",
+        "Optional mounting feet": "Slot centers 150 × 135 mm apart. Check whether feet are fitted."
+      },
+      "measurements": [
+        {
+          "label": "Case length",
+          "raw_value": "215 mm",
+          "numeric_value": "215",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case width",
+          "raw_value": "115 mm",
+          "numeric_value": "115",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Case height",
+          "raw_value": "30 mm",
+          "numeric_value": "30",
+          "unit": "mm",
+          "applies_to": "LRS-350",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 4, case 207A",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Output voltage",
+          "raw_value": "24 V",
+          "numeric_value": "24",
+          "unit": "V",
+          "applies_to": "LRS-350-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated current",
+          "raw_value": "14.6 A",
+          "numeric_value": "14.6",
+          "unit": "A",
+          "applies_to": "LRS-350-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        },
+        {
+          "label": "Rated power",
+          "raw_value": "350.4 W",
+          "numeric_value": "350.4",
+          "unit": "W",
+          "applies_to": "LRS-350-24",
+          "provenance": {
+            "kind": "manual_override",
+            "reference": "MEAN WELL LRS-350 datasheet (2025-09-12), p. 2, LRS-350-24",
+            "source_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+          }
+        }
+      ],
+      "review_status": "reviewed-reference",
+      "reviewed_at": "2026-12-19",
+      "assets": [
+        {
+          "url": "https://www.meanwellaustralia.com.au/sites/default/files/styles/product_thumbnail/public/2024-09/MEAN%20WELL%20LRS-350.jpg?itok=xOGPfESa",
+          "filename": "LRS-350-representative.jpg",
+          "role": "image",
+          "rights_status": "unknown"
+        },
+        {
+          "url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-350-mounting.step",
+          "filename": "MakersFridge-LRS-350-mounting.step",
+          "role": "component",
+          "license_url": "https://github.com/dev-zetta/makersfridge-catalogs/releases/download/catalogs-2026-12-19/MakersFridge-LRS-LICENSE.txt",
+          "rights_status": "permissive",
+          "applies_to_skus": [
+            "LRS-350-24"
+          ]
+        }
+      ]
+    }
+  ]
+}

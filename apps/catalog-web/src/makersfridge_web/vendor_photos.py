@@ -16,7 +16,7 @@ from makersfridge.storage import atomic_write
 
 PHOTO_HOSTS = frozenset({
     "store.bblcdn.com", "store.bblcdn.eu", "cdn.shopify.com", "biqu.equipment",
-    "docs.espressif.com", "www.waveshare.com",
+    "docs.espressif.com", "www.waveshare.com", "www.meanwellaustralia.com.au",
 })
 RASTER_TYPES = {
     "image/jpeg": "JPEG", "image/png": "PNG", "image/gif": "GIF", "image/webp": "WEBP",
