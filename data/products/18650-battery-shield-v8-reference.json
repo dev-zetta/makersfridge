@@ -1,0 +1,118 @@
+{
+  "active": true,
+  "aliases": [],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/ba/baa94b8b46ead7400b7b99eb783a2f8ca1fa71764799034807e157c36cff1451.png",
+      "id": "board-render",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "board-preview.png",
+      "retrieved_at": "2026-12-14T13:03:44+01:00",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "baa94b8b46ead7400b7b99eb783a2f8ca1fa71764799034807e157c36cff1451",
+      "size": 24053,
+      "source_commit": "02c96a1a4128c722fe4b9bec4290eeb1abc9bae1",
+      "source_path": "data/blobs/sha256/ba/baa94b8b46ead7400b7b99eb783a2f8ca1fa71764799034807e157c36cff1451.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/02c96a1a4128c722fe4b9bec4290eeb1abc9bae1/data/blobs/sha256/ba/baa94b8b46ead7400b7b99eb783a2f8ca1fa71764799034807e157c36cff1451.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/93/93660af631135c7cc90bf29dc7972830aa40b2434bcd546f4c4de2bdb36139aa.png",
+      "id": "underside-render",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "underside-preview.png",
+      "retrieved_at": "2026-12-14T13:03:44+01:00",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "93660af631135c7cc90bf29dc7972830aa40b2434bcd546f4c4de2bdb36139aa",
+      "size": 22961,
+      "source_commit": "02c96a1a4128c722fe4b9bec4290eeb1abc9bae1",
+      "source_path": "data/blobs/sha256/93/93660af631135c7cc90bf29dc7972830aa40b2434bcd546f4c4de2bdb36139aa.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/02c96a1a4128c722fe4b9bec4290eeb1abc9bae1/data/blobs/sha256/93/93660af631135c7cc90bf29dc7972830aa40b2434bcd546f4c4de2bdb36139aa.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/43/4322817dbef3e3ef9f23de0c441c54cec9951d79eb8f67f4612cdbb78589dbd1.step",
+      "id": "cad-model",
+      "kind": "model",
+      "media_type": "model/step",
+      "original_filename": "18650-battery-shield-v8.step",
+      "retrieved_at": "2026-12-14T13:03:44+01:00",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4322817dbef3e3ef9f23de0c441c54cec9951d79eb8f67f4612cdbb78589dbd1",
+      "size": 1113169,
+      "source_commit": "02c96a1a4128c722fe4b9bec4290eeb1abc9bae1",
+      "source_path": "data/blobs/sha256/43/4322817dbef3e3ef9f23de0c441c54cec9951d79eb8f67f4612cdbb78589dbd1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/02c96a1a4128c722fe4b9bec4290eeb1abc9bae1/data/blobs/sha256/43/4322817dbef3e3ef9f23de0c441c54cec9951d79eb8f67f4612cdbb78589dbd1.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "Electronics"
+  ],
+  "category_assignments": [],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Use this STEP model to position mounts and cutouts for a dual 18650 Battery Shield V8. The 48 × 100 mm PCB has four mounting holes, a USB-A output, USB-C and Micro-USB charging ports, a K1 power button and a HOLD/NORMAL slide switch. The holder and two removable cell shapes show how much room to leave above the board."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A printed enclosure built around this reference fit the physical board and its spring button operated K1. The model uses simplified component shapes. Allow extra space for solder on the battery-holder contacts above the PCB. Check connector positions against your board before printing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Lewandowscy BMS-70102 photo shows a representative variant. The CAD renders show the modeled assembly. The manufacturer and electrical revision are unconfirmed."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Use this STEP model to position mounts and cutouts for a dual 18650 Battery Shield V8. The 48 × 100 mm PCB has four mounting holes, a USB-A output, USB-C and Micro-USB charging ports, a K1 power button and a HOLD/NORMAL slide switch. The holder and two removable cell shapes show how much room to leave above the board.\n\nA printed enclosure built around this reference fit the physical board and its spring button operated K1. The model uses simplified component shapes. Allow extra space for solder on the battery-holder contacts above the PCB. Check connector positions against your board before printing.\n\nThe Lewandowscy BMS-70102 photo shows a representative variant. The CAD renders show the modeled assembly. The manufacturer and electrical revision are unconfirmed.",
+  "first_seen": "2026-12-14T13:03:44+01:00",
+  "id": "18650-battery-shield-v8-reference",
+  "last_seen": "2026-12-14T13:03:44+01:00",
+  "manufacturer": "Unknown",
+  "measurements": [],
+  "name": "18650 Battery Shield V8 – dual-cell UPS PCB reference",
+  "offers": [],
+  "part_numbers": [],
+  "related_links": [
+    {
+      "kind": "other",
+      "title": "Lewandowscy BMS-70102 matching layout",
+      "url": "https://lewandowscy.pl/modul-arduino-battery-shield-2x18650-usb-usb-c-micro-3v3-5v-z-ladowaniem-%28bms-70102%29.html"
+    },
+    {
+      "kind": "other",
+      "title": "Representative board photo from Lewandowscy",
+      "url": "https://lewandowscy.pl/files/bms-70102_zd3.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [],
+  "source_tables": [],
+  "specifications": {
+    "CAD reference": "Original Extrudo reconstruction by Gabriel Max",
+    "Cell envelopes": "2 × Ø18.20 × 65 mm",
+    "Loaded assembly in CAD": "50.10 × 102.60 × 25.75 mm",
+    "Mounting pattern in CAD": "4 × Ø3.30 mm on 33.00 × 95.15 mm centers",
+    "PCB in CAD": "48 × 100 × 1.60 mm",
+    "STEP model": "34 separate solids in millimeters"
+  },
+  "supplier_id": "community-models",
+  "tags": [
+    "18650",
+    "UPS",
+    "PCB",
+    "battery holder",
+    "power bank"
+  ],
+  "variants": []
+}
