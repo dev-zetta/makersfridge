@@ -1,0 +1,99 @@
+{
+  "active": true,
+  "aliases": [],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/a7/a7ff7a01cae91488ccabb18cd1de8143df56b3ab6c5d3ae94848b588468526e2.png",
+      "id": "board-render",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "board-preview.png",
+      "retrieved_at": "2026-12-23T17:42:00+01:00",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "a7ff7a01cae91488ccabb18cd1de8143df56b3ab6c5d3ae94848b588468526e2",
+      "size": 2188242,
+      "source_commit": "85593b8ec8ba14501deb76456e82e9c037f888d3",
+      "source_path": "data/blobs/sha256/a7/a7ff7a01cae91488ccabb18cd1de8143df56b3ab6c5d3ae94848b588468526e2.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/85593b8ec8ba14501deb76456e82e9c037f888d3/data/blobs/sha256/a7/a7ff7a01cae91488ccabb18cd1de8143df56b3ab6c5d3ae94848b588468526e2.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/87/87a9b5ad824a319b8bcfce4f78b21d289300d657ec21ebce0e64367a43b96025.step",
+      "id": "cad-model",
+      "kind": "model",
+      "media_type": "model/step",
+      "original_filename": "stepper-driver-42.step",
+      "retrieved_at": "2026-12-23T17:42:00+01:00",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "87a9b5ad824a319b8bcfce4f78b21d289300d657ec21ebce0e64367a43b96025",
+      "size": 1797246,
+      "source_commit": "85593b8ec8ba14501deb76456e82e9c037f888d3",
+      "source_path": "data/blobs/sha256/87/87a9b5ad824a319b8bcfce4f78b21d289300d657ec21ebce0e64367a43b96025.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/85593b8ec8ba14501deb76456e82e9c037f888d3/data/blobs/sha256/87/87a9b5ad824a319b8bcfce4f78b21d289300d657ec21ebce0e64367a43b96025.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "Electronics"
+  ],
+  "category_assignments": [],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Use this mechanical reference to position a stepper driver breakout in an enclosure. The 42.5 mm square board has four mounting holes on 36 mm centers. The model includes two eight-way sockets, a three-row control header, a switch bank, a four-pin motor connector and a two-way power terminal."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The board outline and mounting pitch come from the supplied dimensioned photo. Check the assumed hole diameter, solder tails and connector heights on your board. Allow separate space for the plug-in driver, heatsink and wiring. The linked SIQMA 42CH photo shows a representative layout. The exact revision is unknown."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Use this mechanical reference to position a stepper driver breakout in an enclosure. The 42.5 mm square board has four mounting holes on 36 mm centers. The model includes two eight-way sockets, a three-row control header, a switch bank, a four-pin motor connector and a two-way power terminal.\n\nThe board outline and mounting pitch come from the supplied dimensioned photo. Check the assumed hole diameter, solder tails and connector heights on your board. Allow separate space for the plug-in driver, heatsink and wiring. The linked SIQMA 42CH photo shows a representative layout. The exact revision is unknown.",
+  "first_seen": "2026-12-23T17:42:00+01:00",
+  "id": "stepper-driver-42-reference",
+  "last_seen": "2026-12-23T17:42:00+01:00",
+  "manufacturer": "Unknown",
+  "measurements": [],
+  "name": "42.5 mm stepper driver breakout – PCB reference",
+  "offers": [],
+  "part_numbers": [],
+  "related_links": [
+    {
+      "kind": "other",
+      "title": "SIQMA 42CH representative layout",
+      "url": "https://store.siqma.com/stepper-motor-driver-board.html"
+    },
+    {
+      "kind": "other",
+      "title": "Representative board photo from SIQMA",
+      "url": "https://store.siqma.com/image/cache/catalog/store/SQW9103/42CH_Stepper_Motor_Driver_Expansion_Board_be5bb12e3a5feb48f-500x500.webp"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [],
+  "source_tables": [],
+  "specifications": {
+    "Board in CAD": "42.50 × 42.50 × 1.60 mm",
+    "CAD reference": "Original Extrudo reconstruction by Gabriel Max",
+    "Height from PCB underside in CAD": "−2.30 to +11.60 mm",
+    "Manufacturer and revision": "Unconfirmed. The linked SIQMA 42CH board illustrates the layout.",
+    "Mounting pattern": "36 × 36 mm, four holes, assumed Ø3.20 mm",
+    "STEP model": "98 solids in millimeters, carrier only",
+    "Socket spacing in CAD": "2.54 mm pitch, 12.70 mm between rows"
+  },
+  "supplier_id": "community-models",
+  "tags": [
+    "stepper",
+    "driver",
+    "breakout",
+    "PCB",
+    "42CH",
+    "carrier"
+  ],
+  "variants": []
+}
