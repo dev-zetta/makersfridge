@@ -1,0 +1,98 @@
+{
+  "active": true,
+  "aliases": [],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/3d/3dd9178d3baf79b332236c0937b26290ce5643fed16040c8f114c82ba65022c3.png",
+      "id": "board-render",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "driver.png",
+      "retrieved_at": "2026-12-24T07:36:35+01:00",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "3dd9178d3baf79b332236c0937b26290ce5643fed16040c8f114c82ba65022c3",
+      "size": 2184181,
+      "source_commit": "58e025ee89431531c5ecb811516559c2ef7b5796",
+      "source_path": "data/blobs/sha256/3d/3dd9178d3baf79b332236c0937b26290ce5643fed16040c8f114c82ba65022c3.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/58e025ee89431531c5ecb811516559c2ef7b5796/data/blobs/sha256/3d/3dd9178d3baf79b332236c0937b26290ce5643fed16040c8f114c82ba65022c3.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/5e/5e406046a081f1aea667542ffa8d214fa6f27532239ffc9ba275dd0e47106da7.step",
+      "id": "cad-model",
+      "kind": "model",
+      "media_type": "model/step",
+      "original_filename": "tmc2209.step",
+      "retrieved_at": "2026-12-24T07:36:35+01:00",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5e406046a081f1aea667542ffa8d214fa6f27532239ffc9ba275dd0e47106da7",
+      "size": 3394414,
+      "source_commit": "58e025ee89431531c5ecb811516559c2ef7b5796",
+      "source_path": "data/blobs/sha256/5e/5e406046a081f1aea667542ffa8d214fa6f27532239ffc9ba275dd0e47106da7.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/58e025ee89431531c5ecb811516559c2ef7b5796/data/blobs/sha256/5e/5e406046a081f1aea667542ffa8d214fa6f27532239ffc9ba275dd0e47106da7.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "Electronics"
+  ],
+  "category_assignments": [],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Check the clearance above a plug-in TMC2209 stepper driver. The STEP includes two eight-pin headers, the adjustment screw, thermal tape and an eight-fin heatsink. It shares the origin of the separate 42.5 mm stepper driver breakout model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The board outline and thermal land follow the BIGTREETECH TMC2209 V1.3 drawing. The component layout, stack height and cooler are estimates based on similar modules. Check your hardware before printing and use its documentation for pin orientation."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Check the clearance above a plug-in TMC2209 stepper driver. The STEP includes two eight-pin headers, the adjustment screw, thermal tape and an eight-fin heatsink. It shares the origin of the separate 42.5 mm stepper driver breakout model.\n\nThe board outline and thermal land follow the BIGTREETECH TMC2209 V1.3 drawing. The component layout, stack height and cooler are estimates based on similar modules. Check your hardware before printing and use its documentation for pin orientation.",
+  "first_seen": "2026-12-24T07:36:35+01:00",
+  "id": "tmc2209-reference",
+  "last_seen": "2026-12-24T07:36:35+01:00",
+  "manufacturer": "Unknown",
+  "measurements": [],
+  "name": "TMC2209 stepper driver with heatsink – PCB reference",
+  "offers": [],
+  "part_numbers": [],
+  "related_links": [
+    {
+      "kind": "other",
+      "title": "BIGTREETECH TMC2209 board dimensions",
+      "url": "https://global.bttwiki.com/TMC2209.html"
+    },
+    {
+      "kind": "other",
+      "title": "Comparable blue heatsink",
+      "url": "https://spare3d.in/product/heatsinkblue-for-a4988-tmc2208-tmc-2209-stepper-motor-drivers/"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [],
+  "source_tables": [],
+  "specifications": {
+    "Board in CAD": "20.32 × 15.24 × 1.60 mm",
+    "CAD reference": "Original Extrudo reconstruction by Gabriel Max",
+    "Header spacing in CAD": "2.54 mm pitch, 12.70 mm between rows",
+    "Heatsink in CAD": "15.00 × 14.50 × 13.00 mm",
+    "Installed height in CAD": "25.85 mm above the carrier with 8.50 mm sockets",
+    "STEP model": "131 solids in millimeters, driver and heatsink only",
+    "Thermal land": "10.20 × 8.49 mm"
+  },
+  "supplier_id": "community-models",
+  "tags": [
+    "TMC2209",
+    "stepper",
+    "driver",
+    "PCB",
+    "heatsink"
+  ],
+  "variants": []
+}
