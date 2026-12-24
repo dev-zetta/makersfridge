@@ -1,0 +1,100 @@
+{
+  "active": true,
+  "aliases": [],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/15/15641632b66592cef5089a061b94688a0e8215713c9eac8edbea702ee6cfb5c3.png",
+      "id": "board-render",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "board-preview.png",
+      "retrieved_at": "2026-12-17T23:08:48+01:00",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "15641632b66592cef5089a061b94688a0e8215713c9eac8edbea702ee6cfb5c3",
+      "size": 477057,
+      "source_commit": "395d8c52c246f56a91c4fb7dd101c674984783db",
+      "source_path": "data/blobs/sha256/15/15641632b66592cef5089a061b94688a0e8215713c9eac8edbea702ee6cfb5c3.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/395d8c52c246f56a91c4fb7dd101c674984783db/data/blobs/sha256/15/15641632b66592cef5089a061b94688a0e8215713c9eac8edbea702ee6cfb5c3.png"
+    },
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/28/28c8c61c00cb0d91488d288043b78c8710d117e50090ee3983a63a353e81c4ad.step",
+      "id": "cad-model",
+      "kind": "model",
+      "media_type": "model/step",
+      "original_filename": "lx-2bups.step",
+      "retrieved_at": "2026-12-17T23:08:48+01:00",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "28c8c61c00cb0d91488d288043b78c8710d117e50090ee3983a63a353e81c4ad",
+      "size": 2244570,
+      "source_commit": "395d8c52c246f56a91c4fb7dd101c674984783db",
+      "source_path": "data/blobs/sha256/28/28c8c61c00cb0d91488d288043b78c8710d117e50090ee3983a63a353e81c4ad.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/395d8c52c246f56a91c4fb7dd101c674984783db/data/blobs/sha256/28/28c8c61c00cb0d91488d288043b78c8710d117e50090ee3983a63a353e81c4ad.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "Electronics"
+  ],
+  "category_assignments": [],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Design a case for the LX-2BUPS dual 18650 backup power module. This STEP model shows the 89 × 42 mm PCB, USB-C input, wire pads, status LEDs and four mounting holes. The two underside holders and removable cell models help you plan space for the batteries."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A printed enclosure based on this model fit the physical module with both cells installed. Component shapes are simplified. Check your board’s mounting holes and capacitor height before printing. The linked seller photo shows a 12 V variant. Check your board for its output voltage."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Design a case for the LX-2BUPS dual 18650 backup power module. This STEP model shows the 89 × 42 mm PCB, USB-C input, wire pads, status LEDs and four mounting holes. The two underside holders and removable cell models help you plan space for the batteries.\n\nA printed enclosure based on this model fit the physical module with both cells installed. Component shapes are simplified. Check your board’s mounting holes and capacitor height before printing. The linked seller photo shows a 12 V variant. Check your board for its output voltage.",
+  "first_seen": "2026-12-17T23:08:48+01:00",
+  "id": "lx-2bups-reference",
+  "last_seen": "2026-12-17T23:08:48+01:00",
+  "manufacturer": "Unknown",
+  "measurements": [],
+  "name": "LX-2BUPS – dual 18650 UPS PCB reference",
+  "offers": [],
+  "part_numbers": [],
+  "related_links": [
+    {
+      "kind": "other",
+      "title": "Module variants and dimensions",
+      "url": "https://manuals.plus/ae/1005006097724863"
+    },
+    {
+      "kind": "other",
+      "title": "Seller photo of the 12 V variant",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S11f0852615d3423284c2881945b0280e7.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [],
+  "source_tables": [],
+  "specifications": {
+    "CAD reference": "Original Extrudo reconstruction by Gabriel Max",
+    "Capacitor height in CAD": "7.40 mm above the board (estimated)",
+    "Cell envelopes": "2 × Ø18.30 × 65 mm",
+    "Loaded assembly in CAD": "90.40 × 42.50 × 30.00 mm",
+    "Mounting pattern in CAD": "4 × Ø3.30 mm on 37.20 × 83.60 mm centers",
+    "PCB in CAD": "89 × 42 × 1.60 mm",
+    "STEP model": "98 separate solids in millimeters",
+    "USB-C projection in CAD": "1.40 mm beyond the input edge"
+  },
+  "supplier_id": "community-models",
+  "tags": [
+    "LX-2BUPS",
+    "18650",
+    "UPS",
+    "USB-C",
+    "PCB",
+    "battery holder"
+  ],
+  "variants": []
+}
