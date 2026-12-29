@@ -1,0 +1,980 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "techtanium-aluminium-spacer-8-5-od15",
+      "product_id": "techtanium-aluminium-spacer-8-5-od15",
+      "region": "eu",
+      "store_id": "techtanium",
+      "supplier_id": "techtanium"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x12"
+      ],
+      "blob_path": "data/blobs/sha256/ab/ab499eed2646a09bc65167b2204f16b28d57d219a7856f2c7b9143ae402c444f.png",
+      "id": "image-3f075179e4f4434862e9",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "techtanium-aluminium-spacer-8-5-od15-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "ab499eed2646a09bc65167b2204f16b28d57d219a7856f2c7b9143ae402c444f",
+      "size": 24403,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/ab/ab499eed2646a09bc65167b2204f16b28d57d219a7856f2c7b9143ae402c444f.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/ab/ab499eed2646a09bc65167b2204f16b28d57d219a7856f2c7b9143ae402c444f.png"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x5"
+      ],
+      "blob_path": "data/blobs/sha256/3d/3d436a8b5fcc899977d7170f6481730a65e48f24cf052345d828a9500a3667a9.step",
+      "id": "model-a28899795ed9cdd71070",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x5-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3d436a8b5fcc899977d7170f6481730a65e48f24cf052345d828a9500a3667a9",
+      "size": 9323,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/3d/3d436a8b5fcc899977d7170f6481730a65e48f24cf052345d828a9500a3667a9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/3d/3d436a8b5fcc899977d7170f6481730a65e48f24cf052345d828a9500a3667a9.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x6"
+      ],
+      "blob_path": "data/blobs/sha256/14/1455eac69f22838cb732430af4e837f271cee5842fc1c2a509a1d25430198c62.step",
+      "id": "model-e7fb6be055a12cdd3907",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x6-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1455eac69f22838cb732430af4e837f271cee5842fc1c2a509a1d25430198c62",
+      "size": 9323,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/14/1455eac69f22838cb732430af4e837f271cee5842fc1c2a509a1d25430198c62.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/14/1455eac69f22838cb732430af4e837f271cee5842fc1c2a509a1d25430198c62.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x7"
+      ],
+      "blob_path": "data/blobs/sha256/c9/c9110a82faea333e0a8dca3b234f1925b0f7cc3270a8f44415986e65076450fb.step",
+      "id": "model-54791611c16dc27aaebb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x7-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c9110a82faea333e0a8dca3b234f1925b0f7cc3270a8f44415986e65076450fb",
+      "size": 9323,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/c9/c9110a82faea333e0a8dca3b234f1925b0f7cc3270a8f44415986e65076450fb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/c9/c9110a82faea333e0a8dca3b234f1925b0f7cc3270a8f44415986e65076450fb.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x8"
+      ],
+      "blob_path": "data/blobs/sha256/47/47e901bddf42323b86ce7730f0407ed5e953c02c43bceea9f34ce317f2f46c19.step",
+      "id": "model-877c941329626706f409",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x8-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "47e901bddf42323b86ce7730f0407ed5e953c02c43bceea9f34ce317f2f46c19",
+      "size": 9323,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/47/47e901bddf42323b86ce7730f0407ed5e953c02c43bceea9f34ce317f2f46c19.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/47/47e901bddf42323b86ce7730f0407ed5e953c02c43bceea9f34ce317f2f46c19.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x10"
+      ],
+      "blob_path": "data/blobs/sha256/29/297f0408c0a8922bab619f3c564db273c77f6fc154de25ebbf4d46fd8dc9d948.step",
+      "id": "model-515caecfd9e963dd5546",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x10-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "297f0408c0a8922bab619f3c564db273c77f6fc154de25ebbf4d46fd8dc9d948",
+      "size": 9330,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/29/297f0408c0a8922bab619f3c564db273c77f6fc154de25ebbf4d46fd8dc9d948.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/29/297f0408c0a8922bab619f3c564db273c77f6fc154de25ebbf4d46fd8dc9d948.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x12"
+      ],
+      "blob_path": "data/blobs/sha256/6f/6f5d318f5f8b2c3f759d57d2dbf9d78baaf9056985e2da1dfefb1e225512a10f.step",
+      "id": "model-6b618f8c79e2e9305562",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x12-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "6f5d318f5f8b2c3f759d57d2dbf9d78baaf9056985e2da1dfefb1e225512a10f",
+      "size": 9330,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/6f/6f5d318f5f8b2c3f759d57d2dbf9d78baaf9056985e2da1dfefb1e225512a10f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/6f/6f5d318f5f8b2c3f759d57d2dbf9d78baaf9056985e2da1dfefb1e225512a10f.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x15"
+      ],
+      "blob_path": "data/blobs/sha256/5a/5af915c265440e5fd843164c89965ce006cba7895ad640cebc3efb8e58462aed.step",
+      "id": "model-80e94dc61cf2cc7f6699",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x15-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5af915c265440e5fd843164c89965ce006cba7895ad640cebc3efb8e58462aed",
+      "size": 9330,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/5a/5af915c265440e5fd843164c89965ce006cba7895ad640cebc3efb8e58462aed.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/5a/5af915c265440e5fd843164c89965ce006cba7895ad640cebc3efb8e58462aed.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x18"
+      ],
+      "blob_path": "data/blobs/sha256/39/397fba080667a5a2487923ca7aa8b82affc1bf489e9bc2bd153bc45677a38b86.step",
+      "id": "model-a0d211e524e23df88636",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x18-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "397fba080667a5a2487923ca7aa8b82affc1bf489e9bc2bd153bc45677a38b86",
+      "size": 9330,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/39/397fba080667a5a2487923ca7aa8b82affc1bf489e9bc2bd153bc45677a38b86.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/39/397fba080667a5a2487923ca7aa8b82affc1bf489e9bc2bd153bc45677a38b86.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x20"
+      ],
+      "blob_path": "data/blobs/sha256/61/61aefb07c4fd34db35e1e72ac322a6588cdb33a81f3dd67dc1a55f407ef88d6a.step",
+      "id": "model-f520d3c76b9b3b6cd979",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x20-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "61aefb07c4fd34db35e1e72ac322a6588cdb33a81f3dd67dc1a55f407ef88d6a",
+      "size": 9328,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/61/61aefb07c4fd34db35e1e72ac322a6588cdb33a81f3dd67dc1a55f407ef88d6a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/61/61aefb07c4fd34db35e1e72ac322a6588cdb33a81f3dd67dc1a55f407ef88d6a.step"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-15x8.5x25"
+      ],
+      "blob_path": "data/blobs/sha256/27/27bd7f9aae3e2aaa949d0cae39928a0560811dc4bcffb8f3c69ad59fa53f332d.step",
+      "id": "model-78b14c5a74fd019c04c6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-15x8-5x25-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "27bd7f9aae3e2aaa949d0cae39928a0560811dc4bcffb8f3c69ad59fa53f332d",
+      "size": 9328,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/27/27bd7f9aae3e2aaa949d0cae39928a0560811dc4bcffb8f3c69ad59fa53f332d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/27/27bd7f9aae3e2aaa949d0cae39928a0560811dc4bcffb8f3c69ad59fa53f332d.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Aluminium spacer",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "spacers"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-5-mm-Aluminium"
+      }
+    },
+    {
+      "id": "spacers",
+      "label": "Spacers",
+      "path": [
+        "Hardware",
+        "Spacers"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-5-mm-Aluminium"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Dimensions are bore × outside diameter × length. Check bore clearance, end parallelism and actual tolerance before using as a bearing spacer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single-piece price including German VAT, excluding delivery. Check quantity breaks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Dimensions are bore × outside diameter × length. Check bore clearance, end parallelism and actual tolerance before using as a bearing spacer.\n\nSingle-piece price including German VAT, excluding delivery. Check quantity breaks.\n\nOriginal layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "techtanium-aluminium-spacer-8-5-od15",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Techtanium",
+  "measurements": [
+    {
+      "applies_to": "OST-D1001-6-15x8.5x5",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x5",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-5-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x5",
+      "label": "Length",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x5",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-5-mm-Aluminium"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x5",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x5",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-5-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x6",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x6",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-6-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x6",
+      "label": "Length",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x6",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-6-mm-Aluminium"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x6",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x6",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-6-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x7",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x7",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-7-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x7",
+      "label": "Length",
+      "numeric_value": "7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x7",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-7-mm-Aluminium"
+      },
+      "raw_value": "7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x7",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x7",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-7-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x8",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x8",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-8-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x8",
+      "label": "Length",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x8",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-8-mm-Aluminium"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x8",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x8",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-8-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x10",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x10",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-10-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x10",
+      "label": "Length",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x10",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-10-mm-Aluminium"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x10",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x10",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-10-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x12",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x12",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-12-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x12",
+      "label": "Length",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x12",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-12-mm-Aluminium"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x12",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x12",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-12-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x15",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x15",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-15-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x15",
+      "label": "Length",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x15",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-15-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x15",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x15",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-15-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x18",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x18",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-18-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x18",
+      "label": "Length",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x18",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-18-mm-Aluminium"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x18",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x18",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-18-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x20",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x20",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-20-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x20",
+      "label": "Length",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x20",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-20-mm-Aluminium"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x20",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x20",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-20-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x25",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x25",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-25-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x25",
+      "label": "Length",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x25",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-25-mm-Aluminium"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-15x8.5x25",
+      "label": "Outside diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-15x8.5x25",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-25-mm-Aluminium"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Aluminium spacer · 8.5 mm bore × 15 mm OD",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "store_id": "techtanium",
+      "url": "https://techtanium.de/distanzhuelsen-aluminium"
+    }
+  ],
+  "part_numbers": [
+    "OST-D1001-6-15x8.5x5",
+    "OST-D1001-6-15x8.5x6",
+    "OST-D1001-6-15x8.5x7",
+    "OST-D1001-6-15x8.5x8",
+    "OST-D1001-6-15x8.5x10",
+    "OST-D1001-6-15x8.5x12",
+    "OST-D1001-6-15x8.5x15",
+    "OST-D1001-6-15x8.5x18",
+    "OST-D1001-6-15x8.5x20",
+    "OST-D1001-6-15x8.5x25"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Example size. See individual variants for order links.",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-5-mm-Aluminium"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://techtanium.de/distanzhuelsen-aluminium"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://techtanium.de/media/image/product/231685/lg/distanzhuelse-vollmaterial-85-x-15-x-5-mm-aluminium.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "OST-D1001-6-15x8.5x5",
+    "OST-D1001-6-15x8.5x6",
+    "OST-D1001-6-15x8.5x7",
+    "OST-D1001-6-15x8.5x8",
+    "OST-D1001-6-15x8.5x10",
+    "OST-D1001-6-15x8.5x12",
+    "OST-D1001-6-15x8.5x15",
+    "OST-D1001-6-15x8.5x18",
+    "OST-D1001-6-15x8.5x20",
+    "OST-D1001-6-15x8.5x25"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Length (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://techtanium.de/distanzhuelsen-aluminium"
+      },
+      "rows": [
+        [
+          "OST-D1001-6-15x8.5x5",
+          "8.5",
+          "5",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x6",
+          "8.5",
+          "6",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x7",
+          "8.5",
+          "7",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x8",
+          "8.5",
+          "8",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x10",
+          "8.5",
+          "10",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x12",
+          "8.5",
+          "12",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x15",
+          "8.5",
+          "15",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x18",
+          "8.5",
+          "18",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x20",
+          "8.5",
+          "20",
+          "15"
+        ],
+        [
+          "OST-D1001-6-15x8.5x25",
+          "8.5",
+          "25",
+          "15"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://techtanium.de/distanzhuelsen-aluminium"
+      },
+      "rows": [
+        [
+          "OST-D1001-6-15x8.5x5",
+          "4067442551107"
+        ],
+        [
+          "OST-D1001-6-15x8.5x6",
+          "4067442551114"
+        ],
+        [
+          "OST-D1001-6-15x8.5x7",
+          "4067442551121"
+        ],
+        [
+          "OST-D1001-6-15x8.5x8",
+          "4067442551138"
+        ],
+        [
+          "OST-D1001-6-15x8.5x10",
+          "4067442551145"
+        ],
+        [
+          "OST-D1001-6-15x8.5x12",
+          "4067442551152"
+        ],
+        [
+          "OST-D1001-6-15x8.5x15",
+          "4067442551169"
+        ],
+        [
+          "OST-D1001-6-15x8.5x18",
+          "4067442551176"
+        ],
+        [
+          "OST-D1001-6-15x8.5x20",
+          "4067442551183"
+        ],
+        [
+          "OST-D1001-6-15x8.5x25",
+          "4067442551190"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "8.5 mm",
+    "CAD": "Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+    "Finish": "Unspecified",
+    "Material or class": "Aluminium",
+    "Options (mm)": "8.5x15x5, 8.5x15x6, 8.5x15x7, 8.5x15x8, 8.5x15x10, 8.5x15x12, 8.5x15x15, 8.5x15x18, 8.5x15x20, 8.5x15x25",
+    "Outside diameter": "15 mm",
+    "Series": "Aluminium spacer",
+    "Size basis": "Bore",
+    "Supplier": "Techtanium"
+  },
+  "supplier_id": "techtanium",
+  "tags": [
+    "aluminium-spacer",
+    "sleeve",
+    "unthreaded-spacer",
+    "aluminum",
+    "tube"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231685/lg/distanzhuelse-vollmaterial-85-x-15-x-5-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x5",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x5",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x5 mm · Aluminium · OST-D1001-6-15x8.5x5",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-5-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x5"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231686/lg/distanzhuelse-vollmaterial-85-x-15-x-6-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x6",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x6",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x6 mm · Aluminium · OST-D1001-6-15x8.5x6",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-6-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x6"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231687/lg/distanzhuelse-vollmaterial-85-x-15-x-7-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x7",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x7",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x7 mm · Aluminium · OST-D1001-6-15x8.5x7",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-7-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x7"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231688/lg/distanzhuelse-vollmaterial-85-x-15-x-8-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x8",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x8",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x8 mm · Aluminium · OST-D1001-6-15x8.5x8",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-8-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x8"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231689/lg/distanzhuelse-vollmaterial-85-x-15-x-10-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x10",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x10",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x10 mm · Aluminium · OST-D1001-6-15x8.5x10",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-10-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x10"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231690/lg/distanzhuelse-vollmaterial-85-x-15-x-12-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x12",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x12",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x12 mm · Aluminium · OST-D1001-6-15x8.5x12",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-12-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x12"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231691/lg/distanzhuelse-vollmaterial-85-x-15-x-15-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x15",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x15",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x15 mm · Aluminium · OST-D1001-6-15x8.5x15",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-15-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x15"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231692/lg/distanzhuelse-vollmaterial-85-x-15-x-18-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x18",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x18",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x18 mm · Aluminium · OST-D1001-6-15x8.5x18",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-18-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x18"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231693/lg/distanzhuelse-vollmaterial-85-x-15-x-20-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x20",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x20",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x20 mm · Aluminium · OST-D1001-6-15x8.5x20",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-20-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x20"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231694/lg/distanzhuelse-vollmaterial-85-x-15-x-25-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-15x8.5x25",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-15x8.5x25",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x15x25 mm · Aluminium · OST-D1001-6-15x8.5x25",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-15-x-25-mm-Aluminium",
+      "variant_id": "OST-D1001-6-15x8.5x25"
+    }
+  ]
+}

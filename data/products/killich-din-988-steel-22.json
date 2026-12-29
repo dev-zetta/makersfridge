@@ -1,0 +1,717 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "killich-din-988-steel-22",
+      "product_id": "killich-din-988-steel-22",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "98820223203"
+      ],
+      "blob_path": "data/blobs/sha256/bf/bf8754a2fe34524ce5e2e8a102b16f5aa5c80323b0afcac15744d3dcb162612a.png",
+      "id": "image-19393ba65a6e3fd046cc",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-988-steel-22-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "bf8754a2fe34524ce5e2e8a102b16f5aa5c80323b0afcac15744d3dcb162612a",
+      "size": 34212,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/bf/bf8754a2fe34524ce5e2e8a102b16f5aa5c80323b0afcac15744d3dcb162612a.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/bf/bf8754a2fe34524ce5e2e8a102b16f5aa5c80323b0afcac15744d3dcb162612a.png"
+    },
+    {
+      "applies_to_skus": [
+        "98820223001"
+      ],
+      "blob_path": "data/blobs/sha256/9d/9d191d50b5a9f4e6935c0c5f6a0044936ecea41636fbdc619cb40fddf663ef83.step",
+      "id": "model-eda2bfae8c568dbc679e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820223001-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9d191d50b5a9f4e6935c0c5f6a0044936ecea41636fbdc619cb40fddf663ef83",
+      "size": 9324,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/9d/9d191d50b5a9f4e6935c0c5f6a0044936ecea41636fbdc619cb40fddf663ef83.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/9d/9d191d50b5a9f4e6935c0c5f6a0044936ecea41636fbdc619cb40fddf663ef83.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820223010"
+      ],
+      "blob_path": "data/blobs/sha256/3b/3bfdd35d0ee15334756a2a208a19c9b409c86838b61bd54f5f54422635955fd2.step",
+      "id": "model-863682c6ca7aa0dd3015",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820223010-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3bfdd35d0ee15334756a2a208a19c9b409c86838b61bd54f5f54422635955fd2",
+      "size": 9317,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/3b/3bfdd35d0ee15334756a2a208a19c9b409c86838b61bd54f5f54422635955fd2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/3b/3bfdd35d0ee15334756a2a208a19c9b409c86838b61bd54f5f54422635955fd2.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820223202"
+      ],
+      "blob_path": "data/blobs/sha256/f2/f2aeab525fa4115e03e51c5fa8e3b4498f134009b0c571dd6151e88cb92af95c.step",
+      "id": "model-0a7e5030c3d2b7fbf455",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820223202-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f2aeab525fa4115e03e51c5fa8e3b4498f134009b0c571dd6151e88cb92af95c",
+      "size": 9324,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/f2/f2aeab525fa4115e03e51c5fa8e3b4498f134009b0c571dd6151e88cb92af95c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/f2/f2aeab525fa4115e03e51c5fa8e3b4498f134009b0c571dd6151e88cb92af95c.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820223203"
+      ],
+      "blob_path": "data/blobs/sha256/5d/5df2e410eaa70b28855f6049cec904b032109220b01cd6d31e2e60939cc93329.step",
+      "id": "model-40cfb10ad53e5e9ed10b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820223203-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5df2e410eaa70b28855f6049cec904b032109220b01cd6d31e2e60939cc93329",
+      "size": 9324,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/5d/5df2e410eaa70b28855f6049cec904b032109220b01cd6d31e2e60939cc93329.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/5d/5df2e410eaa70b28855f6049cec904b032109220b01cd6d31e2e60939cc93329.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820223205"
+      ],
+      "blob_path": "data/blobs/sha256/ac/ac29b34b1d48b66a8394a867375e074546ede04e2e262682e3b9a96d8ee300cb.step",
+      "id": "model-ba52c12cce52f8ecf256",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820223205-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ac29b34b1d48b66a8394a867375e074546ede04e2e262682e3b9a96d8ee300cb",
+      "size": 9324,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/ac/ac29b34b1d48b66a8394a867375e074546ede04e2e262682e3b9a96d8ee300cb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/ac/ac29b34b1d48b66a8394a867375e074546ede04e2e262682e3b9a96d8ee300cb.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820223210"
+      ],
+      "blob_path": "data/blobs/sha256/9d/9db1a7bdf7a33cdecc8005a9e2a9224f3524cac85bac0d51d9759e75b8a08d85.step",
+      "id": "model-8d6a98fbb7948dba327b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820223210-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9db1a7bdf7a33cdecc8005a9e2a9224f3524cac85bac0d51d9759e75b8a08d85",
+      "size": 9317,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/9d/9db1a7bdf7a33cdecc8005a9e2a9224f3524cac85bac0d51d9759e75b8a08d85.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/9d/9db1a7bdf7a33cdecc8005a9e2a9224f3524cac85bac0d51d9759e75b8a08d85.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Steel shim",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x30x0-1-bez-pu-distancni-vymezovaci-din-988"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Dimensions are bore × outside diameter × thickness. Check the stack, axial play, hardness and clearance to both races and seals."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Dimensions are bore × outside diameter × thickness. Check the stack, axial play, hardness and clearance to both races and seals.\n\nPrices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock.\n\nOriginal layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "killich-din-988-steel-22",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "98820223001",
+      "label": "Bore",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223001",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x30x0-1-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223001",
+      "label": "Outside diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223001",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x30x0-1-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223001",
+      "label": "Thickness",
+      "numeric_value": "0.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223001",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x30x0-1-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223010",
+      "label": "Bore",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223010",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x30x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223010",
+      "label": "Outside diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223010",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x30x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223010",
+      "label": "Thickness",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223010",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x30x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223202",
+      "label": "Bore",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223202",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-2-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223202",
+      "label": "Outside diameter",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223202",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-2-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223202",
+      "label": "Thickness",
+      "numeric_value": "0.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223202",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-2-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223203",
+      "label": "Bore",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223203",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223203",
+      "label": "Outside diameter",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223203",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223203",
+      "label": "Thickness",
+      "numeric_value": "0.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223203",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223205",
+      "label": "Bore",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223205",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-5-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223205",
+      "label": "Outside diameter",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223205",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-5-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223205",
+      "label": "Thickness",
+      "numeric_value": "0.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223205",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x0-5-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223210",
+      "label": "Bore",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223210",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223210",
+      "label": "Outside diameter",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223210",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820223210",
+      "label": "Thickness",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820223210",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-22x32x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 988 steel shim · 22 mm bore",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni?page=3"
+    }
+  ],
+  "part_numbers": [
+    "98820223001",
+    "98820223010",
+    "98820223202",
+    "98820223203",
+    "98820223205",
+    "98820223210"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Example size. See individual variants for order links.",
+      "url": "https://eshop.killich.cz/detail/podlozka-22x30x0-1-bez-pu-distancni-vymezovaci-din-988"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni?page=3"
+    },
+    {
+      "kind": "documentation",
+      "title": "Family drawing",
+      "url": "https://eshop.killich.cz/Content/custom/documents/din988.pdf"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "98820223001",
+    "98820223010",
+    "98820223202",
+    "98820223203",
+    "98820223205",
+    "98820223210"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni?page=3"
+      },
+      "rows": [
+        [
+          "98820223001",
+          "22",
+          "30",
+          "0.1"
+        ],
+        [
+          "98820223010",
+          "22",
+          "30",
+          "1"
+        ],
+        [
+          "98820223202",
+          "22",
+          "32",
+          "0.2"
+        ],
+        [
+          "98820223203",
+          "22",
+          "32",
+          "0.3"
+        ],
+        [
+          "98820223205",
+          "22",
+          "32",
+          "0.5"
+        ],
+        [
+          "98820223210",
+          "22",
+          "32",
+          "1"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Outside diameter (mm)",
+        "Thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni?page=3"
+      },
+      "rows": [
+        [
+          "98820223001",
+          "30",
+          "0.1"
+        ],
+        [
+          "98820223010",
+          "30",
+          "1"
+        ],
+        [
+          "98820223202",
+          "32",
+          "0.2"
+        ],
+        [
+          "98820223203",
+          "32",
+          "0.3"
+        ],
+        [
+          "98820223205",
+          "32",
+          "0.5"
+        ],
+        [
+          "98820223210",
+          "32",
+          "1"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Finish",
+        "Pack (pcs)",
+        "Below pack CZK/100 net",
+        "Pack or sole CZK/100 net"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller terms at review",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni?page=3"
+      },
+      "rows": [
+        [
+          "98820223001",
+          "Uncoated",
+          "200",
+          "—",
+          "81.69"
+        ],
+        [
+          "98820223010",
+          "Uncoated",
+          "100",
+          "—",
+          "105.50"
+        ],
+        [
+          "98820223202",
+          "Uncoated",
+          "100",
+          "—",
+          "80.20"
+        ],
+        [
+          "98820223203",
+          "Uncoated",
+          "100",
+          "—",
+          "122.03"
+        ],
+        [
+          "98820223205",
+          "Uncoated",
+          "400",
+          "—",
+          "108.10"
+        ],
+        [
+          "98820223210",
+          "Uncoated",
+          "100",
+          "—",
+          "151.90"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "22 mm",
+    "Bore (mm)": "22",
+    "CAD": "Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+    "Finish": "Uncoated",
+    "Material": "Steel, hardening unverified",
+    "Options (mm)": "22x30x0.1, 22x30x1, 22x32x0.2, 22x32x0.3, 22x32x0.5, 22x32x1",
+    "Price basis": "CZK per piece at displayed rate, excludes VAT",
+    "Series": "DIN 988",
+    "Size basis": "Bore",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-988-steel",
+    "shim-ring",
+    "shim-washer",
+    "steel",
+    "din-988"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820223001",
+      "price": "0.8169",
+      "region": "eu",
+      "sku": "98820223001",
+      "store_id": "killich",
+      "title": "Steel shim · 22x30x0.1 mm · Uncoated · 98820223001",
+      "url": "https://eshop.killich.cz/detail/podlozka-22x30x0-1-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820223001"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820223010",
+      "price": "1.0550",
+      "region": "eu",
+      "sku": "98820223010",
+      "store_id": "killich",
+      "title": "Steel shim · 22x30x1 mm · Uncoated · 98820223010",
+      "url": "https://eshop.killich.cz/detail/podlozka-22x30x1-0-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820223010"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820223202",
+      "price": "0.8020",
+      "region": "eu",
+      "sku": "98820223202",
+      "store_id": "killich",
+      "title": "Steel shim · 22x32x0.2 mm · Uncoated · 98820223202",
+      "url": "https://eshop.killich.cz/detail/podlozka-22x32x0-2-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820223202"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820223203",
+      "price": "1.2203",
+      "region": "eu",
+      "sku": "98820223203",
+      "store_id": "killich",
+      "title": "Steel shim · 22x32x0.3 mm · Uncoated · 98820223203",
+      "url": "https://eshop.killich.cz/detail/podlozka-22x32x0-3-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820223203"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820223205",
+      "price": "1.0810",
+      "region": "eu",
+      "sku": "98820223205",
+      "store_id": "killich",
+      "title": "Steel shim · 22x32x0.5 mm · Uncoated · 98820223205",
+      "url": "https://eshop.killich.cz/detail/podlozka-22x32x0-5-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820223205"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820223210",
+      "price": "1.5190",
+      "region": "eu",
+      "sku": "98820223210",
+      "store_id": "killich",
+      "title": "Steel shim · 22x32x1 mm · Uncoated · 98820223210",
+      "url": "https://eshop.killich.cz/detail/podlozka-22x32x1-0-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820223210"
+    }
+  ]
+}

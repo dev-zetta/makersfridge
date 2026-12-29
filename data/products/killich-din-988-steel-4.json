@@ -1,0 +1,717 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "killich-din-988-steel-4",
+      "product_id": "killich-din-988-steel-4",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "98820040805"
+      ],
+      "blob_path": "data/blobs/sha256/24/2483a63055d1c1df46600a3f468af22f8e4d5047422796e952f83decbfb282c6.png",
+      "id": "image-b36d609a2f3115336729",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-988-steel-4-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "2483a63055d1c1df46600a3f468af22f8e4d5047422796e952f83decbfb282c6",
+      "size": 34080,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/24/2483a63055d1c1df46600a3f468af22f8e4d5047422796e952f83decbfb282c6.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/24/2483a63055d1c1df46600a3f468af22f8e4d5047422796e952f83decbfb282c6.png"
+    },
+    {
+      "applies_to_skus": [
+        "98820040801"
+      ],
+      "blob_path": "data/blobs/sha256/9b/9b03c36fc4dafcd113f853acf09fa35fc8df526dcc3679a26846430fddfca311.step",
+      "id": "model-17e2cb11c935f5e979c3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820040801-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9b03c36fc4dafcd113f853acf09fa35fc8df526dcc3679a26846430fddfca311",
+      "size": 9308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/9b/9b03c36fc4dafcd113f853acf09fa35fc8df526dcc3679a26846430fddfca311.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/9b/9b03c36fc4dafcd113f853acf09fa35fc8df526dcc3679a26846430fddfca311.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820040802"
+      ],
+      "blob_path": "data/blobs/sha256/ae/ae1e412dc0b04601fb6da3e6edb992552d698efc4698f2806a0b7aed2e45b0a5.step",
+      "id": "model-62d5346f6760792c0ebc",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820040802-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ae1e412dc0b04601fb6da3e6edb992552d698efc4698f2806a0b7aed2e45b0a5",
+      "size": 9308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/ae/ae1e412dc0b04601fb6da3e6edb992552d698efc4698f2806a0b7aed2e45b0a5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/ae/ae1e412dc0b04601fb6da3e6edb992552d698efc4698f2806a0b7aed2e45b0a5.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820040803"
+      ],
+      "blob_path": "data/blobs/sha256/e4/e49433e8ca138c841ac3bdb06d3c0499b944d0db6bc8115ff776ff77a5b9fb19.step",
+      "id": "model-ea860f5e7eedd59df19f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820040803-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e49433e8ca138c841ac3bdb06d3c0499b944d0db6bc8115ff776ff77a5b9fb19",
+      "size": 9308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/e4/e49433e8ca138c841ac3bdb06d3c0499b944d0db6bc8115ff776ff77a5b9fb19.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/e4/e49433e8ca138c841ac3bdb06d3c0499b944d0db6bc8115ff776ff77a5b9fb19.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820040805"
+      ],
+      "blob_path": "data/blobs/sha256/66/664d8b97ec94fa80198ed162c030194b0aec40eeea61d2039dc58e6ab5c84b2c.step",
+      "id": "model-17ec2ff61ed7b542684c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820040805-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "664d8b97ec94fa80198ed162c030194b0aec40eeea61d2039dc58e6ab5c84b2c",
+      "size": 9308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/66/664d8b97ec94fa80198ed162c030194b0aec40eeea61d2039dc58e6ab5c84b2c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/66/664d8b97ec94fa80198ed162c030194b0aec40eeea61d2039dc58e6ab5c84b2c.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820040810"
+      ],
+      "blob_path": "data/blobs/sha256/4a/4a00efa9e008ce568b476cc47302151f6dfbe430afcce1a9517290677027fa32.step",
+      "id": "model-d94169496bd5ced5d637",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820040810-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4a00efa9e008ce568b476cc47302151f6dfbe430afcce1a9517290677027fa32",
+      "size": 9301,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/4a/4a00efa9e008ce568b476cc47302151f6dfbe430afcce1a9517290677027fa32.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/4a/4a00efa9e008ce568b476cc47302151f6dfbe430afcce1a9517290677027fa32.step"
+    },
+    {
+      "applies_to_skus": [
+        "98820041603"
+      ],
+      "blob_path": "data/blobs/sha256/ff/ff4de0f92fade4243b131e0e1c56e2c2f489897c61f8abf20540ab6b5ce66dd4.step",
+      "id": "model-b7d1eb705ea6d89af8ea",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-98820041603-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ff4de0f92fade4243b131e0e1c56e2c2f489897c61f8abf20540ab6b5ce66dd4",
+      "size": 9308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/ff/ff4de0f92fade4243b131e0e1c56e2c2f489897c61f8abf20540ab6b5ce66dd4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/ff/ff4de0f92fade4243b131e0e1c56e2c2f489897c61f8abf20540ab6b5ce66dd4.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Steel shim",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-1-bez-pu-distancni-vymezovaci-din-988"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Dimensions are bore × outside diameter × thickness. Check the stack, axial play, hardness and clearance to both races and seals."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Dimensions are bore × outside diameter × thickness. Check the stack, axial play, hardness and clearance to both races and seals.\n\nPrices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock.\n\nOriginal layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "killich-din-988-steel-4",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "98820040801",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040801",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-1-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040801",
+      "label": "Outside diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040801",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-1-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040801",
+      "label": "Thickness",
+      "numeric_value": "0.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040801",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-1-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040802",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040802",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-2-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040802",
+      "label": "Outside diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040802",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-2-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040802",
+      "label": "Thickness",
+      "numeric_value": "0.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040802",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-2-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040803",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040803",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040803",
+      "label": "Outside diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040803",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040803",
+      "label": "Thickness",
+      "numeric_value": "0.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040803",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040805",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040805",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-5-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040805",
+      "label": "Outside diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040805",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-5-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040805",
+      "label": "Thickness",
+      "numeric_value": "0.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040805",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x0-5-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040810",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040810",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040810",
+      "label": "Outside diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040810",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820040810",
+      "label": "Thickness",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820040810",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x8x1-0-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820041603",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820041603",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x16x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820041603",
+      "label": "Outside diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820041603",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x16x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "98820041603",
+      "label": "Thickness",
+      "numeric_value": "0.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 98820041603",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-4x16x0-3-bez-pu-distancni-vymezovaci-din-988"
+      },
+      "raw_value": "0.3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 988 steel shim · 4 mm bore",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni"
+    }
+  ],
+  "part_numbers": [
+    "98820040801",
+    "98820040802",
+    "98820040803",
+    "98820040805",
+    "98820040810",
+    "98820041603"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Example size. See individual variants for order links.",
+      "url": "https://eshop.killich.cz/detail/podlozka-4x8x0-1-bez-pu-distancni-vymezovaci-din-988"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni"
+    },
+    {
+      "kind": "documentation",
+      "title": "Family drawing",
+      "url": "https://eshop.killich.cz/Content/custom/documents/din988.pdf"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "98820040801",
+    "98820040802",
+    "98820040803",
+    "98820040805",
+    "98820040810",
+    "98820041603"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni"
+      },
+      "rows": [
+        [
+          "98820040801",
+          "4",
+          "8",
+          "0.1"
+        ],
+        [
+          "98820040802",
+          "4",
+          "8",
+          "0.2"
+        ],
+        [
+          "98820040803",
+          "4",
+          "8",
+          "0.3"
+        ],
+        [
+          "98820040805",
+          "4",
+          "8",
+          "0.5"
+        ],
+        [
+          "98820040810",
+          "4",
+          "8",
+          "1"
+        ],
+        [
+          "98820041603",
+          "4",
+          "16",
+          "0.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Outside diameter (mm)",
+        "Thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni"
+      },
+      "rows": [
+        [
+          "98820040801",
+          "8",
+          "0.1"
+        ],
+        [
+          "98820040802",
+          "8",
+          "0.2"
+        ],
+        [
+          "98820040803",
+          "8",
+          "0.3"
+        ],
+        [
+          "98820040805",
+          "8",
+          "0.5"
+        ],
+        [
+          "98820040810",
+          "8",
+          "1"
+        ],
+        [
+          "98820041603",
+          "16",
+          "0.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Finish",
+        "Pack (pcs)",
+        "Below pack CZK/100 net",
+        "Pack or sole CZK/100 net"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller terms at review",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-988-podlozka-distancni"
+      },
+      "rows": [
+        [
+          "98820040801",
+          "Uncoated",
+          "1000",
+          "29.28",
+          "18.30"
+        ],
+        [
+          "98820040802",
+          "Uncoated",
+          "5000",
+          "28.26",
+          "17.66"
+        ],
+        [
+          "98820040803",
+          "Uncoated",
+          "1000",
+          "34.08",
+          "21.30"
+        ],
+        [
+          "98820040805",
+          "Uncoated",
+          "1000",
+          "32.10",
+          "20.07"
+        ],
+        [
+          "98820040810",
+          "Uncoated",
+          "1000",
+          "48.00",
+          "30.00"
+        ],
+        [
+          "98820041603",
+          "Uncoated",
+          "100",
+          "1691.20",
+          "1057.00"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "4 mm",
+    "Bore (mm)": "4",
+    "CAD": "Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+    "Finish": "Uncoated",
+    "Material": "Steel, hardening unverified",
+    "Options (mm)": "4x8x0.1, 4x8x0.2, 4x8x0.3, 4x8x0.5, 4x8x1, 4x16x0.3",
+    "Price basis": "CZK per piece at below-pack rate, excludes VAT",
+    "Series": "DIN 988",
+    "Size basis": "Bore",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-988-steel",
+    "shim-ring",
+    "shim-washer",
+    "steel",
+    "din-988"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820040801",
+      "price": "0.2928",
+      "region": "eu",
+      "sku": "98820040801",
+      "store_id": "killich",
+      "title": "Steel shim · 4x8x0.1 mm · Uncoated · 98820040801",
+      "url": "https://eshop.killich.cz/detail/podlozka-4x8x0-1-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820040801"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820040802",
+      "price": "0.2826",
+      "region": "eu",
+      "sku": "98820040802",
+      "store_id": "killich",
+      "title": "Steel shim · 4x8x0.2 mm · Uncoated · 98820040802",
+      "url": "https://eshop.killich.cz/detail/podlozka-4x8x0-2-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820040802"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820040803",
+      "price": "0.3408",
+      "region": "eu",
+      "sku": "98820040803",
+      "store_id": "killich",
+      "title": "Steel shim · 4x8x0.3 mm · Uncoated · 98820040803",
+      "url": "https://eshop.killich.cz/detail/podlozka-4x8x0-3-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820040803"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820040805",
+      "price": "0.3210",
+      "region": "eu",
+      "sku": "98820040805",
+      "store_id": "killich",
+      "title": "Steel shim · 4x8x0.5 mm · Uncoated · 98820040805",
+      "url": "https://eshop.killich.cz/detail/podlozka-4x8x0-5-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820040805"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820040810",
+      "price": "0.4800",
+      "region": "eu",
+      "sku": "98820040810",
+      "store_id": "killich",
+      "title": "Steel shim · 4x8x1 mm · Uncoated · 98820040810",
+      "url": "https://eshop.killich.cz/detail/podlozka-4x8x1-0-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820040810"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din988.jpg?v=20250410135716",
+      "part_number": "98820041603",
+      "price": "16.9120",
+      "region": "eu",
+      "sku": "98820041603",
+      "store_id": "killich",
+      "title": "Steel shim · 4x16x0.3 mm · Uncoated · 98820041603",
+      "url": "https://eshop.killich.cz/detail/podlozka-4x16x0-3-bez-pu-distancni-vymezovaci-din-988",
+      "variant_id": "98820041603"
+    }
+  ]
+}

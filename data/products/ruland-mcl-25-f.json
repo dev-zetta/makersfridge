@@ -1,0 +1,319 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.ruland.com/mcl-25-f.html",
+      "product_id": "ruland-mcl-25-f",
+      "region": "us",
+      "store_id": "ruland",
+      "supplier_id": "ruland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "MCL-25-F"
+      ],
+      "blob_path": "data/blobs/sha256/f7/f77683ea1dae750f3883f611ffb6a185343c4ac3d69587784694d6a1c514bb48.png",
+      "id": "image-3d4349ed86dd7d584a24",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "ruland-mcl-25-f-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f77683ea1dae750f3883f611ffb6a185343c4ac3d69587784694d6a1c514bb48",
+      "size": 30319,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/f7/f77683ea1dae750f3883f611ffb6a185343c4ac3d69587784694d6a1c514bb48.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/f7/f77683ea1dae750f3883f611ffb6a185343c4ac3d69587784694d6a1c514bb48.png"
+    },
+    {
+      "applies_to_skus": [
+        "MCL-25-F"
+      ],
+      "blob_path": "data/blobs/sha256/b2/b2589d9b0ef8fb2a1ab40bc0f14347c2eb2de63abd630571799f84e9149ec0e9.step",
+      "id": "model-5ac4eed10b6e5348a23d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ruland-mcl-25-f-clearance.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b2589d9b0ef8fb2a1ab40bc0f14347c2eb2de63abd630571799f84e9149ec0e9",
+      "size": 9348,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/b2/b2589d9b0ef8fb2a1ab40bc0f14347c2eb2de63abd630571799f84e9149ec0e9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/b2/b2589d9b0ef8fb2a1ab40bc0f14347c2eb2de63abd630571799f84e9149ec0e9.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sizes use shaft bore × body OD × width. Confirm retention under the actual axial and dynamic loads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Slide on from an open shaft end. Allow the stated clearance diameter for the screw hardware plus room for tool access. Verify shaft fit before use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dimensions from indexed manufacturer listings. Reconfirm current specifications with Ruland."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Manufacturer reference. Price, pack and stock unverified."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sizes use shaft bore × body OD × width. Confirm retention under the actual axial and dynamic loads.\n\nSlide on from an open shaft end. Allow the stated clearance diameter for the screw hardware plus room for tool access. Verify shaft fit before use.\n\nDimensions from indexed manufacturer listings. Reconfirm current specifications with Ruland.\n\nManufacturer reference. Price, pack and stock unverified.\n\nOriginal layout STEP in millimetres. Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "ruland-mcl-25-f",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Ruland",
+  "measurements": [
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Body outside diameter",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Body width",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Hardware clearance diameter C max",
+      "numeric_value": "52.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "52.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Screw diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Screw length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Screw location R",
+      "numeric_value": "17.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "17.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-25-F",
+      "label": "Hex key",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-25-F",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "MCL-25-F one-piece clamp shaft collar · 25 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "MCL-25-F"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.ruland.com/mcl-25-f.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "MCL-25-F"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Body outside diameter (mm)",
+        "Body width (mm)",
+        "Hardware clearance diameter C max (mm)",
+        "Screw diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "rows": [
+        [
+          "MCL-25-F",
+          "25",
+          "45",
+          "15",
+          "52.1",
+          "6"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Screw length (mm)",
+        "Screw location R (mm)",
+        "Hex key (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.ruland.com/mcl-25-f.html"
+      },
+      "rows": [
+        [
+          "MCL-25-F",
+          "16",
+          "17.5",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Body outside diameter": "45 mm",
+    "Body width": "15 mm",
+    "Bore": "25 mm",
+    "Bore tolerance": "+0.050 mm / +0.012 mm",
+    "CAD": "Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted.",
+    "Clearance diameter C max": "52.1 mm",
+    "Finish": "Hot black oxide, oil impregnated",
+    "Hardware clearance diameter C max": "52.1 mm",
+    "Hex key": "5 mm",
+    "Hex wrench size": "5.0 mm",
+    "Material or class": "1215 carbon steel",
+    "Options (mm)": "25x45x15",
+    "Screw": "M6 x 16",
+    "Screw count": "1",
+    "Screw diameter": "6 mm",
+    "Screw length": "16 mm",
+    "Screw location R": "17.5 mm",
+    "Screw material": "Alloy Steel",
+    "Series": "MCL-25-F",
+    "Shaft tolerance": "+0.000 mm / -0.013 mm",
+    "Size basis": "Bore",
+    "Supplier": "Ruland",
+    "Supply": "Manufacturer reference. Price, pack and stock unverified.",
+    "Width tolerance": "+0.076 mm / -0.254 mm"
+  },
+  "supplier_id": "ruland",
+  "tags": [
+    "one-piece-collar",
+    "shaft-collar",
+    "single-split",
+    "mcl-25-f"
+  ],
+  "variants": [
+    {
+      "part_number": "MCL-25-F",
+      "region": "us",
+      "sku": "MCL-25-F",
+      "store_id": "ruland",
+      "title": "One-piece clamp shaft collar · 25x45x15 mm · Hot black oxide, oil impregnated · MCL-25-F",
+      "url": "https://www.ruland.com/mcl-25-f.html",
+      "variant_id": "MCL-25-F"
+    }
+  ]
+}

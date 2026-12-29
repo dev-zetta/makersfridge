@@ -1,0 +1,583 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "verpas-aluminium-spacer-4-1-od6",
+      "product_id": "verpas-aluminium-spacer-4-1-od6",
+      "region": "eu",
+      "store_id": "verpas",
+      "supplier_id": "verpas"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "88055760 ALU"
+      ],
+      "blob_path": "data/blobs/sha256/f1/f19addf829fa24fe5c310302b2c92f602f04923f434b08eea721c8aebbc4af06.png",
+      "id": "image-2ecfcc44f2f915ad73bb",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "verpas-aluminium-spacer-4-1-od6-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f19addf829fa24fe5c310302b2c92f602f04923f434b08eea721c8aebbc4af06",
+      "size": 13518,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/f1/f19addf829fa24fe5c310302b2c92f602f04923f434b08eea721c8aebbc4af06.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/f1/f19addf829fa24fe5c310302b2c92f602f04923f434b08eea721c8aebbc4af06.png"
+    },
+    {
+      "applies_to_skus": [
+        "88055757 ALU"
+      ],
+      "blob_path": "data/blobs/sha256/f6/f610d88c7a9832cfe363b12f2433b79d22d2a02a14bb27757d98ee59d451c2ee.step",
+      "id": "model-85622620b0e506a16ccc",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "verpas-88055757-alu-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f610d88c7a9832cfe363b12f2433b79d22d2a02a14bb27757d98ee59d451c2ee",
+      "size": 9313,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/f6/f610d88c7a9832cfe363b12f2433b79d22d2a02a14bb27757d98ee59d451c2ee.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/f6/f610d88c7a9832cfe363b12f2433b79d22d2a02a14bb27757d98ee59d451c2ee.step"
+    },
+    {
+      "applies_to_skus": [
+        "88055758 ALU"
+      ],
+      "blob_path": "data/blobs/sha256/fe/fe768fa9273f72a9a3b50e4f88d0bb1484a9bef6b6e682ba59a65e5583cf6923.step",
+      "id": "model-0625df024305614d29d7",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "verpas-88055758-alu-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fe768fa9273f72a9a3b50e4f88d0bb1484a9bef6b6e682ba59a65e5583cf6923",
+      "size": 9313,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/fe/fe768fa9273f72a9a3b50e4f88d0bb1484a9bef6b6e682ba59a65e5583cf6923.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/fe/fe768fa9273f72a9a3b50e4f88d0bb1484a9bef6b6e682ba59a65e5583cf6923.step"
+    },
+    {
+      "applies_to_skus": [
+        "88055759 ALU"
+      ],
+      "blob_path": "data/blobs/sha256/a7/a7834835bd9a241c94b4363f7df3136312e76723dffc3648c68c69e0e5a083af.step",
+      "id": "model-cd9ab9d19bb6796c4dcb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "verpas-88055759-alu-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a7834835bd9a241c94b4363f7df3136312e76723dffc3648c68c69e0e5a083af",
+      "size": 9320,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/a7/a7834835bd9a241c94b4363f7df3136312e76723dffc3648c68c69e0e5a083af.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/a7/a7834835bd9a241c94b4363f7df3136312e76723dffc3648c68c69e0e5a083af.step"
+    },
+    {
+      "applies_to_skus": [
+        "88055760 ALU"
+      ],
+      "blob_path": "data/blobs/sha256/7d/7d3d7d03162a9fb728209de356a5aca42976b4611ca5758f23bedf69ab746d10.step",
+      "id": "model-a85cf9fecfef80f36f71",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "verpas-88055760-alu-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7d3d7d03162a9fb728209de356a5aca42976b4611ca5758f23bedf69ab746d10",
+      "size": 9320,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/7d/7d3d7d03162a9fb728209de356a5aca42976b4611ca5758f23bedf69ab746d10.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/7d/7d3d7d03162a9fb728209de356a5aca42976b4611ca5758f23bedf69ab746d10.step"
+    },
+    {
+      "applies_to_skus": [
+        "88055761 ALU"
+      ],
+      "blob_path": "data/blobs/sha256/9f/9f487728cd49df4e96d9b902cd66e97d707cd51731e67a27a4f6095331694a66.step",
+      "id": "model-826db53a7605b9b3f183",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "verpas-88055761-alu-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9f487728cd49df4e96d9b902cd66e97d707cd51731e67a27a4f6095331694a66",
+      "size": 9320,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/9f/9f487728cd49df4e96d9b902cd66e97d707cd51731e67a27a4f6095331694a66.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/9f/9f487728cd49df4e96d9b902cd66e97d707cd51731e67a27a4f6095331694a66.step"
+    },
+    {
+      "applies_to_skus": [
+        "88055762 ALU"
+      ],
+      "blob_path": "data/blobs/sha256/48/48e5abc35286c3680227390cd10f425e01ad19c0ae560e76860ba19a31134eaf.step",
+      "id": "model-be1ca142644c8fb5560e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "verpas-88055762-alu-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "48e5abc35286c3680227390cd10f425e01ad19c0ae560e76860ba19a31134eaf",
+      "size": 9320,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/48/48e5abc35286c3680227390cd10f425e01ad19c0ae560e76860ba19a31134eaf.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/48/48e5abc35286c3680227390cd10f425e01ad19c0ae560e76860ba19a31134eaf.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "spacers"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-5-x-4-1-aluminium/"
+      }
+    },
+    {
+      "id": "spacers",
+      "label": "Spacers",
+      "path": [
+        "Hardware",
+        "Spacers"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-5-x-4-1-aluminium/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Dimensions are bore × outside diameter × length. Check bore clearance, end parallelism and actual tolerance before using as a bearing spacer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Check supply quantity and tolerances with Verpas."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Manufacturer reference. Price, pack and stock unverified."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Dimensions are bore × outside diameter × length. Check bore clearance, end parallelism and actual tolerance before using as a bearing spacer.\n\nCheck supply quantity and tolerances with Verpas.\n\nManufacturer reference. Price, pack and stock unverified.\n\nOriginal layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "verpas-aluminium-spacer-4-1-od6",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Verpas",
+  "measurements": [
+    {
+      "applies_to": "88055757 ALU",
+      "label": "Bore",
+      "numeric_value": "4.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055757 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-5-x-4-1-aluminium/"
+      },
+      "raw_value": "4.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055757 ALU",
+      "label": "Length",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055757 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-5-x-4-1-aluminium/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055757 ALU",
+      "label": "Outside diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055757 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-5-x-4-1-aluminium/"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055758 ALU",
+      "label": "Bore",
+      "numeric_value": "4.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055758 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-8-x-4-1-aluminium/"
+      },
+      "raw_value": "4.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055758 ALU",
+      "label": "Length",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055758 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-8-x-4-1-aluminium/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055758 ALU",
+      "label": "Outside diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055758 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-8-x-4-1-aluminium/"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055759 ALU",
+      "label": "Bore",
+      "numeric_value": "4.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055759 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-12-x-4-1-aluminium/"
+      },
+      "raw_value": "4.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055759 ALU",
+      "label": "Length",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055759 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-12-x-4-1-aluminium/"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055759 ALU",
+      "label": "Outside diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055759 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-12-x-4-1-aluminium/"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055760 ALU",
+      "label": "Bore",
+      "numeric_value": "4.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055760 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-16-x-4-1-aluminium/"
+      },
+      "raw_value": "4.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055760 ALU",
+      "label": "Length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055760 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-16-x-4-1-aluminium/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055760 ALU",
+      "label": "Outside diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055760 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-16-x-4-1-aluminium/"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055761 ALU",
+      "label": "Bore",
+      "numeric_value": "4.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055761 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-20-x-4-1-aluminium/"
+      },
+      "raw_value": "4.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055761 ALU",
+      "label": "Length",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055761 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-20-x-4-1-aluminium/"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055761 ALU",
+      "label": "Outside diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055761 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-20-x-4-1-aluminium/"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055762 ALU",
+      "label": "Bore",
+      "numeric_value": "4.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055762 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-25-x-4-1-aluminium/"
+      },
+      "raw_value": "4.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055762 ALU",
+      "label": "Length",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055762 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-25-x-4-1-aluminium/"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "88055762 ALU",
+      "label": "Outside diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 88055762 ALU",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-25-x-4-1-aluminium/"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Aluminium spacer · 4.1 mm bore × 6 mm OD",
+  "offers": [],
+  "part_numbers": [
+    "88055757 ALU",
+    "88055758 ALU",
+    "88055759 ALU",
+    "88055760 ALU",
+    "88055761 ALU",
+    "88055762 ALU"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Example size. See individual variants for order links.",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-5-x-4-1-aluminium/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "88055757 ALU",
+    "88055758 ALU",
+    "88055759 ALU",
+    "88055760 ALU",
+    "88055761 ALU",
+    "88055762 ALU"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Length (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/"
+      },
+      "rows": [
+        [
+          "88055757 ALU",
+          "4.1",
+          "5",
+          "6"
+        ],
+        [
+          "88055758 ALU",
+          "4.1",
+          "8",
+          "6"
+        ],
+        [
+          "88055759 ALU",
+          "4.1",
+          "12",
+          "6"
+        ],
+        [
+          "88055760 ALU",
+          "4.1",
+          "16",
+          "6"
+        ],
+        [
+          "88055761 ALU",
+          "4.1",
+          "20",
+          "6"
+        ],
+        [
+          "88055762 ALU",
+          "4.1",
+          "25",
+          "6"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "4.1 mm",
+    "CAD": "Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+    "Finish": "Unspecified",
+    "For screw": "M4",
+    "Material or class": "Aluminium 6061",
+    "Options (mm)": "4.1x6x5, 4.1x6x8, 4.1x6x12, 4.1x6x16, 4.1x6x20, 4.1x6x25",
+    "Outside diameter": "6 mm",
+    "Series": "Aluminium spacer",
+    "Size basis": "Bore",
+    "Supplier": "Verpas",
+    "Supply": "Manufacturer reference. Price, pack and stock unverified."
+  },
+  "supplier_id": "verpas",
+  "tags": [
+    "aluminium-spacer",
+    "sleeve",
+    "unthreaded-spacer",
+    "aluminum",
+    "tube"
+  ],
+  "variants": [
+    {
+      "part_number": "88055757 ALU",
+      "region": "eu",
+      "sku": "88055757 ALU",
+      "store_id": "verpas",
+      "title": "Aluminium spacer · 4.1x6x5 mm · Aluminium 6061 · 88055757 ALU",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-5-x-4-1-aluminium/",
+      "variant_id": "88055757 ALU"
+    },
+    {
+      "part_number": "88055758 ALU",
+      "region": "eu",
+      "sku": "88055758 ALU",
+      "store_id": "verpas",
+      "title": "Aluminium spacer · 4.1x6x8 mm · Aluminium 6061 · 88055758 ALU",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-8-x-4-1-aluminium/",
+      "variant_id": "88055758 ALU"
+    },
+    {
+      "part_number": "88055759 ALU",
+      "region": "eu",
+      "sku": "88055759 ALU",
+      "store_id": "verpas",
+      "title": "Aluminium spacer · 4.1x6x12 mm · Aluminium 6061 · 88055759 ALU",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-12-x-4-1-aluminium/",
+      "variant_id": "88055759 ALU"
+    },
+    {
+      "part_number": "88055760 ALU",
+      "region": "eu",
+      "sku": "88055760 ALU",
+      "store_id": "verpas",
+      "title": "Aluminium spacer · 4.1x6x16 mm · Aluminium 6061 · 88055760 ALU",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-16-x-4-1-aluminium/",
+      "variant_id": "88055760 ALU"
+    },
+    {
+      "part_number": "88055761 ALU",
+      "region": "eu",
+      "sku": "88055761 ALU",
+      "store_id": "verpas",
+      "title": "Aluminium spacer · 4.1x6x20 mm · Aluminium 6061 · 88055761 ALU",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-20-x-4-1-aluminium/",
+      "variant_id": "88055761 ALU"
+    },
+    {
+      "part_number": "88055762 ALU",
+      "region": "eu",
+      "sku": "88055762 ALU",
+      "store_id": "verpas",
+      "title": "Aluminium spacer · 4.1x6x25 mm · Aluminium 6061 · 88055762 ALU",
+      "url": "https://www.verpas.de/befestigungselemente/abstandshalter/distanzstuecke-aluminium/distanzstcke-6-x-25-x-4-1-aluminium/",
+      "variant_id": "88055762 ALU"
+    }
+  ]
+}

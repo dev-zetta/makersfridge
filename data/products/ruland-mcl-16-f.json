@@ -1,0 +1,319 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.ruland.com/mcl-16-f.html",
+      "product_id": "ruland-mcl-16-f",
+      "region": "us",
+      "store_id": "ruland",
+      "supplier_id": "ruland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "MCL-16-F"
+      ],
+      "blob_path": "data/blobs/sha256/68/6823e15fd98758c7fbed9267d3e3b785cac1cf694b14e2097e7abb4b83715f82.png",
+      "id": "image-09d586f3fc6f3cda03c7",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "ruland-mcl-16-f-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "6823e15fd98758c7fbed9267d3e3b785cac1cf694b14e2097e7abb4b83715f82",
+      "size": 27971,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/68/6823e15fd98758c7fbed9267d3e3b785cac1cf694b14e2097e7abb4b83715f82.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/68/6823e15fd98758c7fbed9267d3e3b785cac1cf694b14e2097e7abb4b83715f82.png"
+    },
+    {
+      "applies_to_skus": [
+        "MCL-16-F"
+      ],
+      "blob_path": "data/blobs/sha256/e1/e1dabff42abee51dbe6d20e246cd62ee3d63207111d179e096fa1e951b9651b2.step",
+      "id": "model-f020c4b7ff478e9d8ebd",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ruland-mcl-16-f-clearance.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e1dabff42abee51dbe6d20e246cd62ee3d63207111d179e096fa1e951b9651b2",
+      "size": 9332,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/e1/e1dabff42abee51dbe6d20e246cd62ee3d63207111d179e096fa1e951b9651b2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/e1/e1dabff42abee51dbe6d20e246cd62ee3d63207111d179e096fa1e951b9651b2.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sizes use shaft bore × body OD × width. Confirm retention under the actual axial and dynamic loads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Slide on from an open shaft end. Allow the stated clearance diameter for the screw hardware plus room for tool access. Verify shaft fit before use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dimensions from indexed manufacturer listings. Reconfirm current specifications with Ruland."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Manufacturer reference. Price, pack and stock unverified."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sizes use shaft bore × body OD × width. Confirm retention under the actual axial and dynamic loads.\n\nSlide on from an open shaft end. Allow the stated clearance diameter for the screw hardware plus room for tool access. Verify shaft fit before use.\n\nDimensions from indexed manufacturer listings. Reconfirm current specifications with Ruland.\n\nManufacturer reference. Price, pack and stock unverified.\n\nOriginal layout STEP in millimetres. Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "ruland-mcl-16-f",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Ruland",
+  "measurements": [
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Body outside diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Body width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Hardware clearance diameter C max",
+      "numeric_value": "39.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "39.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Screw diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Screw length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Screw location R",
+      "numeric_value": "12.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "12.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MCL-16-F",
+      "label": "Hex key",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MCL-16-F",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "MCL-16-F one-piece clamp shaft collar · 16 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "MCL-16-F"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.ruland.com/mcl-16-f.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "MCL-16-F"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Body outside diameter (mm)",
+        "Body width (mm)",
+        "Hardware clearance diameter C max (mm)",
+        "Screw diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "rows": [
+        [
+          "MCL-16-F",
+          "16",
+          "34",
+          "13",
+          "39.3",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Screw length (mm)",
+        "Screw location R (mm)",
+        "Hex key (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.ruland.com/mcl-16-f.html"
+      },
+      "rows": [
+        [
+          "MCL-16-F",
+          "16",
+          "12.5",
+          "4"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Body outside diameter": "34 mm",
+    "Body width": "13 mm",
+    "Bore": "16 mm",
+    "Bore tolerance": "+0.050 mm / +0.012 mm",
+    "CAD": "Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted.",
+    "Clearance diameter C max": "39.3 mm",
+    "Finish": "Hot black oxide, oil impregnated",
+    "Hardware clearance diameter C max": "39.3 mm",
+    "Hex key": "4 mm",
+    "Hex wrench size": "4.0 mm",
+    "Material or class": "1215 carbon steel",
+    "Options (mm)": "16x34x13",
+    "Screw": "M5 x 16",
+    "Screw count": "1",
+    "Screw diameter": "5 mm",
+    "Screw length": "16 mm",
+    "Screw location R": "12.5 mm",
+    "Screw material": "Alloy Steel",
+    "Series": "MCL-16-F",
+    "Shaft tolerance": "+0.000 mm / -0.013 mm",
+    "Size basis": "Bore",
+    "Supplier": "Ruland",
+    "Supply": "Manufacturer reference. Price, pack and stock unverified.",
+    "Width tolerance": "+0.076 mm / -0.254 mm"
+  },
+  "supplier_id": "ruland",
+  "tags": [
+    "one-piece-collar",
+    "shaft-collar",
+    "single-split",
+    "mcl-16-f"
+  ],
+  "variants": [
+    {
+      "part_number": "MCL-16-F",
+      "region": "us",
+      "sku": "MCL-16-F",
+      "store_id": "ruland",
+      "title": "One-piece clamp shaft collar · 16x34x13 mm · Hot black oxide, oil impregnated · MCL-16-F",
+      "url": "https://www.ruland.com/mcl-16-f.html",
+      "variant_id": "MCL-16-F"
+    }
+  ]
+}

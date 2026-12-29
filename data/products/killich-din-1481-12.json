@@ -1,0 +1,779 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "killich-din-1481-12",
+      "product_id": "killich-din-1481-12",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "21562012055"
+      ],
+      "blob_path": "data/blobs/sha256/8b/8bc88e8bd5afc74a8081781b479f1f0f8fdbd8f6b9f612923a447df282cc5262.png",
+      "id": "image-06f25d7113a975a9dc8b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-1481-12-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "8bc88e8bd5afc74a8081781b479f1f0f8fdbd8f6b9f612923a447df282cc5262",
+      "size": 38275,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/8b/8bc88e8bd5afc74a8081781b479f1f0f8fdbd8f6b9f612923a447df282cc5262.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/8b/8bc88e8bd5afc74a8081781b479f1f0f8fdbd8f6b9f612923a447df282cc5262.png"
+    },
+    {
+      "applies_to_skus": [
+        "21562012026"
+      ],
+      "blob_path": "data/blobs/sha256/02/029dc60a205db666bc2c78f14e7eccb51793e214c41177ad9c925af9be830c12.step",
+      "id": "model-be05c0519f34c2216d0c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012026-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "029dc60a205db666bc2c78f14e7eccb51793e214c41177ad9c925af9be830c12",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/02/029dc60a205db666bc2c78f14e7eccb51793e214c41177ad9c925af9be830c12.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/02/029dc60a205db666bc2c78f14e7eccb51793e214c41177ad9c925af9be830c12.step"
+    },
+    {
+      "applies_to_skus": [
+        "21562012036"
+      ],
+      "blob_path": "data/blobs/sha256/17/17249c6ebd5f03033965c0b3c2f5fc8f055d18f03f6f1a6141c179b0c303d414.step",
+      "id": "model-625237f0c00ab64d47ff",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012036-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "17249c6ebd5f03033965c0b3c2f5fc8f055d18f03f6f1a6141c179b0c303d414",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/17/17249c6ebd5f03033965c0b3c2f5fc8f055d18f03f6f1a6141c179b0c303d414.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/17/17249c6ebd5f03033965c0b3c2f5fc8f055d18f03f6f1a6141c179b0c303d414.step"
+    },
+    {
+      "applies_to_skus": [
+        "21562012040"
+      ],
+      "blob_path": "data/blobs/sha256/61/61147aeedaac9fddf7920a3d05dc997ee687c1e2c685afc8a5adc2f5307bbd13.step",
+      "id": "model-bd10258e8ac585ca9286",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012040-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "61147aeedaac9fddf7920a3d05dc997ee687c1e2c685afc8a5adc2f5307bbd13",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/61/61147aeedaac9fddf7920a3d05dc997ee687c1e2c685afc8a5adc2f5307bbd13.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/61/61147aeedaac9fddf7920a3d05dc997ee687c1e2c685afc8a5adc2f5307bbd13.step"
+    },
+    {
+      "applies_to_skus": [
+        "21562012050"
+      ],
+      "blob_path": "data/blobs/sha256/b8/b81931cc20b035edba3a418e2e0ea512cea8eff063a2a20ccc2fb8c6a8168dc6.step",
+      "id": "model-ccc2d467c30ad2fdeef2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012050-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b81931cc20b035edba3a418e2e0ea512cea8eff063a2a20ccc2fb8c6a8168dc6",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/b8/b81931cc20b035edba3a418e2e0ea512cea8eff063a2a20ccc2fb8c6a8168dc6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/b8/b81931cc20b035edba3a418e2e0ea512cea8eff063a2a20ccc2fb8c6a8168dc6.step"
+    },
+    {
+      "applies_to_skus": [
+        "21562012055"
+      ],
+      "blob_path": "data/blobs/sha256/77/77166eae48844cddb570b0fbca120334cba36b9c9efa5b2f345c3d0e307e1221.step",
+      "id": "model-5b15c9d31ebeb63433c7",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012055-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "77166eae48844cddb570b0fbca120334cba36b9c9efa5b2f345c3d0e307e1221",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/77/77166eae48844cddb570b0fbca120334cba36b9c9efa5b2f345c3d0e307e1221.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/77/77166eae48844cddb570b0fbca120334cba36b9c9efa5b2f345c3d0e307e1221.step"
+    },
+    {
+      "applies_to_skus": [
+        "21562012060"
+      ],
+      "blob_path": "data/blobs/sha256/3c/3c419c8e8c9b2af250e0dca450b743a36bebb37d28169a1c55936e0b6df286d5.step",
+      "id": "model-a1e3ff86b22d9862e899",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012060-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3c419c8e8c9b2af250e0dca450b743a36bebb37d28169a1c55936e0b6df286d5",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/3c/3c419c8e8c9b2af250e0dca450b743a36bebb37d28169a1c55936e0b6df286d5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/3c/3c419c8e8c9b2af250e0dca450b743a36bebb37d28169a1c55936e0b6df286d5.step"
+    },
+    {
+      "applies_to_skus": [
+        "21562012070"
+      ],
+      "blob_path": "data/blobs/sha256/fb/fbff21a46360b209074f828dd9607e16ab151d65137a2ab3bea7193179bd3210.step",
+      "id": "model-29e3fd7e1db00d7f00f8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012070-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fbff21a46360b209074f828dd9607e16ab151d65137a2ab3bea7193179bd3210",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/fb/fbff21a46360b209074f828dd9607e16ab151d65137a2ab3bea7193179bd3210.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/fb/fbff21a46360b209074f828dd9607e16ab151d65137a2ab3bea7193179bd3210.step"
+    },
+    {
+      "applies_to_skus": [
+        "21562012080"
+      ],
+      "blob_path": "data/blobs/sha256/57/57b51a45123a5f41295b8134c183808c62ec45043d7d7b12543a5a51dbdccf6d.step",
+      "id": "model-df64a903c6a92ea95141",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-21562012080-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "57b51a45123a5f41295b8134c183808c62ec45043d7d7b12543a5a51dbdccf6d",
+      "size": 24491,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/57/57b51a45123a5f41295b8134c183808c62ec45043d7d7b12543a5a51dbdccf6d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/57/57b51a45123a5f41295b8134c183808c62ec45043d7d7b12543a5a51dbdccf6d.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Slotted spring pin",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x26-bez-pu-pruzny-din-1481-iso-8752"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select by nominal size and length. Confirm the prepared hole, wall, driving access and installed interference."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Installed roll pin envelope at nominal hole diameter. The wall is a series reference. The illustrative slot is 6% of diameter. Free diameter, spring behaviour and end chamfers are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select by nominal size and length. Confirm the prepared hole, wall, driving access and installed interference.\n\nPrices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock.\n\nOriginal layout STEP in millimetres. Installed roll pin envelope at nominal hole diameter. The wall is a series reference. The illustrative slot is 6% of diameter. Free diameter, spring behaviour and end chamfers are omitted.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "killich-din-1481-12",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "21562012026",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012026",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x26-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012026",
+      "label": "Length",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012026",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x26-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012036",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012036",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x36-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012036",
+      "label": "Length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012036",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x36-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012040",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012040",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x40-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012040",
+      "label": "Length",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012040",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x40-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012050",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012050",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x50-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012050",
+      "label": "Length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012050",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x50-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012055",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012055",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x55-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012055",
+      "label": "Length",
+      "numeric_value": "55",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012055",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x55-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "55 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012060",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012060",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x60-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012060",
+      "label": "Length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012060",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x60-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012070",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012070",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x70-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012070",
+      "label": "Length",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012070",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x70-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012080",
+      "label": "Nominal size",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012080",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x80-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21562012080",
+      "label": "Length",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 21562012080",
+        "source_url": "https://eshop.killich.cz/detail/kolik-12x80-bez-pu-pruzny-din-1481-iso-8752"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 1481 slotted spring pin · 12 mm nominal",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-koliky-klinovice-din-1481-pruzny-valcove-se-sterb-pro-velka-zati?page=4"
+    }
+  ],
+  "part_numbers": [
+    "21562012026",
+    "21562012036",
+    "21562012040",
+    "21562012050",
+    "21562012055",
+    "21562012060",
+    "21562012070",
+    "21562012080"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Example size. See individual variants for order links.",
+      "url": "https://eshop.killich.cz/detail/kolik-12x26-bez-pu-pruzny-din-1481-iso-8752"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-koliky-klinovice-din-1481-pruzny-valcove-se-sterb-pro-velka-zati?page=4"
+    },
+    {
+      "kind": "documentation",
+      "title": "Wall reference",
+      "url": "https://www.aspenfasteners.com/content/pdf/Metric_ISO_8752_spec.pdf#page=1"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "21562012026",
+    "21562012036",
+    "21562012040",
+    "21562012050",
+    "21562012055",
+    "21562012060",
+    "21562012070",
+    "21562012080"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Nominal size (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-koliky-klinovice-din-1481-pruzny-valcove-se-sterb-pro-velka-zati?page=4"
+      },
+      "rows": [
+        [
+          "21562012026",
+          "12",
+          "26"
+        ],
+        [
+          "21562012036",
+          "12",
+          "36"
+        ],
+        [
+          "21562012040",
+          "12",
+          "40"
+        ],
+        [
+          "21562012050",
+          "12",
+          "50"
+        ],
+        [
+          "21562012055",
+          "12",
+          "55"
+        ],
+        [
+          "21562012060",
+          "12",
+          "60"
+        ],
+        [
+          "21562012070",
+          "12",
+          "70"
+        ],
+        [
+          "21562012080",
+          "12",
+          "80"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Listed length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-koliky-klinovice-din-1481-pruzny-valcove-se-sterb-pro-velka-zati?page=4"
+      },
+      "rows": [
+        [
+          "21562012026",
+          "26"
+        ],
+        [
+          "21562012036",
+          "36"
+        ],
+        [
+          "21562012040",
+          "40"
+        ],
+        [
+          "21562012050",
+          "50"
+        ],
+        [
+          "21562012055",
+          "55"
+        ],
+        [
+          "21562012060",
+          "60"
+        ],
+        [
+          "21562012070",
+          "70"
+        ],
+        [
+          "21562012080",
+          "80"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Finish",
+        "Pack (pcs)",
+        "Below pack CZK/100 net",
+        "Pack or sole CZK/100 net"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller terms at review",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-koliky-klinovice-din-1481-pruzny-valcove-se-sterb-pro-velka-zati?page=4"
+      },
+      "rows": [
+        [
+          "21562012026",
+          "Uncoated",
+          "10",
+          "836.08",
+          "522.55"
+        ],
+        [
+          "21562012036",
+          "Uncoated",
+          "25",
+          "508.00",
+          "317.50"
+        ],
+        [
+          "21562012040",
+          "Uncoated",
+          "100",
+          "800.83",
+          "500.51"
+        ],
+        [
+          "21562012050",
+          "Uncoated",
+          "50",
+          "890.88",
+          "556.80"
+        ],
+        [
+          "21562012055",
+          "Uncoated",
+          "25",
+          "1153.19",
+          "720.74"
+        ],
+        [
+          "21562012060",
+          "Uncoated",
+          "100",
+          "1095.84",
+          "684.90"
+        ],
+        [
+          "21562012070",
+          "Uncoated",
+          "25",
+          "997.13",
+          "623.21"
+        ],
+        [
+          "21562012080",
+          "Uncoated",
+          "25",
+          "1489.00",
+          "930.62"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Installed roll pin envelope at nominal hole diameter. The wall is a series reference. The illustrative slot is 6% of diameter. Free diameter, spring behaviour and end chamfers are omitted.",
+    "Cross-reference": "ISO 8752",
+    "Finish": "Uncoated",
+    "Nominal size": "12 mm",
+    "Nominal size (mm)": "12",
+    "Options (mm)": "12x26, 12x36, 12x40, 12x50, 12x55, 12x60, 12x70, 12x80",
+    "Price basis": "CZK per piece at below-pack rate, excludes VAT",
+    "Reference wall (mm)": "2.5",
+    "Series": "DIN 1481",
+    "Size basis": "Nominal size",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-1481",
+    "roll-pin",
+    "iso-8752",
+    "spring-pin"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012026",
+      "price": "8.3608",
+      "region": "eu",
+      "sku": "21562012026",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x26 mm · Uncoated · 21562012026",
+      "url": "https://eshop.killich.cz/detail/kolik-12x26-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012026"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012036",
+      "price": "5.0800",
+      "region": "eu",
+      "sku": "21562012036",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x36 mm · Uncoated · 21562012036",
+      "url": "https://eshop.killich.cz/detail/kolik-12x36-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012036"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012040",
+      "price": "8.0083",
+      "region": "eu",
+      "sku": "21562012040",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x40 mm · Uncoated · 21562012040",
+      "url": "https://eshop.killich.cz/detail/kolik-12x40-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012040"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012050",
+      "price": "8.9088",
+      "region": "eu",
+      "sku": "21562012050",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x50 mm · Uncoated · 21562012050",
+      "url": "https://eshop.killich.cz/detail/kolik-12x50-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012050"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012055",
+      "price": "11.5319",
+      "region": "eu",
+      "sku": "21562012055",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x55 mm · Uncoated · 21562012055",
+      "url": "https://eshop.killich.cz/detail/kolik-12x55-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012055"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012060",
+      "price": "10.9584",
+      "region": "eu",
+      "sku": "21562012060",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x60 mm · Uncoated · 21562012060",
+      "url": "https://eshop.killich.cz/detail/kolik-12x60-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012060"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012070",
+      "price": "9.9713",
+      "region": "eu",
+      "sku": "21562012070",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x70 mm · Uncoated · 21562012070",
+      "url": "https://eshop.killich.cz/detail/kolik-12x70-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012070"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din1481.jpg?v=20250410135614",
+      "part_number": "21562012080",
+      "price": "14.8900",
+      "region": "eu",
+      "sku": "21562012080",
+      "store_id": "killich",
+      "title": "Slotted spring pin · 12x80 mm · Uncoated · 21562012080",
+      "url": "https://eshop.killich.cz/detail/kolik-12x80-bez-pu-pruzny-din-1481-iso-8752",
+      "variant_id": "21562012080"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ",
+      "product_id": "normreich-iso-7380-2-8",
+      "region": "eu",
+      "store_id": "normreich",
+      "supplier_id": "normreich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "73802VZ-M080X014VISK"
+      ],
+      "blob_path": "data/blobs/sha256/a8/a8280a4019342448636a41657f052f380a5e2815a7f0470310b282d063de99b8.png",
+      "id": "image-40bef9d14da302958d00",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "normreich-iso-7380-2-8-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "a8280a4019342448636a41657f052f380a5e2815a7f0470310b282d063de99b8",
+      "size": 41046,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/a8/a8280a4019342448636a41657f052f380a5e2815a7f0470310b282d063de99b8.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/a8/a8280a4019342448636a41657f052f380a5e2815a7f0470310b282d063de99b8.png"
+    },
+    {
+      "applies_to_skus": [
+        "73802VZ-M080X014VISK"
+      ],
+      "blob_path": "data/blobs/sha256/c4/c43db3abed5ebc04c620b98f119739a89d86272ac3892d5c65cffaf9917966ea.step",
+      "id": "model-5d968ee6e3cfd5b072ae",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normreich-73802vz-m080x014visk-envelope.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c43db3abed5ebc04c620b98f119739a89d86272ac3892d5c65cffaf9917966ea",
+      "size": 32505,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/c4/c43db3abed5ebc04c620b98f119739a89d86272ac3892d5c65cffaf9917966ea.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/c4/c43db3abed5ebc04c620b98f119739a89d86272ac3892d5c65cffaf9917966ea.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Flanged button head screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Visible unit price including VAT. Structured seller metadata rounds this figure to two decimal places. Confirm flange geometry and bearing area before use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted. Socket depth is illustrative at half head height. The full flange cylinder reserves the button head envelope. Check the actual seat and profile."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Visible unit price including VAT. Structured seller metadata rounds this figure to two decimal places. Confirm flange geometry and bearing area before use.\n\nOriginal layout STEP in millimetres. Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted. Socket depth is illustrative at half head height. The full flange cylinder reserves the button head envelope. Check the actual seat and profile.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "normreich-iso-7380-2-8",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "73802VZ-M080X014VISK",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 73802VZ-M080X014VISK",
+        "source_url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73802VZ-M080X014VISK",
+      "label": "Length",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 73802VZ-M080X014VISK",
+        "source_url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73802VZ-M080X014VISK",
+      "label": "Head height",
+      "numeric_value": "4.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 73802VZ-M080X014VISK",
+        "source_url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+      },
+      "raw_value": "4.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73802VZ-M080X014VISK",
+      "label": "Head diameter",
+      "numeric_value": "17.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 73802VZ-M080X014VISK",
+        "source_url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+      },
+      "raw_value": "17.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73802VZ-M080X014VISK",
+      "label": "Hex socket across flats",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 73802VZ-M080X014VISK",
+        "source_url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "ISO 7380-2 M8x14 flanged button head screw",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "0.2043",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "store_id": "normreich",
+      "url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+    }
+  ],
+  "part_numbers": [
+    "73802VZ-M080X014VISK"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.normreich.de/media/image/product/45845/lg/1x-linsenkopfschraube-mit-flansch-m8x14-iso-7380-2-isk-109-vz.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "73802VZ-M080X014VISK"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Thread diameter (mm)",
+        "Length (mm)",
+        "Head height (mm)",
+        "Head diameter (mm)",
+        "Hex socket across flats (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ"
+      },
+      "rows": [
+        [
+          "73802VZ-M080X014VISK",
+          "8",
+          "14",
+          "4.4",
+          "17.8",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted. Socket depth is illustrative at half head height. The full flange cylinder reserves the button head envelope. Check the actual seat and profile.",
+    "Drive type": "Internal hexagon",
+    "Finish": "Zinc",
+    "Head diameter": "17.8 mm",
+    "Head height": "4.4 mm",
+    "Head type": "Flanged button",
+    "Hex socket across flats": "5 mm",
+    "Length": "14 mm",
+    "Material or class": "10.9",
+    "Options (mm)": "M8x14",
+    "Price basis": "Per screw including VAT, excluding delivery",
+    "Series": "ISO 7380-2",
+    "Size basis": "Thread diameter",
+    "Supplier": "NormReich",
+    "Thread": "M8",
+    "Thread diameter": "8 mm"
+  },
+  "supplier_id": "normreich",
+  "tags": [
+    "iso-7380-2",
+    "flange",
+    "socket-head",
+    "low-profile",
+    "m8"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normreich.de/media/image/product/45845/lg/1x-linsenkopfschraube-mit-flansch-m8x14-iso-7380-2-isk-109-vz.jpg",
+      "part_number": "73802VZ-M080X014VISK",
+      "price": "0.2043",
+      "region": "eu",
+      "sku": "73802VZ-M080X014VISK",
+      "store_id": "normreich",
+      "title": "Flanged button head screw · M8x14 mm · Zinc · 73802VZ-M080X014VISK",
+      "url": "https://www.normreich.de/1x-Linsenkopfschraube-mit-Flansch-M8x14-ISO-7380-2-ISK-109-VZ",
+      "variant_id": "73802VZ-M080X014VISK"
+    }
+  ]
+}
