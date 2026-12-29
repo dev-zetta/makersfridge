@@ -1,0 +1,347 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "cncshop-at-plain-shaft-16",
+      "product_id": "cncshop-at-plain-shaft-16",
+      "region": "eu",
+      "store_id": "cncshop-at",
+      "supplier_id": "cncshop-at"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "35568"
+      ],
+      "blob_path": "data/blobs/sha256/72/72a5ef5a390b528014f805059a9602215d058deac53ca7d154695e7dbb88c3e7.png",
+      "id": "image-908828a45e030d0bea4a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "cncshop-at-plain-shaft-16-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "72a5ef5a390b528014f805059a9602215d058deac53ca7d154695e7dbb88c3e7",
+      "size": 33026,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/72/72a5ef5a390b528014f805059a9602215d058deac53ca7d154695e7dbb88c3e7.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/72/72a5ef5a390b528014f805059a9602215d058deac53ca7d154695e7dbb88c3e7.png"
+    },
+    {
+      "applies_to_skus": [
+        "35568"
+      ],
+      "blob_path": "data/blobs/sha256/c2/c22b94cd0bd3933f78763b6bd2973e1bdea695792dae01f7d707898f26455a20.step",
+      "id": "model-d0256a6faaf6815f728a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "cncshop-at-35568-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c22b94cd0bd3933f78763b6bd2973e1bdea695792dae01f7d707898f26455a20",
+      "size": 5664,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/c2/c22b94cd0bd3933f78763b6bd2973e1bdea695792dae01f7d707898f26455a20.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/c2/c22b94cd0bd3933f78763b6bd2973e1bdea695792dae01f7d707898f26455a20.step"
+    },
+    {
+      "applies_to_skus": [
+        "35584"
+      ],
+      "blob_path": "data/blobs/sha256/55/55053046b90a8b3340372406da33207917ae16e0261f5a7a0344afefd11695f0.step",
+      "id": "model-5e9b8f9f6e8404271d6e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "cncshop-at-35584-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "55053046b90a8b3340372406da33207917ae16e0261f5a7a0344afefd11695f0",
+      "size": 5672,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/55/55053046b90a8b3340372406da33207917ae16e0261f5a7a0344afefd11695f0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/55/55053046b90a8b3340372406da33207917ae16e0261f5a7a0344afefd11695f0.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Hardened linear shaft",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Linear shaft listing. The 500 mm item is fixed length. One unit of the per-metre item corresponds to 1000 mm nominal. Confirm separate finished pieces before ordering. Verify any rotary duty independently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Linear shaft listing. The 500 mm item is fixed length. One unit of the per-metre item corresponds to 1000 mm nominal. Confirm separate finished pieces before ordering. Verify any rotary duty independently.\n\nOriginal STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "cncshop-at-plain-shaft-16",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "INA or SKF",
+  "measurements": [
+    {
+      "applies_to": "35568",
+      "label": "Shaft diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 35568",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "35568",
+      "label": "Overall length",
+      "numeric_value": "500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 35568",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+      },
+      "raw_value": "500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "35584",
+      "label": "Shaft diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 35584",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-per-m-5-mm-hardened"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "35584",
+      "label": "Overall length",
+      "numeric_value": "1000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 35584",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-per-m-5-mm-hardened"
+      },
+      "raw_value": "1000 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "CNCshop.at · Hardened linear shaft · Ø16 mm",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "cncshop-at",
+      "url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+    }
+  ],
+  "part_numbers": [
+    "35568",
+    "35584"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-per-m-5-mm-hardened"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.cncshop.at/media/image/product/4629/lg/linearwelle-praezisionswelle-o-16-mm-500-mm-gehaertet.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "35568",
+    "35584"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Shaft diameter (mm)",
+        "Overall length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+      },
+      "rows": [
+        [
+          "35568",
+          "16",
+          "500"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Price basis",
+        "Variant notes",
+        "Length tolerance"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier option details and notes",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened"
+      },
+      "rows": [
+        [
+          "35568",
+          "One 500 mm shaft, incl. 19% VAT",
+          "Fixed 500 mm listing. Confirm length tolerance before use.",
+          "—"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Shaft diameter (mm)",
+        "Overall length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-per-m-5-mm-hardened"
+      },
+      "rows": [
+        [
+          "35584",
+          "16",
+          "1000"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Price basis",
+        "Variant notes",
+        "Length tolerance"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier option details and notes",
+        "source_url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-per-m-5-mm-hardened"
+      },
+      "rows": [
+        [
+          "35584",
+          "Per metre, incl. 19% VAT",
+          "Sold per metre, nominal length at quantity one. Confirm separate finished pieces before ordering multiple units.",
+          "±5 mm"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted.",
+    "Diameter tolerance": "ISO h6",
+    "Finish": "Hardened and ground",
+    "Material or code": "CF53 (1.1213) steel",
+    "Options": "16x500, 16x1000",
+    "Order codes": "35568, 35584",
+    "Shaft diameter": "16 mm",
+    "Size basis": "Nominal diameter × overall length in mm",
+    "Straightness": "0.1 mm/m",
+    "Supplier": "CNCshop.at",
+    "Supplier brand options": "INA or SKF",
+    "Surface hardness": "60–64 HRC"
+  },
+  "supplier_id": "cncshop-at",
+  "tags": [
+    "plain-shaft",
+    "precision-shaft",
+    "shafting",
+    "linear-shaft",
+    "h6"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.cncshop.at/media/image/product/4629/lg/linearwelle-praezisionswelle-o-16-mm-500-mm-gehaertet.jpg",
+      "part_number": "35568",
+      "price": "8.87",
+      "region": "eu",
+      "sku": "35568",
+      "store_id": "cncshop-at",
+      "title": "Hardened linear shaft · 16x500 mm · 35568",
+      "url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-500-mm-hardened",
+      "variant_id": "35568"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.cncshop.at/media/image/product/4645/lg/linearwelle-praezisionswelle-o-16-mm-je-m-5-mm-gehaertet.jpg",
+      "part_number": "35584",
+      "price": "17.55",
+      "region": "eu",
+      "sku": "35584",
+      "store_id": "cncshop-at",
+      "title": "Hardened linear shaft · 16x1000 mm · 35584",
+      "url": "https://www.cncshop.at/Linear-shaft-precision-shaft-O-16-mm-per-m-5-mm-hardened",
+      "variant_id": "35584"
+    }
+  ]
+}

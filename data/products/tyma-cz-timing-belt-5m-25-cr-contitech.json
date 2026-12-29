@@ -1,0 +1,754 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "tyma-cz-timing-belt-5m-25-cr-contitech",
+      "product_id": "tyma-cz-timing-belt-5m-25-cr-contitech",
+      "region": "eu",
+      "store_id": "tyma-cz",
+      "supplier_id": "tyma-cz"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZR_05M-0460-25"
+      ],
+      "blob_path": "data/blobs/sha256/01/0162595293f4b1346e44dfd2a060efd2d711adb343a0463ec983182db19b332e.png",
+      "id": "image-ad9512051f3d2eed9b98",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "tyma-cz-timing-belt-5m-25-cr-contitech-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "0162595293f4b1346e44dfd2a060efd2d711adb343a0463ec983182db19b332e",
+      "size": 42253,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/01/0162595293f4b1346e44dfd2a060efd2d711adb343a0463ec983182db19b332e.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/01/0162595293f4b1346e44dfd2a060efd2d711adb343a0463ec983182db19b332e.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZR_05M-0180-25"
+      ],
+      "blob_path": "data/blobs/sha256/3b/3b2b5d10ccee46ec8e9a62f6256c3790da4a227ec6118c6e08449d04eef085c3.step",
+      "id": "model-dfded2aa1cf71e4fb27d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zr-05m-0180-25-pitch.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3b2b5d10ccee46ec8e9a62f6256c3790da4a227ec6118c6e08449d04eef085c3",
+      "size": 9516,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/3b/3b2b5d10ccee46ec8e9a62f6256c3790da4a227ec6118c6e08449d04eef085c3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/3b/3b2b5d10ccee46ec8e9a62f6256c3790da4a227ec6118c6e08449d04eef085c3.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZR_05M-0225-25"
+      ],
+      "blob_path": "data/blobs/sha256/d0/d0801d4897931911f70cab8c174a44e9a2c534d39523cfd1bc87073bf559fbcc.step",
+      "id": "model-6e39858c4680101c0a7e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zr-05m-0225-25-pitch.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d0801d4897931911f70cab8c174a44e9a2c534d39523cfd1bc87073bf559fbcc",
+      "size": 9516,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/d0/d0801d4897931911f70cab8c174a44e9a2c534d39523cfd1bc87073bf559fbcc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/d0/d0801d4897931911f70cab8c174a44e9a2c534d39523cfd1bc87073bf559fbcc.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZR_05M-0460-25"
+      ],
+      "blob_path": "data/blobs/sha256/f6/f638e804a7ec82b63bf737d10f10d4324ce1233cd8be23e03923b841d2af2179.step",
+      "id": "model-0a9cbe9411a587a02ff3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zr-05m-0460-25-pitch.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f638e804a7ec82b63bf737d10f10d4324ce1233cd8be23e03923b841d2af2179",
+      "size": 9513,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/f6/f638e804a7ec82b63bf737d10f10d4324ce1233cd8be23e03923b841d2af2179.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/f6/f638e804a7ec82b63bf737d10f10d4324ce1233cd8be23e03923b841d2af2179.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZR_05M-0575-25"
+      ],
+      "blob_path": "data/blobs/sha256/a8/a807328ecc5be0131e9725895a01199e4418f089115f24d3d8a5512c12377068.step",
+      "id": "model-4c1d94aa67b32295a8d5",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zr-05m-0575-25-pitch.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a807328ecc5be0131e9725895a01199e4418f089115f24d3d8a5512c12377068",
+      "size": 9500,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/a8/a807328ecc5be0131e9725895a01199e4418f089115f24d3d8a5512c12377068.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/a8/a807328ecc5be0131e9725895a01199e4418f089115f24d3d8a5512c12377068.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZR_05M-0750-25"
+      ],
+      "blob_path": "data/blobs/sha256/39/391e954296c89931c6ad07bbd30fb657cdf9f045f93b5d05703d1570d97f5fc2.step",
+      "id": "model-4c6d5206428d8cf1c47a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zr-05m-0750-25-pitch.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "391e954296c89931c6ad07bbd30fb657cdf9f045f93b5d05703d1570d97f5fc2",
+      "size": 9513,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/39/391e954296c89931c6ad07bbd30fb657cdf9f045f93b5d05703d1570d97f5fc2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/39/391e954296c89931c6ad07bbd30fb657cdf9f045f93b5d05703d1570d97f5fc2.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "HTD timing belt",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Equal-pulley candidates use matching HTD pitch and width with calculated shaft spacing greater than flange OD. Confirm minimum pulley size, tensioning, service factor, bend limits and reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Confirm tension, installation and duty for the selected drive."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Equal-pulley candidates use matching HTD pitch and width with calculated shaft spacing greater than flange OD. Confirm minimum pulley size, tensioning, service factor, bend limits and reversing duty.\n\nConfirm tension, installation and duty for the selected drive.\n\nOriginal STEP layout in millimetres. Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "tyma-cz-timing-belt-5m-25-cr-contitech",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "ContiTech",
+  "measurements": [
+    {
+      "applies_to": "ZR_05M-0180-25",
+      "label": "Pitch length",
+      "numeric_value": "180",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0180-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+      },
+      "raw_value": "180 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0180-25",
+      "label": "Belt width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0180-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0180-25",
+      "label": "Tooth pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0180-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0225-25",
+      "label": "Pitch length",
+      "numeric_value": "225",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0225-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-225-25-conti-synchrobelt/"
+      },
+      "raw_value": "225 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0225-25",
+      "label": "Belt width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0225-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-225-25-conti-synchrobelt/"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0225-25",
+      "label": "Tooth pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0225-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-225-25-conti-synchrobelt/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0460-25",
+      "label": "Pitch length",
+      "numeric_value": "460",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0460-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-460-25-conti-synchrobelt/"
+      },
+      "raw_value": "460 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0460-25",
+      "label": "Belt width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0460-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-460-25-conti-synchrobelt/"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0460-25",
+      "label": "Tooth pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0460-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-460-25-conti-synchrobelt/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0575-25",
+      "label": "Pitch length",
+      "numeric_value": "575",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0575-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-575-25-conti-synchrobelt/"
+      },
+      "raw_value": "575 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0575-25",
+      "label": "Belt width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0575-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-575-25-conti-synchrobelt/"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0575-25",
+      "label": "Tooth pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0575-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-575-25-conti-synchrobelt/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0750-25",
+      "label": "Pitch length",
+      "numeric_value": "750",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0750-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-750-25-conti-synchrobelt/"
+      },
+      "raw_value": "750 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0750-25",
+      "label": "Belt width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0750-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-750-25-conti-synchrobelt/"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_05M-0750-25",
+      "label": "Tooth pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_05M-0750-25",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-750-25-conti-synchrobelt/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "CONTI HTD 5M belts · 25 mm wide · CR",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "tyma-cz",
+      "url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+    }
+  ],
+  "part_numbers": [
+    "ZR_05M-0180-25",
+    "ZR_05M-0225-25",
+    "ZR_05M-0460-25",
+    "ZR_05M-0575-25",
+    "ZR_05M-0750-25"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_20-05M-25_6F",
+      "url": "https://www.tyma.cz/produkty/20-5m-25-typ-6f-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_24-05M-25_6F",
+      "url": "https://www.tyma.cz/produkty/24-5m-25-typ-6f-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_30-05M-25_6F",
+      "url": "https://www.tyma.cz/produkty/30-5m-25-typ-6f-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/produkty/htd-5m-225-25-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/produkty/htd-5m-460-25-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/produkty/htd-5m-575-25-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/produkty/htd-5m-750-25-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference profile table",
+      "url": "https://www.tyma.cz/pdf/htd-3m-5m-8m-14m-20m-timing-belts.pdf#page=4"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.tyma.cz/img/eshop/zr-htd.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZR_05M-0180-25",
+    "ZR_05M-0225-25",
+    "ZR_05M-0460-25",
+    "ZR_05M-0575-25",
+    "ZR_05M-0750-25"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Pitch length (mm)",
+        "Belt width (mm)",
+        "Tooth pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0180-25",
+          "180",
+          "25",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Number of teeth",
+        "Pitch length (mm)",
+        "Equal pulley candidates (teeth, geometry only)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Supplier details with calculated equal-pulley screen",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0180-25",
+          "36",
+          "180",
+          "20"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pitch length (mm)",
+        "Belt width (mm)",
+        "Tooth pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-225-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0225-25",
+          "225",
+          "25",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Number of teeth",
+        "Pitch length (mm)",
+        "Equal pulley candidates (teeth, geometry only)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Supplier details with calculated equal-pulley screen",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-225-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0225-25",
+          "45",
+          "225",
+          "20, 24"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pitch length (mm)",
+        "Belt width (mm)",
+        "Tooth pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-460-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0460-25",
+          "460",
+          "25",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Number of teeth",
+        "Pitch length (mm)",
+        "Equal pulley candidates (teeth, geometry only)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Supplier details with calculated equal-pulley screen",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-460-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0460-25",
+          "92",
+          "460",
+          "20, 24, 30"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pitch length (mm)",
+        "Belt width (mm)",
+        "Tooth pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-575-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0575-25",
+          "575",
+          "25",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Number of teeth",
+        "Pitch length (mm)",
+        "Equal pulley candidates (teeth, geometry only)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Supplier details with calculated equal-pulley screen",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-575-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0575-25",
+          "115",
+          "575",
+          "20, 24, 30"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pitch length (mm)",
+        "Belt width (mm)",
+        "Tooth pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-750-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0750-25",
+          "750",
+          "25",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Number of teeth",
+        "Pitch length (mm)",
+        "Equal pulley candidates (teeth, geometry only)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Supplier details with calculated equal-pulley screen",
+        "source_url": "https://www.tyma.cz/produkty/htd-5m-750-25-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0750-25",
+          "150",
+          "750",
+          "20, 24, 30"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Belt width": "25 mm",
+    "Belt width (mm)": "25",
+    "CAD": "Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section.",
+    "HTD pitch (mm)": "5",
+    "Material or code": "CR",
+    "Options": "180-5M-25, 225-5M-25, 460-5M-25, 575-5M-25, 750-5M-25",
+    "Order codes": "ZR_05M-0180-25, ZR_05M-0225-25, ZR_05M-0460-25, ZR_05M-0575-25, ZR_05M-0750-25",
+    "Price basis": "CZK per item, excluding VAT",
+    "Reference profile height": "3.6 mm per generic TYMA section. Check compound.",
+    "Selection": "Pitch length – HTD pitch – width in mm",
+    "Seller material code": "CR",
+    "Seller notation": "5M-180-25, 5M-225-25, 5M-460-25, 5M-575-25, 5M-750-25",
+    "Seller status": "InStock",
+    "Supplier": "TYMA CZ",
+    "Supply": "Supplier finishes to order from a sleeve. Confirm lead time and return conditions.",
+    "Tooth pitch": "5 mm"
+  },
+  "supplier_id": "tyma-cz",
+  "tags": [
+    "timing-belt",
+    "htd",
+    "toothed-belt",
+    "synchronous-drive",
+    "htd-5m"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zr-htd.jpg",
+      "part_number": "ZR_05M-0180-25",
+      "price": "310.80",
+      "region": "eu",
+      "sku": "ZR_05M-0180-25",
+      "store_id": "tyma-cz",
+      "title": "HTD timing belt · 180-5M-25 · 36 teeth · CR · ZR_05M-0180-25",
+      "url": "https://www.tyma.cz/produkty/htd-5m-180-25-conti-synchrobelt/",
+      "variant_id": "ZR_05M-0180-25"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zr-htd.jpg",
+      "part_number": "ZR_05M-0225-25",
+      "price": "315.10",
+      "region": "eu",
+      "sku": "ZR_05M-0225-25",
+      "store_id": "tyma-cz",
+      "title": "HTD timing belt · 225-5M-25 · 45 teeth · CR · ZR_05M-0225-25",
+      "url": "https://www.tyma.cz/produkty/htd-5m-225-25-conti-synchrobelt/",
+      "variant_id": "ZR_05M-0225-25"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zr-htd.jpg",
+      "part_number": "ZR_05M-0460-25",
+      "price": "417.60",
+      "region": "eu",
+      "sku": "ZR_05M-0460-25",
+      "store_id": "tyma-cz",
+      "title": "HTD timing belt · 460-5M-25 · 92 teeth · CR · ZR_05M-0460-25",
+      "url": "https://www.tyma.cz/produkty/htd-5m-460-25-conti-synchrobelt/",
+      "variant_id": "ZR_05M-0460-25"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zr-htd.jpg",
+      "part_number": "ZR_05M-0575-25",
+      "price": "462.40",
+      "region": "eu",
+      "sku": "ZR_05M-0575-25",
+      "store_id": "tyma-cz",
+      "title": "HTD timing belt · 575-5M-25 · 115 teeth · CR · ZR_05M-0575-25",
+      "url": "https://www.tyma.cz/produkty/htd-5m-575-25-conti-synchrobelt/",
+      "variant_id": "ZR_05M-0575-25"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zr-htd.jpg",
+      "part_number": "ZR_05M-0750-25",
+      "price": "504.30",
+      "region": "eu",
+      "sku": "ZR_05M-0750-25",
+      "store_id": "tyma-cz",
+      "title": "HTD timing belt · 750-5M-25 · 150 teeth · CR · ZR_05M-0750-25",
+      "url": "https://www.tyma.cz/produkty/htd-5m-750-25-conti-synchrobelt/",
+      "variant_id": "ZR_05M-0750-25"
+    }
+  ]
+}

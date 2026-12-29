@@ -1,0 +1,396 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.tyma.cz/produkty/20-3m-6-typ-6f-al-slitina/",
+      "product_id": "tyma-cz-timing-pulley-3m-6-20t-pilot",
+      "region": "eu",
+      "store_id": "tyma-cz",
+      "supplier_id": "tyma-cz"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZS_20-03M-06_6F"
+      ],
+      "blob_path": "data/blobs/sha256/cc/cc6b2fc7d71998611bdad7936bf35e7ddf3d67e80460dfb2809a373a785b6505.png",
+      "id": "image-47dc19251d195134276b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "tyma-cz-timing-pulley-3m-6-20t-pilot-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "cc6b2fc7d71998611bdad7936bf35e7ddf3d67e80460dfb2809a373a785b6505",
+      "size": 33782,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/cc/cc6b2fc7d71998611bdad7936bf35e7ddf3d67e80460dfb2809a373a785b6505.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/cc/cc6b2fc7d71998611bdad7936bf35e7ddf3d67e80460dfb2809a373a785b6505.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZS_20-03M-06_6F"
+      ],
+      "blob_path": "data/blobs/sha256/de/de413fa92701d4f93d82ba982ab43029b6c3989c951285016646141d5f12c564.step",
+      "id": "model-f07e6cb7404a331985ea",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zs-20-03m-06-6f-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "de413fa92701d4f93d82ba982ab43029b6c3989c951285016646141d5f12c564",
+      "size": 17124,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/de/de413fa92701d4f93d82ba982ab43029b6c3989c951285016646141d5f12c564.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/de/de413fa92701d4f93d82ba982ab43029b6c3989c951285016646141d5f12c564.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "HTD timing pulley",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/20-3m-6-typ-6f-al-slitina/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/20-3m-6-typ-6f-al-slitina/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "For two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pilot bore. Specify finished bore and retention with supplier before assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Pilot bore only. Final machining and retention require a supplier."
+    }
+  ],
+  "description_html": "",
+  "description_text": "For two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel.\n\nPilot bore. Specify finished bore and retention with supplier before assembly.\n\nOriginal STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Pilot bore only. Final machining and retention require a supplier.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "tyma-cz-timing-pulley-3m-6-20t-pilot",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "ZS_20-03M-06_6F",
+      "label": "Belt width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_20-03M-06_6F",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_20-03M-06_6F",
+      "label": "Flange outside diameter",
+      "numeric_value": "23",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_20-03M-06_6F",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "raw_value": "23 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_20-03M-06_6F",
+      "label": "Tooth pitch",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_20-03M-06_6F",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_20-03M-06_6F",
+      "label": "Pitch diameter",
+      "numeric_value": "19.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_20-03M-06_6F",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "raw_value": "19.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_20-03M-06_6F",
+      "label": "Tooth outside diameter",
+      "numeric_value": "18.34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_20-03M-06_6F",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "raw_value": "18.34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_20-03M-06_6F",
+      "label": "Overall width",
+      "numeric_value": "17.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_20-03M-06_6F",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "raw_value": "17.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_20-03M-06_6F",
+      "label": "Pilot bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_20-03M-06_6F",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HTD timing pulley · 20-3M-6 · Ø6 pilot",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "51.50",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "tyma-cz",
+      "url": "https://www.tyma.cz/produkty/20-3m-6-typ-6f-al-slitina/"
+    }
+  ],
+  "part_numbers": [
+    "ZS_20-03M-06_6F"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_03M-0123-06",
+      "url": "https://www.tyma.cz/produkty/htd-3m-123-6/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_03M-0225-06",
+      "url": "https://www.tyma.cz/produkty/htd-3m-225-6-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_03M-0339-06",
+      "url": "https://www.tyma.cz/produkty/htd-3m-339-6-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_03M-0447-06",
+      "url": "https://www.tyma.cz/produkty/htd-3m-447-6-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_03M-0474-06",
+      "url": "https://www.tyma.cz/produkty/htd-3m-474-6-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.tyma.cz/produkty/20-3m-6-typ-6f-al-slitina/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.tyma.cz/img/eshop/zs-htd-al.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZS_20-03M-06_6F"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Belt reference",
+        "Pitch length (mm)",
+        "Nominal shaft spacing (mm)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Calculated layout for two equal pulleys",
+        "source_url": "https://www.tyma.cz/produkty/20-3m-6-typ-6f-al-slitina/"
+      },
+      "rows": [
+        [
+          "ZR_03M-0123-06",
+          "123",
+          "31.5"
+        ],
+        [
+          "ZR_03M-0225-06",
+          "225",
+          "82.5"
+        ],
+        [
+          "ZR_03M-0339-06",
+          "339",
+          "139.5"
+        ],
+        [
+          "ZR_03M-0447-06",
+          "447",
+          "193.5"
+        ],
+        [
+          "ZR_03M-0474-06",
+          "474",
+          "207"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Belt width (mm)",
+        "Flange outside diameter (mm)",
+        "Tooth pitch (mm)",
+        "Pitch diameter (mm)",
+        "Tooth outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "rows": [
+        [
+          "ZS_20-03M-06_6F",
+          "6",
+          "23",
+          "3",
+          "19.1",
+          "18.34"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Overall width (mm)",
+        "Pilot bore (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-3m-standard-timing-pulleys.pdf"
+      },
+      "rows": [
+        [
+          "ZS_20-03M-06_6F",
+          "17.5",
+          "6"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Belt width": "6 mm",
+    "Belt width (mm)": "6",
+    "CAD": "Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Pilot bore only. Final machining and retention require a supplier.",
+    "Equal pulley candidates": "ZR_03M-0123-06, ZR_03M-0225-06, ZR_03M-0339-06, ZR_03M-0447-06, ZR_03M-0474-06",
+    "Flange OD Df (mm)": "23",
+    "Flange outside diameter": "23 mm",
+    "HTD pitch (mm)": "3",
+    "Material": "Aluminium alloy",
+    "Material or code": "AL",
+    "Number of teeth": "20",
+    "Options": "20-3M-6",
+    "Order codes": "ZS_20-03M-06_6F",
+    "Overall width": "17.5 mm",
+    "Overall width (mm)": "17.5",
+    "Pilot bore": "6 mm",
+    "Pilot bore (mm)": "6",
+    "Pitch diameter": "19.1 mm",
+    "Pitch diameter Dp (mm)": "19.1",
+    "Price basis": "CZK per item, excluding VAT",
+    "Selection": "Pulley tooth count – HTD pitch – belt width in mm",
+    "Seller material code": "AL",
+    "Seller status": "InStock",
+    "Supplier": "TYMA CZ",
+    "Tooth OD De (mm)": "18.34",
+    "Tooth outside diameter": "18.34 mm",
+    "Tooth pitch": "3 mm",
+    "Type": "6F"
+  },
+  "supplier_id": "tyma-cz",
+  "tags": [
+    "timing-pulley",
+    "htd",
+    "synchronous-drive",
+    "htd-3m"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zs-htd-al.jpg",
+      "part_number": "ZS_20-03M-06_6F",
+      "price": "51.50",
+      "region": "eu",
+      "sku": "ZS_20-03M-06_6F",
+      "store_id": "tyma-cz",
+      "title": "HTD timing pulley · 20-3M-6 · Ø6 pilot · ZS_20-03M-06_6F",
+      "url": "https://www.tyma.cz/produkty/20-3m-6-typ-6f-al-slitina/",
+      "variant_id": "ZS_20-03M-06_6F"
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=FY+20+TF",
+      "product_id": "skf-bearing-square-fy-20-tf",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "FY 20 TF"
+      ],
+      "blob_path": "data/blobs/sha256/87/875ab7248bbe2f98211604127d377c3d18d3eba207193ba85d7c3920a2873321.png",
+      "id": "image-98ec7219bc14ae988387",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-square-fy-20-tf-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "875ab7248bbe2f98211604127d377c3d18d3eba207193ba85d7c3920a2873321",
+      "size": 35694,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/87/875ab7248bbe2f98211604127d377c3d18d3eba207193ba85d7c3920a2873321.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/87/875ab7248bbe2f98211604127d377c3d18d3eba207193ba85d7c3920a2873321.png"
+    },
+    {
+      "applies_to_skus": [
+        "FY 20 TF"
+      ],
+      "blob_path": "data/blobs/sha256/56/5621470006a598283b9072dcad4dc6856029bc5b4daf170a65fcdedfa3352c16.step",
+      "id": "model-97e3e94953165d5f3eaf",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-fy-20-tf-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5621470006a598283b9072dcad4dc6856029bc5b4daf170a65fcdedfa3352c16",
+      "size": 37765,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/56/5621470006a598283b9072dcad4dc6856029bc5b4daf170a65fcdedfa3352c16.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/56/5621470006a598283b9072dcad4dc6856029bc5b4daf170a65fcdedfa3352c16.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=FY+20+TF"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=FY+20+TF"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "J is the square bolt pattern pitch in each direction. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nJ is the square bolt pattern pitch in each direction. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately.\n\nOriginal STEP layout in millimetres. Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-square-fy-20-tf",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Overall length",
+      "numeric_value": "86",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "86 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Total axial depth T",
+      "numeric_value": "37.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "37.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Height",
+      "numeric_value": "86",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "86 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Housing width",
+      "numeric_value": "29.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "29.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Insert width B",
+      "numeric_value": "31",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "31 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Locking face to bearing centre",
+      "numeric_value": "18.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "18.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Bolt pitch",
+      "numeric_value": "63.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "63.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Hole diameter",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Nominal fixing diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Recess depth",
+      "numeric_value": "3.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "3.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Recess diameter",
+      "numeric_value": "68.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "68.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 20 TF",
+      "label": "Flange thickness",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF FY 20 TF · Square flange bearing unit · 20 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "FY 20 TF"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=FY+20+TF"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "FY 20 TF"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Overall length (mm)",
+        "Total axial depth T (mm)",
+        "Height (mm)",
+        "Housing width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "FY 20 TF",
+          "20",
+          "86",
+          "37.3",
+          "86",
+          "29.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Insert width B (mm)",
+        "Locking face to bearing centre (mm)",
+        "Bolt pitch (mm)",
+        "Hole diameter (mm)",
+        "Nominal fixing diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "FY 20 TF",
+          "31",
+          "18.3",
+          "63.5",
+          "11.5",
+          "10"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Recess depth (mm)",
+        "Recess diameter (mm)",
+        "Flange thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "FY 20 TF",
+          "3.2",
+          "68.3",
+          "11"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "12.7",
+    "Basic static load (kN)": "6.55",
+    "Bolt pitch": "63.5 mm",
+    "Bore": "20 mm",
+    "CAD": "Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access.",
+    "Fatigue load limit (kN)": "0.28",
+    "Flange thickness": "11 mm",
+    "Height": "86 mm",
+    "Hole diameter": "11.5 mm",
+    "Housing width": "29.5 mm",
+    "Insert width B": "31 mm",
+    "Limiting speed h6 (rpm)": "8500",
+    "Locking face to bearing centre": "18.3 mm",
+    "Material or code": "Cast iron housing, bearing steel insert",
+    "Mounting hole count": "4",
+    "Nominal fixing diameter": "10 mm",
+    "Options": "Ø20 mm bore",
+    "Order codes": "FY 20 TF",
+    "Overall length": "86 mm",
+    "PDF page": "180",
+    "Price": "Unverified",
+    "Recess depth": "3.2 mm",
+    "Recess diameter": "68.3 mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Total axial depth T": "37.3 mm",
+    "component PDF page": "181",
+    "housing": "FY 504 M",
+    "insert": "YAR 204-2F",
+    "locking": "Grub screws"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-square",
+    "four-bolt",
+    "flange-bearing",
+    "mounted-bearing"
+  ],
+  "variants": [
+    {
+      "part_number": "FY 20 TF",
+      "region": "eu",
+      "sku": "FY 20 TF",
+      "store_id": "skf",
+      "title": "Square flange bearing unit · Ø20 mm bore · FY 20 TF",
+      "url": "https://www.skf.com/productcatalogue?designation=FY+20+TF",
+      "variant_id": "FY 20 TF"
+    }
+  ]
+}

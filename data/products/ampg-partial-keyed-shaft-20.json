@@ -1,0 +1,533 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "ampg-partial-keyed-shaft-20",
+      "product_id": "ampg-partial-keyed-shaft-20",
+      "region": "us",
+      "store_id": "ampg",
+      "supplier_id": "ampg"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZSHKK-M20-M0300-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/08/08d525908b3bc12dde2bc4eb96d756e9f1df19749d9593c9286ee93a0491ebf6.png",
+      "id": "image-c9f5996e55d81a2cdd83",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "ampg-partial-keyed-shaft-20-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "08d525908b3bc12dde2bc4eb96d756e9f1df19749d9593c9286ee93a0491ebf6",
+      "size": 40083,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/08/08d525908b3bc12dde2bc4eb96d756e9f1df19749d9593c9286ee93a0491ebf6.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/08/08d525908b3bc12dde2bc4eb96d756e9f1df19749d9593c9286ee93a0491ebf6.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZSHKK-M20-M0300-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/c7/c741707c7b2399de6fe1945af170355e9ebc87acdfb8f6f51f881aab196b775a.step",
+      "id": "model-ec0b6c28910772927b27",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ampg-zshkk-m20-m0300-104su-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c741707c7b2399de6fe1945af170355e9ebc87acdfb8f6f51f881aab196b775a",
+      "size": 34516,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/c7/c741707c7b2399de6fe1945af170355e9ebc87acdfb8f6f51f881aab196b775a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/c7/c741707c7b2399de6fe1945af170355e9ebc87acdfb8f6f51f881aab196b775a.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZSHKK-M20-M0500-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/79/799ca6f299440b0413b24ce9c40acc11dcc1a84df9cb171f40d70c3895d914ca.step",
+      "id": "model-5a8278f11f68f26e31f6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ampg-zshkk-m20-m0500-104su-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "799ca6f299440b0413b24ce9c40acc11dcc1a84df9cb171f40d70c3895d914ca",
+      "size": 34537,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/79/799ca6f299440b0413b24ce9c40acc11dcc1a84df9cb171f40d70c3895d914ca.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/79/799ca6f299440b0413b24ce9c40acc11dcc1a84df9cb171f40d70c3895d914ca.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZSHKK-M20-M1000-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/be/be5751987cbba8006e5051c93f74319c36a8f3337d93bc948f8ade04a248b3f1.step",
+      "id": "model-3a6e2afa9620b50214e4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ampg-zshkk-m20-m1000-104su-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "be5751987cbba8006e5051c93f74319c36a8f3337d93bc948f8ade04a248b3f1",
+      "size": 34593,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/be/be5751987cbba8006e5051c93f74319c36a8f3337d93bc948f8ade04a248b3f1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/be/be5751987cbba8006e5051c93f74319c36a8f3337d93bc948f8ade04a248b3f1.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Two slots open to opposite ends. Check the positions of bearings, collars and seals against both slots. The remaining centre span is the only uninterrupted section between them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Two open-ended keyways of unequal length. Confirm runout, clocking and bearing positions against the supplier drawing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Axially aligned, square-ended slots illustrate the two listed keyway lengths. Verify clocking and end runout."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Two slots open to opposite ends. Check the positions of bearings, collars and seals against both slots. The remaining centre span is the only uninterrupted section between them.\n\nTwo open-ended keyways of unequal length. Confirm runout, clocking and bearing positions against the supplier drawing.\n\nOriginal STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Axially aligned, square-ended slots illustrate the two listed keyway lengths. Verify clocking and end runout.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "ampg-partial-keyed-shaft-20",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "AMPG",
+  "measurements": [
+    {
+      "applies_to": "ZSHKK-M20-M0300-104SU",
+      "label": "Shaft diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0300-104SU",
+      "label": "Overall length",
+      "numeric_value": "300",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "raw_value": "300 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0300-104SU",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0300-104SU",
+      "label": "Keyway depth",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0300-104SU",
+      "label": "End 1 slot length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0300-104SU",
+      "label": "End 2 slot length",
+      "numeric_value": "175",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "175 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0500-104SU",
+      "label": "Shaft diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0500-104SU",
+      "label": "Overall length",
+      "numeric_value": "500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "raw_value": "500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0500-104SU",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0500-104SU",
+      "label": "Keyway depth",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0500-104SU",
+      "label": "End 1 slot length",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M0500-104SU",
+      "label": "End 2 slot length",
+      "numeric_value": "350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M1000-104SU",
+      "label": "Shaft diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M1000-104SU",
+      "label": "Overall length",
+      "numeric_value": "1000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "raw_value": "1000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M1000-104SU",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M1000-104SU",
+      "label": "Keyway depth",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M1000-104SU",
+      "label": "End 1 slot length",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHKK-M20-M1000-104SU",
+      "label": "End 2 slot length",
+      "numeric_value": "350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHKK-M20-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+      },
+      "raw_value": "350 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "AMPG · Two-end keyed rotary shaft · Ø20 mm",
+  "offers": [],
+  "part_numbers": [
+    "ZSHKK-M20-M0300-104SU",
+    "ZSHKK-M20-M0500-104SU",
+    "ZSHKK-M20-M1000-104SU"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=33"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZSHKK-M20-M0300-104SU",
+    "ZSHKK-M20-M0500-104SU",
+    "ZSHKK-M20-M1000-104SU"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Shaft diameter (mm)",
+        "Overall length (mm)",
+        "Keyway width (mm)",
+        "Keyway depth (mm)",
+        "End 1 slot length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "rows": [
+        [
+          "ZSHKK-M20-M0300-104SU",
+          "20",
+          "300",
+          "6",
+          "3.5",
+          "50"
+        ],
+        [
+          "ZSHKK-M20-M0500-104SU",
+          "20",
+          "500",
+          "6",
+          "3.5",
+          "100"
+        ],
+        [
+          "ZSHKK-M20-M1000-104SU",
+          "20",
+          "1000",
+          "6",
+          "3.5",
+          "100"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "End 2 slot length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "rows": [
+        [
+          "ZSHKK-M20-M0300-104SU",
+          "175"
+        ],
+        [
+          "ZSHKK-M20-M0500-104SU",
+          "350"
+        ],
+        [
+          "ZSHKK-M20-M1000-104SU",
+          "350"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Keyway extent",
+        "Nominal plain span"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier option details and notes",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35"
+      },
+      "rows": [
+        [
+          "ZSHKK-M20-M0300-104SU",
+          "Opposite ends, 50 and 175 mm",
+          "75 mm"
+        ],
+        [
+          "ZSHKK-M20-M0500-104SU",
+          "Opposite ends, 100 and 350 mm",
+          "50 mm"
+        ],
+        [
+          "ZSHKK-M20-M1000-104SU",
+          "Opposite ends, 100 and 350 mm",
+          "550 mm"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Axially aligned, square-ended slots illustrate the two listed keyway lengths. Verify clocking and end runout.",
+    "Diameter tolerance": "−0.0635 to 0 mm",
+    "End finish": "Chamfered",
+    "Finish": "Ground and polished",
+    "Keyway depth": "3.5 mm",
+    "Keyway width": "6 mm",
+    "Keyway width × depth": "6 × 3.5 mm",
+    "Length tolerance": "±1.60 mm",
+    "Material or code": "C1045 carbon steel",
+    "Options": "20x300, 20x500, 20x1000",
+    "Order codes": "ZSHKK-M20-M0300-104SU, ZSHKK-M20-M0500-104SU, ZSHKK-M20-M1000-104SU",
+    "Price": "Unverified",
+    "Shaft diameter": "20 mm",
+    "Size basis": "Nominal diameter × overall length in mm",
+    "Straightness": "0.33 mm per 300 mm",
+    "Supplier": "AMPG",
+    "Supply": "Reference only. Price and availability unverified."
+  },
+  "supplier_id": "ampg",
+  "tags": [
+    "partial-keyed-shaft",
+    "keyed-shaft",
+    "partial-keyway",
+    "steel-shaft"
+  ],
+  "variants": [
+    {
+      "part_number": "ZSHKK-M20-M0300-104SU",
+      "region": "us",
+      "sku": "ZSHKK-M20-M0300-104SU",
+      "store_id": "ampg",
+      "title": "Two-end keyed rotary shaft · 20x300 mm · ZSHKK-M20-M0300-104SU",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35",
+      "variant_id": "ZSHKK-M20-M0300-104SU"
+    },
+    {
+      "part_number": "ZSHKK-M20-M0500-104SU",
+      "region": "us",
+      "sku": "ZSHKK-M20-M0500-104SU",
+      "store_id": "ampg",
+      "title": "Two-end keyed rotary shaft · 20x500 mm · ZSHKK-M20-M0500-104SU",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35",
+      "variant_id": "ZSHKK-M20-M0500-104SU"
+    },
+    {
+      "part_number": "ZSHKK-M20-M1000-104SU",
+      "region": "us",
+      "sku": "ZSHKK-M20-M1000-104SU",
+      "store_id": "ampg",
+      "title": "Two-end keyed rotary shaft · 20x1000 mm · ZSHKK-M20-M1000-104SU",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=35",
+      "variant_id": "ZSHKK-M20-M1000-104SU"
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.maedler.de/Article/14090136",
+      "product_id": "maedler-bolt-on-hub-14090136",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "14090136"
+      ],
+      "blob_path": "data/blobs/sha256/0d/0deb6980e2f99f350ce6e7b1635d31df6003e06a2169d17b3dd87e1550a678be.png",
+      "id": "image-f918cc081bccbf0ae935",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-bolt-on-hub-14090136-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "0deb6980e2f99f350ce6e7b1635d31df6003e06a2169d17b3dd87e1550a678be",
+      "size": 37155,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/0d/0deb6980e2f99f350ce6e7b1635d31df6003e06a2169d17b3dd87e1550a678be.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/0d/0deb6980e2f99f350ce6e7b1635d31df6003e06a2169d17b3dd87e1550a678be.png"
+    },
+    {
+      "applies_to_skus": [
+        "14090136"
+      ],
+      "blob_path": "data/blobs/sha256/9f/9ff5c6660e545b011c318d1a958bfeba8ee3d9e295a4442051537497858a02c9.step",
+      "id": "model-e830fca970cd40377516",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-14090136-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9ff5c6660e545b011c318d1a958bfeba8ee3d9e295a4442051537497858a02c9",
+      "size": 47419,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/9f/9ff5c6660e545b011c318d1a958bfeba8ee3d9e295a4442051537497858a02c9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/9f/9ff5c6660e545b011c318d1a958bfeba8ee3d9e295a4442051537497858a02c9.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Bolt-on hub for taper bush",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/14090136"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/14090136"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Use a separately purchased 2012 bush. Verify the taper, keyway and actual mounting dimensions across suppliers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Confirm the taper direction and the pilot, mounting face and hole pattern on the supplied driven plate. Allow screw and extraction access."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Simplified pilot and bolt circle. Straight opening at the matching bush large OD for layout only. Actual tapered seat, tapped features, hardware and chamfers omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Use a separately purchased 2012 bush. Verify the taper, keyway and actual mounting dimensions across suppliers.\n\nConfirm the taper direction and the pilot, mounting face and hole pattern on the supplied driven plate. Allow screw and extraction access.\n\nOriginal STEP layout in millimetres. Simplified pilot and bolt circle. Straight opening at the matching bush large OD for layout only. Actual tapered seat, tapped features, hardware and chamfers omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "maedler-bolt-on-hub-14090136",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "14090136",
+      "label": "Overall length",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "Outside diameter",
+      "numeric_value": "270",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "270 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "Hole diameter",
+      "numeric_value": "9.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "9.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "Pitch circle diameter",
+      "numeric_value": "190",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "190 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "Pilot diameter D",
+      "numeric_value": "140",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "140 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "Neck diameter C",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "B1",
+      "numeric_value": "11.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "11.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "Flange thickness B2",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "Pilot extension B3",
+      "numeric_value": "2.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "2.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090136",
+      "label": "B4",
+      "numeric_value": "11.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090136",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "11.7 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler bolt-on hub for taper bush · TB 2012 · Ø270 mm",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/Article/14090136"
+    }
+  ],
+  "part_numbers": [
+    "14090136"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Mädler bush choices · 2012",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2756/1983/taper-spannbuchsen-2012"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.maedler.de/Article/14090136"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_393.pdf"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Taper_Anschraubnabe.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "14090136"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Overall length (mm)",
+        "Outside diameter (mm)",
+        "Hole diameter (mm)",
+        "Pitch circle diameter (mm)",
+        "Pilot diameter D (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "rows": [
+        [
+          "14090136",
+          "32",
+          "270",
+          "9.5",
+          "190",
+          "140"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Neck diameter C (mm)",
+        "B1 (mm)",
+        "Flange thickness B2 (mm)",
+        "Pilot extension B3 (mm)",
+        "B4 (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "rows": [
+        [
+          "14090136",
+          "110",
+          "11.8",
+          "8.5",
+          "2.5",
+          "11.7"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "B1": "11.8 mm",
+    "B4": "11.7 mm",
+    "Bolt spacing (degrees)": "60",
+    "Bush family product ID": "maedler-taper-bush-2012",
+    "Bush series": "2012",
+    "CAD": "Simplified pilot and bolt circle. Straight opening at the matching bush large OD for layout only. Actual tapered seat, tapped features, hardware and chamfers omitted.",
+    "Flange thickness B2": "8.5 mm",
+    "Hole diameter": "9.5 mm",
+    "Listed mass (kg)": "4.4",
+    "Material or code": "GG25 grey cast iron",
+    "Mating pilot": "D, −0.05 mm deviation. Check the mating H8 opening.",
+    "Mounting": "Use a prefinished plate with the matching bolt circle. Bush, bolts and nuts are separate.",
+    "Mounting hole count": "6",
+    "Neck diameter C": "110 mm",
+    "Options": "TB 2012 · Ø270 mm",
+    "Order codes": "14090136",
+    "Outside diameter": "270 mm",
+    "Overall length": "32 mm",
+    "Pilot diameter D": "140 mm",
+    "Pilot extension B3": "2.5 mm",
+    "Pitch circle diameter": "190 mm",
+    "Price": "Unverified",
+    "Same series · catalogued bores (mm)": "12, 14, 15, 16, 18, 19, 20, 22, 24, 25, 28, 30, 32, 35, 38, 40, 42, 45, 48, 50",
+    "Stock key": "Only green stock flags counted as available. Confirm lead time for order.",
+    "Stock snapshot": "Shown in stock",
+    "Supplier": "Mädler"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "bolt-on-hub",
+    "taper-lock",
+    "flange-hub",
+    "tb-2012"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Taper_Anschraubnabe.jpg",
+      "part_number": "14090136",
+      "region": "eu",
+      "sku": "14090136",
+      "store_id": "maedler",
+      "title": "Bolt-on hub for taper bush · TB 2012 · Ø270 mm · 14090136",
+      "url": "https://www.maedler.de/Article/14090136",
+      "variant_id": "14090136"
+    }
+  ]
+}

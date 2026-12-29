@@ -1,0 +1,2146 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "prumex-parallel-key-10x8",
+      "product_id": "prumex-parallel-key-10x8",
+      "region": "eu",
+      "store_id": "prumex",
+      "supplier_id": "prumex"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "864074"
+      ],
+      "blob_path": "data/blobs/sha256/77/77d6120f0ee11c2c055ff7bbf4e7b9c24ca9e91aa8be80898d636ef223481fc8.png",
+      "id": "image-d2e127d41d8c97330206",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "prumex-parallel-key-10x8-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "77d6120f0ee11c2c055ff7bbf4e7b9c24ca9e91aa8be80898d636ef223481fc8",
+      "size": 23725,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/77/77d6120f0ee11c2c055ff7bbf4e7b9c24ca9e91aa8be80898d636ef223481fc8.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/77/77d6120f0ee11c2c055ff7bbf4e7b9c24ca9e91aa8be80898d636ef223481fc8.png"
+    },
+    {
+      "applies_to_skus": [
+        "864051"
+      ],
+      "blob_path": "data/blobs/sha256/e2/e2a7f1c049cf0221791bfc480a4dbac2e32dae85a4e748e4b7e891a07b334f57.step",
+      "id": "model-8fdc2fcf665da7c7c2d6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864051-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e2a7f1c049cf0221791bfc480a4dbac2e32dae85a4e748e4b7e891a07b334f57",
+      "size": 41675,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/e2/e2a7f1c049cf0221791bfc480a4dbac2e32dae85a4e748e4b7e891a07b334f57.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/e2/e2a7f1c049cf0221791bfc480a4dbac2e32dae85a4e748e4b7e891a07b334f57.step"
+    },
+    {
+      "applies_to_skus": [
+        "864053"
+      ],
+      "blob_path": "data/blobs/sha256/16/166e3ad151d14a7dda7e3ef744abdacea07d1840e03f4a37ad38cbd88c342dc3.step",
+      "id": "model-d192f88354e47f9b970a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864053-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "166e3ad151d14a7dda7e3ef744abdacea07d1840e03f4a37ad38cbd88c342dc3",
+      "size": 34504,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/16/166e3ad151d14a7dda7e3ef744abdacea07d1840e03f4a37ad38cbd88c342dc3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/16/166e3ad151d14a7dda7e3ef744abdacea07d1840e03f4a37ad38cbd88c342dc3.step"
+    },
+    {
+      "applies_to_skus": [
+        "864054"
+      ],
+      "blob_path": "data/blobs/sha256/6d/6d94482a6f8210249ec2260fdf103a9f18610b5adf385eb4d8819cc6496eebf5.step",
+      "id": "model-5b1a78c54d8ddcb46e2c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864054-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "6d94482a6f8210249ec2260fdf103a9f18610b5adf385eb4d8819cc6496eebf5",
+      "size": 31848,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/6d/6d94482a6f8210249ec2260fdf103a9f18610b5adf385eb4d8819cc6496eebf5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/6d/6d94482a6f8210249ec2260fdf103a9f18610b5adf385eb4d8819cc6496eebf5.step"
+    },
+    {
+      "applies_to_skus": [
+        "864056"
+      ],
+      "blob_path": "data/blobs/sha256/cc/cc6a0ca49a419792002eb7eeea98a2048051f5fa680cd02317cece519b6df6ea.step",
+      "id": "model-286b91660f7bb0a93f85",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864056-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "cc6a0ca49a419792002eb7eeea98a2048051f5fa680cd02317cece519b6df6ea",
+      "size": 31900,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/cc/cc6a0ca49a419792002eb7eeea98a2048051f5fa680cd02317cece519b6df6ea.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/cc/cc6a0ca49a419792002eb7eeea98a2048051f5fa680cd02317cece519b6df6ea.step"
+    },
+    {
+      "applies_to_skus": [
+        "864058"
+      ],
+      "blob_path": "data/blobs/sha256/f3/f301fdd1bd4528820a271c5cc5b700db25147d9349e9c2c73652200011e1c7f8.step",
+      "id": "model-ba4ffb1b2f30becfa230",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864058-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f301fdd1bd4528820a271c5cc5b700db25147d9349e9c2c73652200011e1c7f8",
+      "size": 31848,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/f3/f301fdd1bd4528820a271c5cc5b700db25147d9349e9c2c73652200011e1c7f8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/f3/f301fdd1bd4528820a271c5cc5b700db25147d9349e9c2c73652200011e1c7f8.step"
+    },
+    {
+      "applies_to_skus": [
+        "864059"
+      ],
+      "blob_path": "data/blobs/sha256/a9/a9928ebc564d2a86dd550159bc2fa5954d511ec659ffbae235166bb034b9f662.step",
+      "id": "model-0c8093e92e4d3f0f3306",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864059-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a9928ebc564d2a86dd550159bc2fa5954d511ec659ffbae235166bb034b9f662",
+      "size": 31895,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/a9/a9928ebc564d2a86dd550159bc2fa5954d511ec659ffbae235166bb034b9f662.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/a9/a9928ebc564d2a86dd550159bc2fa5954d511ec659ffbae235166bb034b9f662.step"
+    },
+    {
+      "applies_to_skus": [
+        "864060"
+      ],
+      "blob_path": "data/blobs/sha256/01/01fdbd06cfa7744361cabf0f32599ceec78b6a0c2bf5ad147ace63e8a9f98e9d.step",
+      "id": "model-25a235c97a8d53d32277",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864060-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "01fdbd06cfa7744361cabf0f32599ceec78b6a0c2bf5ad147ace63e8a9f98e9d",
+      "size": 31895,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/01/01fdbd06cfa7744361cabf0f32599ceec78b6a0c2bf5ad147ace63e8a9f98e9d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/01/01fdbd06cfa7744361cabf0f32599ceec78b6a0c2bf5ad147ace63e8a9f98e9d.step"
+    },
+    {
+      "applies_to_skus": [
+        "864064"
+      ],
+      "blob_path": "data/blobs/sha256/ad/ad78c03490b8b2c4c5b81293b42cbc650fcc7e0cd3075d50f50c5b42ef3b23ae.step",
+      "id": "model-76ed037efb2aebd6ddc3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864064-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ad78c03490b8b2c4c5b81293b42cbc650fcc7e0cd3075d50f50c5b42ef3b23ae",
+      "size": 31895,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/ad/ad78c03490b8b2c4c5b81293b42cbc650fcc7e0cd3075d50f50c5b42ef3b23ae.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/ad/ad78c03490b8b2c4c5b81293b42cbc650fcc7e0cd3075d50f50c5b42ef3b23ae.step"
+    },
+    {
+      "applies_to_skus": [
+        "864066"
+      ],
+      "blob_path": "data/blobs/sha256/07/079755d1e37673182452fd2b056bd8d906008bcf469421bf212660735f356a18.step",
+      "id": "model-41b97e31114721a85ec6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864066-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "079755d1e37673182452fd2b056bd8d906008bcf469421bf212660735f356a18",
+      "size": 31897,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/07/079755d1e37673182452fd2b056bd8d906008bcf469421bf212660735f356a18.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/07/079755d1e37673182452fd2b056bd8d906008bcf469421bf212660735f356a18.step"
+    },
+    {
+      "applies_to_skus": [
+        "864069"
+      ],
+      "blob_path": "data/blobs/sha256/97/97c2d411e50f129d8c00a46c2f98aff4ea9af42ba8623028f99636a7e96a02c5.step",
+      "id": "model-ac33a933fe9044c6e351",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864069-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "97c2d411e50f129d8c00a46c2f98aff4ea9af42ba8623028f99636a7e96a02c5",
+      "size": 31949,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/97/97c2d411e50f129d8c00a46c2f98aff4ea9af42ba8623028f99636a7e96a02c5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/97/97c2d411e50f129d8c00a46c2f98aff4ea9af42ba8623028f99636a7e96a02c5.step"
+    },
+    {
+      "applies_to_skus": [
+        "864070"
+      ],
+      "blob_path": "data/blobs/sha256/41/417ae8307abd20fcaf4ad2af6239c785587f45efcca3dad1fa4d8d8c30393197.step",
+      "id": "model-3db4300ff9e816abb71c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864070-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "417ae8307abd20fcaf4ad2af6239c785587f45efcca3dad1fa4d8d8c30393197",
+      "size": 31897,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/41/417ae8307abd20fcaf4ad2af6239c785587f45efcca3dad1fa4d8d8c30393197.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/41/417ae8307abd20fcaf4ad2af6239c785587f45efcca3dad1fa4d8d8c30393197.step"
+    },
+    {
+      "applies_to_skus": [
+        "864072"
+      ],
+      "blob_path": "data/blobs/sha256/56/56f44d2e6368c84a3e3dd704c880136a0c176c940a393879344505f8acfa2d9f.step",
+      "id": "model-809ed12e7e1c25fbae31",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864072-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "56f44d2e6368c84a3e3dd704c880136a0c176c940a393879344505f8acfa2d9f",
+      "size": 31899,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/56/56f44d2e6368c84a3e3dd704c880136a0c176c940a393879344505f8acfa2d9f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/56/56f44d2e6368c84a3e3dd704c880136a0c176c940a393879344505f8acfa2d9f.step"
+    },
+    {
+      "applies_to_skus": [
+        "864073"
+      ],
+      "blob_path": "data/blobs/sha256/46/46478c87bb0bd0223c6c3f0ae2a2e90af9095eb0d9f5d09dc12dc1c391a44026.step",
+      "id": "model-78c8b117ad89efbff92a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864073-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "46478c87bb0bd0223c6c3f0ae2a2e90af9095eb0d9f5d09dc12dc1c391a44026",
+      "size": 31899,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/46/46478c87bb0bd0223c6c3f0ae2a2e90af9095eb0d9f5d09dc12dc1c391a44026.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/46/46478c87bb0bd0223c6c3f0ae2a2e90af9095eb0d9f5d09dc12dc1c391a44026.step"
+    },
+    {
+      "applies_to_skus": [
+        "864074"
+      ],
+      "blob_path": "data/blobs/sha256/1b/1b3890d7a4cec101ef04613b08e8c1649cd9de7e30034c3015dd5a0593b07a25.step",
+      "id": "model-89cee4a7706c2c93a46b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864074-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1b3890d7a4cec101ef04613b08e8c1649cd9de7e30034c3015dd5a0593b07a25",
+      "size": 31951,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/1b/1b3890d7a4cec101ef04613b08e8c1649cd9de7e30034c3015dd5a0593b07a25.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/1b/1b3890d7a4cec101ef04613b08e8c1649cd9de7e30034c3015dd5a0593b07a25.step"
+    },
+    {
+      "applies_to_skus": [
+        "864076"
+      ],
+      "blob_path": "data/blobs/sha256/7c/7ceeb4cd448cb7d8a115c73c877d1e6ab8f9e075e1bce78babc9308d45bdbc3e.step",
+      "id": "model-95d962b3b8d303abcc48",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864076-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7ceeb4cd448cb7d8a115c73c877d1e6ab8f9e075e1bce78babc9308d45bdbc3e",
+      "size": 31899,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/7c/7ceeb4cd448cb7d8a115c73c877d1e6ab8f9e075e1bce78babc9308d45bdbc3e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/7c/7ceeb4cd448cb7d8a115c73c877d1e6ab8f9e075e1bce78babc9308d45bdbc3e.step"
+    },
+    {
+      "applies_to_skus": [
+        "864078"
+      ],
+      "blob_path": "data/blobs/sha256/25/25f3bab8ab30022022afad96bd71bee8096906d040194ce0ccb4454dee0bf40d.step",
+      "id": "model-ed27cb0edf0fed5cb8b5",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864078-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "25f3bab8ab30022022afad96bd71bee8096906d040194ce0ccb4454dee0bf40d",
+      "size": 31899,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/25/25f3bab8ab30022022afad96bd71bee8096906d040194ce0ccb4454dee0bf40d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/25/25f3bab8ab30022022afad96bd71bee8096906d040194ce0ccb4454dee0bf40d.step"
+    },
+    {
+      "applies_to_skus": [
+        "864080"
+      ],
+      "blob_path": "data/blobs/sha256/7a/7a63422bf70ff1173d30b27a7743dd5255c792ace2c7228d69cb278524838d90.step",
+      "id": "model-3fbd37a9984904e16ce1",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864080-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7a63422bf70ff1173d30b27a7743dd5255c792ace2c7228d69cb278524838d90",
+      "size": 31899,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/7a/7a63422bf70ff1173d30b27a7743dd5255c792ace2c7228d69cb278524838d90.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/7a/7a63422bf70ff1173d30b27a7743dd5255c792ace2c7228d69cb278524838d90.step"
+    },
+    {
+      "applies_to_skus": [
+        "864081"
+      ],
+      "blob_path": "data/blobs/sha256/88/88968980978fe15c056267931f8fc6056bfeee48695c82d2c555007dab3cd723.step",
+      "id": "model-c2a473b8c40f5fae2221",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864081-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "88968980978fe15c056267931f8fc6056bfeee48695c82d2c555007dab3cd723",
+      "size": 31899,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/88/88968980978fe15c056267931f8fc6056bfeee48695c82d2c555007dab3cd723.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/88/88968980978fe15c056267931f8fc6056bfeee48695c82d2c555007dab3cd723.step"
+    },
+    {
+      "applies_to_skus": [
+        "864082"
+      ],
+      "blob_path": "data/blobs/sha256/d2/d20dd922e98646a9209eec4873fbe4ae59f815559e38fe1c0197de5a01da64fe.step",
+      "id": "model-528adc8608f0efff70a1",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864082-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d20dd922e98646a9209eec4873fbe4ae59f815559e38fe1c0197de5a01da64fe",
+      "size": 31907,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/d2/d20dd922e98646a9209eec4873fbe4ae59f815559e38fe1c0197de5a01da64fe.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/d2/d20dd922e98646a9209eec4873fbe4ae59f815559e38fe1c0197de5a01da64fe.step"
+    },
+    {
+      "applies_to_skus": [
+        "864085"
+      ],
+      "blob_path": "data/blobs/sha256/51/51c2f34712cf3c2236f269006f908b0729ee7a2cf6dda3192e8f1c94e37e423e.step",
+      "id": "model-6d5fb59cd8dcce4e08a8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864085-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "51c2f34712cf3c2236f269006f908b0729ee7a2cf6dda3192e8f1c94e37e423e",
+      "size": 31907,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/51/51c2f34712cf3c2236f269006f908b0729ee7a2cf6dda3192e8f1c94e37e423e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/51/51c2f34712cf3c2236f269006f908b0729ee7a2cf6dda3192e8f1c94e37e423e.step"
+    },
+    {
+      "applies_to_skus": [
+        "864086"
+      ],
+      "blob_path": "data/blobs/sha256/59/59c9a49a47d20054fe7ea0d9a2ccc4f2e5484a753abf413b0edb6966763d2cc0.step",
+      "id": "model-33f565499a08a09c36f8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864086-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "59c9a49a47d20054fe7ea0d9a2ccc4f2e5484a753abf413b0edb6966763d2cc0",
+      "size": 31959,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/59/59c9a49a47d20054fe7ea0d9a2ccc4f2e5484a753abf413b0edb6966763d2cc0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/59/59c9a49a47d20054fe7ea0d9a2ccc4f2e5484a753abf413b0edb6966763d2cc0.step"
+    },
+    {
+      "applies_to_skus": [
+        "864088"
+      ],
+      "blob_path": "data/blobs/sha256/79/7900bc5a063f32607dd6ac8dd65c3f7092d02f8ef129e74bb59a5e1f40a95cdc.step",
+      "id": "model-35cc306cba9e6d3de5a8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864088-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7900bc5a063f32607dd6ac8dd65c3f7092d02f8ef129e74bb59a5e1f40a95cdc",
+      "size": 31907,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/79/7900bc5a063f32607dd6ac8dd65c3f7092d02f8ef129e74bb59a5e1f40a95cdc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/79/7900bc5a063f32607dd6ac8dd65c3f7092d02f8ef129e74bb59a5e1f40a95cdc.step"
+    },
+    {
+      "applies_to_skus": [
+        "864090"
+      ],
+      "blob_path": "data/blobs/sha256/77/77dc4c823f851f1706066478510514098132491c4e83defa56e4dd789bd294a0.step",
+      "id": "model-9f526524773205f81a84",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864090-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "77dc4c823f851f1706066478510514098132491c4e83defa56e4dd789bd294a0",
+      "size": 31907,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/77/77dc4c823f851f1706066478510514098132491c4e83defa56e4dd789bd294a0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/77/77dc4c823f851f1706066478510514098132491c4e83defa56e4dd789bd294a0.step"
+    },
+    {
+      "applies_to_skus": [
+        "864094"
+      ],
+      "blob_path": "data/blobs/sha256/ed/eddb8a3135cb4f7945b67bed0b03021b52532d3734f876a26ac3cd6a57319121.step",
+      "id": "model-bb897dfc74c0bf97ee14",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864094-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "eddb8a3135cb4f7945b67bed0b03021b52532d3734f876a26ac3cd6a57319121",
+      "size": 31907,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/ed/eddb8a3135cb4f7945b67bed0b03021b52532d3734f876a26ac3cd6a57319121.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/ed/eddb8a3135cb4f7945b67bed0b03021b52532d3734f876a26ac3cd6a57319121.step"
+    },
+    {
+      "applies_to_skus": [
+        "864096"
+      ],
+      "blob_path": "data/blobs/sha256/14/142457f542931d37b736fb81f6f5c296578ddb5fea62a56c54c271c103f76ed4.step",
+      "id": "model-d7bc61f0b9a9b95312f0",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864096-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "142457f542931d37b736fb81f6f5c296578ddb5fea62a56c54c271c103f76ed4",
+      "size": 31907,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/14/142457f542931d37b736fb81f6f5c296578ddb5fea62a56c54c271c103f76ed4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/14/142457f542931d37b736fb81f6f5c296578ddb5fea62a56c54c271c103f76ed4.step"
+    },
+    {
+      "applies_to_skus": [
+        "864098"
+      ],
+      "blob_path": "data/blobs/sha256/d5/d51eceb71abfbd2722b26581aa75671491a326d343cea408ef34bfd2b31e33d9.step",
+      "id": "model-753a8bfeba6f1cccb00e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-864098-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d51eceb71abfbd2722b26581aa75671491a326d343cea408ef34bfd2b31e33d9",
+      "size": 31910,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/d5/d51eceb71abfbd2722b26581aa75671491a326d343cea408ef34bfd2b31e33d9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/d5/d51eceb71abfbd2722b26581aa75671491a326d343cea408ef34bfd2b31e33d9.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "DIN 6885 A parallel key",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x16/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select by width × height × overall length in mm. Both ends are rounded. Confirm the seat widths and depths on both parts, especially for shallow-key bushes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Check width tolerance, the two keyseat depths, usable engagement between rounded ends and positive axial restraint. A key transmits torque. Axial retention needs a separate check."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. DIN 6885 A layout with semicircular ends. Edge breaks and tolerances omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select by width × height × overall length in mm. Both ends are rounded. Confirm the seat widths and depths on both parts, especially for shallow-key bushes.\n\nCheck width tolerance, the two keyseat depths, usable engagement between rounded ends and positive axial restraint. A key transmits torque. Axial retention needs a separate check.\n\nOriginal STEP layout in millimetres. DIN 6885 A layout with semicircular ends. Edge breaks and tolerances omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "prumex-parallel-key-10x8",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "864051",
+      "label": "Overall length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864051",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864051",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864051",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864051",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864051",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864053",
+      "label": "Overall length",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864053",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864053",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864053",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864053",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864053",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864054",
+      "label": "Overall length",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864054",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864054",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864054",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864054",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864054",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864056",
+      "label": "Overall length",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864056",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864056",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864056",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864056",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864056",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864058",
+      "label": "Overall length",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864058",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864058",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864058",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864058",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864058",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864059",
+      "label": "Overall length",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864059",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864059",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864059",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864059",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864059",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864060",
+      "label": "Overall length",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864060",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864060",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864060",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864060",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864060",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864064",
+      "label": "Overall length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864064",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864064",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864064",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864064",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864064",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864066",
+      "label": "Overall length",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864066",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864066",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864066",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864066",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864066",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864069",
+      "label": "Overall length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864069",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864069",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864069",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864069",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864069",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864070",
+      "label": "Overall length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864070",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864070",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864070",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864070",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864070",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864072",
+      "label": "Overall length",
+      "numeric_value": "56",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864072",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "56 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864072",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864072",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864072",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864072",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864073",
+      "label": "Overall length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864073",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864073",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864073",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864073",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864073",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864074",
+      "label": "Overall length",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864074",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864074",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864074",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864074",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864074",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864076",
+      "label": "Overall length",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864076",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864076",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864076",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864076",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864076",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864078",
+      "label": "Overall length",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864078",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864078",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864078",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864078",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864078",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864080",
+      "label": "Overall length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864080",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864080",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864080",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864080",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864080",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864081",
+      "label": "Overall length",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864081",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864081",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864081",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864081",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864081",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864082",
+      "label": "Overall length",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864082",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864082",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864082",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864082",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864082",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864085",
+      "label": "Overall length",
+      "numeric_value": "120",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864085",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "120 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864085",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864085",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864085",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864085",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864086",
+      "label": "Overall length",
+      "numeric_value": "125",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864086",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "125 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864086",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864086",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864086",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864086",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864088",
+      "label": "Overall length",
+      "numeric_value": "130",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864088",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "130 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864088",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864088",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864088",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864088",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864090",
+      "label": "Overall length",
+      "numeric_value": "140",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864090",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "140 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864090",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864090",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864090",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864090",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864094",
+      "label": "Overall length",
+      "numeric_value": "160",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864094",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "160 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864094",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864094",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864094",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864094",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864096",
+      "label": "Overall length",
+      "numeric_value": "180",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864096",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=7"
+      },
+      "raw_value": "180 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864096",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864096",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=7"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864096",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864096",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=7"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864098",
+      "label": "Overall length",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864098",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864098",
+      "label": "Width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864098",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "864098",
+      "label": "Height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 864098",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 6885 A parallel keys · 10 × 8 mm",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "prumex",
+      "url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+    }
+  ],
+  "part_numbers": [
+    "864051",
+    "864053",
+    "864054",
+    "864056",
+    "864058",
+    "864059",
+    "864060",
+    "864064",
+    "864066",
+    "864069",
+    "864070",
+    "864072",
+    "864073",
+    "864074",
+    "864076",
+    "864078",
+    "864080",
+    "864081",
+    "864082",
+    "864085",
+    "864086",
+    "864088",
+    "864090",
+    "864094",
+    "864096",
+    "864098"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=7"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.prumex.cz/content/images/product/list/416925.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "864051",
+    "864053",
+    "864054",
+    "864056",
+    "864058",
+    "864059",
+    "864060",
+    "864064",
+    "864066",
+    "864069",
+    "864070",
+    "864072",
+    "864073",
+    "864074",
+    "864076",
+    "864078",
+    "864080",
+    "864081",
+    "864082",
+    "864085",
+    "864086",
+    "864088",
+    "864090",
+    "864094",
+    "864096",
+    "864098"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Overall length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=3"
+      },
+      "rows": [
+        [
+          "864051",
+          "16",
+          "10",
+          "8"
+        ],
+        [
+          "864053",
+          "20",
+          "10",
+          "8"
+        ],
+        [
+          "864054",
+          "22",
+          "10",
+          "8"
+        ],
+        [
+          "864056",
+          "25",
+          "10",
+          "8"
+        ],
+        [
+          "864058",
+          "28",
+          "10",
+          "8"
+        ],
+        [
+          "864059",
+          "30",
+          "10",
+          "8"
+        ],
+        [
+          "864060",
+          "32",
+          "10",
+          "8"
+        ],
+        [
+          "864064",
+          "36",
+          "10",
+          "8"
+        ],
+        [
+          "864066",
+          "40",
+          "10",
+          "8"
+        ],
+        [
+          "864069",
+          "45",
+          "10",
+          "8"
+        ],
+        [
+          "864070",
+          "50",
+          "10",
+          "8"
+        ],
+        [
+          "864072",
+          "56",
+          "10",
+          "8"
+        ],
+        [
+          "864073",
+          "60",
+          "10",
+          "8"
+        ],
+        [
+          "864074",
+          "63",
+          "10",
+          "8"
+        ],
+        [
+          "864076",
+          "70",
+          "10",
+          "8"
+        ],
+        [
+          "864078",
+          "80",
+          "10",
+          "8"
+        ],
+        [
+          "864080",
+          "90",
+          "10",
+          "8"
+        ],
+        [
+          "864081",
+          "100",
+          "10",
+          "8"
+        ],
+        [
+          "864082",
+          "110",
+          "10",
+          "8"
+        ],
+        [
+          "864085",
+          "120",
+          "10",
+          "8"
+        ],
+        [
+          "864086",
+          "125",
+          "10",
+          "8"
+        ],
+        [
+          "864088",
+          "130",
+          "10",
+          "8"
+        ],
+        [
+          "864090",
+          "140",
+          "10",
+          "8"
+        ],
+        [
+          "864094",
+          "160",
+          "10",
+          "8"
+        ],
+        [
+          "864098",
+          "200",
+          "10",
+          "8"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Overall length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.prumex.cz/spojovaci-material-pera-din-6885a-zaoblena-ocel-c45k/?page=7"
+      },
+      "rows": [
+        [
+          "864096",
+          "180",
+          "10",
+          "8"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "DIN 6885 A layout with semicircular ends. Edge breaks and tolerances omitted.",
+    "Form": "A, both ends rounded",
+    "Height": "8 mm",
+    "Material or code": "C45K steel",
+    "Material source": "C45K per seller family",
+    "Options": "10x8x16, 10x8x20, 10x8x22, 10x8x25, 10x8x28, 10x8x30, 10x8x32, 10x8x36, 10x8x40, 10x8x45, 10x8x50, 10x8x56, 10x8x60, 10x8x63, 10x8x70, 10x8x80, 10x8x90, 10x8x100, 10x8x110, 10x8x120, 10x8x125, 10x8x130, 10x8x140, 10x8x160, 10x8x180, 10x8x200",
+    "Order codes": "864051, 864053, 864054, 864056, 864058, 864059, 864060, 864064, 864066, 864069, 864070, 864072, 864073, 864074, 864076, 864078, 864080, 864081, 864082, 864085, 864086, 864088, 864090, 864094, 864096, 864098",
+    "Price basis": "CZK per piece including Czech VAT at the displayed base rate",
+    "Standard": "DIN 6885 A",
+    "Supplier": "Prumex",
+    "Width": "10 mm"
+  },
+  "supplier_id": "prumex",
+  "tags": [
+    "parallel-key",
+    "machine-key",
+    "feather-key",
+    "shaft-key",
+    "round-ended"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416925.jpg",
+      "part_number": "864051",
+      "price": "9.14",
+      "region": "eu",
+      "sku": "864051",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x16 mm · 864051",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x16/",
+      "variant_id": "864051"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416687.jpg",
+      "part_number": "864053",
+      "price": "6.74",
+      "region": "eu",
+      "sku": "864053",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x20 mm · 864053",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x20/",
+      "variant_id": "864053"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416926.jpg",
+      "part_number": "864054",
+      "price": "7.25",
+      "region": "eu",
+      "sku": "864054",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x22 mm · 864054",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x22/",
+      "variant_id": "864054"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416688.jpg",
+      "part_number": "864056",
+      "price": "6.62",
+      "region": "eu",
+      "sku": "864056",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x25 mm · 864056",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x25/",
+      "variant_id": "864056"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416689.jpg",
+      "part_number": "864058",
+      "price": "8.68",
+      "region": "eu",
+      "sku": "864058",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x28 mm · 864058",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x28/",
+      "variant_id": "864058"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416690.jpg",
+      "part_number": "864059",
+      "price": "8.56",
+      "region": "eu",
+      "sku": "864059",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x30 mm · 864059",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x30/",
+      "variant_id": "864059"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416691.jpg",
+      "part_number": "864060",
+      "price": "8.61",
+      "region": "eu",
+      "sku": "864060",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x32 mm · 864060",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x32/",
+      "variant_id": "864060"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416692.jpg",
+      "part_number": "864064",
+      "price": "9.27",
+      "region": "eu",
+      "sku": "864064",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x36 mm · 864064",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x36/",
+      "variant_id": "864064"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416693.jpg",
+      "part_number": "864066",
+      "price": "7.68",
+      "region": "eu",
+      "sku": "864066",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x40 mm · 864066",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x40/",
+      "variant_id": "864066"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416694.jpg",
+      "part_number": "864069",
+      "price": "12.04",
+      "region": "eu",
+      "sku": "864069",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x45 mm · 864069",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x45/",
+      "variant_id": "864069"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416695.jpg",
+      "part_number": "864070",
+      "price": "12.87",
+      "region": "eu",
+      "sku": "864070",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x50 mm · 864070",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x50/",
+      "variant_id": "864070"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416696.jpg",
+      "part_number": "864072",
+      "price": "10.31",
+      "region": "eu",
+      "sku": "864072",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x56 mm · 864072",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x56/",
+      "variant_id": "864072"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416697.jpg",
+      "part_number": "864073",
+      "price": "20.05",
+      "region": "eu",
+      "sku": "864073",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x60 mm · 864073",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x60/",
+      "variant_id": "864073"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416698.jpg",
+      "part_number": "864074",
+      "price": "12.81",
+      "region": "eu",
+      "sku": "864074",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x63 mm · 864074",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x63/",
+      "variant_id": "864074"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416699.jpg",
+      "part_number": "864076",
+      "price": "11.48",
+      "region": "eu",
+      "sku": "864076",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x70 mm · 864076",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x70/",
+      "variant_id": "864076"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416700.jpg",
+      "part_number": "864078",
+      "price": "16.97",
+      "region": "eu",
+      "sku": "864078",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x80 mm · 864078",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x80/",
+      "variant_id": "864078"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416701.jpg",
+      "part_number": "864080",
+      "price": "10.02",
+      "region": "eu",
+      "sku": "864080",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x90 mm · 864080",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x90/",
+      "variant_id": "864080"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416702.jpg",
+      "part_number": "864081",
+      "price": "13.85",
+      "region": "eu",
+      "sku": "864081",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x100 mm · 864081",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x100/",
+      "variant_id": "864081"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416703.jpg",
+      "part_number": "864082",
+      "price": "29.68",
+      "region": "eu",
+      "sku": "864082",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x110 mm · 864082",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x110/",
+      "variant_id": "864082"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416704.jpg",
+      "part_number": "864085",
+      "price": "30.25",
+      "region": "eu",
+      "sku": "864085",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x120 mm · 864085",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x120/",
+      "variant_id": "864085"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416927.jpg",
+      "part_number": "864086",
+      "price": "38.74",
+      "region": "eu",
+      "sku": "864086",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x125 mm · 864086",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x125/",
+      "variant_id": "864086"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416705.jpg",
+      "part_number": "864088",
+      "price": "22.57",
+      "region": "eu",
+      "sku": "864088",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x130 mm · 864088",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x130/",
+      "variant_id": "864088"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416706.jpg",
+      "part_number": "864090",
+      "price": "21.78",
+      "region": "eu",
+      "sku": "864090",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x140 mm · 864090",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x140/",
+      "variant_id": "864090"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416707.jpg",
+      "part_number": "864094",
+      "price": "37.95",
+      "region": "eu",
+      "sku": "864094",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x160 mm · 864094",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x160/",
+      "variant_id": "864094"
+    },
+    {
+      "available": false,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416708.jpg",
+      "part_number": "864096",
+      "price": "46.99",
+      "region": "eu",
+      "sku": "864096",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x180 mm · 864096",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x180/",
+      "variant_id": "864096"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/416928.jpg",
+      "part_number": "864098",
+      "price": "44.43",
+      "region": "eu",
+      "sku": "864098",
+      "store_id": "prumex",
+      "title": "DIN 6885 A parallel key · 10x8x200 mm · 864098",
+      "url": "https://www.prumex.cz/pero-tesne-din-6885-a-10x8x200/",
+      "variant_id": "864098"
+    }
+  ]
+}

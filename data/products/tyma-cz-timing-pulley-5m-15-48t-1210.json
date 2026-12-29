@@ -1,0 +1,373 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.tyma.cz/produkty/48-5m-15-typ-8f-tb-1210-ocel/",
+      "product_id": "tyma-cz-timing-pulley-5m-15-48t-1210",
+      "region": "eu",
+      "store_id": "tyma-cz",
+      "supplier_id": "tyma-cz"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZS_48-05M-15_8F_1210"
+      ],
+      "blob_path": "data/blobs/sha256/a5/a51da97300a8189130e303ebab752a9f60c496579038068bfaa7de1e63d893bb.png",
+      "id": "image-d06d108813a4ada65c70",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "tyma-cz-timing-pulley-5m-15-48t-1210-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "a51da97300a8189130e303ebab752a9f60c496579038068bfaa7de1e63d893bb",
+      "size": 43494,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/a5/a51da97300a8189130e303ebab752a9f60c496579038068bfaa7de1e63d893bb.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/a5/a51da97300a8189130e303ebab752a9f60c496579038068bfaa7de1e63d893bb.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZS_48-05M-15_8F_1210"
+      ],
+      "blob_path": "data/blobs/sha256/55/5592b8a460aba5b0a5c52d6ba6f39e6068c069352f83d2d63a4a0d8979d68f3b.step",
+      "id": "model-ffd094e0236d55c63f13",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zs-48-05m-15-8f-1210-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5592b8a460aba5b0a5c52d6ba6f39e6068c069352f83d2d63a4a0d8979d68f3b",
+      "size": 17124,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/55/5592b8a460aba5b0a5c52d6ba6f39e6068c069352f83d2d63a4a0d8979d68f3b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/55/5592b8a460aba5b0a5c52d6ba6f39e6068c069352f83d2d63a4a0d8979d68f3b.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "HTD timing pulley",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/48-5m-15-typ-8f-tb-1210-ocel/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/48-5m-15-typ-8f-tb-1210-ocel/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Use a separately purchased 1210 bush. Verify the taper, keyway and actual mounting dimensions across suppliers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bush sold separately. Verify shaft bore and keyway."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Use a separately purchased 1210 bush. Verify the taper, keyway and actual mounting dimensions across suppliers.\n\nFor two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel.\n\nBush sold separately. Verify shaft bore and keyway.\n\nOriginal STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "tyma-cz-timing-pulley-5m-15-48t-1210",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "ZS_48-05M-15_8F_1210",
+      "label": "Belt width",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_48-05M-15_8F_1210",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_48-05M-15_8F_1210",
+      "label": "Flange outside diameter",
+      "numeric_value": "83",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_48-05M-15_8F_1210",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "83 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_48-05M-15_8F_1210",
+      "label": "Tooth pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_48-05M-15_8F_1210",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_48-05M-15_8F_1210",
+      "label": "Pitch diameter",
+      "numeric_value": "76.39",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_48-05M-15_8F_1210",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "76.39 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_48-05M-15_8F_1210",
+      "label": "Tooth outside diameter",
+      "numeric_value": "75.25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_48-05M-15_8F_1210",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "75.25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_48-05M-15_8F_1210",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_48-05M-15_8F_1210",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HTD timing pulley · 48-5M-15 · TB 1210",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "227.10",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "tyma-cz",
+      "url": "https://www.tyma.cz/produkty/48-5m-15-typ-8f-tb-1210-ocel/"
+    }
+  ],
+  "part_numbers": [
+    "ZS_48-05M-15_8F_1210"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Mädler bush choices · 1210",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2756/1983/taper-spannbuchsen-1210"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_05M-0460-15",
+      "url": "https://www.tyma.cz/produkty/htd-5m-460-15-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_05M-0575-15",
+      "url": "https://www.tyma.cz/produkty/htd-5m-575-15-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_05M-0750-15",
+      "url": "https://www.tyma.cz/produkty/htd-5m-750-15-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.tyma.cz/produkty/48-5m-15-typ-8f-tb-1210-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.tyma.cz/img/eshop/zs-htd-tb.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZS_48-05M-15_8F_1210"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Belt reference",
+        "Pitch length (mm)",
+        "Nominal shaft spacing (mm)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Calculated layout for two equal pulleys",
+        "source_url": "https://www.tyma.cz/produkty/48-5m-15-typ-8f-tb-1210-ocel/"
+      },
+      "rows": [
+        [
+          "ZR_05M-0460-15",
+          "460",
+          "110"
+        ],
+        [
+          "ZR_05M-0575-15",
+          "575",
+          "167.5"
+        ],
+        [
+          "ZR_05M-0750-15",
+          "750",
+          "255"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Belt width (mm)",
+        "Flange outside diameter (mm)",
+        "Tooth pitch (mm)",
+        "Pitch diameter (mm)",
+        "Tooth outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "rows": [
+        [
+          "ZS_48-05M-15_8F_1210",
+          "15",
+          "83",
+          "5",
+          "76.39",
+          "75.25"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Overall width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "rows": [
+        [
+          "ZS_48-05M-15_8F_1210",
+          "25"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Belt width": "15 mm",
+    "Belt width (mm)": "15",
+    "Bush family product ID": "maedler-taper-bush-1210",
+    "CAD": "Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted.",
+    "Equal pulley candidates": "ZR_05M-0460-15, ZR_05M-0575-15, ZR_05M-0750-15",
+    "Flange OD Df (mm)": "83",
+    "Flange outside diameter": "83 mm",
+    "HTD pitch (mm)": "5",
+    "Material": "Steel",
+    "Material or code": "ST",
+    "Number of teeth": "48",
+    "Options": "48-5M-15",
+    "Order codes": "ZS_48-05M-15_8F_1210",
+    "Overall width": "25 mm",
+    "Overall width (mm)": "25",
+    "Pitch diameter": "76.39 mm",
+    "Pitch diameter Dp (mm)": "76.39",
+    "Price basis": "CZK per item, excluding VAT",
+    "Same series · catalogued bores (mm)": "10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 28, 30, 32",
+    "Selection": "Pulley tooth count – HTD pitch – belt width in mm",
+    "Seller material code": "ST",
+    "Seller status": "InStock",
+    "Supplier": "TYMA CZ",
+    "Taper Lock bush": "1210",
+    "Tooth OD De (mm)": "75.25",
+    "Tooth outside diameter": "75.25 mm",
+    "Tooth pitch": "5 mm",
+    "Type": "8F"
+  },
+  "supplier_id": "tyma-cz",
+  "tags": [
+    "timing-pulley",
+    "htd",
+    "synchronous-drive",
+    "tb-1210",
+    "htd-5m"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zs-htd-tb.jpg",
+      "part_number": "ZS_48-05M-15_8F_1210",
+      "price": "227.10",
+      "region": "eu",
+      "sku": "ZS_48-05M-15_8F_1210",
+      "store_id": "tyma-cz",
+      "title": "HTD timing pulley · 48-5M-15 · TB 1210 · ZS_48-05M-15_8F_1210",
+      "url": "https://www.tyma.cz/produkty/48-5m-15-typ-8f-tb-1210-ocel/",
+      "variant_id": "ZS_48-05M-15_8F_1210"
+    }
+  ]
+}

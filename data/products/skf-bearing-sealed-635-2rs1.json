@@ -1,0 +1,224 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=635-2RS1",
+      "product_id": "skf-bearing-sealed-635-2rs1",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "635-2RS1"
+      ],
+      "blob_path": "data/blobs/sha256/1b/1bb9efc0324baa3d829ac7274c53586a90db0e777bd8096f23ccab688a9db9ea.png",
+      "id": "image-876091dcea49c01d0c91",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-sealed-635-2rs1-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "1bb9efc0324baa3d829ac7274c53586a90db0e777bd8096f23ccab688a9db9ea",
+      "size": 26515,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/1b/1bb9efc0324baa3d829ac7274c53586a90db0e777bd8096f23ccab688a9db9ea.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/1b/1bb9efc0324baa3d829ac7274c53586a90db0e777bd8096f23ccab688a9db9ea.png"
+    },
+    {
+      "applies_to_skus": [
+        "635-2RS1"
+      ],
+      "blob_path": "data/blobs/sha256/af/afc37a5a0bb601e95f18862cfcd71ee6ddfe0ce0e98674a783008acc85b5da7a.step",
+      "id": "model-655402dfd7e39bd67d43",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-635-2rs1-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "afc37a5a0bb601e95f18862cfcd71ee6ddfe0ce0e98674a783008acc85b5da7a",
+      "size": 9314,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/af/afc37a5a0bb601e95f18862cfcd71ee6ddfe0ce0e98674a783008acc85b5da7a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/af/afc37a5a0bb601e95f18862cfcd71ee6ddfe0ce0e98674a783008acc85b5da7a.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=635-2RS1"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=635-2RS1"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nSingle row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue.\n\nOriginal STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-sealed-635-2rs1",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "635-2RS1",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 635-2RS1",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=350"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "635-2RS1",
+      "label": "Width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 635-2RS1",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=350"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "635-2RS1",
+      "label": "Outside diameter",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 635-2RS1",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=350"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF 635-2RS1 · Sealed deep groove ball bearing · 5 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "635-2RS1"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=635-2RS1"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=350"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "635-2RS1"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Width (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=350"
+      },
+      "rows": [
+        [
+          "635-2RS1",
+          "5",
+          "6",
+          "19"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "2.34",
+    "Basic static load (kN)": "0.95",
+    "Bore": "5 mm",
+    "CAD": "Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+    "Fatigue load limit (kN)": "0.04",
+    "Limiting speed (rpm)": "24000",
+    "Material or code": "Bearing steel",
+    "Options": "5x19x6",
+    "Order codes": "635-2RS1",
+    "Outside diameter": "19 mm",
+    "PDF page": "350",
+    "Price": "Unverified",
+    "Size basis": "Bore × OD × width in mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Width": "6 mm",
+    "closure": "2RS1"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-sealed",
+    "ball-bearing",
+    "deep-groove",
+    "sealed"
+  ],
+  "variants": [
+    {
+      "part_number": "635-2RS1",
+      "region": "eu",
+      "sku": "635-2RS1",
+      "store_id": "skf",
+      "title": "Sealed deep groove ball bearing · 5x19x6 mm · 635-2RS1",
+      "url": "https://www.skf.com/productcatalogue?designation=635-2RS1",
+      "variant_id": "635-2RS1"
+    }
+  ]
+}

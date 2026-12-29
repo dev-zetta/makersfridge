@@ -1,0 +1,244 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.grainger.com/product/Full-Keyway-Shaft-5mm-Key-439VN8",
+      "product_id": "grainger-keyed-shaft-15",
+      "region": "us",
+      "store_id": "grainger",
+      "supplier_id": "grainger"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZSHK-M15-M0200-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/c5/c58720de4b452243ac52427470fe22446904a8eded0eee8eee87bd3409b46af1.png",
+      "id": "image-94bffe38c514125864bf",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "grainger-keyed-shaft-15-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "c58720de4b452243ac52427470fe22446904a8eded0eee8eee87bd3409b46af1",
+      "size": 39845,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/c5/c58720de4b452243ac52427470fe22446904a8eded0eee8eee87bd3409b46af1.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/c5/c58720de4b452243ac52427470fe22446904a8eded0eee8eee87bd3409b46af1.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZSHK-M15-M0200-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/36/36bee806f9dd407bf2b7fbedd0407390d82b928634cfeed6420f3069dd20e08a.step",
+      "id": "model-bcdd7d925e5cca2d60b8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "grainger-zshk-m15-m0200-104su-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "36bee806f9dd407bf2b7fbedd0407390d82b928634cfeed6420f3069dd20e08a",
+      "size": 20625,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/36/36bee806f9dd407bf2b7fbedd0407390d82b928634cfeed6420f3069dd20e08a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/36/36bee806f9dd407bf2b7fbedd0407390d82b928634cfeed6420f3069dd20e08a.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Full-keyway rotary shaft",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.grainger.com/product/Full-Keyway-Shaft-5mm-Key-439VN8"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.grainger.com/product/Full-Keyway-Shaft-5mm-Key-439VN8"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "A continuous keyway interrupts bearing and collar lands and leaves the key free to move axially unless restrained."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Indexed Grainger reference. Confirm current listing, straightness and bearing fit before purchase. Full keyway interrupts the cylindrical bearing surface."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Full-length rectangular keyway. Check support on interrupted lands."
+    }
+  ],
+  "description_html": "",
+  "description_text": "A continuous keyway interrupts bearing and collar lands and leaves the key free to move axially unless restrained.\n\nIndexed Grainger reference. Confirm current listing, straightness and bearing fit before purchase. Full keyway interrupts the cylindrical bearing surface.\n\nOriginal STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Full-length rectangular keyway. Check support on interrupted lands.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "grainger-keyed-shaft-15",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Approved Vendor",
+  "measurements": [
+    {
+      "applies_to": "ZSHK-M15-M0200-104SU",
+      "label": "Shaft diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M15-M0200-104SU",
+        "source_url": "https://www.grainger.com/product/Rotary-Shaft-15-mm-Dia-439VN8"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M15-M0200-104SU",
+      "label": "Overall length",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M15-M0200-104SU",
+        "source_url": "https://www.grainger.com/product/Rotary-Shaft-15-mm-Dia-439VN8"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M15-M0200-104SU",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M15-M0200-104SU",
+        "source_url": "https://www.grainger.com/product/Rotary-Shaft-15-mm-Dia-439VN8"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M15-M0200-104SU",
+      "label": "Keyway depth",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M15-M0200-104SU",
+        "source_url": "https://www.grainger.com/product/Rotary-Shaft-15-mm-Dia-439VN8"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Grainger · Full-keyway rotary shaft · Ø15 mm",
+  "offers": [],
+  "part_numbers": [
+    "ZSHK-M15-M0200-104SU"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.grainger.com/product/Full-Keyway-Shaft-5mm-Key-439VN8"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.grainger.com/product/Rotary-Shaft-15-mm-Dia-439VN8"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZSHK-M15-M0200-104SU"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Shaft diameter (mm)",
+        "Overall length (mm)",
+        "Keyway width (mm)",
+        "Keyway depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.grainger.com/product/Rotary-Shaft-15-mm-Dia-439VN8"
+      },
+      "rows": [
+        [
+          "ZSHK-M15-M0200-104SU",
+          "15",
+          "200",
+          "5",
+          "3"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Full-length rectangular keyway. Check support on interrupted lands.",
+    "Diameter tolerance": "−0.0635 to 0 mm",
+    "Finish": "Chamfered ends",
+    "Keyway depth": "3 mm",
+    "Keyway extent": "Full length",
+    "Keyway width": "5 mm",
+    "Keyway width × depth": "5 × 3 mm",
+    "Length tolerance": "±1.60 mm",
+    "Material or code": "1045 carbon steel",
+    "Options": "15x200",
+    "Order codes": "ZSHK-M15-M0200-104SU",
+    "Overall length": "200 mm",
+    "Price": "Unverified",
+    "Seller item": "439VN8",
+    "Shaft diameter": "15 mm",
+    "Size basis": "Nominal diameter × overall length in mm",
+    "Supplier": "Grainger",
+    "Supply": "Reference only. Price and availability unverified."
+  },
+  "supplier_id": "grainger",
+  "tags": [
+    "keyed-shaft",
+    "steel-shaft",
+    "shafting"
+  ],
+  "variants": [
+    {
+      "part_number": "ZSHK-M15-M0200-104SU",
+      "region": "us",
+      "sku": "ZSHK-M15-M0200-104SU",
+      "store_id": "grainger",
+      "title": "Full-keyway rotary shaft · 15x200 mm · ZSHK-M15-M0200-104SU",
+      "url": "https://www.grainger.com/product/Full-Keyway-Shaft-5mm-Key-439VN8",
+      "variant_id": "ZSHK-M15-M0200-104SU"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.tyma.cz/produkty/htd-3m-123-15/",
+      "product_id": "tyma-cz-timing-belt-3m-15-cr-unspecified",
+      "region": "eu",
+      "store_id": "tyma-cz",
+      "supplier_id": "tyma-cz"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZR_03M-0123-15"
+      ],
+      "blob_path": "data/blobs/sha256/f8/f86e0e92109950f763a128ce88323044be99d5f50e8c0576feb6c98c1ecf80db.png",
+      "id": "image-6a037c1206f9fe0b73fa",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "tyma-cz-timing-belt-3m-15-cr-unspecified-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f86e0e92109950f763a128ce88323044be99d5f50e8c0576feb6c98c1ecf80db",
+      "size": 39363,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/f8/f86e0e92109950f763a128ce88323044be99d5f50e8c0576feb6c98c1ecf80db.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/f8/f86e0e92109950f763a128ce88323044be99d5f50e8c0576feb6c98c1ecf80db.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZR_03M-0123-15"
+      ],
+      "blob_path": "data/blobs/sha256/51/511c3d2cea89a01e6d2e1aaeb40fe25685f44409897154f2b2ea3b8501632f12.step",
+      "id": "model-6428fa8e4f85369d5719",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zr-03m-0123-15-pitch.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "511c3d2cea89a01e6d2e1aaeb40fe25685f44409897154f2b2ea3b8501632f12",
+      "size": 9516,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/51/511c3d2cea89a01e6d2e1aaeb40fe25685f44409897154f2b2ea3b8501632f12.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/51/511c3d2cea89a01e6d2e1aaeb40fe25685f44409897154f2b2ea3b8501632f12.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "HTD timing belt",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Equal-pulley candidates use matching HTD pitch and width with calculated shaft spacing greater than flange OD. Confirm minimum pulley size, tensioning, service factor, bend limits and reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Confirm tension, installation and duty for the selected drive."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Equal-pulley candidates use matching HTD pitch and width with calculated shaft spacing greater than flange OD. Confirm minimum pulley size, tensioning, service factor, bend limits and reversing duty.\n\nConfirm tension, installation and duty for the selected drive.\n\nOriginal STEP layout in millimetres. Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "tyma-cz-timing-belt-3m-15-cr-unspecified",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "ZR_03M-0123-15",
+      "label": "Pitch length",
+      "numeric_value": "123",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_03M-0123-15",
+        "source_url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+      },
+      "raw_value": "123 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_03M-0123-15",
+      "label": "Belt width",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_03M-0123-15",
+        "source_url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_03M-0123-15",
+      "label": "Tooth pitch",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_03M-0123-15",
+        "source_url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HTD 3M belts · 15 mm wide · CR",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "277.00",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "tyma-cz",
+      "url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+    }
+  ],
+  "part_numbers": [
+    "ZR_03M-0123-15"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_16-03M-15_6F",
+      "url": "https://www.tyma.cz/produkty/16-3m-15-typ-6f-al-slitina/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_24-03M-15_6F",
+      "url": "https://www.tyma.cz/produkty/24-3m-15-typ-6f-al-slitina/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference profile table",
+      "url": "https://www.tyma.cz/pdf/htd-3m-5m-8m-14m-20m-timing-belts.pdf#page=1"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.tyma.cz/img/eshop/zr-htd-nn.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZR_03M-0123-15"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Pitch length (mm)",
+        "Belt width (mm)",
+        "Tooth pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/produkty/htd-3m-123-15/"
+      },
+      "rows": [
+        [
+          "ZR_03M-0123-15",
+          "123",
+          "15",
+          "3"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Belt width": "15 mm",
+    "Belt width (mm)": "15",
+    "CAD": "Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section.",
+    "Equal pulley candidates (teeth, geometry only)": "16, 24",
+    "HTD pitch (mm)": "3",
+    "Material or code": "CR",
+    "Number of teeth": "41",
+    "Options": "123-3M-15",
+    "Order codes": "ZR_03M-0123-15",
+    "Pitch length": "123 mm",
+    "Pitch length (mm)": "123",
+    "Price basis": "CZK per item, excluding VAT",
+    "Reference profile height": "2.4 mm per generic TYMA section. Check compound.",
+    "Selection": "Pitch length – HTD pitch – width in mm",
+    "Seller material code": "CR",
+    "Seller notation": "3M-123-15",
+    "Seller status": "InStock",
+    "Supplier": "TYMA CZ",
+    "Supply": "Supplier finishes to order from a sleeve. Confirm lead time and return conditions.",
+    "Tooth pitch": "3 mm"
+  },
+  "supplier_id": "tyma-cz",
+  "tags": [
+    "timing-belt",
+    "htd",
+    "toothed-belt",
+    "synchronous-drive",
+    "htd-3m"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zr-htd-nn.jpg",
+      "part_number": "ZR_03M-0123-15",
+      "price": "277.00",
+      "region": "eu",
+      "sku": "ZR_03M-0123-15",
+      "store_id": "tyma-cz",
+      "title": "HTD timing belt · 123-3M-15 · 41 teeth · CR · ZR_03M-0123-15",
+      "url": "https://www.tyma.cz/produkty/htd-3m-123-15/",
+      "variant_id": "ZR_03M-0123-15"
+    }
+  ]
+}
