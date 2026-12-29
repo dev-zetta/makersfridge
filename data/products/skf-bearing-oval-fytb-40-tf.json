@@ -1,0 +1,407 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=FYTB+40+TF",
+      "product_id": "skf-bearing-oval-fytb-40-tf",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "FYTB 40 TF"
+      ],
+      "blob_path": "data/blobs/sha256/db/db91a8704d639179241ff761dfa18e23656d7b6eb93987cd696d673de65a90b4.png",
+      "id": "image-78cecaccba2aaece6cfc",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-oval-fytb-40-tf-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "db91a8704d639179241ff761dfa18e23656d7b6eb93987cd696d673de65a90b4",
+      "size": 35878,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/db/db91a8704d639179241ff761dfa18e23656d7b6eb93987cd696d673de65a90b4.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/db/db91a8704d639179241ff761dfa18e23656d7b6eb93987cd696d673de65a90b4.png"
+    },
+    {
+      "applies_to_skus": [
+        "FYTB 40 TF"
+      ],
+      "blob_path": "data/blobs/sha256/86/865d64d39589aa57e9be84ec550bb09f37345c892fcdee75894e273b309989ee.step",
+      "id": "model-9e508cc89a46baadbe58",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-fytb-40-tf-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "865d64d39589aa57e9be84ec550bb09f37345c892fcdee75894e273b309989ee",
+      "size": 76776,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/86/865d64d39589aa57e9be84ec550bb09f37345c892fcdee75894e273b309989ee.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/86/865d64d39589aa57e9be84ec550bb09f37345c892fcdee75894e273b309989ee.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=FYTB+40+TF"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=FYTB+40+TF"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Length H runs along the bolt line. Height L is transverse. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nLength H runs along the bolt line. Height L is transverse. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately.\n\nOriginal STEP layout in millimetres. Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-oval-fytb-40-tf",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Length along bolt line",
+      "numeric_value": "171.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "171.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Total axial depth T",
+      "numeric_value": "54.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "54.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Height",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Housing width",
+      "numeric_value": "38.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "38.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Insert width B",
+      "numeric_value": "49.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "49.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Locking face to bearing centre",
+      "numeric_value": "30.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "30.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Bolt pitch",
+      "numeric_value": "143.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "143.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Hole diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Nominal fixing diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Recess depth",
+      "numeric_value": "3.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "3.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Recess diameter",
+      "numeric_value": "88.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "88.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FYTB 40 TF",
+      "label": "Flange thickness",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FYTB 40 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF FYTB 40 TF · Oval flange bearing unit · 40 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "FYTB 40 TF"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=FYTB+40+TF"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "FYTB 40 TF"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Length along bolt line (mm)",
+        "Total axial depth T (mm)",
+        "Height (mm)",
+        "Housing width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "rows": [
+        [
+          "FYTB 40 TF",
+          "40",
+          "171.5",
+          "54.2",
+          "102",
+          "38.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Insert width B (mm)",
+        "Locking face to bearing centre (mm)",
+        "Bolt pitch (mm)",
+        "Hole diameter (mm)",
+        "Nominal fixing diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "rows": [
+        [
+          "FYTB 40 TF",
+          "49.2",
+          "30.2",
+          "143.5",
+          "14",
+          "12"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Recess depth (mm)",
+        "Recess diameter (mm)",
+        "Flange thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=202"
+      },
+      "rows": [
+        [
+          "FYTB 40 TF",
+          "3.2",
+          "88.9",
+          "14"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "30.7",
+    "Basic static load (kN)": "19",
+    "Bolt pitch": "143.5 mm",
+    "Bore": "40 mm",
+    "CAD": "Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access.",
+    "Fatigue load limit (kN)": "0.8",
+    "Flange thickness": "14 mm",
+    "Height": "102 mm",
+    "Hole diameter": "14 mm",
+    "Housing width": "38.5 mm",
+    "Insert width B": "49.2 mm",
+    "Length along bolt line": "171.5 mm",
+    "Limiting speed h6 (rpm)": "4800",
+    "Locking face to bearing centre": "30.2 mm",
+    "Material or code": "Cast iron housing, bearing steel insert",
+    "Mounting hole count": "2",
+    "Nominal fixing diameter": "12 mm",
+    "Options": "Ø40 mm bore",
+    "Order codes": "FYTB 40 TF",
+    "PDF page": "202",
+    "Price": "Unverified",
+    "Recess depth": "3.2 mm",
+    "Recess diameter": "88.9 mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Total axial depth T": "54.2 mm",
+    "component PDF page": "203",
+    "housing": "FYTB 508 M",
+    "insert": "YAR 208-2F",
+    "locking": "Grub screws"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-oval",
+    "two-bolt",
+    "flange-bearing",
+    "mounted-bearing"
+  ],
+  "variants": [
+    {
+      "part_number": "FYTB 40 TF",
+      "region": "eu",
+      "sku": "FYTB 40 TF",
+      "store_id": "skf",
+      "title": "Oval flange bearing unit · Ø40 mm bore · FYTB 40 TF",
+      "url": "https://www.skf.com/productcatalogue?designation=FYTB+40+TF",
+      "variant_id": "FYTB 40 TF"
+    }
+  ]
+}

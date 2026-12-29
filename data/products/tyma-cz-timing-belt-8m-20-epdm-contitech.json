@@ -1,0 +1,289 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/",
+      "product_id": "tyma-cz-timing-belt-8m-20-epdm-contitech",
+      "region": "eu",
+      "store_id": "tyma-cz",
+      "supplier_id": "tyma-cz"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZR_08M-1000-20_EPDM"
+      ],
+      "blob_path": "data/blobs/sha256/83/83c269a558dd69fa24215e0415ae110814dbc99ef6b26e0d0116be9f4cf11492.png",
+      "id": "image-b523b1006832cafbabc8",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "tyma-cz-timing-belt-8m-20-epdm-contitech-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "83c269a558dd69fa24215e0415ae110814dbc99ef6b26e0d0116be9f4cf11492",
+      "size": 41544,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/83/83c269a558dd69fa24215e0415ae110814dbc99ef6b26e0d0116be9f4cf11492.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/83/83c269a558dd69fa24215e0415ae110814dbc99ef6b26e0d0116be9f4cf11492.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZR_08M-1000-20_EPDM"
+      ],
+      "blob_path": "data/blobs/sha256/9c/9c8649bbabdc2340f4a662d4ec02ecc63ceff60b3cf126c40f1b63774da229f1.step",
+      "id": "model-8a2072d6c2ba492fa773",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zr-08m-1000-20-epdm-pitch.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9c8649bbabdc2340f4a662d4ec02ecc63ceff60b3cf126c40f1b63774da229f1",
+      "size": 9516,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/9c/9c8649bbabdc2340f4a662d4ec02ecc63ceff60b3cf126c40f1b63774da229f1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/9c/9c8649bbabdc2340f4a662d4ec02ecc63ceff60b3cf126c40f1b63774da229f1.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "HTD timing belt",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Equal-pulley candidates use matching HTD pitch and width with calculated shaft spacing greater than flange OD. Confirm minimum pulley size, tensioning, service factor, bend limits and reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "EPDM successor listed by TYMA for CR SYNCHROBELT. Recheck tension and reversing duty before substitution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Equal-pulley candidates use matching HTD pitch and width with calculated shaft spacing greater than flange OD. Confirm minimum pulley size, tensioning, service factor, bend limits and reversing duty.\n\nEPDM successor listed by TYMA for CR SYNCHROBELT. Recheck tension and reversing duty before substitution.\n\nOriginal STEP layout in millimetres. Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "tyma-cz-timing-belt-8m-20-epdm-contitech",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "ContiTech",
+  "measurements": [
+    {
+      "applies_to": "ZR_08M-1000-20_EPDM",
+      "label": "Pitch length",
+      "numeric_value": "1000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_08M-1000-20_EPDM",
+        "source_url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+      },
+      "raw_value": "1000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_08M-1000-20_EPDM",
+      "label": "Belt width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_08M-1000-20_EPDM",
+        "source_url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZR_08M-1000-20_EPDM",
+      "label": "Tooth pitch",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZR_08M-1000-20_EPDM",
+        "source_url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "CONTI HTD 8M belts · 20 mm wide · EPDM",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "530.10",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "tyma-cz",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+    }
+  ],
+  "part_numbers": [
+    "ZR_08M-1000-20_EPDM"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_30-08M-20_5F_1108",
+      "url": "https://www.tyma.cz/produkty/30-8m-20-typ-5f-tb-1108-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_24-08M-20_5F_1108",
+      "url": "https://www.tyma.cz/produkty/24-8m-20-typ-5f-tb-1108-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_32-08M-20_5F_1610",
+      "url": "https://www.tyma.cz/produkty/32-8m-20-typ-5f-tb-1610-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_36-08M-20_5F_1610",
+      "url": "https://www.tyma.cz/produkty/36-8m-20-typ-5f-tb-1610-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Same pitch and width · ZS_40-08M-20_5F_1610",
+      "url": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Compare compound · ZR_08M-1000-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference profile table",
+      "url": "https://www.tyma.cz/pdf/htd-3m-5m-8m-14m-20m-timing-belts.pdf#page=7"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.tyma.cz/img/eshop/zr-sf.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZR_08M-1000-20_EPDM"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Pitch length (mm)",
+        "Belt width (mm)",
+        "Tooth pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+      },
+      "rows": [
+        [
+          "ZR_08M-1000-20_EPDM",
+          "1000",
+          "20",
+          "8"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Application limits": "Confirm pulley size, installation tension, torque and reversing service with supplier.",
+    "Belt width": "20 mm",
+    "Belt width (mm)": "20",
+    "CAD": "Circular pitch reference at length divided by π. Width is nominal. Section height from the generic TYMA profile is centred on the pitch line for illustration. No teeth, installed routing or preload. Verify the actual compound and section.",
+    "Compare 1000 mm pitch length": "ZR_08M-1000-20 · CR · verify duty and tension",
+    "Equal pulley candidates (teeth, geometry only)": "24, 30, 32, 36, 40",
+    "HTD pitch (mm)": "8",
+    "Material or code": "EPDM",
+    "Number of teeth": "125",
+    "Oil exposure": "Conditional resistance only",
+    "Options": "1000-8M-20",
+    "Order codes": "ZR_08M-1000-20_EPDM",
+    "Pitch length": "1000 mm",
+    "Pitch length (mm)": "1000",
+    "Price basis": "CZK per item, excluding VAT",
+    "Reference profile height": "5.6 mm per generic TYMA section. Check compound.",
+    "Selection": "Pitch length – HTD pitch – width in mm",
+    "Seller material code": "EPDM",
+    "Seller notation": "8M-1000-20",
+    "Seller status": "InStock",
+    "Seller temperature range (°C)": "−40 to +120",
+    "Supplier": "TYMA CZ",
+    "Supply": "Supplier finishes to order from a sleeve. Confirm lead time and return conditions.",
+    "Tooth pitch": "8 mm"
+  },
+  "supplier_id": "tyma-cz",
+  "tags": [
+    "timing-belt",
+    "htd",
+    "toothed-belt",
+    "synchronous-drive",
+    "htd-8m"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zr-sf.jpg",
+      "part_number": "ZR_08M-1000-20_EPDM",
+      "price": "530.10",
+      "region": "eu",
+      "sku": "ZR_08M-1000-20_EPDM",
+      "store_id": "tyma-cz",
+      "title": "HTD timing belt · 1000-8M-20 · 125 teeth · EPDM · ZR_08M-1000-20_EPDM",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/",
+      "variant_id": "ZR_08M-1000-20_EPDM"
+    }
+  ]
+}

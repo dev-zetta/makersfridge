@@ -1,0 +1,373 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.tyma.cz/produkty/32-14m-40-typ-4f-tb-2012-ocel/",
+      "product_id": "tyma-cz-timing-pulley-14m-40-32t-2012",
+      "region": "eu",
+      "store_id": "tyma-cz",
+      "supplier_id": "tyma-cz"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZS_32-14M-40_4F_2012"
+      ],
+      "blob_path": "data/blobs/sha256/7f/7fa4abee4ffd7a03865f177ee45e0800a9f5bd41e216cc93512113656180772c.png",
+      "id": "image-274a56bceb3528f80186",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "tyma-cz-timing-pulley-14m-40-32t-2012-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "7fa4abee4ffd7a03865f177ee45e0800a9f5bd41e216cc93512113656180772c",
+      "size": 40033,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/7f/7fa4abee4ffd7a03865f177ee45e0800a9f5bd41e216cc93512113656180772c.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/7f/7fa4abee4ffd7a03865f177ee45e0800a9f5bd41e216cc93512113656180772c.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZS_32-14M-40_4F_2012"
+      ],
+      "blob_path": "data/blobs/sha256/97/97d9e177d3c2f7f1d09a3f315c1b1ce33d1d27a0c4e28bfb51760bb2947f59e0.step",
+      "id": "model-4a1c24cc195226f6837e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zs-32-14m-40-4f-2012-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "97d9e177d3c2f7f1d09a3f315c1b1ce33d1d27a0c4e28bfb51760bb2947f59e0",
+      "size": 17087,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/97/97d9e177d3c2f7f1d09a3f315c1b1ce33d1d27a0c4e28bfb51760bb2947f59e0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/97/97d9e177d3c2f7f1d09a3f315c1b1ce33d1d27a0c4e28bfb51760bb2947f59e0.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "HTD timing pulley",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/32-14m-40-typ-4f-tb-2012-ocel/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/32-14m-40-typ-4f-tb-2012-ocel/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Use a separately purchased 2012 bush. Verify the taper, keyway and actual mounting dimensions across suppliers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bush sold separately. Verify shaft bore and keyway."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Use a separately purchased 2012 bush. Verify the taper, keyway and actual mounting dimensions across suppliers.\n\nFor two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel.\n\nBush sold separately. Verify shaft bore and keyway.\n\nOriginal STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "tyma-cz-timing-pulley-14m-40-32t-2012",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "ZS_32-14M-40_4F_2012",
+      "label": "Belt width",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_32-14M-40_4F_2012",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_32-14M-40_4F_2012",
+      "label": "Flange outside diameter",
+      "numeric_value": "154",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_32-14M-40_4F_2012",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "154 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_32-14M-40_4F_2012",
+      "label": "Tooth pitch",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_32-14M-40_4F_2012",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_32-14M-40_4F_2012",
+      "label": "Pitch diameter",
+      "numeric_value": "142.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_32-14M-40_4F_2012",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "142.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_32-14M-40_4F_2012",
+      "label": "Tooth outside diameter",
+      "numeric_value": "139.88",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_32-14M-40_4F_2012",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "139.88 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_32-14M-40_4F_2012",
+      "label": "Overall width",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_32-14M-40_4F_2012",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HTD timing pulley · 32-14M-40 · TB 2012",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "959.80",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "tyma-cz",
+      "url": "https://www.tyma.cz/produkty/32-14m-40-typ-4f-tb-2012-ocel/"
+    }
+  ],
+  "part_numbers": [
+    "ZS_32-14M-40_4F_2012"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Mädler bush choices · 2012",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2756/1983/taper-spannbuchsen-2012"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_14M-0966-40",
+      "url": "https://www.tyma.cz/produkty/htd-14m-966-40-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_14M-1400-40",
+      "url": "https://www.tyma.cz/produkty/htd-14m-1400-40-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_14M-2100-40",
+      "url": "https://www.tyma.cz/produkty/htd-14m-2100-40-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.tyma.cz/produkty/32-14m-40-typ-4f-tb-2012-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.tyma.cz/img/eshop/zs-htd-tb.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZS_32-14M-40_4F_2012"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Belt reference",
+        "Pitch length (mm)",
+        "Nominal shaft spacing (mm)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Calculated layout for two equal pulleys",
+        "source_url": "https://www.tyma.cz/produkty/32-14m-40-typ-4f-tb-2012-ocel/"
+      },
+      "rows": [
+        [
+          "ZR_14M-0966-40",
+          "966",
+          "259"
+        ],
+        [
+          "ZR_14M-1400-40",
+          "1400",
+          "476"
+        ],
+        [
+          "ZR_14M-2100-40",
+          "2100",
+          "826"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Belt width (mm)",
+        "Flange outside diameter (mm)",
+        "Tooth pitch (mm)",
+        "Pitch diameter (mm)",
+        "Tooth outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "rows": [
+        [
+          "ZS_32-14M-40_4F_2012",
+          "40",
+          "154",
+          "14",
+          "142.6",
+          "139.88"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Overall width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "rows": [
+        [
+          "ZS_32-14M-40_4F_2012",
+          "54"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Belt width": "40 mm",
+    "Belt width (mm)": "40",
+    "Bush family product ID": "maedler-taper-bush-2012",
+    "CAD": "Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted.",
+    "Equal pulley candidates": "ZR_14M-0966-40, ZR_14M-1400-40, ZR_14M-2100-40",
+    "Flange OD Df (mm)": "154",
+    "Flange outside diameter": "154 mm",
+    "HTD pitch (mm)": "14",
+    "Material": "Steel",
+    "Material or code": "ST",
+    "Number of teeth": "32",
+    "Options": "32-14M-40",
+    "Order codes": "ZS_32-14M-40_4F_2012",
+    "Overall width": "54 mm",
+    "Overall width (mm)": "54",
+    "Pitch diameter": "142.6 mm",
+    "Pitch diameter Dp (mm)": "142.6",
+    "Price basis": "CZK per item, excluding VAT",
+    "Same series · catalogued bores (mm)": "12, 14, 15, 16, 18, 19, 20, 22, 24, 25, 28, 30, 32, 35, 38, 40, 42, 45, 48, 50",
+    "Selection": "Pulley tooth count – HTD pitch – belt width in mm",
+    "Seller material code": "ST",
+    "Seller status": "InStock",
+    "Supplier": "TYMA CZ",
+    "Taper Lock bush": "2012",
+    "Tooth OD De (mm)": "139.88",
+    "Tooth outside diameter": "139.88 mm",
+    "Tooth pitch": "14 mm",
+    "Type": "4F"
+  },
+  "supplier_id": "tyma-cz",
+  "tags": [
+    "timing-pulley",
+    "htd",
+    "synchronous-drive",
+    "tb-2012",
+    "htd-14m"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zs-htd-tb.jpg",
+      "part_number": "ZS_32-14M-40_4F_2012",
+      "price": "959.80",
+      "region": "eu",
+      "sku": "ZS_32-14M-40_4F_2012",
+      "store_id": "tyma-cz",
+      "title": "HTD timing pulley · 32-14M-40 · TB 2012 · ZS_32-14M-40_4F_2012",
+      "url": "https://www.tyma.cz/produkty/32-14m-40-typ-4f-tb-2012-ocel/",
+      "variant_id": "ZS_32-14M-40_4F_2012"
+    }
+  ]
+}

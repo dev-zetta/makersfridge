@@ -1,0 +1,224 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=6004-2RSH",
+      "product_id": "skf-bearing-sealed-6004-2rsh",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "6004-2RSH"
+      ],
+      "blob_path": "data/blobs/sha256/3f/3f19a2f569fc4b52b7cb843d02404ac2f5185c69523e6ac72e3520f6fb0751e6.png",
+      "id": "image-023ef865cd6c7e6720c5",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-sealed-6004-2rsh-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "3f19a2f569fc4b52b7cb843d02404ac2f5185c69523e6ac72e3520f6fb0751e6",
+      "size": 30006,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/3f/3f19a2f569fc4b52b7cb843d02404ac2f5185c69523e6ac72e3520f6fb0751e6.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/3f/3f19a2f569fc4b52b7cb843d02404ac2f5185c69523e6ac72e3520f6fb0751e6.png"
+    },
+    {
+      "applies_to_skus": [
+        "6004-2RSH"
+      ],
+      "blob_path": "data/blobs/sha256/97/9762ddc1de8d770b4cb81b3df29a0601addbeb08fc32fa76f1e646c254d0eec2.step",
+      "id": "model-869b862d43a7f62a3418",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-6004-2rsh-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9762ddc1de8d770b4cb81b3df29a0601addbeb08fc32fa76f1e646c254d0eec2",
+      "size": 9324,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/97/9762ddc1de8d770b4cb81b3df29a0601addbeb08fc32fa76f1e646c254d0eec2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/97/9762ddc1de8d770b4cb81b3df29a0601addbeb08fc32fa76f1e646c254d0eec2.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=6004-2RSH"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=6004-2RSH"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nSingle row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue.\n\nOriginal STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-sealed-6004-2rsh",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "6004-2RSH",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 6004-2RSH",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=358"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "6004-2RSH",
+      "label": "Width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 6004-2RSH",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=358"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "6004-2RSH",
+      "label": "Outside diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 6004-2RSH",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=358"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF 6004-2RSH · Sealed deep groove ball bearing · 20 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "6004-2RSH"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=6004-2RSH"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=358"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "6004-2RSH"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Width (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=358"
+      },
+      "rows": [
+        [
+          "6004-2RSH",
+          "20",
+          "12",
+          "42"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "9.95",
+    "Basic static load (kN)": "5",
+    "Bore": "20 mm",
+    "CAD": "Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+    "Fatigue load limit (kN)": "0.212",
+    "Limiting speed (rpm)": "11000",
+    "Material or code": "Bearing steel",
+    "Options": "20x42x12",
+    "Order codes": "6004-2RSH",
+    "Outside diameter": "42 mm",
+    "PDF page": "358",
+    "Price": "Unverified",
+    "Size basis": "Bore × OD × width in mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Width": "12 mm",
+    "closure": "2RSH"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-sealed",
+    "ball-bearing",
+    "deep-groove",
+    "sealed"
+  ],
+  "variants": [
+    {
+      "part_number": "6004-2RSH",
+      "region": "eu",
+      "sku": "6004-2RSH",
+      "store_id": "skf",
+      "title": "Sealed deep groove ball bearing · 20x42x12 mm · 6004-2RSH",
+      "url": "https://www.skf.com/productcatalogue?designation=6004-2RSH",
+      "variant_id": "6004-2RSH"
+    }
+  ]
+}

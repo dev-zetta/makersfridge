@@ -1,0 +1,407 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=SY+20+TF",
+      "product_id": "skf-bearing-pillow-sy-20-tf",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SY 20 TF"
+      ],
+      "blob_path": "data/blobs/sha256/de/de8854b0573c96744b12cfb1dffbd5f48422e6d848de641472ae58760123fa6a.png",
+      "id": "image-410d8a62d329be847419",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-pillow-sy-20-tf-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "de8854b0573c96744b12cfb1dffbd5f48422e6d848de641472ae58760123fa6a",
+      "size": 39882,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/de/de8854b0573c96744b12cfb1dffbd5f48422e6d848de641472ae58760123fa6a.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/de/de8854b0573c96744b12cfb1dffbd5f48422e6d848de641472ae58760123fa6a.png"
+    },
+    {
+      "applies_to_skus": [
+        "SY 20 TF"
+      ],
+      "blob_path": "data/blobs/sha256/95/9578b04f6fbcfc2674610d4d1f866ad4b604274881706b4afef4777a6055d220.step",
+      "id": "model-cd5747dfb2c39f62b7c2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sy-20-tf-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9578b04f6fbcfc2674610d4d1f866ad4b604274881706b4afef4777a6055d220",
+      "size": 100739,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/95/9578b04f6fbcfc2674610d4d1f866ad4b604274881706b4afef4777a6055d220.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/95/9578b04f6fbcfc2674610d4d1f866ad4b604274881706b4afef4777a6055d220.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=SY+20+TF"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=SY+20+TF"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Width A is the foot width. Allow for projection of the insert. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Foot slots, centre height and bore locate the unit. Insert projection uses SKF B and s1 about the assumed foot centre. Body contours and insert OD are illustrative. Locks, grease nipple and tool clearance omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nWidth A is the foot width. Allow for projection of the insert. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately.\n\nOriginal STEP layout in millimetres. Foot slots, centre height and bore locate the unit. Insert projection uses SKF B and s1 about the assumed foot centre. Body contours and insert OD are illustrative. Locks, grease nipple and tool clearance omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-pillow-sy-20-tf",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Overall length",
+      "numeric_value": "127",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "127 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Foot width",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Height",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Base thickness",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Housing width",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Insert width B",
+      "numeric_value": "31",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "31 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Locking face to bearing centre",
+      "numeric_value": "18.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "18.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Shaft centre height",
+      "numeric_value": "33.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "33.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Foot slot length",
+      "numeric_value": "20.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "20.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Foot slot width",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Bolt pitch",
+      "numeric_value": "97",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "97 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SY 20 TF",
+      "label": "Nominal fixing diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for SY 20 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF SY 20 TF · Pillow block bearing unit · 20 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "SY 20 TF"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=SY+20+TF"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SY 20 TF"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Overall length (mm)",
+        "Foot width (mm)",
+        "Height (mm)",
+        "Base thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "rows": [
+        [
+          "SY 20 TF",
+          "20",
+          "127",
+          "32",
+          "65",
+          "14"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Housing width (mm)",
+        "Insert width B (mm)",
+        "Locking face to bearing centre (mm)",
+        "Shaft centre height (mm)",
+        "Foot slot length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "rows": [
+        [
+          "SY 20 TF",
+          "21",
+          "31",
+          "18.3",
+          "33.3",
+          "20.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Foot slot width (mm)",
+        "Bolt pitch (mm)",
+        "Nominal fixing diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=124"
+      },
+      "rows": [
+        [
+          "SY 20 TF",
+          "11.5",
+          "97",
+          "10"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Base thickness": "14 mm",
+    "Basic dynamic load (kN)": "12.7",
+    "Basic static load (kN)": "6.55",
+    "Bolt pitch": "97 mm",
+    "Bore": "20 mm",
+    "CAD": "Foot slots, centre height and bore locate the unit. Insert projection uses SKF B and s1 about the assumed foot centre. Body contours and insert OD are illustrative. Locks, grease nipple and tool clearance omitted.",
+    "Fatigue load limit (kN)": "0.28",
+    "Foot slot length": "20.5 mm",
+    "Foot slot width": "11.5 mm",
+    "Foot width": "32 mm",
+    "Height": "65 mm",
+    "Housing width": "21 mm",
+    "Insert width B": "31 mm",
+    "Limiting speed h6 (rpm)": "8500",
+    "Locking face to bearing centre": "18.3 mm",
+    "Material or code": "Cast iron housing, bearing steel insert",
+    "Mounting hole count": "2",
+    "Nominal fixing diameter": "10 mm",
+    "Options": "Ø20 mm bore",
+    "Order codes": "SY 20 TF",
+    "Overall length": "127 mm",
+    "PDF page": "124",
+    "Price": "Unverified",
+    "Shaft centre height": "33.3 mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "component PDF page": "125",
+    "housing": "SY 504 M",
+    "insert": "YAR 204-2F",
+    "locking": "Grub screws"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-pillow",
+    "plummer-block",
+    "pillow-block",
+    "mounted-bearing"
+  ],
+  "variants": [
+    {
+      "part_number": "SY 20 TF",
+      "region": "eu",
+      "sku": "SY 20 TF",
+      "store_id": "skf",
+      "title": "Pillow block bearing unit · Ø20 mm bore · SY 20 TF",
+      "url": "https://www.skf.com/productcatalogue?designation=SY+20+TF",
+      "variant_id": "SY 20 TF"
+    }
+  ]
+}

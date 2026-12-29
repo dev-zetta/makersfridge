@@ -1,0 +1,407 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "ampg-keyed-shaft-10",
+      "product_id": "ampg-keyed-shaft-10",
+      "region": "us",
+      "store_id": "ampg",
+      "supplier_id": "ampg"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZSHK-M10-M0300-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/21/2151c63f7fc73b6fb119df585473f722e3f72e13c4f8502965f4b90352cb4ebf.png",
+      "id": "image-d96b375a823f99fce3b7",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "ampg-keyed-shaft-10-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "2151c63f7fc73b6fb119df585473f722e3f72e13c4f8502965f4b90352cb4ebf",
+      "size": 38234,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/21/2151c63f7fc73b6fb119df585473f722e3f72e13c4f8502965f4b90352cb4ebf.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/21/2151c63f7fc73b6fb119df585473f722e3f72e13c4f8502965f4b90352cb4ebf.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZSHK-M10-M0300-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/c2/c2aae599175088b93d972071dc4784335572ca2acd91b338f800b9c5cb717d29.step",
+      "id": "model-f07fe20120e8da58f78f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ampg-zshk-m10-m0300-104su-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c2aae599175088b93d972071dc4784335572ca2acd91b338f800b9c5cb717d29",
+      "size": 20590,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/c2/c2aae599175088b93d972071dc4784335572ca2acd91b338f800b9c5cb717d29.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/c2/c2aae599175088b93d972071dc4784335572ca2acd91b338f800b9c5cb717d29.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZSHK-M10-M0500-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/2a/2a4330db16403f80a0554b91616fab6d738dc8a3646d48d2f609a699418064d1.step",
+      "id": "model-a7ecd76f58c86e76c993",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ampg-zshk-m10-m0500-104su-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2a4330db16403f80a0554b91616fab6d738dc8a3646d48d2f609a699418064d1",
+      "size": 20590,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/2a/2a4330db16403f80a0554b91616fab6d738dc8a3646d48d2f609a699418064d1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/2a/2a4330db16403f80a0554b91616fab6d738dc8a3646d48d2f609a699418064d1.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZSHK-M10-M1000-104SU"
+      ],
+      "blob_path": "data/blobs/sha256/5b/5bfd1573cc40ba91ee3948fe1cff17a22346034ca11e59f1c2d31daea89c55ce.step",
+      "id": "model-2315dd55133d90e95d57",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ampg-zshk-m10-m1000-104su-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5bfd1573cc40ba91ee3948fe1cff17a22346034ca11e59f1c2d31daea89c55ce",
+      "size": 20686,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/5b/5bfd1573cc40ba91ee3948fe1cff17a22346034ca11e59f1c2d31daea89c55ce.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/5b/5bfd1573cc40ba91ee3948fe1cff17a22346034ca11e59f1c2d31daea89c55ce.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The indexed OmniWheelPro Ø10 mm flange has a wider keyway. Verify both interfaces before choosing a key."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A continuous keyway interrupts bearing and collar lands and leaves the key free to move axially unless restrained."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Full keyway interrupts the cylindrical bearing surface. Confirm usable extent and fit on the supplier drawing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Full-length rectangular keyway. Check support on interrupted lands."
+    }
+  ],
+  "description_html": "",
+  "description_text": "The indexed OmniWheelPro Ø10 mm flange has a wider keyway. Verify both interfaces before choosing a key.\n\nA continuous keyway interrupts bearing and collar lands and leaves the key free to move axially unless restrained.\n\nFull keyway interrupts the cylindrical bearing surface. Confirm usable extent and fit on the supplier drawing.\n\nOriginal STEP layout in millimetres. Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Full-length rectangular keyway. Check support on interrupted lands.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "ampg-keyed-shaft-10",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "AMPG",
+  "measurements": [
+    {
+      "applies_to": "ZSHK-M10-M0300-104SU",
+      "label": "Shaft diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M0300-104SU",
+      "label": "Overall length",
+      "numeric_value": "300",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      },
+      "raw_value": "300 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M0300-104SU",
+      "label": "Keyway width",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=18"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M0300-104SU",
+      "label": "Keyway depth",
+      "numeric_value": "1.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0300-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=18"
+      },
+      "raw_value": "1.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M0500-104SU",
+      "label": "Shaft diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M0500-104SU",
+      "label": "Overall length",
+      "numeric_value": "500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      },
+      "raw_value": "500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M0500-104SU",
+      "label": "Keyway width",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=18"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M0500-104SU",
+      "label": "Keyway depth",
+      "numeric_value": "1.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M0500-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=18"
+      },
+      "raw_value": "1.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M1000-104SU",
+      "label": "Shaft diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M1000-104SU",
+      "label": "Overall length",
+      "numeric_value": "1000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      },
+      "raw_value": "1000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M1000-104SU",
+      "label": "Keyway width",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=18"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZSHK-M10-M1000-104SU",
+      "label": "Keyway depth",
+      "numeric_value": "1.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZSHK-M10-M1000-104SU",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=18"
+      },
+      "raw_value": "1.8 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "AMPG · Full-keyway rotary shaft · Ø10 mm",
+  "offers": [],
+  "part_numbers": [
+    "ZSHK-M10-M0300-104SU",
+    "ZSHK-M10-M0500-104SU",
+    "ZSHK-M10-M1000-104SU"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=18"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZSHK-M10-M0300-104SU",
+    "ZSHK-M10-M0500-104SU",
+    "ZSHK-M10-M1000-104SU"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Shaft diameter (mm)",
+        "Overall length (mm)",
+        "Keyway width (mm)",
+        "Keyway depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19"
+      },
+      "rows": [
+        [
+          "ZSHK-M10-M0300-104SU",
+          "10",
+          "300",
+          "3",
+          "1.8"
+        ],
+        [
+          "ZSHK-M10-M0500-104SU",
+          "10",
+          "500",
+          "3",
+          "1.8"
+        ],
+        [
+          "ZSHK-M10-M1000-104SU",
+          "10",
+          "1000",
+          "3",
+          "1.8"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal outside dimensions only. End chamfers, tolerance, runout and grinding reliefs omitted. Full-length rectangular keyway. Check support on interrupted lands.",
+    "Diameter tolerance": "−0.0635 to 0 mm",
+    "End finish": "Chamfered",
+    "Finish": "Ground and polished",
+    "Keyway depth": "1.8 mm",
+    "Keyway extent": "Full length",
+    "Keyway width": "3 mm",
+    "Keyway width × depth": "3 × 1.8 mm",
+    "Length tolerance": "±1.60 mm",
+    "Material or code": "C1045 carbon steel",
+    "Options": "10x300, 10x500, 10x1000",
+    "Order codes": "ZSHK-M10-M0300-104SU, ZSHK-M10-M0500-104SU, ZSHK-M10-M1000-104SU",
+    "Price": "Unverified",
+    "Shaft diameter": "10 mm",
+    "Size basis": "Nominal diameter × overall length in mm",
+    "Straightness": "0.33 mm per 300 mm",
+    "Supplier": "AMPG",
+    "Supply": "Reference only. Price and availability unverified."
+  },
+  "supplier_id": "ampg",
+  "tags": [
+    "keyed-shaft",
+    "steel-shaft",
+    "shafting"
+  ],
+  "variants": [
+    {
+      "part_number": "ZSHK-M10-M0300-104SU",
+      "region": "us",
+      "sku": "ZSHK-M10-M0300-104SU",
+      "store_id": "ampg",
+      "title": "Full-keyway rotary shaft · 10x300 mm · ZSHK-M10-M0300-104SU",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19",
+      "variant_id": "ZSHK-M10-M0300-104SU"
+    },
+    {
+      "part_number": "ZSHK-M10-M0500-104SU",
+      "region": "us",
+      "sku": "ZSHK-M10-M0500-104SU",
+      "store_id": "ampg",
+      "title": "Full-keyway rotary shaft · 10x500 mm · ZSHK-M10-M0500-104SU",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19",
+      "variant_id": "ZSHK-M10-M0500-104SU"
+    },
+    {
+      "part_number": "ZSHK-M10-M1000-104SU",
+      "region": "us",
+      "sku": "ZSHK-M10-M1000-104SU",
+      "store_id": "ampg",
+      "title": "Full-keyway rotary shaft · 10x1000 mm · ZSHK-M10-M1000-104SU",
+      "url": "https://ampg.com/public/assets/imgs/uploads/AMPG%20Power%20Transmission%20Catalog.pdf#page=19",
+      "variant_id": "ZSHK-M10-M1000-104SU"
+    }
+  ]
+}

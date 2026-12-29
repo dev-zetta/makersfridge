@@ -1,0 +1,423 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/",
+      "product_id": "tyma-cz-timing-pulley-8m-20-40t-1610",
+      "region": "eu",
+      "store_id": "tyma-cz",
+      "supplier_id": "tyma-cz"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZS_40-08M-20_5F_1610"
+      ],
+      "blob_path": "data/blobs/sha256/54/54409de70fc669946ef9898df1495836754fa1b723486e35fe0f37590f5abd82.png",
+      "id": "image-5f6346ab549b9160f66a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "tyma-cz-timing-pulley-8m-20-40t-1610-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "54409de70fc669946ef9898df1495836754fa1b723486e35fe0f37590f5abd82",
+      "size": 42786,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/54/54409de70fc669946ef9898df1495836754fa1b723486e35fe0f37590f5abd82.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/54/54409de70fc669946ef9898df1495836754fa1b723486e35fe0f37590f5abd82.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZS_40-08M-20_5F_1610"
+      ],
+      "blob_path": "data/blobs/sha256/d6/d65a8f06c3c40933492e582217422f8f87ee6e40a8d93092465f0f5c8a3b54d1.step",
+      "id": "model-ee0677df346355d85029",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "tyma-cz-zs-40-08m-20-5f-1610-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d65a8f06c3c40933492e582217422f8f87ee6e40a8d93092465f0f5c8a3b54d1",
+      "size": 17100,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/d6/d65a8f06c3c40933492e582217422f8f87ee6e40a8d93092465f0f5c8a3b54d1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/d6/d65a8f06c3c40933492e582217422f8f87ee6e40a8d93092465f0f5c8a3b54d1.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "HTD timing pulley",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Use a separately purchased 1610 bush. Verify the taper, keyway and actual mounting dimensions across suppliers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bush sold separately. Verify shaft bore and keyway."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Use a separately purchased 1610 bush. Verify the taper, keyway and actual mounting dimensions across suppliers.\n\nFor two identical pulleys, nominal spacing equals half the difference between belt pitch length and pulley pitch circumference. The examples below exceed the flange diameter. Verify wrap, profile, minimum teeth, loads, installation and adjustment travel.\n\nBush sold separately. Verify shaft bore and keyway.\n\nOriginal STEP layout in millimetres. Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "tyma-cz-timing-pulley-8m-20-40t-1610",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "ZS_40-08M-20_5F_1610",
+      "label": "Belt width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_40-08M-20_5F_1610",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_40-08M-20_5F_1610",
+      "label": "Flange outside diameter",
+      "numeric_value": "106",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_40-08M-20_5F_1610",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "106 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_40-08M-20_5F_1610",
+      "label": "Tooth pitch",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_40-08M-20_5F_1610",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_40-08M-20_5F_1610",
+      "label": "Pitch diameter",
+      "numeric_value": "101.86",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_40-08M-20_5F_1610",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "101.86 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_40-08M-20_5F_1610",
+      "label": "Tooth outside diameter",
+      "numeric_value": "100.49",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_40-08M-20_5F_1610",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "100.49 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZS_40-08M-20_5F_1610",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for ZS_40-08M-20_5F_1610",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HTD timing pulley · 40-8M-20 · TB 1610",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "330.30",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "tyma-cz",
+      "url": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/"
+    }
+  ],
+  "part_numbers": [
+    "ZS_40-08M-20_5F_1610"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Mädler bush choices · 1610",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/taper-spannbuchsen-1610"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-0688-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-688-20-conti-synchrobelt-2/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-0840-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-840-20-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-0960-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-960-20-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-1000-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-1000-20_EPDM",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1000-20-conti-synchroforce-epdm-drive-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-1184-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1184-20-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-1280-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1280-20-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Equal pulley layout · ZR_08M-1320-20",
+      "url": "https://www.tyma.cz/produkty/htd-8m-1320-20-conti-synchrobelt/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.tyma.cz/img/eshop/zs-htd-tb.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZS_40-08M-20_5F_1610"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Belt reference",
+        "Pitch length (mm)",
+        "Nominal shaft spacing (mm)"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Calculated layout for two equal pulleys",
+        "source_url": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/"
+      },
+      "rows": [
+        [
+          "ZR_08M-0688-20",
+          "688",
+          "184"
+        ],
+        [
+          "ZR_08M-0840-20",
+          "840",
+          "260"
+        ],
+        [
+          "ZR_08M-0960-20",
+          "960",
+          "320"
+        ],
+        [
+          "ZR_08M-1000-20",
+          "1000",
+          "340"
+        ],
+        [
+          "ZR_08M-1000-20_EPDM",
+          "1000",
+          "340"
+        ],
+        [
+          "ZR_08M-1184-20",
+          "1184",
+          "432"
+        ],
+        [
+          "ZR_08M-1280-20",
+          "1280",
+          "480"
+        ],
+        [
+          "ZR_08M-1320-20",
+          "1320",
+          "500"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Belt width (mm)",
+        "Flange outside diameter (mm)",
+        "Tooth pitch (mm)",
+        "Pitch diameter (mm)",
+        "Tooth outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "rows": [
+        [
+          "ZS_40-08M-20_5F_1610",
+          "20",
+          "106",
+          "8",
+          "101.86",
+          "100.49"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Overall width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.tyma.cz/pdf/htd-5m-8m-14m-taper-lock-timing-pulleys.pdf?v=78195d1ff461e9dcd4dc00ba765b7572"
+      },
+      "rows": [
+        [
+          "ZS_40-08M-20_5F_1610",
+          "28"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Belt width": "20 mm",
+    "Belt width (mm)": "20",
+    "Bush family product ID": "maedler-taper-bush-1610",
+    "CAD": "Uses flange OD, crest OD and overall width. Centred belt-width groove with simplified full end discs. No teeth, boss detail or tracking allowance. Straight hole at the matching Mädler bush large diameter. Actual taper and mounting screws omitted.",
+    "Equal pulley candidates": "ZR_08M-0688-20, ZR_08M-0840-20, ZR_08M-0960-20, ZR_08M-1000-20, ZR_08M-1000-20_EPDM, ZR_08M-1184-20, ZR_08M-1280-20, ZR_08M-1320-20",
+    "Flange OD Df (mm)": "106",
+    "Flange outside diameter": "106 mm",
+    "HTD pitch (mm)": "8",
+    "Material": "Steel",
+    "Material or code": "ST",
+    "Number of teeth": "40",
+    "Options": "40-8M-20",
+    "Order codes": "ZS_40-08M-20_5F_1610",
+    "Overall width": "28 mm",
+    "Overall width (mm)": "28",
+    "Pitch diameter": "101.86 mm",
+    "Pitch diameter Dp (mm)": "101.86",
+    "Price basis": "CZK per item, excluding VAT",
+    "Same series · catalogued bores (mm)": "12, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 28, 30, 32, 35, 38, 40, 42",
+    "Selection": "Pulley tooth count – HTD pitch – belt width in mm",
+    "Seller material code": "ST",
+    "Seller status": "InStock",
+    "Supplier": "TYMA CZ",
+    "Taper Lock bush": "1610",
+    "Tooth OD De (mm)": "100.49",
+    "Tooth outside diameter": "100.49 mm",
+    "Tooth pitch": "8 mm",
+    "Type": "5F"
+  },
+  "supplier_id": "tyma-cz",
+  "tags": [
+    "timing-pulley",
+    "htd",
+    "synchronous-drive",
+    "tb-1610",
+    "htd-8m"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.tyma.cz/img/eshop/zs-htd-tb.jpg",
+      "part_number": "ZS_40-08M-20_5F_1610",
+      "price": "330.30",
+      "region": "eu",
+      "sku": "ZS_40-08M-20_5F_1610",
+      "store_id": "tyma-cz",
+      "title": "HTD timing pulley · 40-8M-20 · TB 1610 · ZS_40-08M-20_5F_1610",
+      "url": "https://www.tyma.cz/produkty/40-8m-20-typ-5f-tb-1610-ocel/",
+      "variant_id": "ZS_40-08M-20_5F_1610"
+    }
+  ]
+}

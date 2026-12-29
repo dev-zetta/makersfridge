@@ -1,0 +1,407 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=FY+35+TF",
+      "product_id": "skf-bearing-square-fy-35-tf",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "FY 35 TF"
+      ],
+      "blob_path": "data/blobs/sha256/96/9692dd202495f5a4a2e41bac84e3ffb7c808301c6197fd5bd8a4517a20bad1d3.png",
+      "id": "image-2af8dafda748dd3e88d2",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-square-fy-35-tf-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "9692dd202495f5a4a2e41bac84e3ffb7c808301c6197fd5bd8a4517a20bad1d3",
+      "size": 36328,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/96/9692dd202495f5a4a2e41bac84e3ffb7c808301c6197fd5bd8a4517a20bad1d3.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/96/9692dd202495f5a4a2e41bac84e3ffb7c808301c6197fd5bd8a4517a20bad1d3.png"
+    },
+    {
+      "applies_to_skus": [
+        "FY 35 TF"
+      ],
+      "blob_path": "data/blobs/sha256/e3/e33bb3084c31719c80133264c5adffce978c48fde0e91cbf18b91ffb60ecbee3.step",
+      "id": "model-81d748c218c1c882399e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-fy-35-tf-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e33bb3084c31719c80133264c5adffce978c48fde0e91cbf18b91ffb60ecbee3",
+      "size": 37636,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/e3/e33bb3084c31719c80133264c5adffce978c48fde0e91cbf18b91ffb60ecbee3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/e3/e33bb3084c31719c80133264c5adffce978c48fde0e91cbf18b91ffb60ecbee3.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=FY+35+TF"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=FY+35+TF"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "J is the square bolt pattern pitch in each direction. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nJ is the square bolt pattern pitch in each direction. SKF basic ratings apply to the bearing. Check housing, bolts and shaft separately.\n\nOriginal STEP layout in millimetres. Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-square-fy-35-tf",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Bore",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Overall length",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Total axial depth T",
+      "numeric_value": "46.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "46.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Height",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Housing width",
+      "numeric_value": "34.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "34.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Insert width B",
+      "numeric_value": "42.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "42.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Locking face to bearing centre",
+      "numeric_value": "25.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "25.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Bolt pitch",
+      "numeric_value": "92",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "92 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Hole diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Nominal fixing diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Recess depth",
+      "numeric_value": "3.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "3.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Recess diameter",
+      "numeric_value": "106.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "106.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FY 35 TF",
+      "label": "Flange thickness",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FY 35 TF",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF FY 35 TF · Square flange bearing unit · 35 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "FY 35 TF"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=FY+35+TF"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "FY 35 TF"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Overall length (mm)",
+        "Total axial depth T (mm)",
+        "Height (mm)",
+        "Housing width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "FY 35 TF",
+          "35",
+          "118",
+          "46.4",
+          "118",
+          "34.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Insert width B (mm)",
+        "Locking face to bearing centre (mm)",
+        "Bolt pitch (mm)",
+        "Hole diameter (mm)",
+        "Nominal fixing diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "FY 35 TF",
+          "42.9",
+          "25.4",
+          "92",
+          "14",
+          "12"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Recess depth (mm)",
+        "Recess diameter (mm)",
+        "Flange thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802a2b8f/pdf_preview_medium/0901d196802a2b8f_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "FY 35 TF",
+          "3.2",
+          "106.4",
+          "13"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "25.5",
+    "Basic static load (kN)": "15.3",
+    "Bolt pitch": "92 mm",
+    "Bore": "35 mm",
+    "CAD": "Mounting layout with nominal bore, hole pattern, bounding size and depth. Simplified flange contour and illustrative central boss. Check pilot, insert, locks, grease nipple and tool access.",
+    "Fatigue load limit (kN)": "0.655",
+    "Flange thickness": "13 mm",
+    "Height": "118 mm",
+    "Hole diameter": "14 mm",
+    "Housing width": "34.5 mm",
+    "Insert width B": "42.9 mm",
+    "Limiting speed h6 (rpm)": "5300",
+    "Locking face to bearing centre": "25.4 mm",
+    "Material or code": "Cast iron housing, bearing steel insert",
+    "Mounting hole count": "4",
+    "Nominal fixing diameter": "12 mm",
+    "Options": "Ø35 mm bore",
+    "Order codes": "FY 35 TF",
+    "Overall length": "118 mm",
+    "PDF page": "180",
+    "Price": "Unverified",
+    "Recess depth": "3.2 mm",
+    "Recess diameter": "106.4 mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Total axial depth T": "46.4 mm",
+    "component PDF page": "181",
+    "housing": "FY 507 M",
+    "insert": "YAR 207-2F",
+    "locking": "Grub screws"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-square",
+    "four-bolt",
+    "flange-bearing",
+    "mounted-bearing"
+  ],
+  "variants": [
+    {
+      "part_number": "FY 35 TF",
+      "region": "eu",
+      "sku": "FY 35 TF",
+      "store_id": "skf",
+      "title": "Square flange bearing unit · Ø35 mm bore · FY 35 TF",
+      "url": "https://www.skf.com/productcatalogue?designation=FY+35+TF",
+      "variant_id": "FY 35 TF"
+    }
+  ]
+}

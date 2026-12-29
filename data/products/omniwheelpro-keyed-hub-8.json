@@ -1,0 +1,379 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/?attribute_bore-size=8mm",
+      "product_id": "omniwheelpro-keyed-hub-8",
+      "region": "global",
+      "store_id": "omniwheelpro",
+      "supplier_id": "omniwheelpro"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "FCKS810121516"
+      ],
+      "blob_path": "data/blobs/sha256/44/447702da3360cc5e4ad26ae427b3939c1ce69d7e210a108abbd7847452e10669.png",
+      "id": "image-aca5c29d0980d12fac19",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "omniwheelpro-keyed-hub-8-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "447702da3360cc5e4ad26ae427b3939c1ce69d7e210a108abbd7847452e10669",
+      "size": 45564,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/44/447702da3360cc5e4ad26ae427b3939c1ce69d7e210a108abbd7847452e10669.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/44/447702da3360cc5e4ad26ae427b3939c1ce69d7e210a108abbd7847452e10669.png"
+    },
+    {
+      "applies_to_skus": [
+        "FCKS810121516"
+      ],
+      "blob_path": "data/blobs/sha256/42/42376293981701d646e43edd5c41b9662e06248621e794b91a511e768b0e2981.step",
+      "id": "model-f9310bbf4e59e2ef5411",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "omniwheelpro-fcks810121516-1571-nominal.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "42376293981701d646e43edd5c41b9662e06248621e794b91a511e768b0e2981",
+      "size": 93206,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/42/42376293981701d646e43edd5c41b9662e06248621e794b91a511e768b0e2981.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/42/42376293981701d646e43edd5c41b9662e06248621e794b91a511e768b0e2981.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Keyed flange hub",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/?attribute_bore-size=8mm"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/?attribute_bore-size=8mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Key width mismatch. This hub takes a 3 mm wide key. The AMPG Ø8 mm ZSHK shaft has a 2 mm wide slot."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Supplied with a set screw. Specify a separate key and positive axial restraint where needed. A robotics hub requires independent validation for load-bearing use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Select by bore and variant ID. All six bore choices share a family SKU. The drawing shows Ø5.2 holes on both bolt circles. The accompanying text says Ø5. Confirm the supplied flange before fixing its mating pattern."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Uses Ø5.2 from the drawing and assumes a 60° offset between patterns. M6 shown as a smooth cylinder. Confirm hole diameters, indexing and keyseat depth."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Key width mismatch. This hub takes a 3 mm wide key. The AMPG Ø8 mm ZSHK shaft has a 2 mm wide slot.\n\nSupplied with a set screw. Specify a separate key and positive axial restraint where needed. A robotics hub requires independent validation for load-bearing use.\n\nSelect by bore and variant ID. All six bore choices share a family SKU. The drawing shows Ø5.2 holes on both bolt circles. The accompanying text says Ø5. Confirm the supplied flange before fixing its mating pattern.\n\nOriginal STEP layout in millimetres. Uses Ø5.2 from the drawing and assumes a 60° offset between patterns. M6 shown as a smooth cylinder. Confirm hole diameters, indexing and keyseat depth.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "omniwheelpro-keyed-hub-8",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "OmniWheelPro",
+  "measurements": [
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Overall length",
+      "numeric_value": "26.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "raw_value": "26.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Flange diameter",
+      "numeric_value": "56.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "raw_value": "56.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Keyway width",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Keyway depth",
+      "numeric_value": "1.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "raw_value": "1.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Hole diameter per drawing",
+      "numeric_value": "5.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/wp-content/uploads/2026/06/High-Torque-Flange-Coupling-Keyed-Set-Screw-Lock-Type-drawing.png"
+      },
+      "raw_value": "5.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Flange thickness",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Pitch circle diameter",
+      "numeric_value": "47.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/wp-content/uploads/2026/06/High-Torque-Flange-Coupling-Keyed-Set-Screw-Lock-Type-drawing.png"
+      },
+      "raw_value": "47.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Second pitch circle diameter",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/wp-content/uploads/2026/06/High-Torque-Flange-Coupling-Keyed-Set-Screw-Lock-Type-drawing.png"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "FCKS810121516",
+      "label": "Barrel diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for FCKS810121516",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "OmniWheelPro keyed flange hub · Ø8 mm bore",
+  "offers": [
+    {
+      "available": true,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "12.90",
+      "region": "global",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "store_id": "omniwheelpro",
+      "url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/?attribute_bore-size=8mm"
+    }
+  ],
+  "part_numbers": [
+    "FCKS810121516"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/?attribute_bore-size=8mm"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Factory drawing",
+      "url": "https://omniwheelpro.com/wp-content/uploads/2026/06/High-Torque-Flange-Coupling-Keyed-Set-Screw-Lock-Type-drawing.png"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://omniwheelpro.com/wp-content/uploads/2026/06/High-Torque-Flange-Coupling-Keyed-Set-Screw-Lock-Type-8mm-600x600.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "FCKS810121516"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Overall length (mm)",
+        "Flange diameter (mm)",
+        "Keyway width (mm)",
+        "Keyway depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "rows": [
+        [
+          "FCKS810121516",
+          "8",
+          "26.4",
+          "56.8",
+          "3",
+          "1.6"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Hole diameter per drawing (mm)",
+        "Flange thickness (mm)",
+        "Pitch circle diameter (mm)",
+        "Second pitch circle diameter (mm)",
+        "Barrel diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/"
+      },
+      "rows": [
+        [
+          "FCKS810121516",
+          "5.2",
+          "6",
+          "47.5",
+          "45",
+          "30"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Barrel diameter": "30 mm",
+    "Bore": "8 mm",
+    "CAD": "Uses Ø5.2 from the drawing and assumes a 60° offset between patterns. M6 shown as a smooth cylinder. Confirm hole diameters, indexing and keyseat depth.",
+    "Flange diameter": "56.8 mm",
+    "Flange thickness": "6 mm",
+    "Hole diameter per drawing": "5.2 mm",
+    "Hole discrepancy": "Seller text says Ø5. Drawing shows Ø5.2. Verify actual size, clocking and pilot before use.",
+    "Hole pattern": "Three equally spaced holes per circle. Ø45 and Ø47.5 mm PCD.",
+    "Keyway depth": "1.6 mm",
+    "Keyway width": "3 mm",
+    "Listed mass (g)": "73.5",
+    "Material or code": "Aluminium alloy",
+    "Mounting hole count": "6",
+    "Options": "Ø8 mm bore",
+    "Order codes": "FCKS810121516",
+    "Overall length": "26.4 mm",
+    "Pitch circle diameter": "47.5 mm",
+    "Price basis": "USD per item. Confirm tax and shipping.",
+    "Second pitch circle diameter": "45 mm",
+    "Selector": "8mm",
+    "Set screw": "M6 included, parallel key separate",
+    "Set screw axis": "10.2 mm from end of barrel",
+    "Supplier": "OmniWheelPro",
+    "Variant selector": "1571"
+  },
+  "supplier_id": "omniwheelpro",
+  "tags": [
+    "keyed-hub",
+    "flange-coupling",
+    "wheel-hub"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "USD",
+      "image_url": "https://omniwheelpro.com/wp-content/uploads/2026/06/High-Torque-Flange-Coupling-Keyed-Set-Screw-Lock-Type-8mm-600x600.jpg",
+      "part_number": "FCKS810121516",
+      "price": "12.90",
+      "region": "global",
+      "sku": "FCKS810121516",
+      "store_id": "omniwheelpro",
+      "title": "Keyed flange hub · Ø8 mm bore · option 1571 · FCKS810121516",
+      "url": "https://omniwheelpro.com/en/product/high-torque-keyed-flange-coupling/?attribute_bore-size=8mm",
+      "variant_id": "1571"
+    }
+  ]
+}

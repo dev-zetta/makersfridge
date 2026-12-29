@@ -1,0 +1,224 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=608-2Z",
+      "product_id": "skf-bearing-shielded-608-2z",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "608-2Z"
+      ],
+      "blob_path": "data/blobs/sha256/25/25c0ca5252ef42a583ff0ccf8b94a6da7638a799dd9a238679352d9673244908.png",
+      "id": "image-ee5100b71367c48b6e4e",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-shielded-608-2z-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "25c0ca5252ef42a583ff0ccf8b94a6da7638a799dd9a238679352d9673244908",
+      "size": 27713,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/25/25c0ca5252ef42a583ff0ccf8b94a6da7638a799dd9a238679352d9673244908.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/25/25c0ca5252ef42a583ff0ccf8b94a6da7638a799dd9a238679352d9673244908.png"
+    },
+    {
+      "applies_to_skus": [
+        "608-2Z"
+      ],
+      "blob_path": "data/blobs/sha256/18/185b5ceec552fd348cac25699bd619fef488f30190ec6840b8df805891cf24c1.step",
+      "id": "model-e598e7fb50039b12d3fb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-608-2z-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "185b5ceec552fd348cac25699bd619fef488f30190ec6840b8df805891cf24c1",
+      "size": 9307,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/18/185b5ceec552fd348cac25699bd619fef488f30190ec6840b8df805891cf24c1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/18/185b5ceec552fd348cac25699bd619fef488f30190ec6840b8df805891cf24c1.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=608-2Z"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=608-2Z"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single row. Metal shields on both sides. Basic radial load ratings from the cited SKF catalogue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nSingle row. Metal shields on both sides. Basic radial load ratings from the cited SKF catalogue.\n\nOriginal STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-shielded-608-2z",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "608-2Z",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 608-2Z",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "608-2Z",
+      "label": "Width",
+      "numeric_value": "7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 608-2Z",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "raw_value": "7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "608-2Z",
+      "label": "Outside diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 608-2Z",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF 608-2Z · Shielded deep groove ball bearing · 8 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "608-2Z"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=608-2Z"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "608-2Z"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Width (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "rows": [
+        [
+          "608-2Z",
+          "8",
+          "7",
+          "22"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "3.45",
+    "Basic static load (kN)": "1.37",
+    "Bore": "8 mm",
+    "CAD": "Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+    "Fatigue load limit (kN)": "0.057",
+    "Limiting speed (rpm)": "38000",
+    "Material or code": "Bearing steel",
+    "Options": "8x22x7",
+    "Order codes": "608-2Z",
+    "Outside diameter": "22 mm",
+    "PDF page": "352",
+    "Price": "Unverified",
+    "Size basis": "Bore × OD × width in mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Width": "7 mm",
+    "closure": "2Z"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-shielded",
+    "ball-bearing",
+    "deep-groove",
+    "shielded"
+  ],
+  "variants": [
+    {
+      "part_number": "608-2Z",
+      "region": "eu",
+      "sku": "608-2Z",
+      "store_id": "skf",
+      "title": "Shielded deep groove ball bearing · 8x22x7 mm · 608-2Z",
+      "url": "https://www.skf.com/productcatalogue?designation=608-2Z",
+      "variant_id": "608-2Z"
+    }
+  ]
+}

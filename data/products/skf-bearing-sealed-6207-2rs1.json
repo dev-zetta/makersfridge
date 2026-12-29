@@ -1,0 +1,224 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=6207-2RS1",
+      "product_id": "skf-bearing-sealed-6207-2rs1",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "6207-2RS1"
+      ],
+      "blob_path": "data/blobs/sha256/f1/f10ae52cf80f97420e48cc86c907a1062b1ee4ece4d9074097c3b579f835e39b.png",
+      "id": "image-5827f4bfd7f1e822bc37",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-sealed-6207-2rs1-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f10ae52cf80f97420e48cc86c907a1062b1ee4ece4d9074097c3b579f835e39b",
+      "size": 32194,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/f1/f10ae52cf80f97420e48cc86c907a1062b1ee4ece4d9074097c3b579f835e39b.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/f1/f10ae52cf80f97420e48cc86c907a1062b1ee4ece4d9074097c3b579f835e39b.png"
+    },
+    {
+      "applies_to_skus": [
+        "6207-2RS1"
+      ],
+      "blob_path": "data/blobs/sha256/63/63c296a248f40f6ad79d01ec168d08dcbf96bc7e393224a993edcad1f5a49aec.step",
+      "id": "model-7cc1975b222f5d771b42",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-6207-2rs1-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "63c296a248f40f6ad79d01ec168d08dcbf96bc7e393224a993edcad1f5a49aec",
+      "size": 9332,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/63/63c296a248f40f6ad79d01ec168d08dcbf96bc7e393224a993edcad1f5a49aec.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/63/63c296a248f40f6ad79d01ec168d08dcbf96bc7e393224a993edcad1f5a49aec.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=6207-2RS1"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=6207-2RS1"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nSingle row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue.\n\nOriginal STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-sealed-6207-2rs1",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "6207-2RS1",
+      "label": "Bore",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 6207-2RS1",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=362"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "6207-2RS1",
+      "label": "Width",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 6207-2RS1",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=362"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "6207-2RS1",
+      "label": "Outside diameter",
+      "numeric_value": "72",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 6207-2RS1",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=362"
+      },
+      "raw_value": "72 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF 6207-2RS1 · Sealed deep groove ball bearing · 35 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "6207-2RS1"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=6207-2RS1"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=362"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "6207-2RS1"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Width (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=362"
+      },
+      "rows": [
+        [
+          "6207-2RS1",
+          "35",
+          "17",
+          "72"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "27",
+    "Basic static load (kN)": "15.3",
+    "Bore": "35 mm",
+    "CAD": "Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+    "Fatigue load limit (kN)": "0.655",
+    "Limiting speed (rpm)": "6300",
+    "Material or code": "Bearing steel",
+    "Options": "35x72x17",
+    "Order codes": "6207-2RS1",
+    "Outside diameter": "72 mm",
+    "PDF page": "362",
+    "Price": "Unverified",
+    "Size basis": "Bore × OD × width in mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Width": "17 mm",
+    "closure": "2RS1"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-sealed",
+    "ball-bearing",
+    "deep-groove",
+    "sealed"
+  ],
+  "variants": [
+    {
+      "part_number": "6207-2RS1",
+      "region": "eu",
+      "sku": "6207-2RS1",
+      "store_id": "skf",
+      "title": "Sealed deep groove ball bearing · 35x72x17 mm · 6207-2RS1",
+      "url": "https://www.skf.com/productcatalogue?designation=6207-2RS1",
+      "variant_id": "6207-2RS1"
+    }
+  ]
+}

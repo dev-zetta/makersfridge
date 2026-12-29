@@ -1,0 +1,224 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.skf.com/productcatalogue?designation=627-2RSH",
+      "product_id": "skf-bearing-sealed-627-2rsh",
+      "region": "eu",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "627-2RSH"
+      ],
+      "blob_path": "data/blobs/sha256/7e/7e6fb2a27406ef452470154fa015d83840b36413923f7bbbb612e9f74cccdb65.png",
+      "id": "image-5640ad8028a780175962",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-bearing-sealed-627-2rsh-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "7e6fb2a27406ef452470154fa015d83840b36413923f7bbbb612e9f74cccdb65",
+      "size": 27335,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/7e/7e6fb2a27406ef452470154fa015d83840b36413923f7bbbb612e9f74cccdb65.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/7e/7e6fb2a27406ef452470154fa015d83840b36413923f7bbbb612e9f74cccdb65.png"
+    },
+    {
+      "applies_to_skus": [
+        "627-2RSH"
+      ],
+      "blob_path": "data/blobs/sha256/dd/dda7858c27c6be7896933d7371e1d9fad81b34775807a9584e353504c6ca7238.step",
+      "id": "model-f8bdc0936657b160e493",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-627-2rsh-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dda7858c27c6be7896933d7371e1d9fad81b34775807a9584e353504c6ca7238",
+      "size": 9315,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/dd/dda7858c27c6be7896933d7371e1d9fad81b34775807a9584e353504c6ca7238.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/dd/dda7858c27c6be7896933d7371e1d9fad81b34775807a9584e353504c6ca7238.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=627-2RSH"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.skf.com/productcatalogue?designation=627-2RSH"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF basic load ratings apply to the identified bearing. Check shaft and housing fits, mounting hardware, clearances, lubrication and duty separately.\n\nSingle row. Contact seals on both sides. Basic radial load ratings from the cited SKF catalogue.\n\nOriginal STEP layout in millimetres. Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "skf-bearing-sealed-627-2rsh",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "627-2RSH",
+      "label": "Bore",
+      "numeric_value": "7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 627-2RSH",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "raw_value": "7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "627-2RSH",
+      "label": "Width",
+      "numeric_value": "7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 627-2RSH",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "raw_value": "7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "627-2RSH",
+      "label": "Outside diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 627-2RSH",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF 627-2RSH · Sealed deep groove ball bearing · 7 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "627-2RSH"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.skf.com/productcatalogue?designation=627-2RSH"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "627-2RSH"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Width (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680416a2b/pdf_preview_medium/0901d19680416a2b_pdf_preview_medium.pdf#page=352"
+      },
+      "rows": [
+        [
+          "627-2RSH",
+          "7",
+          "7",
+          "22"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Basic dynamic load (kN)": "3.45",
+    "Basic static load (kN)": "1.37",
+    "Bore": "7 mm",
+    "CAD": "Smooth bearing envelope at nominal bore, OD and width. Rings, shoulders, seals or shields, fillets and tolerance omitted.",
+    "Fatigue load limit (kN)": "0.057",
+    "Limiting speed (rpm)": "22000",
+    "Material or code": "Bearing steel",
+    "Options": "7x22x7",
+    "Order codes": "627-2RSH",
+    "Outside diameter": "22 mm",
+    "PDF page": "352",
+    "Price": "Unverified",
+    "Size basis": "Bore × OD × width in mm",
+    "Supplier": "SKF",
+    "Supply": "Reference only. Price and availability unverified.",
+    "Width": "7 mm",
+    "closure": "2RSH"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "bearing-sealed",
+    "ball-bearing",
+    "deep-groove",
+    "sealed"
+  ],
+  "variants": [
+    {
+      "part_number": "627-2RSH",
+      "region": "eu",
+      "sku": "627-2RSH",
+      "store_id": "skf",
+      "title": "Sealed deep groove ball bearing · 7x22x7 mm · 627-2RSH",
+      "url": "https://www.skf.com/productcatalogue?designation=627-2RSH",
+      "variant_id": "627-2RSH"
+    }
+  ]
+}

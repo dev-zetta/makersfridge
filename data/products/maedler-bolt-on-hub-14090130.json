@@ -1,0 +1,369 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.maedler.de/Article/14090130",
+      "product_id": "maedler-bolt-on-hub-14090130",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "14090130"
+      ],
+      "blob_path": "data/blobs/sha256/6b/6b3be64bdbeb4b90f9579e7ae3e934d78b95e29584184b7b9a2231d7658a4a32.png",
+      "id": "image-9228597ec9ea2d395214",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-bolt-on-hub-14090130-view.png",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "6b3be64bdbeb4b90f9579e7ae3e934d78b95e29584184b7b9a2231d7658a4a32",
+      "size": 37045,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/6b/6b3be64bdbeb4b90f9579e7ae3e934d78b95e29584184b7b9a2231d7658a4a32.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/6b/6b3be64bdbeb4b90f9579e7ae3e934d78b95e29584184b7b9a2231d7658a4a32.png"
+    },
+    {
+      "applies_to_skus": [
+        "14090130"
+      ],
+      "blob_path": "data/blobs/sha256/a7/a7028f7bbb1c6aaf16060996598b3721b57471ee381b86c8f2e7672dd1a1b5c0.step",
+      "id": "model-ef5608f7b278cea46ca9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-14090130-envelope.step",
+      "retrieved_at": "2026-12-29T23:26:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a7028f7bbb1c6aaf16060996598b3721b57471ee381b86c8f2e7672dd1a1b5c0",
+      "size": 47460,
+      "source_commit": "f2c6b29149359c4a0b8fa265cde6a03a659f8b43",
+      "source_path": "data/blobs/sha256/a7/a7028f7bbb1c6aaf16060996598b3721b57471ee381b86c8f2e7672dd1a1b5c0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/f2c6b29149359c4a0b8fa265cde6a03a659f8b43/data/blobs/sha256/a7/a7028f7bbb1c6aaf16060996598b3721b57471ee381b86c8f2e7672dd1a1b5c0.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Bolt-on hub for taper bush",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/14090130"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/14090130"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Use a separately purchased 1615 bush. Verify the taper, keyway and actual mounting dimensions across suppliers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Confirm the taper direction and the pilot, mounting face and hole pattern on the supplied driven plate. Allow screw and extraction access."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP layout in millimetres. Simplified pilot and bolt circle. Straight opening at the matching bush large OD for layout only. Actual tapered seat, tapped features, hardware and chamfers omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Use a separately purchased 1615 bush. Verify the taper, keyway and actual mounting dimensions across suppliers.\n\nConfirm the taper direction and the pilot, mounting face and hole pattern on the supplied driven plate. Allow screw and extraction access.\n\nOriginal STEP layout in millimetres. Simplified pilot and bolt circle. Straight opening at the matching bush large OD for layout only. Actual tapered seat, tapped features, hardware and chamfers omitted.",
+  "first_seen": "2026-12-29T23:26:00Z",
+  "id": "maedler-bolt-on-hub-14090130",
+  "last_seen": "2026-12-29T23:26:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "14090130",
+      "label": "Overall length",
+      "numeric_value": "38",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "38 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "Outside diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "Hole diameter",
+      "numeric_value": "7.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "7.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "Pitch circle diameter",
+      "numeric_value": "150",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "150 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "Pilot diameter D",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "Neck diameter C",
+      "numeric_value": "85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "B1",
+      "numeric_value": "15.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "15.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "Flange thickness B2",
+      "numeric_value": "7.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "7.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "Pilot extension B3",
+      "numeric_value": "2.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "2.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "14090130",
+      "label": "B4",
+      "numeric_value": "15.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 14090130",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "raw_value": "15.2 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler bolt-on hub for taper bush · TB 1615 · Ø200 mm",
+  "offers": [],
+  "part_numbers": [
+    "14090130"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Mädler bush choices · 1615",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/taper-spannbuchsen-1615"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier product or order reference",
+      "url": "https://www.maedler.de/Article/14090130"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier table, drawing or listing",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_393.pdf"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Taper_Anschraubnabe.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "14090130"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Overall length (mm)",
+        "Outside diameter (mm)",
+        "Hole diameter (mm)",
+        "Pitch circle diameter (mm)",
+        "Pilot diameter D (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "rows": [
+        [
+          "14090130",
+          "38",
+          "200",
+          "7.5",
+          "150",
+          "110"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Neck diameter C (mm)",
+        "B1 (mm)",
+        "Flange thickness B2 (mm)",
+        "Pilot extension B3 (mm)",
+        "B4 (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Series dimensions and order codes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/448/1983/anschraubnaben-fuer-taper-spannbuchsen"
+      },
+      "rows": [
+        [
+          "14090130",
+          "85",
+          "15.3",
+          "7.5",
+          "2.5",
+          "15.2"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "B1": "15.3 mm",
+    "B4": "15.2 mm",
+    "Bolt spacing (degrees)": "60",
+    "Bush family product ID": "maedler-taper-bush-1615",
+    "Bush series": "1615",
+    "CAD": "Simplified pilot and bolt circle. Straight opening at the matching bush large OD for layout only. Actual tapered seat, tapped features, hardware and chamfers omitted.",
+    "Flange thickness B2": "7.5 mm",
+    "Hole diameter": "7.5 mm",
+    "Listed mass (kg)": "2.45",
+    "Material or code": "GG25 grey cast iron",
+    "Mating pilot": "D, −0.05 mm deviation. Check the mating H8 opening.",
+    "Mounting": "Use a prefinished plate with the matching bolt circle. Bush, bolts and nuts are separate.",
+    "Mounting hole count": "6",
+    "Neck diameter C": "85 mm",
+    "Options": "TB 1615 · Ø200 mm",
+    "Order codes": "14090130",
+    "Outside diameter": "200 mm",
+    "Overall length": "38 mm",
+    "Pilot diameter D": "110 mm",
+    "Pilot extension B3": "2.5 mm",
+    "Pitch circle diameter": "150 mm",
+    "Price": "Unverified",
+    "Same series · catalogued bores (mm)": "12, 14, 15, 16, 18, 19, 20, 22, 24, 25, 28, 30, 32, 35, 38, 40, 42",
+    "Stock key": "Only green stock flags counted as available. Confirm lead time for order.",
+    "Stock snapshot": "Short lead time shown. Confirm actual stock.",
+    "Supplier": "Mädler",
+    "Supply": "Reference only. Price and availability unverified."
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "bolt-on-hub",
+    "taper-lock",
+    "flange-hub",
+    "tb-1615"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Taper_Anschraubnabe.jpg",
+      "part_number": "14090130",
+      "region": "eu",
+      "sku": "14090130",
+      "store_id": "maedler",
+      "title": "Bolt-on hub for taper bush · TB 1615 · Ø200 mm · 14090130",
+      "url": "https://www.maedler.de/Article/14090130",
+      "variant_id": "14090130"
+    }
+  ]
+}
