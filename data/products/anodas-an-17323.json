@@ -1,0 +1,233 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm",
+      "product_id": "anodas-an-17323",
+      "region": "eu",
+      "store_id": "anodas",
+      "supplier_id": "anodas"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/38/38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6.png",
+      "id": "image-ae2fc5627f79ec284b69",
+      "kind": "image",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "image/png",
+      "original_filename": "anodas-an-17323-view.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "image",
+      "sha256": "38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6",
+      "size": 60936,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/38/38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/38/38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6.png"
+    },
+    {
+      "applies_to_skus": [
+        "AN-17323"
+      ],
+      "blob_path": "data/blobs/sha256/64/642f316ce23c2add614cb77492d021c093df8be57995b8ff16f588e33b1821d6.step",
+      "id": "model-f8abaf2d952a240e4c08",
+      "kind": "model",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "application/p21",
+      "original_filename": "anodas-an-17323-size-reference.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "component",
+      "sha256": "642f316ce23c2add614cb77492d021c093df8be57995b8ff16f588e33b1821d6",
+      "size": 275462,
+      "source_commit": "48a8a2bf44ef9818edc2f070c848417938816002",
+      "source_path": "_ref/OpenBuilds_STEP/orig/STEP Parts Library 1.5/1 - Linear Rail/V-Slot 20x40x500 Linear Rail.step",
+      "source_repository": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP",
+      "source_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2020x40x500%20Linear%20Rail.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Rail",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "aluminium-extrusions"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm"
+      }
+    },
+    {
+      "id": "aluminium-extrusions",
+      "label": "Aluminium Extrusions",
+      "path": [
+        "Hardware",
+        "Aluminium Extrusions"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Anodas lists this extrusion at 500 mm. Confirm end condition, length tolerance and slot shape before pairing connectors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Seller snapshot in the search index. Temporarily Out Of Stock. Stock and delivery require reconfirmation. End preparation and length tolerance unconfirmed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Anodas lists this extrusion at 500 mm. Confirm end condition, length tolerance and slot shape before pairing connectors.\n\nSeller snapshot in the search index. Temporarily Out Of Stock. Stock and delivery require reconfirmation. End preparation and length tolerance unconfirmed.\n\nThe STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "anodas-an-17323",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "OpenBuilds",
+  "measurements": [
+    {
+      "applies_to": "AN-17323",
+      "label": "Section width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "AN-17323",
+      "label": "Section height",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "AN-17323",
+      "label": "Stock length",
+      "numeric_value": "500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm"
+      },
+      "raw_value": "500 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "OpenBuilds V-Slot 20x40 × 500 mm rail · silver anodized · AN-17323",
+  "offers": [
+    {
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "11.10",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "anodas",
+      "url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm"
+    }
+  ],
+  "part_numbers": [
+    "AN-17323"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Original STEP Parts Library 1.5 geometry",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2020x40x500%20Linear%20Rail.step"
+    },
+    {
+      "kind": "documentation",
+      "title": "OpenBuilds attribution and mirror notice",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt"
+    },
+    {
+      "kind": "documentation",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "other",
+      "title": "Seller listing and product photos",
+      "url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "AN-17323"
+  ],
+  "source_tables": [],
+  "specifications": {
+    "CAD rights": "This design incorporates OpenBuilds, LLC design work(s) shared Open Source under the CC BY-SA 4.0 License. STEP Parts Library 1.5 by Rob Stehlik, mirror by mirage335. Reference and derived view under CC BY-SA 4.0.",
+    "CAD source": "Unmodified legacy OpenBuilds library solid.",
+    "Finish": "silver anodized",
+    "Indexed offer": "11.10 EUR · listed unavailable",
+    "Library part": "V-Slot 20x40x500 Linear Rail.step",
+    "Nominal length": "500 mm",
+    "Nominal section": "20x40 mm",
+    "Preview": "Shortened section view in neutral finish. STEP retains nominal length.",
+    "Quantity": "1 finished length",
+    "STEP extent (XYZ)": "20 × 40 × 500 mm",
+    "Seller brand": "OpenBuilds",
+    "Seller code": "AN-17323",
+    "Source quality": "Older indexed listing reviewed 29 December 2026. Recheck price, availability and delivery.",
+    "Stock size": "20x40x500 mm",
+    "Supplier": "Anodas"
+  },
+  "supplier_id": "anodas",
+  "tags": [
+    "v-slot",
+    "20x40",
+    "2040",
+    "500mm",
+    "aluminum-extrusion",
+    "aluminium-extrusion",
+    "linear-rail",
+    "openbuilds"
+  ],
+  "variants": [
+    {
+      "currency": "EUR",
+      "part_number": "AN-17323",
+      "price": "11.10",
+      "region": "eu",
+      "sku": "AN-17323",
+      "store_id": "anodas",
+      "title": "OpenBuilds V-Slot 20x40 × 500 mm rail · silver anodized · AN-17323",
+      "url": "https://www.anodas.lt/en/profile-v-slot-2040-anodized-silver-500mm",
+      "variant_id": "AN-17323"
+    }
+  ]
+}

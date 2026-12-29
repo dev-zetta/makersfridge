@@ -1,0 +1,888 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "killich-din-912-m4",
+      "product_id": "killich-din-912-m4",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "11435504010"
+      ],
+      "blob_path": "data/blobs/sha256/e9/e928202b9012a885a1b1c4eb6e56e2032aaa7e910a193d56ee06114768926e91.png",
+      "id": "image-65ca4f9310af0ec6b7e9",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-912-m4-reference.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "e928202b9012a885a1b1c4eb6e56e2032aaa7e910a193d56ee06114768926e91",
+      "size": 40625,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/e9/e928202b9012a885a1b1c4eb6e56e2032aaa7e910a193d56ee06114768926e91.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/e9/e928202b9012a885a1b1c4eb6e56e2032aaa7e910a193d56ee06114768926e91.png"
+    },
+    {
+      "applies_to_skus": [
+        "11435504006"
+      ],
+      "blob_path": "data/blobs/sha256/9b/9bf8a8fbea1faeb41d99c1f2ecaa8d7020b3f9788886043c4d7137ee6fa4b2d4.step",
+      "id": "model-b306231f8399e5bd0d61",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x6-11435504006.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9bf8a8fbea1faeb41d99c1f2ecaa8d7020b3f9788886043c4d7137ee6fa4b2d4",
+      "size": 32330,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/9b/9bf8a8fbea1faeb41d99c1f2ecaa8d7020b3f9788886043c4d7137ee6fa4b2d4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/9b/9bf8a8fbea1faeb41d99c1f2ecaa8d7020b3f9788886043c4d7137ee6fa4b2d4.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504008"
+      ],
+      "blob_path": "data/blobs/sha256/4b/4b58d0361eb3e93f8df89800070f4bd3232502fe7f7074fdf6730f9f9caf78ab.step",
+      "id": "model-ff79d16a86ad334d8059",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x8-11435504008.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4b58d0361eb3e93f8df89800070f4bd3232502fe7f7074fdf6730f9f9caf78ab",
+      "size": 32330,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/4b/4b58d0361eb3e93f8df89800070f4bd3232502fe7f7074fdf6730f9f9caf78ab.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/4b/4b58d0361eb3e93f8df89800070f4bd3232502fe7f7074fdf6730f9f9caf78ab.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504010"
+      ],
+      "blob_path": "data/blobs/sha256/c6/c6ddf613895a96d219152b82a3b8c1f855b77f44b118ea953bc18cb1bfe13a28.step",
+      "id": "model-b7728c35ca2873014c4d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x10-11435504010.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c6ddf613895a96d219152b82a3b8c1f855b77f44b118ea953bc18cb1bfe13a28",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/c6/c6ddf613895a96d219152b82a3b8c1f855b77f44b118ea953bc18cb1bfe13a28.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/c6/c6ddf613895a96d219152b82a3b8c1f855b77f44b118ea953bc18cb1bfe13a28.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504012"
+      ],
+      "blob_path": "data/blobs/sha256/41/41d77a7fcc5b589683e12165f6f6caba0dc939d1cd1108181352c85548890c71.step",
+      "id": "model-81a7c06de0261492a35d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x12-11435504012.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "41d77a7fcc5b589683e12165f6f6caba0dc939d1cd1108181352c85548890c71",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/41/41d77a7fcc5b589683e12165f6f6caba0dc939d1cd1108181352c85548890c71.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/41/41d77a7fcc5b589683e12165f6f6caba0dc939d1cd1108181352c85548890c71.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504016"
+      ],
+      "blob_path": "data/blobs/sha256/da/dadfe7ed28ae811de380aa456243381d0f18101c1f35e437cc5c7a191601a7ef.step",
+      "id": "model-0bb3555f84ab4cb1f6aa",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x16-11435504016.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dadfe7ed28ae811de380aa456243381d0f18101c1f35e437cc5c7a191601a7ef",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/da/dadfe7ed28ae811de380aa456243381d0f18101c1f35e437cc5c7a191601a7ef.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/da/dadfe7ed28ae811de380aa456243381d0f18101c1f35e437cc5c7a191601a7ef.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504020"
+      ],
+      "blob_path": "data/blobs/sha256/96/960ba31dea852de8d8dc0d4b611b34cdfab04b034043ba578beb1f8430e086e6.step",
+      "id": "model-5615436eb81141559113",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x20-11435504020.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "960ba31dea852de8d8dc0d4b611b34cdfab04b034043ba578beb1f8430e086e6",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/96/960ba31dea852de8d8dc0d4b611b34cdfab04b034043ba578beb1f8430e086e6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/96/960ba31dea852de8d8dc0d4b611b34cdfab04b034043ba578beb1f8430e086e6.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504025"
+      ],
+      "blob_path": "data/blobs/sha256/58/58e099baff010b4e6b9b1ce0fcee1cab8e326a28f5f95f4828ca60f36f07ec29.step",
+      "id": "model-26fe5de5ddf4faae4965",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x25-11435504025.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "58e099baff010b4e6b9b1ce0fcee1cab8e326a28f5f95f4828ca60f36f07ec29",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/58/58e099baff010b4e6b9b1ce0fcee1cab8e326a28f5f95f4828ca60f36f07ec29.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/58/58e099baff010b4e6b9b1ce0fcee1cab8e326a28f5f95f4828ca60f36f07ec29.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504030"
+      ],
+      "blob_path": "data/blobs/sha256/3e/3ea46ab9126995537111f22143e42ef4e95165e4bb2cbcb6daab688141ef6406.step",
+      "id": "model-c70dd475671a7968e0c1",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x30-11435504030.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3ea46ab9126995537111f22143e42ef4e95165e4bb2cbcb6daab688141ef6406",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/3e/3ea46ab9126995537111f22143e42ef4e95165e4bb2cbcb6daab688141ef6406.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/3e/3ea46ab9126995537111f22143e42ef4e95165e4bb2cbcb6daab688141ef6406.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504035"
+      ],
+      "blob_path": "data/blobs/sha256/8a/8adc5475dbb9488ea4cd7c87f4b80de9a4b2a86d7edb2efda69d2c9b98b38670.step",
+      "id": "model-4141f905c12168b85dce",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x35-11435504035.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8adc5475dbb9488ea4cd7c87f4b80de9a4b2a86d7edb2efda69d2c9b98b38670",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/8a/8adc5475dbb9488ea4cd7c87f4b80de9a4b2a86d7edb2efda69d2c9b98b38670.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/8a/8adc5475dbb9488ea4cd7c87f4b80de9a4b2a86d7edb2efda69d2c9b98b38670.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504040"
+      ],
+      "blob_path": "data/blobs/sha256/b8/b88a8c2730ee9627a0ae43811c977e287bff46b74781115c3d9c9a3e8062136f.step",
+      "id": "model-82a5e7a725cbd934ca58",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x40-11435504040.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b88a8c2730ee9627a0ae43811c977e287bff46b74781115c3d9c9a3e8062136f",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/b8/b88a8c2730ee9627a0ae43811c977e287bff46b74781115c3d9c9a3e8062136f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/b8/b88a8c2730ee9627a0ae43811c977e287bff46b74781115c3d9c9a3e8062136f.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504045"
+      ],
+      "blob_path": "data/blobs/sha256/4a/4aa912c250af4d9b0bc8f2d87ca4f71fd61545fe6b54c3dc674def96dee03c7d.step",
+      "id": "model-bc675bd69b60955f5e9c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x45-11435504045.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4aa912c250af4d9b0bc8f2d87ca4f71fd61545fe6b54c3dc674def96dee03c7d",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/4a/4aa912c250af4d9b0bc8f2d87ca4f71fd61545fe6b54c3dc674def96dee03c7d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/4a/4aa912c250af4d9b0bc8f2d87ca4f71fd61545fe6b54c3dc674def96dee03c7d.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504050"
+      ],
+      "blob_path": "data/blobs/sha256/3e/3eaac3afc310d6227532f9d4eee4e9c8f8b6cf6c048650b57058c8de3a506330.step",
+      "id": "model-011b3c25c379d710667f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x50-11435504050.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3eaac3afc310d6227532f9d4eee4e9c8f8b6cf6c048650b57058c8de3a506330",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/3e/3eaac3afc310d6227532f9d4eee4e9c8f8b6cf6c048650b57058c8de3a506330.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/3e/3eaac3afc310d6227532f9d4eee4e9c8f8b6cf6c048650b57058c8de3a506330.step"
+    },
+    {
+      "applies_to_skus": [
+        "11435504060"
+      ],
+      "blob_path": "data/blobs/sha256/df/dfdc2522bbb38620c25c6125e6d0c9bc242a0884f819372405cdf7d76f970192.step",
+      "id": "model-9bb0c8f88738ce95f51c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-912-m4x60-11435504060.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dfdc2522bbb38620c25c6125e6d0c9bc242a0884f819372405cdf7d76f970192",
+      "size": 32336,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/df/dfdc2522bbb38620c25c6125e6d0c9bc242a0884f819372405cdf7d76f970192.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/df/dfdc2522bbb38620c25c6125e6d0c9bc242a0884f819372405cdf7d76f970192.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Socket head cap screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-912-imbus-pevnost-8-8-din-912-imbus-zinek"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Socket head cap screws for M4 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Socket head cap screws for M4 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres.\n\nPrices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation.\n\nReference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "killich-din-912-m4",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "Killich (supplier)",
+  "measurements": [
+    {
+      "applies_to": "11435504006",
+      "label": "Length under head",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x6-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504008",
+      "label": "Length under head",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x8-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504010",
+      "label": "Length under head",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x10-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504012",
+      "label": "Length under head",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x12-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504016",
+      "label": "Length under head",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x16-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504020",
+      "label": "Length under head",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x20-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504025",
+      "label": "Length under head",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x25-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504030",
+      "label": "Length under head",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x30-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504035",
+      "label": "Length under head",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x35-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504040",
+      "label": "Length under head",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x40-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504045",
+      "label": "Length under head",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x45-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504050",
+      "label": "Length under head",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x50-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11435504060",
+      "label": "Length under head",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m4x60-zinek-8-8-valcova-hlava-din-912"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 912 M4 socket head cap screws",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-912-imbus-pevnost-8-8-din-912-imbus-zinek"
+    }
+  ],
+  "part_numbers": [
+    "11435504006",
+    "11435504008",
+    "11435504010",
+    "11435504012",
+    "11435504016",
+    "11435504020",
+    "11435504025",
+    "11435504030",
+    "11435504035",
+    "11435504040",
+    "11435504045",
+    "11435504050",
+    "11435504060"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Reference dimensions for DIN 912",
+      "url": "https://eshop.killich.cz/Content/custom/documents/din912.pdf?v=20240418034517"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "11435504006",
+    "11435504008",
+    "11435504010",
+    "11435504012",
+    "11435504016",
+    "11435504020",
+    "11435504025",
+    "11435504030",
+    "11435504035",
+    "11435504040",
+    "11435504045",
+    "11435504050",
+    "11435504060"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-912-imbus-pevnost-8-8-din-912-imbus-zinek"
+      },
+      "rows": [
+        [
+          "11435504006",
+          "M4x6",
+          "Zinc",
+          "8.8",
+          "500",
+          "85.47",
+          "53.42"
+        ],
+        [
+          "11435504008",
+          "M4x8",
+          "Zinc",
+          "8.8",
+          "500",
+          "63.68",
+          "39.80"
+        ],
+        [
+          "11435504010",
+          "M4x10",
+          "Zinc",
+          "8.8",
+          "500",
+          "46.66",
+          "29.17"
+        ],
+        [
+          "11435504012",
+          "M4x12",
+          "Zinc",
+          "8.8",
+          "500",
+          "46.55",
+          "29.09"
+        ],
+        [
+          "11435504016",
+          "M4x16",
+          "Zinc",
+          "8.8",
+          "500",
+          "61.92",
+          "38.70"
+        ],
+        [
+          "11435504020",
+          "M4x20",
+          "Zinc",
+          "8.8",
+          "500",
+          "59.47",
+          "37.17"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-912-imbus-pevnost-8-8-din-912-imbus-zinek?page=2"
+      },
+      "rows": [
+        [
+          "11435504025",
+          "M4x25",
+          "Zinc",
+          "8.8",
+          "500",
+          "86.40",
+          "54.00"
+        ],
+        [
+          "11435504030",
+          "M4x30",
+          "Zinc",
+          "8.8",
+          "500",
+          "94.75",
+          "59.22"
+        ],
+        [
+          "11435504035",
+          "M4x35",
+          "Zinc",
+          "8.8",
+          "500",
+          "121.47",
+          "75.92"
+        ],
+        [
+          "11435504040",
+          "M4x40",
+          "Zinc",
+          "8.8",
+          "500",
+          "87.04",
+          "54.40"
+        ],
+        [
+          "11435504045",
+          "M4x45",
+          "Zinc",
+          "8.8",
+          "500",
+          "141.91",
+          "88.69"
+        ],
+        [
+          "11435504050",
+          "M4x50",
+          "Zinc",
+          "8.8",
+          "500",
+          "181.67",
+          "113.55"
+        ],
+        [
+          "11435504060",
+          "M4x60",
+          "Zinc",
+          "8.8",
+          "500",
+          "215.10",
+          "134.44"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Coarse pitch reference": "0.7 mm",
+    "Designation": "DIN 912",
+    "Finish": "Zinc",
+    "Grade or hardness": "8.8",
+    "Length datum": "Length under head",
+    "Nominal thread size": "M4",
+    "Preview": "Nominal CAD of 11435504010 in a neutral finish",
+    "Price basis": "CZK per piece at the below-pack rate, excluding VAT. Minimum CZK 50 net per line.",
+    "Reference head height": "4 mm",
+    "Reference head od": "7 mm",
+    "Reference hex drive": "3 mm",
+    "Stock sizes (mm)": "M4x6, M4x8, M4x10, M4x12, M4x16, M4x20, M4x25, M4x30, M4x35, M4x40, M4x45, M4x50, M4x60",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-912",
+    "metric",
+    "m4",
+    "socket-head-cap-screws",
+    "shcs"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504006",
+      "price": "0.8547",
+      "region": "eu",
+      "sku": "11435504006",
+      "store_id": "killich",
+      "title": "DIN 912 M4x6 · Zinc · 8.8 · 11435504006",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x6-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504006"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504008",
+      "price": "0.6368",
+      "region": "eu",
+      "sku": "11435504008",
+      "store_id": "killich",
+      "title": "DIN 912 M4x8 · Zinc · 8.8 · 11435504008",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x8-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504008"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504010",
+      "price": "0.4666",
+      "region": "eu",
+      "sku": "11435504010",
+      "store_id": "killich",
+      "title": "DIN 912 M4x10 · Zinc · 8.8 · 11435504010",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x10-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504010"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504012",
+      "price": "0.4655",
+      "region": "eu",
+      "sku": "11435504012",
+      "store_id": "killich",
+      "title": "DIN 912 M4x12 · Zinc · 8.8 · 11435504012",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x12-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504012"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504016",
+      "price": "0.6192",
+      "region": "eu",
+      "sku": "11435504016",
+      "store_id": "killich",
+      "title": "DIN 912 M4x16 · Zinc · 8.8 · 11435504016",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x16-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504016"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504020",
+      "price": "0.5947",
+      "region": "eu",
+      "sku": "11435504020",
+      "store_id": "killich",
+      "title": "DIN 912 M4x20 · Zinc · 8.8 · 11435504020",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x20-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504020"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504025",
+      "price": "0.8640",
+      "region": "eu",
+      "sku": "11435504025",
+      "store_id": "killich",
+      "title": "DIN 912 M4x25 · Zinc · 8.8 · 11435504025",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x25-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504025"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504030",
+      "price": "0.9475",
+      "region": "eu",
+      "sku": "11435504030",
+      "store_id": "killich",
+      "title": "DIN 912 M4x30 · Zinc · 8.8 · 11435504030",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x30-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504030"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504035",
+      "price": "1.2147",
+      "region": "eu",
+      "sku": "11435504035",
+      "store_id": "killich",
+      "title": "DIN 912 M4x35 · Zinc · 8.8 · 11435504035",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x35-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504035"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504040",
+      "price": "0.8704",
+      "region": "eu",
+      "sku": "11435504040",
+      "store_id": "killich",
+      "title": "DIN 912 M4x40 · Zinc · 8.8 · 11435504040",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x40-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504040"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504045",
+      "price": "1.4191",
+      "region": "eu",
+      "sku": "11435504045",
+      "store_id": "killich",
+      "title": "DIN 912 M4x45 · Zinc · 8.8 · 11435504045",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x45-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504045"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504050",
+      "price": "1.8167",
+      "region": "eu",
+      "sku": "11435504050",
+      "store_id": "killich",
+      "title": "DIN 912 M4x50 · Zinc · 8.8 · 11435504050",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x50-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504050"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din912sroub.jpg?v=20250410135704",
+      "part_number": "11435504060",
+      "price": "2.1510",
+      "region": "eu",
+      "sku": "11435504060",
+      "store_id": "killich",
+      "title": "DIN 912 M4x60 · Zinc · 8.8 · 11435504060",
+      "url": "https://eshop.killich.cz/detail/imbus-m4x60-zinek-8-8-valcova-hlava-din-912",
+      "variant_id": "11435504060"
+    }
+  ]
+}

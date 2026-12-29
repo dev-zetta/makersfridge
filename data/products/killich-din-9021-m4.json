@@ -1,0 +1,232 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021",
+      "product_id": "killich-din-9021-m4",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "17262504"
+      ],
+      "blob_path": "data/blobs/sha256/20/2097042440dda653e8949d8cff74e93d7bfec9f1ad82cc73010105d463ae12fc.png",
+      "id": "image-0aaf2d792b5ca91b880a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-9021-m4-reference.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "2097042440dda653e8949d8cff74e93d7bfec9f1ad82cc73010105d463ae12fc",
+      "size": 31047,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/20/2097042440dda653e8949d8cff74e93d7bfec9f1ad82cc73010105d463ae12fc.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/20/2097042440dda653e8949d8cff74e93d7bfec9f1ad82cc73010105d463ae12fc.png"
+    },
+    {
+      "applies_to_skus": [
+        "17262504"
+      ],
+      "blob_path": "data/blobs/sha256/4b/4b4121e1405d361690a1d3178838b59c48e1decae4760ce640eb63d829ad3edc.step",
+      "id": "model-fbbd23014eb9c049fb38",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-9021-m4-17262504.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4b4121e1405d361690a1d3178838b59c48e1decae4760ce640eb63d829ad3edc",
+      "size": 9315,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/4b/4b4121e1405d361690a1d3178838b59c48e1decae4760ce640eb63d829ad3edc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/4b/4b4121e1405d361690a1d3178838b59c48e1decae4760ce640eb63d829ad3edc.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Large OD washer",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Large OD washer for M4 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Modelled at the listed bore, outside diameter and thickness. Edges and manufacturing tolerances are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Large OD washer for M4 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres.\n\nPrices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation.\n\nModelled at the listed bore, outside diameter and thickness. Edges and manufacturing tolerances are omitted.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "killich-din-9021-m4",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "Killich (supplier)",
+  "measurements": [
+    {
+      "applies_to": "17262504",
+      "label": "Bore",
+      "numeric_value": "4.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021"
+      },
+      "raw_value": "4.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "17262504",
+      "label": "OD",
+      "numeric_value": "12.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "17262504",
+      "label": "Thickness",
+      "numeric_value": "1.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 9021 M4 large od washer",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "0.1168",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021"
+    }
+  ],
+  "part_numbers": [
+    "17262504"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Reference dimensions for DIN 9021",
+      "url": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din9021.jpg?v=20250410135702"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "17262504"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-9021-podlozka-pod-nyty"
+      },
+      "rows": [
+        [
+          "17262504",
+          "M4",
+          "Zinc",
+          "—",
+          "2000",
+          "11.68",
+          "7.30"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Designation": "DIN 9021",
+    "Finish": "Zinc",
+    "For nominal thread": "M4",
+    "Grade or hardness": "Unspecified",
+    "Preview": "Nominal CAD of 17262504 in a neutral finish",
+    "Price basis": "CZK per piece at the below-pack rate, excluding VAT. Minimum CZK 50 net per line.",
+    "Reference bore": "4.3 mm",
+    "Reference od": "12 mm",
+    "Reference thickness": "1 mm",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-9021",
+    "metric",
+    "m4",
+    "large-od-washer",
+    "fender-washer"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din9021.jpg?v=20250410135702",
+      "part_number": "17262504",
+      "price": "0.1168",
+      "region": "eu",
+      "sku": "17262504",
+      "store_id": "killich",
+      "title": "DIN 9021 M4 · Zinc · grade unspecified · 17262504",
+      "url": "https://eshop.killich.cz/detail/podlozka-m4-pr-4-3x12x1-zinek-pod-nyty-din-9021",
+      "variant_id": "17262504"
+    }
+  ]
+}

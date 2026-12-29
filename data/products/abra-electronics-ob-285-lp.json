@@ -1,0 +1,233 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html",
+      "product_id": "abra-electronics-ob-285-lp",
+      "region": "ca",
+      "store_id": "abra-electronics",
+      "supplier_id": "abra-electronics"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/38/38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6.png",
+      "id": "image-cf117bb32e3358ba512c",
+      "kind": "image",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "image/png",
+      "original_filename": "abra-electronics-ob-285-lp-view.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "image",
+      "sha256": "38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6",
+      "size": 60936,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/38/38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/38/38d9b0ce6eb6bd624d506d7a9a314bbbf40caa19f9631ffbfe4143e9859abef6.png"
+    },
+    {
+      "applies_to_skus": [
+        "OB-285-LP"
+      ],
+      "blob_path": "data/blobs/sha256/83/8382f43f3cd5e4860af5baf19cc6925f5cec6134130fabeb95388ecfb20531d1.step",
+      "id": "model-8db5a2dab34448695bf6",
+      "kind": "model",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "application/p21",
+      "original_filename": "abra-electronics-ob-285-lp-size-reference.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "component",
+      "sha256": "8382f43f3cd5e4860af5baf19cc6925f5cec6134130fabeb95388ecfb20531d1",
+      "size": 425303,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/83/8382f43f3cd5e4860af5baf19cc6925f5cec6134130fabeb95388ecfb20531d1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/83/8382f43f3cd5e4860af5baf19cc6925f5cec6134130fabeb95388ecfb20531d1.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Rail",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "aluminium-extrusions"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html"
+      }
+    },
+    {
+      "id": "aluminium-extrusions",
+      "label": "Aluminium Extrusions",
+      "path": [
+        "Hardware",
+        "Aluminium Extrusions"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "ABRA Electronics lists this extrusion at 250 mm. Confirm end condition, length tolerance and slot shape before pairing connectors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Canadian seller, prices shown in USD. Indexed seller snapshot. Recheck price, stock and nominal length tolerance. End preparation unconfirmed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured."
+    }
+  ],
+  "description_html": "",
+  "description_text": "ABRA Electronics lists this extrusion at 250 mm. Confirm end condition, length tolerance and slot shape before pairing connectors.\n\nCanadian seller, prices shown in USD. Indexed seller snapshot. Recheck price, stock and nominal length tolerance. End preparation unconfirmed.\n\nThe STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "abra-electronics-ob-285-lp",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "OpenBuilds",
+  "measurements": [
+    {
+      "applies_to": "OB-285-LP",
+      "label": "Section width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OB-285-LP",
+      "label": "Section height",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OB-285-LP",
+      "label": "Stock length",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "OpenBuilds V-Slot 20x40 × 250 mm rail · silver anodized · OB-285-LP",
+  "offers": [
+    {
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "11.78",
+      "region": "ca",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "abra-electronics",
+      "url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html"
+    }
+  ],
+  "part_numbers": [
+    "OB-285-LP"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Original STEP Parts Library 1.5 geometry",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2020x40x500%20Linear%20Rail.step"
+    },
+    {
+      "kind": "documentation",
+      "title": "OpenBuilds attribution and mirror notice",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt"
+    },
+    {
+      "kind": "documentation",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "other",
+      "title": "Seller listing and product photos",
+      "url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "OB-285-LP"
+  ],
+  "source_tables": [],
+  "specifications": {
+    "CAD rights": "This design incorporates OpenBuilds, LLC design work(s) shared Open Source under the CC BY-SA 4.0 License. STEP Parts Library 1.5 by Rob Stehlik, mirror by mirage335. Reference and derived view under CC BY-SA 4.0.",
+    "CAD source": "New length extruded from the original 500 mm end section.",
+    "Finish": "silver anodized",
+    "Indexed offer": "11.78 USD · listed available",
+    "Library part": "V-Slot 20x40x500 Linear Rail.step",
+    "Nominal length": "250 mm",
+    "Nominal section": "20x40 mm",
+    "Preview": "Shortened section view in neutral finish. STEP retains nominal length.",
+    "Quantity": "1 finished length",
+    "STEP extent (XYZ)": "20 × 40 × 250 mm",
+    "Seller brand": "OpenBuilds",
+    "Seller code": "OB-285-LP",
+    "Source quality": "Older indexed listing reviewed 29 December 2026. Recheck price, availability and delivery.",
+    "Stock size": "20x40x250 mm",
+    "Supplier": "ABRA Electronics"
+  },
+  "supplier_id": "abra-electronics",
+  "tags": [
+    "v-slot",
+    "20x40",
+    "2040",
+    "250mm",
+    "aluminum-extrusion",
+    "aluminium-extrusion",
+    "linear-rail",
+    "openbuilds"
+  ],
+  "variants": [
+    {
+      "currency": "USD",
+      "part_number": "OB-285-LP",
+      "price": "11.78",
+      "region": "ca",
+      "sku": "OB-285-LP",
+      "store_id": "abra-electronics",
+      "title": "OpenBuilds V-Slot 20x40 × 250 mm rail · silver anodized · OB-285-LP",
+      "url": "https://abra-electronics.com/3d-printers-en/frame-and-extrusions/2040/v-slot-silver/ob-195-lp-v-slot-20x40-linear-rail-1000mm-long-clone.html",
+      "variant_id": "OB-285-LP"
+    }
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "killich-din-7991-m10",
+      "product_id": "killich-din-7991-m10",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "79915510025"
+      ],
+      "blob_path": "data/blobs/sha256/f6/f6209f4beca15890c3ecd953927127ad17765384e7ec316d8ee3254106e41939.png",
+      "id": "image-bf72b7a7227ddb40cc81",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-7991-m10-reference.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f6209f4beca15890c3ecd953927127ad17765384e7ec316d8ee3254106e41939",
+      "size": 40630,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/f6/f6209f4beca15890c3ecd953927127ad17765384e7ec316d8ee3254106e41939.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/f6/f6209f4beca15890c3ecd953927127ad17765384e7ec316d8ee3254106e41939.png"
+    },
+    {
+      "applies_to_skus": [
+        "79915510016"
+      ],
+      "blob_path": "data/blobs/sha256/4c/4c4e00afd4fa117994aadad711b61bb876b443e65204ca62658d581d4d6b1230.step",
+      "id": "model-6a4624f76aa86896b1f4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x16-79915510016.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4c4e00afd4fa117994aadad711b61bb876b443e65204ca62658d581d4d6b1230",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/4c/4c4e00afd4fa117994aadad711b61bb876b443e65204ca62658d581d4d6b1230.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/4c/4c4e00afd4fa117994aadad711b61bb876b443e65204ca62658d581d4d6b1230.step"
+    },
+    {
+      "applies_to_skus": [
+        "79915510020"
+      ],
+      "blob_path": "data/blobs/sha256/05/05802bdbc173aaf7801b3959dae9dc10a0e09498b83b0b182131672ba45d45db.step",
+      "id": "model-998c7d9104376932696a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x20-79915510020.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "05802bdbc173aaf7801b3959dae9dc10a0e09498b83b0b182131672ba45d45db",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/05/05802bdbc173aaf7801b3959dae9dc10a0e09498b83b0b182131672ba45d45db.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/05/05802bdbc173aaf7801b3959dae9dc10a0e09498b83b0b182131672ba45d45db.step"
+    },
+    {
+      "applies_to_skus": [
+        "79915510025"
+      ],
+      "blob_path": "data/blobs/sha256/3c/3c708f1fe47edfe311f7886c907864d97b9fe1e458ed84ebd2259a924da046b2.step",
+      "id": "model-6db2b393e2204f6ddeeb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x25-79915510025.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3c708f1fe47edfe311f7886c907864d97b9fe1e458ed84ebd2259a924da046b2",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/3c/3c708f1fe47edfe311f7886c907864d97b9fe1e458ed84ebd2259a924da046b2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/3c/3c708f1fe47edfe311f7886c907864d97b9fe1e458ed84ebd2259a924da046b2.step"
+    },
+    {
+      "applies_to_skus": [
+        "79917510030"
+      ],
+      "blob_path": "data/blobs/sha256/03/032e9ff86123a82d873693499fd50b5d66478910df2031d4f9b178ce967ac81f.step",
+      "id": "model-9792258c9aa5aae8c33c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x30-79917510030.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "032e9ff86123a82d873693499fd50b5d66478910df2031d4f9b178ce967ac81f",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/03/032e9ff86123a82d873693499fd50b5d66478910df2031d4f9b178ce967ac81f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/03/032e9ff86123a82d873693499fd50b5d66478910df2031d4f9b178ce967ac81f.step"
+    },
+    {
+      "applies_to_skus": [
+        "79917510035"
+      ],
+      "blob_path": "data/blobs/sha256/58/584e6187b89b99cdd5f970193ec0a2599346548fa1a8afa82299ea2d540e7136.step",
+      "id": "model-3c31243f7fba70d469a3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x35-79917510035.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "584e6187b89b99cdd5f970193ec0a2599346548fa1a8afa82299ea2d540e7136",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/58/584e6187b89b99cdd5f970193ec0a2599346548fa1a8afa82299ea2d540e7136.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/58/584e6187b89b99cdd5f970193ec0a2599346548fa1a8afa82299ea2d540e7136.step"
+    },
+    {
+      "applies_to_skus": [
+        "79915510040"
+      ],
+      "blob_path": "data/blobs/sha256/9d/9d0ea575c40219d2663aa20911f7b8abbd68e309bbc6eac7b7dfc825a18d9bd2.step",
+      "id": "model-59baef119c1d4266bea8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x40-79915510040.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9d0ea575c40219d2663aa20911f7b8abbd68e309bbc6eac7b7dfc825a18d9bd2",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/9d/9d0ea575c40219d2663aa20911f7b8abbd68e309bbc6eac7b7dfc825a18d9bd2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/9d/9d0ea575c40219d2663aa20911f7b8abbd68e309bbc6eac7b7dfc825a18d9bd2.step"
+    },
+    {
+      "applies_to_skus": [
+        "79917510045"
+      ],
+      "blob_path": "data/blobs/sha256/85/859d41a30ee0a95cc97f50aca3aafe57a8772c045dda0f840ff08092e7119db3.step",
+      "id": "model-76780da44b6d20e44df0",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x45-79917510045.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "859d41a30ee0a95cc97f50aca3aafe57a8772c045dda0f840ff08092e7119db3",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/85/859d41a30ee0a95cc97f50aca3aafe57a8772c045dda0f840ff08092e7119db3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/85/859d41a30ee0a95cc97f50aca3aafe57a8772c045dda0f840ff08092e7119db3.step"
+    },
+    {
+      "applies_to_skus": [
+        "79915510050"
+      ],
+      "blob_path": "data/blobs/sha256/11/11f5690780427034a8aa1b280741272ae70ee41a44586fce25549944620ec996.step",
+      "id": "model-d064fe4e6a70a650c24c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x50-79915510050.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "11f5690780427034a8aa1b280741272ae70ee41a44586fce25549944620ec996",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/11/11f5690780427034a8aa1b280741272ae70ee41a44586fce25549944620ec996.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/11/11f5690780427034a8aa1b280741272ae70ee41a44586fce25549944620ec996.step"
+    },
+    {
+      "applies_to_skus": [
+        "79917510060"
+      ],
+      "blob_path": "data/blobs/sha256/fa/fa5c0f2bf9b64cfd90b8b3d2e4f8772d0bf45437822c1b86e6fbb11b24df8a9c.step",
+      "id": "model-4f2a7680993f1696be5e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x60-79917510060.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fa5c0f2bf9b64cfd90b8b3d2e4f8772d0bf45437822c1b86e6fbb11b24df8a9c",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/fa/fa5c0f2bf9b64cfd90b8b3d2e4f8772d0bf45437822c1b86e6fbb11b24df8a9c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/fa/fa5c0f2bf9b64cfd90b8b3d2e4f8772d0bf45437822c1b86e6fbb11b24df8a9c.step"
+    },
+    {
+      "applies_to_skus": [
+        "79917510070"
+      ],
+      "blob_path": "data/blobs/sha256/00/00a8d2673fbc28b2333fcd280e7ae03a009e3dc00187b9bba5b23fb495edf256.step",
+      "id": "model-d4eb31284b0a3502ce4f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x70-79917510070.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "00a8d2673fbc28b2333fcd280e7ae03a009e3dc00187b9bba5b23fb495edf256",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/00/00a8d2673fbc28b2333fcd280e7ae03a009e3dc00187b9bba5b23fb495edf256.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/00/00a8d2673fbc28b2333fcd280e7ae03a009e3dc00187b9bba5b23fb495edf256.step"
+    },
+    {
+      "applies_to_skus": [
+        "79917510080"
+      ],
+      "blob_path": "data/blobs/sha256/5b/5bc6b20af42d5d8feebeb1970f703be938e06f25f2592ce0e9ee93d1cb20f593.step",
+      "id": "model-322ba09be5d3c5fe81d4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x80-79917510080.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5bc6b20af42d5d8feebeb1970f703be938e06f25f2592ce0e9ee93d1cb20f593",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/5b/5bc6b20af42d5d8feebeb1970f703be938e06f25f2592ce0e9ee93d1cb20f593.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/5b/5bc6b20af42d5d8feebeb1970f703be938e06f25f2592ce0e9ee93d1cb20f593.step"
+    },
+    {
+      "applies_to_skus": [
+        "79917510100"
+      ],
+      "blob_path": "data/blobs/sha256/2a/2a83686cf74ed5f4a34b6fe0298c5f19423e0e4941737b1cda2520c699eb2d76.step",
+      "id": "model-9ae7d0c3d7af97fec083",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-7991-m10x100-79917510100.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2a83686cf74ed5f4a34b6fe0298c5f19423e0e4941737b1cda2520c699eb2d76",
+      "size": 33507,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/2a/2a83686cf74ed5f4a34b6fe0298c5f19423e0e4941737b1cda2520c699eb2d76.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/2a/2a83686cf74ed5f4a34b6fe0298c5f19423e0e4941737b1cda2520c699eb2d76.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Countersunk socket screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-7991-imbus-zapustna-hlava-din-7991-imbus-zinek?page=2"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Countersunk socket screws for M10 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Length includes the head. Some listings also cite ISO 10642. The model uses the supplier DIN 7991 head dimensions. Check the actual countersink."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Countersunk socket screws for M10 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres.\n\nLength includes the head. Some listings also cite ISO 10642. The model uses the supplier DIN 7991 head dimensions. Check the actual countersink.\n\nPrices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation.\n\nReference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "killich-din-7991-m10",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "Killich (supplier)",
+  "measurements": [
+    {
+      "applies_to": "79915510016",
+      "label": "Overall length including head",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x16-zinek-8-8-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79915510020",
+      "label": "Overall length including head",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x20-zinek-8-8-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79915510025",
+      "label": "Overall length including head",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x25-zinek-8-8-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79917510030",
+      "label": "Overall length including head",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x30-zinek-10-9-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79917510035",
+      "label": "Overall length including head",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x35-zinek-10-9-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79915510040",
+      "label": "Overall length including head",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x40-zinek-8-8-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79917510045",
+      "label": "Overall length including head",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x45-zinek-10-9-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79915510050",
+      "label": "Overall length including head",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x50-zinek-8-8-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79917510060",
+      "label": "Overall length including head",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x60-zinek-10-9-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79917510070",
+      "label": "Overall length including head",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x70-zinek-10-9-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79917510080",
+      "label": "Overall length including head",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x80-zinek-10-9-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79917510100",
+      "label": "Overall length including head",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m10x100-zinek-10-9-zapustna-hlava-din-7991-iso-10642"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 7991 M10 countersunk socket screws",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-7991-imbus-zapustna-hlava-din-7991-imbus-zinek?page=2"
+    }
+  ],
+  "part_numbers": [
+    "79915510016",
+    "79915510020",
+    "79915510025",
+    "79917510030",
+    "79917510035",
+    "79915510040",
+    "79917510045",
+    "79915510050",
+    "79917510060",
+    "79917510070",
+    "79917510080",
+    "79917510100"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Reference dimensions for DIN 7991",
+      "url": "https://eshop.killich.cz/Content/custom/documents/din7991.pdf"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "79915510016",
+    "79915510020",
+    "79915510025",
+    "79917510030",
+    "79917510035",
+    "79915510040",
+    "79917510045",
+    "79915510050",
+    "79917510060",
+    "79917510070",
+    "79917510080",
+    "79917510100"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-7991-imbus-zapustna-hlava-din-7991-imbus-zinek?page=2"
+      },
+      "rows": [
+        [
+          "79915510016",
+          "M10x16",
+          "Zinc",
+          "8.8",
+          "200",
+          "286.53",
+          "179.08"
+        ],
+        [
+          "79915510020",
+          "M10x20",
+          "Zinc",
+          "8.8",
+          "200",
+          "309.19",
+          "193.25"
+        ],
+        [
+          "79915510025",
+          "M10x25",
+          "Zinc",
+          "8.8",
+          "200",
+          "382.24",
+          "238.90"
+        ],
+        [
+          "79915510040",
+          "M10x40",
+          "Zinc",
+          "8.8",
+          "100",
+          "484.48",
+          "302.80"
+        ],
+        [
+          "79915510050",
+          "M10x50",
+          "Zinc",
+          "8.8",
+          "100",
+          "762.99",
+          "476.87"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-7991-imbus-zapustna-hlava-din-7991-imbus-zinek?page=5"
+      },
+      "rows": [
+        [
+          "79917510030",
+          "M10x30",
+          "Zinc",
+          "10.9",
+          "200",
+          "377.28",
+          "235.80"
+        ],
+        [
+          "79917510035",
+          "M10x35",
+          "Zinc",
+          "10.9",
+          "100",
+          "520.57",
+          "325.36"
+        ],
+        [
+          "79917510045",
+          "M10x45",
+          "Zinc",
+          "10.9",
+          "100",
+          "635.52",
+          "397.20"
+        ],
+        [
+          "79917510060",
+          "M10x60",
+          "Zinc",
+          "10.9",
+          "100",
+          "716.05",
+          "447.53"
+        ],
+        [
+          "79917510070",
+          "M10x70",
+          "Zinc",
+          "10.9",
+          "100",
+          "880.80",
+          "550.50"
+        ],
+        [
+          "79917510080",
+          "M10x80",
+          "Zinc",
+          "10.9",
+          "100",
+          "1028.21",
+          "642.64"
+        ],
+        [
+          "79917510100",
+          "M10x100",
+          "Zinc",
+          "10.9",
+          "100",
+          "1169.58",
+          "730.98"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Coarse pitch reference": "1.5 mm",
+    "Designation": "DIN 7991",
+    "Finish": "Zinc",
+    "Grade or hardness": "10.9, 8.8",
+    "Length datum": "Overall length including head",
+    "Nominal thread size": "M10",
+    "Preview": "Nominal CAD of 79915510025 in a neutral finish",
+    "Price basis": "CZK per piece at the below-pack rate, excluding VAT. Minimum CZK 50 net per line.",
+    "Reference head height": "5.5 mm",
+    "Reference head od": "20 mm",
+    "Reference hex drive": "6 mm",
+    "Stock sizes (mm)": "M10x16, M10x20, M10x25, M10x30, M10x35, M10x40, M10x45, M10x50, M10x60, M10x70, M10x80, M10x100",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-7991",
+    "metric",
+    "m10",
+    "countersunk-socket-screws",
+    "fhcs"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79915510016",
+      "price": "2.8653",
+      "region": "eu",
+      "sku": "79915510016",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x16 · Zinc · 8.8 · 79915510016",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x16-zinek-8-8-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79915510016"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79915510020",
+      "price": "3.0919",
+      "region": "eu",
+      "sku": "79915510020",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x20 · Zinc · 8.8 · 79915510020",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x20-zinek-8-8-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79915510020"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79915510025",
+      "price": "3.8224",
+      "region": "eu",
+      "sku": "79915510025",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x25 · Zinc · 8.8 · 79915510025",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x25-zinek-8-8-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79915510025"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79917510030",
+      "price": "3.7728",
+      "region": "eu",
+      "sku": "79917510030",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x30 · Zinc · 10.9 · 79917510030",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x30-zinek-10-9-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79917510030"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79917510035",
+      "price": "5.2057",
+      "region": "eu",
+      "sku": "79917510035",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x35 · Zinc · 10.9 · 79917510035",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x35-zinek-10-9-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79917510035"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79915510040",
+      "price": "4.8448",
+      "region": "eu",
+      "sku": "79915510040",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x40 · Zinc · 8.8 · 79915510040",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x40-zinek-8-8-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79915510040"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79917510045",
+      "price": "6.3552",
+      "region": "eu",
+      "sku": "79917510045",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x45 · Zinc · 10.9 · 79917510045",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x45-zinek-10-9-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79917510045"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79915510050",
+      "price": "7.6299",
+      "region": "eu",
+      "sku": "79915510050",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x50 · Zinc · 8.8 · 79915510050",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x50-zinek-8-8-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79915510050"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79917510060",
+      "price": "7.1605",
+      "region": "eu",
+      "sku": "79917510060",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x60 · Zinc · 10.9 · 79917510060",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x60-zinek-10-9-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79917510060"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79917510070",
+      "price": "8.8080",
+      "region": "eu",
+      "sku": "79917510070",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x70 · Zinc · 10.9 · 79917510070",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x70-zinek-10-9-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79917510070"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79917510080",
+      "price": "10.2821",
+      "region": "eu",
+      "sku": "79917510080",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x80 · Zinc · 10.9 · 79917510080",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x80-zinek-10-9-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79917510080"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7991.jpg?v=20260604021002",
+      "part_number": "79917510100",
+      "price": "11.6958",
+      "region": "eu",
+      "sku": "79917510100",
+      "store_id": "killich",
+      "title": "DIN 7991 M10x100 · Zinc · 10.9 · 79917510100",
+      "url": "https://eshop.killich.cz/detail/imbus-m10x100-zinek-10-9-zapustna-hlava-din-7991-iso-10642",
+      "variant_id": "79917510100"
+    }
+  ]
+}

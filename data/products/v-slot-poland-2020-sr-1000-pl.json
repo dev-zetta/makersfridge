@@ -1,0 +1,233 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/v-slot-2020-1000mm",
+      "product_id": "v-slot-poland-2020-sr-1000-pl",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/1c/1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58.png",
+      "id": "image-a2f3bf4f586234555656",
+      "kind": "image",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-2020-sr-1000-pl-view.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "image",
+      "sha256": "1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58",
+      "size": 56483,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/1c/1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/1c/1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58.png"
+    },
+    {
+      "applies_to_skus": [
+        "2020-SR-1000-PL"
+      ],
+      "blob_path": "data/blobs/sha256/66/660e71cf8e7329af3fb7d2407803f5acfc205ac8a56ace22083fffa8e6003476.step",
+      "id": "model-8435ac7fa64afcdd075d",
+      "kind": "model",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-2020-sr-1000-pl-size-reference.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "component",
+      "sha256": "660e71cf8e7329af3fb7d2407803f5acfc205ac8a56ace22083fffa8e6003476",
+      "size": 171375,
+      "source_commit": "48a8a2bf44ef9818edc2f070c848417938816002",
+      "source_path": "_ref/OpenBuilds_STEP/orig/STEP Parts Library 1.5/1 - Linear Rail/V-Slot 20x20x1000 Linear Rail.step",
+      "source_repository": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP",
+      "source_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2020x20x1000%20Linear%20Rail.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Rail",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "aluminium-extrusions"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/v-slot-2020-1000mm"
+      }
+    },
+    {
+      "id": "aluminium-extrusions",
+      "label": "Aluminium Extrusions",
+      "path": [
+        "Hardware",
+        "Aluminium Extrusions"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/v-slot-2020-1000mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "V-Slot Poland lists this extrusion at 1000 mm. Confirm end condition, length tolerance and slot shape before pairing connectors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Seller identifies the brand as V-Slot. Check the extrusion cross-section before substituting for OpenBuilds. Gross price per rail, excluding shipping. Nominal stock length. End preparation and length tolerance unconfirmed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured."
+    }
+  ],
+  "description_html": "",
+  "description_text": "V-Slot Poland lists this extrusion at 1000 mm. Confirm end condition, length tolerance and slot shape before pairing connectors.\n\nSeller identifies the brand as V-Slot. Check the extrusion cross-section before substituting for OpenBuilds. Gross price per rail, excluding shipping. Nominal stock length. End preparation and length tolerance unconfirmed.\n\nThe STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured.",
+  "first_seen": "2026-12-29T22:17:25Z",
+  "id": "v-slot-poland-2020-sr-1000-pl",
+  "last_seen": "2026-12-29T22:17:25Z",
+  "manufacturer": "V-Slot",
+  "measurements": [
+    {
+      "applies_to": "2020-SR-1000-PL",
+      "label": "Section width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/v-slot-2020-1000mm"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "2020-SR-1000-PL",
+      "label": "Section height",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/v-slot-2020-1000mm"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "2020-SR-1000-PL",
+      "label": "Stock length",
+      "numeric_value": "1000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/v-slot-2020-1000mm"
+      },
+      "raw_value": "1000 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "V-Slot 20x20 × 1000 mm rail · silver anodized · 2020-SR-1000-PL",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "8.58",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:17:25Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/v-slot-2020-1000mm"
+    }
+  ],
+  "part_numbers": [
+    "2020-SR-1000-PL"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Original STEP Parts Library 1.5 geometry",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2020x20x1000%20Linear%20Rail.step"
+    },
+    {
+      "kind": "documentation",
+      "title": "OpenBuilds attribution and mirror notice",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt"
+    },
+    {
+      "kind": "documentation",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_15839_500_500/100.png"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "2020-SR-1000-PL"
+  ],
+  "source_tables": [],
+  "specifications": {
+    "CAD rights": "This design incorporates OpenBuilds, LLC design work(s) shared Open Source under the CC BY-SA 4.0 License. STEP Parts Library 1.5 by Rob Stehlik, mirror by mirage335. Reference and derived view under CC BY-SA 4.0.",
+    "CAD source": "Unmodified legacy OpenBuilds library solid.",
+    "Finish": "silver anodized",
+    "Library part": "V-Slot 20x20x1000 Linear Rail.step",
+    "Nominal length": "1000 mm",
+    "Nominal section": "20x20 mm",
+    "Preview": "Shortened section view in neutral finish. STEP retains nominal length.",
+    "Quantity": "1 finished length",
+    "STEP extent (XYZ)": "20 × 20 × 1000 mm",
+    "Seller brand": "V-Slot",
+    "Seller code": "2020-SR-1000-PL",
+    "Stock size": "20x20x1000 mm",
+    "Supplier": "V-Slot Poland"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "v-slot",
+    "20x20",
+    "2020",
+    "1000mm",
+    "aluminum-extrusion",
+    "aluminium-extrusion",
+    "linear-rail"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_15839_500_500/100.png",
+      "part_number": "2020-SR-1000-PL",
+      "price": "8.58",
+      "region": "eu",
+      "sku": "2020-SR-1000-PL",
+      "store_id": "v-slot-poland",
+      "title": "V-Slot 20x20 × 1000 mm rail · silver anodized · 2020-SR-1000-PL",
+      "url": "https://vslot-poland.com/v-slot-2020-1000mm",
+      "variant_id": "2020-SR-1000-PL"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a",
+      "product_id": "killich-din-125a-m8",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "17022508"
+      ],
+      "blob_path": "data/blobs/sha256/77/772cd3dde4b94f2a16bbe0f0bb3bb5d9f2984e710fc335447af005a067a7e5ed.png",
+      "id": "image-d7eab71e0036403f0c01",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-125a-m8-reference.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "772cd3dde4b94f2a16bbe0f0bb3bb5d9f2984e710fc335447af005a067a7e5ed",
+      "size": 34817,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/77/772cd3dde4b94f2a16bbe0f0bb3bb5d9f2984e710fc335447af005a067a7e5ed.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/77/772cd3dde4b94f2a16bbe0f0bb3bb5d9f2984e710fc335447af005a067a7e5ed.png"
+    },
+    {
+      "applies_to_skus": [
+        "17022508"
+      ],
+      "blob_path": "data/blobs/sha256/23/2331643cbae1375c1b40b513816e6963640f7e3e619316d5c14dea4c2e973a39.step",
+      "id": "model-eee95ec029ca9c5edf1a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-125a-m8-17022508.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2331643cbae1375c1b40b513816e6963640f7e3e619316d5c14dea4c2e973a39",
+      "size": 9312,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/23/2331643cbae1375c1b40b513816e6963640f7e3e619316d5c14dea4c2e973a39.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/23/2331643cbae1375c1b40b513816e6963640f7e3e619316d5c14dea4c2e973a39.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Flat washer",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Flat washer for M8 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Modelled at the listed bore, outside diameter and thickness. Edges and manufacturing tolerances are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Flat washer for M8 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres.\n\nPrices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation.\n\nModelled at the listed bore, outside diameter and thickness. Edges and manufacturing tolerances are omitted.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "killich-din-125a-m8",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "Killich (supplier)",
+  "measurements": [
+    {
+      "applies_to": "17022508",
+      "label": "Bore",
+      "numeric_value": "8.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a"
+      },
+      "raw_value": "8.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "17022508",
+      "label": "OD",
+      "numeric_value": "16.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "17022508",
+      "label": "Thickness",
+      "numeric_value": "1.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a"
+      },
+      "raw_value": "1.6 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 125A M8 flat washer",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "0.1952",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a"
+    }
+  ],
+  "part_numbers": [
+    "17022508"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Reference dimensions for DIN 125A",
+      "url": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din125.jpg?v=20250410135607"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "17022508"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-125-podlozka-plocha-din-125-podlozka-plocha-zinek"
+      },
+      "rows": [
+        [
+          "17022508",
+          "M8",
+          "Zinc",
+          "140 HV",
+          "1000",
+          "19.52",
+          "12.20"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Designation": "DIN 125A",
+    "Finish": "Zinc",
+    "For nominal thread": "M8",
+    "Grade or hardness": "140 HV",
+    "Preview": "Nominal CAD of 17022508 in a neutral finish",
+    "Price basis": "CZK per piece at the below-pack rate, excluding VAT. Minimum CZK 50 net per line.",
+    "Reference bore": "8.4 mm",
+    "Reference od": "16 mm",
+    "Reference thickness": "1.6 mm",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-125a",
+    "metric",
+    "m8",
+    "flat-washer",
+    "washer"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din125.jpg?v=20250410135607",
+      "part_number": "17022508",
+      "price": "0.1952",
+      "region": "eu",
+      "sku": "17022508",
+      "store_id": "killich",
+      "title": "DIN 125A M8 · Zinc · 140 HV · 17022508",
+      "url": "https://eshop.killich.cz/detail/podlozka-m8-pr-8-4x16x1-6-140hv-zinek-plocha-din-125a",
+      "variant_id": "17022508"
+    }
+  ]
+}

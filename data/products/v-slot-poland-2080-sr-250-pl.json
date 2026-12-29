@@ -1,0 +1,234 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm",
+      "product_id": "v-slot-poland-2080-sr-250-pl",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/c8/c896658c45ac9e40376c6e662bc9cc3f4f046025e3697745eba19eb151cdf59b.png",
+      "id": "image-411f5426742d8c043561",
+      "kind": "image",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-2080-sr-250-pl-view.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "image",
+      "sha256": "c896658c45ac9e40376c6e662bc9cc3f4f046025e3697745eba19eb151cdf59b",
+      "size": 64094,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/c8/c896658c45ac9e40376c6e662bc9cc3f4f046025e3697745eba19eb151cdf59b.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/c8/c896658c45ac9e40376c6e662bc9cc3f4f046025e3697745eba19eb151cdf59b.png"
+    },
+    {
+      "applies_to_skus": [
+        "2080-SR-250-PL"
+      ],
+      "blob_path": "data/blobs/sha256/3c/3c95377465c4c4980bfb6fc896046e4a50d4c62dc43c2e921cdd61c5c950592f.step",
+      "id": "model-7ee08b2173600d2a2bfa",
+      "kind": "model",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-2080-sr-250-pl-size-reference.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "component",
+      "sha256": "3c95377465c4c4980bfb6fc896046e4a50d4c62dc43c2e921cdd61c5c950592f",
+      "size": 766648,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/3c/3c95377465c4c4980bfb6fc896046e4a50d4c62dc43c2e921cdd61c5c950592f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/3c/3c95377465c4c4980bfb6fc896046e4a50d4c62dc43c2e921cdd61c5c950592f.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Rail",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "aluminium-extrusions"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm"
+      }
+    },
+    {
+      "id": "aluminium-extrusions",
+      "label": "Aluminium Extrusions",
+      "path": [
+        "Hardware",
+        "Aluminium Extrusions"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "V-Slot Poland lists this extrusion at 250 mm. Confirm end condition, length tolerance and slot shape before pairing connectors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gross price per rail, excluding shipping. Nominal stock length. End preparation and length tolerance unconfirmed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured."
+    }
+  ],
+  "description_html": "",
+  "description_text": "V-Slot Poland lists this extrusion at 250 mm. Confirm end condition, length tolerance and slot shape before pairing connectors.\n\nGross price per rail, excluding shipping. Nominal stock length. End preparation and length tolerance unconfirmed.\n\nThe STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured.",
+  "first_seen": "2026-12-29T22:17:58Z",
+  "id": "v-slot-poland-2080-sr-250-pl",
+  "last_seen": "2026-12-29T22:17:58Z",
+  "manufacturer": "OpenBuilds",
+  "measurements": [
+    {
+      "applies_to": "2080-SR-250-PL",
+      "label": "Section width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "2080-SR-250-PL",
+      "label": "Section height",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "2080-SR-250-PL",
+      "label": "Stock length",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "OpenBuilds V-Slot 20x80 × 250 mm rail · silver anodized · 2080-SR-250-PL",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "5.96",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:17:58Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm"
+    }
+  ],
+  "part_numbers": [
+    "2080-SR-250-PL"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Original STEP Parts Library 1.5 geometry",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2020x80x500%20Linear%20Rail.step"
+    },
+    {
+      "kind": "documentation",
+      "title": "OpenBuilds attribution and mirror notice",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt"
+    },
+    {
+      "kind": "documentation",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_22301_500_500/V-SLOT-2080---Srebrny-Anodowany-250mm.png"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "2080-SR-250-PL"
+  ],
+  "source_tables": [],
+  "specifications": {
+    "CAD rights": "This design incorporates OpenBuilds, LLC design work(s) shared Open Source under the CC BY-SA 4.0 License. STEP Parts Library 1.5 by Rob Stehlik, mirror by mirage335. Reference and derived view under CC BY-SA 4.0.",
+    "CAD source": "New length extruded from the original 500 mm end section.",
+    "Finish": "silver anodized",
+    "Library part": "V-Slot 20x80x500 Linear Rail.step",
+    "Nominal length": "250 mm",
+    "Nominal section": "20x80 mm",
+    "Preview": "Shortened section view in neutral finish. STEP retains nominal length.",
+    "Quantity": "1 finished length",
+    "STEP extent (XYZ)": "20 × 80 × 250 mm",
+    "Seller brand": "OpenBuilds",
+    "Seller code": "2080-SR-250-PL",
+    "Stock size": "20x80x250 mm",
+    "Supplier": "V-Slot Poland"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "v-slot",
+    "20x80",
+    "2080",
+    "250mm",
+    "aluminum-extrusion",
+    "aluminium-extrusion",
+    "linear-rail",
+    "openbuilds"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_22301_500_500/V-SLOT-2080---Srebrny-Anodowany-250mm.png",
+      "part_number": "2080-SR-250-PL",
+      "price": "5.96",
+      "region": "eu",
+      "sku": "2080-SR-250-PL",
+      "store_id": "v-slot-poland",
+      "title": "OpenBuilds V-Slot 20x80 × 250 mm rail · silver anodized · 2080-SR-250-PL",
+      "url": "https://vslot-poland.com/aluminium-profile-2080-anodized-silver-250mm",
+      "variant_id": "2080-SR-250-PL"
+    }
+  ]
+}
