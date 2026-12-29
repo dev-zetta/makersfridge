@@ -1,0 +1,983 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "killich-din-933-m6",
+      "product_id": "killich-din-933-m6",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "11035506016"
+      ],
+      "blob_path": "data/blobs/sha256/8d/8d2fbeba868d554682e7fca04d62327046da2890d37214ddc8079ba2bdd25894.png",
+      "id": "image-8fc6324dcf398c921730",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-933-m6-reference.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "8d2fbeba868d554682e7fca04d62327046da2890d37214ddc8079ba2bdd25894",
+      "size": 36635,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/8d/8d2fbeba868d554682e7fca04d62327046da2890d37214ddc8079ba2bdd25894.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/8d/8d2fbeba868d554682e7fca04d62327046da2890d37214ddc8079ba2bdd25894.png"
+    },
+    {
+      "applies_to_skus": [
+        "11035506008"
+      ],
+      "blob_path": "data/blobs/sha256/3d/3d6316bbb8a38754d7ccd57534380f81907d579cb708c860fc8fc0be8b5e3583.step",
+      "id": "model-c93e03e831c444f2278d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x8-11035506008.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3d6316bbb8a38754d7ccd57534380f81907d579cb708c860fc8fc0be8b5e3583",
+      "size": 27356,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/3d/3d6316bbb8a38754d7ccd57534380f81907d579cb708c860fc8fc0be8b5e3583.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/3d/3d6316bbb8a38754d7ccd57534380f81907d579cb708c860fc8fc0be8b5e3583.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506010"
+      ],
+      "blob_path": "data/blobs/sha256/ad/adea55e7d3af799ce7eb35aa1571e3ceb4e7e5f40a4d2249e41093883a9fb04f.step",
+      "id": "model-c56db8adfbf77f94f332",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x10-11035506010.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "adea55e7d3af799ce7eb35aa1571e3ceb4e7e5f40a4d2249e41093883a9fb04f",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/ad/adea55e7d3af799ce7eb35aa1571e3ceb4e7e5f40a4d2249e41093883a9fb04f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/ad/adea55e7d3af799ce7eb35aa1571e3ceb4e7e5f40a4d2249e41093883a9fb04f.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506012"
+      ],
+      "blob_path": "data/blobs/sha256/e7/e76d5b6b64136663c2bccc5a2ef80a548fb43a968bcde3ff58457a990de4308a.step",
+      "id": "model-057db2e4da6cb0600754",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x12-11035506012.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e76d5b6b64136663c2bccc5a2ef80a548fb43a968bcde3ff58457a990de4308a",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/e7/e76d5b6b64136663c2bccc5a2ef80a548fb43a968bcde3ff58457a990de4308a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/e7/e76d5b6b64136663c2bccc5a2ef80a548fb43a968bcde3ff58457a990de4308a.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506016"
+      ],
+      "blob_path": "data/blobs/sha256/78/78ae13ce366c9b0785421cffe51bd3e7de79000c5ee487f09f1fb43da247b1ce.step",
+      "id": "model-409851608276cce9ea9b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x16-11035506016.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "78ae13ce366c9b0785421cffe51bd3e7de79000c5ee487f09f1fb43da247b1ce",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/78/78ae13ce366c9b0785421cffe51bd3e7de79000c5ee487f09f1fb43da247b1ce.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/78/78ae13ce366c9b0785421cffe51bd3e7de79000c5ee487f09f1fb43da247b1ce.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506020"
+      ],
+      "blob_path": "data/blobs/sha256/b7/b7ac89784488086d6f7e18c1555712567885dc693e21905c00004332dcb79006.step",
+      "id": "model-81f3c89c7d0292d69885",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x20-11035506020.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b7ac89784488086d6f7e18c1555712567885dc693e21905c00004332dcb79006",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/b7/b7ac89784488086d6f7e18c1555712567885dc693e21905c00004332dcb79006.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/b7/b7ac89784488086d6f7e18c1555712567885dc693e21905c00004332dcb79006.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506025"
+      ],
+      "blob_path": "data/blobs/sha256/d5/d5169355f5d9b1fb217c6a697c2e00ce72f2a8cb771ce42d2be009dc3e9eb1fc.step",
+      "id": "model-3ab43afec95e608fdaf9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x25-11035506025.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d5169355f5d9b1fb217c6a697c2e00ce72f2a8cb771ce42d2be009dc3e9eb1fc",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/d5/d5169355f5d9b1fb217c6a697c2e00ce72f2a8cb771ce42d2be009dc3e9eb1fc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/d5/d5169355f5d9b1fb217c6a697c2e00ce72f2a8cb771ce42d2be009dc3e9eb1fc.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506030"
+      ],
+      "blob_path": "data/blobs/sha256/25/25d05f0c69b263268b3b4d159ab096e3f1ce055d7367ed7f9b8afb5e955e642a.step",
+      "id": "model-14fac8a0b6759c7d3196",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x30-11035506030.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "25d05f0c69b263268b3b4d159ab096e3f1ce055d7367ed7f9b8afb5e955e642a",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/25/25d05f0c69b263268b3b4d159ab096e3f1ce055d7367ed7f9b8afb5e955e642a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/25/25d05f0c69b263268b3b4d159ab096e3f1ce055d7367ed7f9b8afb5e955e642a.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506035"
+      ],
+      "blob_path": "data/blobs/sha256/af/afe7a320fd44277e3154a2f7769968dab9b98b50ffc8dd7d9da85befbc5a76fb.step",
+      "id": "model-feb30627c5b19fdbac33",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x35-11035506035.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "afe7a320fd44277e3154a2f7769968dab9b98b50ffc8dd7d9da85befbc5a76fb",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/af/afe7a320fd44277e3154a2f7769968dab9b98b50ffc8dd7d9da85befbc5a76fb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/af/afe7a320fd44277e3154a2f7769968dab9b98b50ffc8dd7d9da85befbc5a76fb.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506040"
+      ],
+      "blob_path": "data/blobs/sha256/2a/2a6b37c468656abb2ceaaa82d4e6d500b502b2cc3f33b6802898b10db83a6d51.step",
+      "id": "model-af9c1e642ee1daf1edd4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x40-11035506040.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2a6b37c468656abb2ceaaa82d4e6d500b502b2cc3f33b6802898b10db83a6d51",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/2a/2a6b37c468656abb2ceaaa82d4e6d500b502b2cc3f33b6802898b10db83a6d51.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/2a/2a6b37c468656abb2ceaaa82d4e6d500b502b2cc3f33b6802898b10db83a6d51.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506045"
+      ],
+      "blob_path": "data/blobs/sha256/2a/2aeb33cb1f2218f50d53192afb7140d54792fa9c69627953d970d490bc6e44e6.step",
+      "id": "model-2f25b70c6ad8021c9d1e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x45-11035506045.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2aeb33cb1f2218f50d53192afb7140d54792fa9c69627953d970d490bc6e44e6",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/2a/2aeb33cb1f2218f50d53192afb7140d54792fa9c69627953d970d490bc6e44e6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/2a/2aeb33cb1f2218f50d53192afb7140d54792fa9c69627953d970d490bc6e44e6.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506050"
+      ],
+      "blob_path": "data/blobs/sha256/b4/b48fafa0ee1314761dd9ea1b473fc85aae05feac7145cd888fb261f0746f7c0a.step",
+      "id": "model-e372e4342043419d69e8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x50-11035506050.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b48fafa0ee1314761dd9ea1b473fc85aae05feac7145cd888fb261f0746f7c0a",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/b4/b48fafa0ee1314761dd9ea1b473fc85aae05feac7145cd888fb261f0746f7c0a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/b4/b48fafa0ee1314761dd9ea1b473fc85aae05feac7145cd888fb261f0746f7c0a.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506060"
+      ],
+      "blob_path": "data/blobs/sha256/5b/5b7bcb4c75e9d12f63a3e21afe1a50ee1ccf276931659e25335b99c6a4acbbfe.step",
+      "id": "model-12e198c71a03fa21d559",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x60-11035506060.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5b7bcb4c75e9d12f63a3e21afe1a50ee1ccf276931659e25335b99c6a4acbbfe",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/5b/5b7bcb4c75e9d12f63a3e21afe1a50ee1ccf276931659e25335b99c6a4acbbfe.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/5b/5b7bcb4c75e9d12f63a3e21afe1a50ee1ccf276931659e25335b99c6a4acbbfe.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506070"
+      ],
+      "blob_path": "data/blobs/sha256/6b/6b10c1179a3de17c2276e4e8eaf5575fbf01854b4841ea88b442cf8ca71ba30a.step",
+      "id": "model-32d00eecf766ff93a1ae",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x70-11035506070.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "6b10c1179a3de17c2276e4e8eaf5575fbf01854b4841ea88b442cf8ca71ba30a",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/6b/6b10c1179a3de17c2276e4e8eaf5575fbf01854b4841ea88b442cf8ca71ba30a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/6b/6b10c1179a3de17c2276e4e8eaf5575fbf01854b4841ea88b442cf8ca71ba30a.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506080"
+      ],
+      "blob_path": "data/blobs/sha256/4a/4a29092f9d05919ec3aa25f484a510bcb04eb3bfa4fec6759785b51f85d869c6.step",
+      "id": "model-566932c26a563503e092",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x80-11035506080.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4a29092f9d05919ec3aa25f484a510bcb04eb3bfa4fec6759785b51f85d869c6",
+      "size": 27362,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/4a/4a29092f9d05919ec3aa25f484a510bcb04eb3bfa4fec6759785b51f85d869c6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/4a/4a29092f9d05919ec3aa25f484a510bcb04eb3bfa4fec6759785b51f85d869c6.step"
+    },
+    {
+      "applies_to_skus": [
+        "11035506100"
+      ],
+      "blob_path": "data/blobs/sha256/cf/cf57abaec6aba280df801e938d14b0268118eb84a79f4e234756e1735af63e7b.step",
+      "id": "model-f4b63f74cd3b312a6757",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-933-m6x100-11035506100.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "cf57abaec6aba280df801e938d14b0268118eb84a79f4e234756e1735af63e7b",
+      "size": 27368,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/cf/cf57abaec6aba280df801e938d14b0268118eb84a79f4e234756e1735af63e7b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/cf/cf57abaec6aba280df801e938d14b0268118eb84a79f4e234756e1735af63e7b.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Full thread hex head bolt",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-933-sroub-sestihranny-celozavit-pevnost-8-8-din-933-sroub-pevnost-8-8-zinek?page=2"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Full thread hex head bolts for M6 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Full thread per listing. The M10 and M12 heads follow DIN widths across flats. Confirm the actual spanner size before designing a captive pocket."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Full thread hex head bolts for M6 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres.\n\nFull thread per listing. The M10 and M12 heads follow DIN widths across flats. Confirm the actual spanner size before designing a captive pocket.\n\nPrices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation.\n\nReference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "killich-din-933-m6",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "Killich (supplier)",
+  "measurements": [
+    {
+      "applies_to": "11035506008",
+      "label": "Length under head",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x8-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506010",
+      "label": "Length under head",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x10-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506012",
+      "label": "Length under head",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x12-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506016",
+      "label": "Length under head",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x16-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506020",
+      "label": "Length under head",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x20-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506025",
+      "label": "Length under head",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x25-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506030",
+      "label": "Length under head",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x30-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506035",
+      "label": "Length under head",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x35-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506040",
+      "label": "Length under head",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x40-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506045",
+      "label": "Length under head",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x45-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506050",
+      "label": "Length under head",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x50-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506060",
+      "label": "Length under head",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x60-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506070",
+      "label": "Length under head",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x70-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506080",
+      "label": "Length under head",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x80-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "11035506100",
+      "label": "Length under head",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/sroub-m6x100-zinek-8-8-sestihranny-cely-zavit-din-933"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 933 M6 full thread hex head bolts",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-933-sroub-sestihranny-celozavit-pevnost-8-8-din-933-sroub-pevnost-8-8-zinek?page=2"
+    }
+  ],
+  "part_numbers": [
+    "11035506008",
+    "11035506010",
+    "11035506012",
+    "11035506016",
+    "11035506020",
+    "11035506025",
+    "11035506030",
+    "11035506035",
+    "11035506040",
+    "11035506045",
+    "11035506050",
+    "11035506060",
+    "11035506070",
+    "11035506080",
+    "11035506100"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Reference dimensions for DIN 933",
+      "url": "https://hbsfasteners.nl/standards/din-933"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "11035506008",
+    "11035506010",
+    "11035506012",
+    "11035506016",
+    "11035506020",
+    "11035506025",
+    "11035506030",
+    "11035506035",
+    "11035506040",
+    "11035506045",
+    "11035506050",
+    "11035506060",
+    "11035506070",
+    "11035506080",
+    "11035506100"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-din-933-sroub-sestihranny-celozavit-pevnost-8-8-din-933-sroub-pevnost-8-8-zinek?page=2"
+      },
+      "rows": [
+        [
+          "11035506008",
+          "M6x8",
+          "Zinc",
+          "8.8",
+          "500",
+          "63.41",
+          "39.63"
+        ],
+        [
+          "11035506010",
+          "M6x10",
+          "Zinc",
+          "8.8",
+          "500",
+          "93.12",
+          "58.20"
+        ],
+        [
+          "11035506012",
+          "M6x12",
+          "Zinc",
+          "8.8",
+          "500",
+          "71.20",
+          "44.50"
+        ],
+        [
+          "11035506016",
+          "M6x16",
+          "Zinc",
+          "8.8",
+          "500",
+          "72.96",
+          "45.60"
+        ],
+        [
+          "11035506020",
+          "M6x20",
+          "Zinc",
+          "8.8",
+          "200",
+          "74.88",
+          "46.80"
+        ],
+        [
+          "11035506025",
+          "M6x25",
+          "Zinc",
+          "8.8",
+          "200",
+          "82.22",
+          "51.39"
+        ],
+        [
+          "11035506030",
+          "M6x30",
+          "Zinc",
+          "8.8",
+          "500",
+          "117.12",
+          "73.20"
+        ],
+        [
+          "11035506035",
+          "M6x35",
+          "Zinc",
+          "8.8",
+          "200",
+          "108.60",
+          "67.88"
+        ],
+        [
+          "11035506040",
+          "M6x40",
+          "Zinc",
+          "8.8",
+          "200",
+          "145.92",
+          "91.20"
+        ],
+        [
+          "11035506045",
+          "M6x45",
+          "Zinc",
+          "8.8",
+          "250",
+          "194.40",
+          "121.50"
+        ],
+        [
+          "11035506050",
+          "M6x50",
+          "Zinc",
+          "8.8",
+          "200",
+          "159.84",
+          "99.90"
+        ],
+        [
+          "11035506060",
+          "M6x60",
+          "Zinc",
+          "8.8",
+          "200",
+          "143.18",
+          "89.49"
+        ],
+        [
+          "11035506070",
+          "M6x70",
+          "Zinc",
+          "8.8",
+          "200",
+          "247.16",
+          "154.47"
+        ],
+        [
+          "11035506080",
+          "M6x80",
+          "Zinc",
+          "8.8",
+          "100",
+          "178.05",
+          "111.28"
+        ],
+        [
+          "11035506100",
+          "M6x100",
+          "Zinc",
+          "8.8",
+          "100",
+          "325.98",
+          "203.74"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Coarse pitch reference": "1 mm",
+    "Designation": "DIN 933",
+    "Finish": "Zinc",
+    "Grade or hardness": "8.8",
+    "Length datum": "Length under head",
+    "Nominal thread size": "M6",
+    "Preview": "Nominal CAD of 11035506016 in a neutral finish",
+    "Price basis": "CZK per piece at the below-pack rate, excluding VAT. Minimum CZK 50 net per line.",
+    "Reference across flats": "10 mm",
+    "Reference head height": "4 mm",
+    "Stock sizes (mm)": "M6x8, M6x10, M6x12, M6x16, M6x20, M6x25, M6x30, M6x35, M6x40, M6x45, M6x50, M6x60, M6x70, M6x80, M6x100",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-933",
+    "metric",
+    "m6",
+    "full-thread-hex-head-bolts",
+    "hex-bolt"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506008",
+      "price": "0.6341",
+      "region": "eu",
+      "sku": "11035506008",
+      "store_id": "killich",
+      "title": "DIN 933 M6x8 · Zinc · 8.8 · 11035506008",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x8-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506008"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506010",
+      "price": "0.9312",
+      "region": "eu",
+      "sku": "11035506010",
+      "store_id": "killich",
+      "title": "DIN 933 M6x10 · Zinc · 8.8 · 11035506010",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x10-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506010"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506012",
+      "price": "0.7120",
+      "region": "eu",
+      "sku": "11035506012",
+      "store_id": "killich",
+      "title": "DIN 933 M6x12 · Zinc · 8.8 · 11035506012",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x12-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506012"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506016",
+      "price": "0.7296",
+      "region": "eu",
+      "sku": "11035506016",
+      "store_id": "killich",
+      "title": "DIN 933 M6x16 · Zinc · 8.8 · 11035506016",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x16-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506016"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506020",
+      "price": "0.7488",
+      "region": "eu",
+      "sku": "11035506020",
+      "store_id": "killich",
+      "title": "DIN 933 M6x20 · Zinc · 8.8 · 11035506020",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x20-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506020"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506025",
+      "price": "0.8222",
+      "region": "eu",
+      "sku": "11035506025",
+      "store_id": "killich",
+      "title": "DIN 933 M6x25 · Zinc · 8.8 · 11035506025",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x25-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506025"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506030",
+      "price": "1.1712",
+      "region": "eu",
+      "sku": "11035506030",
+      "store_id": "killich",
+      "title": "DIN 933 M6x30 · Zinc · 8.8 · 11035506030",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x30-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506030"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506035",
+      "price": "1.0860",
+      "region": "eu",
+      "sku": "11035506035",
+      "store_id": "killich",
+      "title": "DIN 933 M6x35 · Zinc · 8.8 · 11035506035",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x35-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506035"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506040",
+      "price": "1.4592",
+      "region": "eu",
+      "sku": "11035506040",
+      "store_id": "killich",
+      "title": "DIN 933 M6x40 · Zinc · 8.8 · 11035506040",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x40-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506040"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506045",
+      "price": "1.9440",
+      "region": "eu",
+      "sku": "11035506045",
+      "store_id": "killich",
+      "title": "DIN 933 M6x45 · Zinc · 8.8 · 11035506045",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x45-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506045"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506050",
+      "price": "1.5984",
+      "region": "eu",
+      "sku": "11035506050",
+      "store_id": "killich",
+      "title": "DIN 933 M6x50 · Zinc · 8.8 · 11035506050",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x50-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506050"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506060",
+      "price": "1.4318",
+      "region": "eu",
+      "sku": "11035506060",
+      "store_id": "killich",
+      "title": "DIN 933 M6x60 · Zinc · 8.8 · 11035506060",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x60-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506060"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506070",
+      "price": "2.4716",
+      "region": "eu",
+      "sku": "11035506070",
+      "store_id": "killich",
+      "title": "DIN 933 M6x70 · Zinc · 8.8 · 11035506070",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x70-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506070"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506080",
+      "price": "1.7805",
+      "region": "eu",
+      "sku": "11035506080",
+      "store_id": "killich",
+      "title": "DIN 933 M6x80 · Zinc · 8.8 · 11035506080",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x80-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506080"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din933.jpg?v=20250410135708",
+      "part_number": "11035506100",
+      "price": "3.2598",
+      "region": "eu",
+      "sku": "11035506100",
+      "store_id": "killich",
+      "title": "DIN 933 M6x100 · Zinc · 8.8 · 11035506100",
+      "url": "https://eshop.killich.cz/detail/sroub-m6x100-zinek-8-8-sestihranny-cely-zavit-din-933",
+      "variant_id": "11035506100"
+    }
+  ]
+}

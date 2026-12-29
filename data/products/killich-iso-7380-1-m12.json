@@ -1,0 +1,723 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "killich-iso-7380-1-m12",
+      "product_id": "killich-iso-7380-1-m12",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "73807512030"
+      ],
+      "blob_path": "data/blobs/sha256/e0/e01d623084f45d79b9a036357fb8836e84f90bf90dd70bbd7f074a263faa3688.png",
+      "id": "image-4ffe4383406e0654fa9b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-iso-7380-1-m12-reference.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "e01d623084f45d79b9a036357fb8836e84f90bf90dd70bbd7f074a263faa3688",
+      "size": 53015,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/e0/e01d623084f45d79b9a036357fb8836e84f90bf90dd70bbd7f074a263faa3688.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/e0/e01d623084f45d79b9a036357fb8836e84f90bf90dd70bbd7f074a263faa3688.png"
+    },
+    {
+      "applies_to_skus": [
+        "73807512020"
+      ],
+      "blob_path": "data/blobs/sha256/23/235914fdc7a94de2a0a702ecb8700e9af646026ac901aaa6d48b6e739e06fe3a.step",
+      "id": "model-c1c016bb230bc452ce01",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x20-73807512020.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "235914fdc7a94de2a0a702ecb8700e9af646026ac901aaa6d48b6e739e06fe3a",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/23/235914fdc7a94de2a0a702ecb8700e9af646026ac901aaa6d48b6e739e06fe3a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/23/235914fdc7a94de2a0a702ecb8700e9af646026ac901aaa6d48b6e739e06fe3a.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512025"
+      ],
+      "blob_path": "data/blobs/sha256/11/11ccf05e5f1e9a9c464de2b241eb4238d4eb6a1b3c3c1da13932c42539c483a8.step",
+      "id": "model-7f80c1418988f3082213",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x25-73807512025.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "11ccf05e5f1e9a9c464de2b241eb4238d4eb6a1b3c3c1da13932c42539c483a8",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/11/11ccf05e5f1e9a9c464de2b241eb4238d4eb6a1b3c3c1da13932c42539c483a8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/11/11ccf05e5f1e9a9c464de2b241eb4238d4eb6a1b3c3c1da13932c42539c483a8.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512030"
+      ],
+      "blob_path": "data/blobs/sha256/88/88c64037d68490c65e548ff731c1a63cf17252ad92448995e9b1d0ce1bb4d508.step",
+      "id": "model-8eae3b09594d7dd78108",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x30-73807512030.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "88c64037d68490c65e548ff731c1a63cf17252ad92448995e9b1d0ce1bb4d508",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/88/88c64037d68490c65e548ff731c1a63cf17252ad92448995e9b1d0ce1bb4d508.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/88/88c64037d68490c65e548ff731c1a63cf17252ad92448995e9b1d0ce1bb4d508.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512035"
+      ],
+      "blob_path": "data/blobs/sha256/3d/3d0479d384876dbaa0e4fb4bd872cce1ddf03a1124426da2a148b1b7f423e64a.step",
+      "id": "model-9b580a9c7d11911b627c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x35-73807512035.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3d0479d384876dbaa0e4fb4bd872cce1ddf03a1124426da2a148b1b7f423e64a",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/3d/3d0479d384876dbaa0e4fb4bd872cce1ddf03a1124426da2a148b1b7f423e64a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/3d/3d0479d384876dbaa0e4fb4bd872cce1ddf03a1124426da2a148b1b7f423e64a.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512040"
+      ],
+      "blob_path": "data/blobs/sha256/99/99decb810b670113bce6302eb2c8919502fd4ecc1cfd53cdecaab550cce7acba.step",
+      "id": "model-e0b3c00d04d69e8906eb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x40-73807512040.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "99decb810b670113bce6302eb2c8919502fd4ecc1cfd53cdecaab550cce7acba",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/99/99decb810b670113bce6302eb2c8919502fd4ecc1cfd53cdecaab550cce7acba.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/99/99decb810b670113bce6302eb2c8919502fd4ecc1cfd53cdecaab550cce7acba.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512045"
+      ],
+      "blob_path": "data/blobs/sha256/85/850bdfed3128fd7c3b7b90223a66d2e3ff870224cf0ff2374fe042626be230a3.step",
+      "id": "model-e4383f43e76a917a3525",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x45-73807512045.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "850bdfed3128fd7c3b7b90223a66d2e3ff870224cf0ff2374fe042626be230a3",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/85/850bdfed3128fd7c3b7b90223a66d2e3ff870224cf0ff2374fe042626be230a3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/85/850bdfed3128fd7c3b7b90223a66d2e3ff870224cf0ff2374fe042626be230a3.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512050"
+      ],
+      "blob_path": "data/blobs/sha256/b1/b137ee5a5c2ab6a0ea5ae34318b463bc2c2a99846314c01c6ddc997c79538db1.step",
+      "id": "model-fa1d00b74e54f41f2283",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x50-73807512050.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b137ee5a5c2ab6a0ea5ae34318b463bc2c2a99846314c01c6ddc997c79538db1",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/b1/b137ee5a5c2ab6a0ea5ae34318b463bc2c2a99846314c01c6ddc997c79538db1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/b1/b137ee5a5c2ab6a0ea5ae34318b463bc2c2a99846314c01c6ddc997c79538db1.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512060"
+      ],
+      "blob_path": "data/blobs/sha256/90/90d33f1f71afd6f486d86203a1a380e787737e6e95a41e44cc66113d31d2e6be.step",
+      "id": "model-0bdd2393d0110c5ac589",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x60-73807512060.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "90d33f1f71afd6f486d86203a1a380e787737e6e95a41e44cc66113d31d2e6be",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/90/90d33f1f71afd6f486d86203a1a380e787737e6e95a41e44cc66113d31d2e6be.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/90/90d33f1f71afd6f486d86203a1a380e787737e6e95a41e44cc66113d31d2e6be.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512070"
+      ],
+      "blob_path": "data/blobs/sha256/0f/0f9cd9322b6ac77a87552911a13859ac4e60710fb52cb8896ce8be08dc3ecadb.step",
+      "id": "model-0ad62efbbae0e1787d90",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x70-73807512070.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0f9cd9322b6ac77a87552911a13859ac4e60710fb52cb8896ce8be08dc3ecadb",
+      "size": 32638,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/0f/0f9cd9322b6ac77a87552911a13859ac4e60710fb52cb8896ce8be08dc3ecadb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/0f/0f9cd9322b6ac77a87552911a13859ac4e60710fb52cb8896ce8be08dc3ecadb.step"
+    },
+    {
+      "applies_to_skus": [
+        "73807512100"
+      ],
+      "blob_path": "data/blobs/sha256/1a/1a420b7013fb43feb5b94e12643e6668f698c1e48502608a94b4e872d00e6ca4.step",
+      "id": "model-a059fcc4775d27296828",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-iso-7380-1-m12x100-73807512100.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1a420b7013fb43feb5b94e12643e6668f698c1e48502608a94b4e872d00e6ca4",
+      "size": 32644,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/1a/1a420b7013fb43feb5b94e12643e6668f698c1e48502608a94b4e872d00e6ca4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/1a/1a420b7013fb43feb5b94e12643e6668f698c1e48502608a94b4e872d00e6ca4.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Button head socket screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-iso-7380-imbus-pulkulata-hlava-iso-7380-imbus-zinek?page=3"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Button head socket screws for M12 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Button head socket screws for M12 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres.\n\nPrices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation.\n\nReference solids use smooth nominal diameters. Threads, fillets, chamfers, tolerances and detailed head contours are omitted. Use for layout only.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "killich-iso-7380-1-m12",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "Killich (supplier)",
+  "measurements": [
+    {
+      "applies_to": "73807512020",
+      "label": "Length under head",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x20-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512025",
+      "label": "Length under head",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x25-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512030",
+      "label": "Length under head",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x30-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512035",
+      "label": "Length under head",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x35-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512040",
+      "label": "Length under head",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x40-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512045",
+      "label": "Length under head",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x45-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512050",
+      "label": "Length under head",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x50-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512060",
+      "label": "Length under head",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x60-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512070",
+      "label": "Length under head",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x70-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "73807512100",
+      "label": "Length under head",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m12x100-zinek-10-9-pulkulata-hlava-iso-7380-1"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "ISO 7380-1 M12 button head socket screws",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-iso-7380-imbus-pulkulata-hlava-iso-7380-imbus-zinek?page=3"
+    }
+  ],
+  "part_numbers": [
+    "73807512020",
+    "73807512025",
+    "73807512030",
+    "73807512035",
+    "73807512040",
+    "73807512045",
+    "73807512050",
+    "73807512060",
+    "73807512070",
+    "73807512100"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Reference dimensions for ISO 7380-1",
+      "url": "https://www.fasteners.eu/standards/ISO/7380/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "73807512020",
+    "73807512025",
+    "73807512030",
+    "73807512035",
+    "73807512040",
+    "73807512045",
+    "73807512050",
+    "73807512060",
+    "73807512070",
+    "73807512100"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-iso-7380-imbus-pulkulata-hlava-iso-7380-imbus-zinek?page=3"
+      },
+      "rows": [
+        [
+          "73807512020",
+          "M12x20",
+          "Zinc",
+          "10.9",
+          "100",
+          "509.92",
+          "318.70"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-iso-7380-imbus-pulkulata-hlava-iso-7380-imbus-zinek?page=4"
+      },
+      "rows": [
+        [
+          "73807512025",
+          "M12x25",
+          "Zinc",
+          "10.9",
+          "100",
+          "589.03",
+          "368.15"
+        ],
+        [
+          "73807512030",
+          "M12x30",
+          "Zinc",
+          "10.9",
+          "100",
+          "679.63",
+          "424.77"
+        ],
+        [
+          "73807512035",
+          "M12x35",
+          "Zinc",
+          "10.9",
+          "100",
+          "786.09",
+          "491.31"
+        ],
+        [
+          "73807512040",
+          "M12x40",
+          "Zinc",
+          "10.9",
+          "100",
+          "754.41",
+          "471.50"
+        ],
+        [
+          "73807512045",
+          "M12x45",
+          "Zinc",
+          "10.9",
+          "100",
+          "872.64",
+          "545.40"
+        ],
+        [
+          "73807512050",
+          "M12x50",
+          "Zinc",
+          "10.9",
+          "100",
+          "936.08",
+          "585.05"
+        ],
+        [
+          "73807512060",
+          "M12x60",
+          "Zinc",
+          "10.9",
+          "100",
+          "1139.56",
+          "712.22"
+        ],
+        [
+          "73807512070",
+          "M12x70",
+          "Zinc",
+          "10.9",
+          "25",
+          "1467.94",
+          "917.46"
+        ],
+        [
+          "73807512100",
+          "M12x100",
+          "Zinc",
+          "10.9",
+          "50",
+          "2012.14",
+          "1257.59"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Coarse pitch reference": "1.75 mm",
+    "Designation": "ISO 7380-1",
+    "Finish": "Zinc",
+    "Grade or hardness": "10.9",
+    "Length datum": "Length under head",
+    "Nominal thread size": "M12",
+    "Preview": "Nominal CAD of 73807512030 in a neutral finish",
+    "Price basis": "CZK per piece at the below-pack rate, excluding VAT. Minimum CZK 50 net per line.",
+    "Reference head height": "6.6 mm",
+    "Reference head od": "21 mm",
+    "Reference hex drive": "8 mm",
+    "Stock sizes (mm)": "M12x20, M12x25, M12x30, M12x35, M12x40, M12x45, M12x50, M12x60, M12x70, M12x100",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "iso-7380-1",
+    "metric",
+    "m12",
+    "button-head-socket-screws",
+    "bhcs"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512020",
+      "price": "5.0992",
+      "region": "eu",
+      "sku": "73807512020",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x20 · Zinc · 10.9 · 73807512020",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x20-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512020"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512025",
+      "price": "5.8903",
+      "region": "eu",
+      "sku": "73807512025",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x25 · Zinc · 10.9 · 73807512025",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x25-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512025"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512030",
+      "price": "6.7963",
+      "region": "eu",
+      "sku": "73807512030",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x30 · Zinc · 10.9 · 73807512030",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x30-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512030"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512035",
+      "price": "7.8609",
+      "region": "eu",
+      "sku": "73807512035",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x35 · Zinc · 10.9 · 73807512035",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x35-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512035"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512040",
+      "price": "7.5441",
+      "region": "eu",
+      "sku": "73807512040",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x40 · Zinc · 10.9 · 73807512040",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x40-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512040"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512045",
+      "price": "8.7264",
+      "region": "eu",
+      "sku": "73807512045",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x45 · Zinc · 10.9 · 73807512045",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x45-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512045"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512050",
+      "price": "9.3608",
+      "region": "eu",
+      "sku": "73807512050",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x50 · Zinc · 10.9 · 73807512050",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x50-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512050"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512060",
+      "price": "11.3956",
+      "region": "eu",
+      "sku": "73807512060",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x60 · Zinc · 10.9 · 73807512060",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x60-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512060"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512070",
+      "price": "14.6794",
+      "region": "eu",
+      "sku": "73807512070",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x70 · Zinc · 10.9 · 73807512070",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x70-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512070"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/iso_7380.jpg?v=20250410135853",
+      "part_number": "73807512100",
+      "price": "20.1214",
+      "region": "eu",
+      "sku": "73807512100",
+      "store_id": "killich",
+      "title": "ISO 7380-1 M12x100 · Zinc · 10.9 · 73807512100",
+      "url": "https://eshop.killich.cz/detail/imbus-m12x100-zinek-10-9-pulkulata-hlava-iso-7380-1",
+      "variant_id": "73807512100"
+    }
+  ]
+}

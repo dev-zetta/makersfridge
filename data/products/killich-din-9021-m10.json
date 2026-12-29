@@ -1,0 +1,232 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021",
+      "product_id": "killich-din-9021-m10",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "17262510"
+      ],
+      "blob_path": "data/blobs/sha256/37/374ddc5eec3d25a3e113f6616265f724e651c77b9049329744aec3a4aa6a37a7.png",
+      "id": "image-502e7d3aeea5939e4344",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-9021-m10-reference.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "374ddc5eec3d25a3e113f6616265f724e651c77b9049329744aec3a4aa6a37a7",
+      "size": 30816,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/37/374ddc5eec3d25a3e113f6616265f724e651c77b9049329744aec3a4aa6a37a7.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/37/374ddc5eec3d25a3e113f6616265f724e651c77b9049329744aec3a4aa6a37a7.png"
+    },
+    {
+      "applies_to_skus": [
+        "17262510"
+      ],
+      "blob_path": "data/blobs/sha256/fa/fac63d71b2a89001f68782692a14dbaf660b9d62a58a3e8428a2ad8a7f74a1d8.step",
+      "id": "model-f1754036eee24cc3e39a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-din-9021-m10-17262510.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fac63d71b2a89001f68782692a14dbaf660b9d62a58a3e8428a2ad8a7f74a1d8",
+      "size": 9330,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/fa/fac63d71b2a89001f68782692a14dbaf660b9d62a58a3e8428a2ad8a7f74a1d8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/fa/fac63d71b2a89001f68782692a14dbaf660b9d62a58a3e8428a2ad8a7f74a1d8.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Large OD washer",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Large OD washer for M10 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Modelled at the listed bore, outside diameter and thickness. Edges and manufacturing tolerances are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Large OD washer for M10 hardware. Match the size, finish and grade by Killich item code. Each code has a separate nominal STEP reference in millimetres.\n\nPrices use the smaller quantity rate divided by 100. Killich requires CZK 50 net per line. Stock is a snapshot and dispatch dates need confirmation.\n\nModelled at the listed bore, outside diameter and thickness. Edges and manufacturing tolerances are omitted.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "killich-din-9021-m10",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "Killich (supplier)",
+  "measurements": [
+    {
+      "applies_to": "17262510",
+      "label": "Bore",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "17262510",
+      "label": "OD",
+      "numeric_value": "30.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "17262510",
+      "label": "Thickness",
+      "numeric_value": "2.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier size designation",
+        "source_url": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021"
+      },
+      "raw_value": "2.5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 9021 M10 large od washer",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "1.5808",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021"
+    }
+  ],
+  "part_numbers": [
+    "17262510"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Reference dimensions for DIN 9021",
+      "url": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din9021.jpg?v=20250410135702"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "17262510"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Killich code",
+        "Size (mm)",
+        "Finish",
+        "Class or hardness",
+        "Pack break (pcs)",
+        "Net CZK / 100 below break",
+        "Net CZK / 100 from break"
+      ],
+      "provenance": {
+        "kind": "page_table",
+        "reference": "Killich seller size and price table",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-podlozky-din-9021-podlozka-pod-nyty"
+      },
+      "rows": [
+        [
+          "17262510",
+          "M10",
+          "Zinc",
+          "—",
+          "300",
+          "158.08",
+          "98.80"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Designation": "DIN 9021",
+    "Finish": "Zinc",
+    "For nominal thread": "M10",
+    "Grade or hardness": "Unspecified",
+    "Preview": "Nominal CAD of 17262510 in a neutral finish",
+    "Price basis": "CZK per piece at the below-pack rate, excluding VAT. Minimum CZK 50 net per line.",
+    "Reference bore": "10.5 mm",
+    "Reference od": "30 mm",
+    "Reference thickness": "2.5 mm",
+    "Supplier": "Killich"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-9021",
+    "metric",
+    "m10",
+    "large-od-washer",
+    "fender-washer"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din9021.jpg?v=20250410135702",
+      "part_number": "17262510",
+      "price": "1.5808",
+      "region": "eu",
+      "sku": "17262510",
+      "store_id": "killich",
+      "title": "DIN 9021 M10 · Zinc · grade unspecified · 17262510",
+      "url": "https://eshop.killich.cz/detail/podlozka-m10-pr-10-5x30x2-5-zinek-pod-nyty-din-9021",
+      "variant_id": "17262510"
+    }
+  ]
+}

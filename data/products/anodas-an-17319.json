@@ -1,0 +1,233 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm",
+      "product_id": "anodas-an-17319",
+      "region": "eu",
+      "store_id": "anodas",
+      "supplier_id": "anodas"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/1c/1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58.png",
+      "id": "image-2246b4d11b613ad1e766",
+      "kind": "image",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "image/png",
+      "original_filename": "anodas-an-17319-view.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "image",
+      "sha256": "1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58",
+      "size": 56483,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/1c/1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/1c/1c13b8c9470a8326cd2e96e6cb3fa94e10e2220cf5a290b2475e86e25f8dec58.png"
+    },
+    {
+      "applies_to_skus": [
+        "AN-17319"
+      ],
+      "blob_path": "data/blobs/sha256/05/051a819bc67b913729cfbd94acf4077bdd2c5d12a196b5c4be68e5e16a8a44b2.step",
+      "id": "model-06d54f46c6de26af87da",
+      "kind": "model",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "application/p21",
+      "original_filename": "anodas-an-17319-size-reference.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "component",
+      "sha256": "051a819bc67b913729cfbd94acf4077bdd2c5d12a196b5c4be68e5e16a8a44b2",
+      "size": 260550,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/05/051a819bc67b913729cfbd94acf4077bdd2c5d12a196b5c4be68e5e16a8a44b2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/05/051a819bc67b913729cfbd94acf4077bdd2c5d12a196b5c4be68e5e16a8a44b2.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Rail",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "aluminium-extrusions"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm"
+      }
+    },
+    {
+      "id": "aluminium-extrusions",
+      "label": "Aluminium Extrusions",
+      "path": [
+        "Hardware",
+        "Aluminium Extrusions"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Anodas lists this extrusion at 250 mm. Confirm end condition, length tolerance and slot shape before pairing connectors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Seller snapshot in the search index. Temporarily Out Of Stock. Stock and delivery require reconfirmation. End preparation and length tolerance unconfirmed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Anodas lists this extrusion at 250 mm. Confirm end condition, length tolerance and slot shape before pairing connectors.\n\nSeller snapshot in the search index. Temporarily Out Of Stock. Stock and delivery require reconfirmation. End preparation and length tolerance unconfirmed.\n\nThe STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured.",
+  "first_seen": "2026-12-29T22:28:00Z",
+  "id": "anodas-an-17319",
+  "last_seen": "2026-12-29T22:28:00Z",
+  "manufacturer": "OpenBuilds",
+  "measurements": [
+    {
+      "applies_to": "AN-17319",
+      "label": "Section width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "AN-17319",
+      "label": "Section height",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "AN-17319",
+      "label": "Stock length",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "OpenBuilds V-Slot 20x20 × 250 mm rail · silver anodized · AN-17319",
+  "offers": [
+    {
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "4.10",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "store_id": "anodas",
+      "url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm"
+    }
+  ],
+  "part_numbers": [
+    "AN-17319"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Original STEP Parts Library 1.5 geometry",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2020x20x500%20Linear%20Rail.step"
+    },
+    {
+      "kind": "documentation",
+      "title": "OpenBuilds attribution and mirror notice",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt"
+    },
+    {
+      "kind": "documentation",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "other",
+      "title": "Seller listing and product photos",
+      "url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "AN-17319"
+  ],
+  "source_tables": [],
+  "specifications": {
+    "CAD rights": "This design incorporates OpenBuilds, LLC design work(s) shared Open Source under the CC BY-SA 4.0 License. STEP Parts Library 1.5 by Rob Stehlik, mirror by mirage335. Reference and derived view under CC BY-SA 4.0.",
+    "CAD source": "New length extruded from the original 500 mm end section.",
+    "Finish": "silver anodized",
+    "Indexed offer": "4.10 EUR · listed unavailable",
+    "Library part": "V-Slot 20x20x500 Linear Rail.step",
+    "Nominal length": "250 mm",
+    "Nominal section": "20x20 mm",
+    "Preview": "Shortened section view in neutral finish. STEP retains nominal length.",
+    "Quantity": "1 finished length",
+    "STEP extent (XYZ)": "20 × 20 × 250 mm",
+    "Seller brand": "OpenBuilds",
+    "Seller code": "AN-17319",
+    "Source quality": "Older indexed listing reviewed 29 December 2026. Recheck price, availability and delivery.",
+    "Stock size": "20x20x250 mm",
+    "Supplier": "Anodas"
+  },
+  "supplier_id": "anodas",
+  "tags": [
+    "v-slot",
+    "20x20",
+    "2020",
+    "250mm",
+    "aluminum-extrusion",
+    "aluminium-extrusion",
+    "linear-rail",
+    "openbuilds"
+  ],
+  "variants": [
+    {
+      "currency": "EUR",
+      "part_number": "AN-17319",
+      "price": "4.10",
+      "region": "eu",
+      "sku": "AN-17319",
+      "store_id": "anodas",
+      "title": "OpenBuilds V-Slot 20x20 × 250 mm rail · silver anodized · AN-17319",
+      "url": "https://www.anodas.lt/en/aluminum-profile-v-slot-2020-anodized-silver-250mm",
+      "variant_id": "AN-17319"
+    }
+  ]
+}

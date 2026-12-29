@@ -1,0 +1,234 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021",
+      "product_id": "v-slot-poland-v-slot-4040-sr-500mm",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/77/77946b659a278ebc2a86c68c6f802c17b05d03d7d38a3d32190af024843b279c.png",
+      "id": "image-0354705748419bd718f0",
+      "kind": "image",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-v-slot-4040-sr-500mm-view.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "image",
+      "sha256": "77946b659a278ebc2a86c68c6f802c17b05d03d7d38a3d32190af024843b279c",
+      "size": 76847,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/77/77946b659a278ebc2a86c68c6f802c17b05d03d7d38a3d32190af024843b279c.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/77/77946b659a278ebc2a86c68c6f802c17b05d03d7d38a3d32190af024843b279c.png"
+    },
+    {
+      "applies_to_skus": [
+        "V-SLOT-4040-SR-500MM"
+      ],
+      "blob_path": "data/blobs/sha256/08/08e4d60d10e036ac0fc43ab3095ad22314b502ef5c65dc43c9cbcd1c2f99ab40.step",
+      "id": "model-ce1dcd16c272011c3994",
+      "kind": "model",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-v-slot-4040-sr-500mm-size-reference.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "component",
+      "sha256": "08e4d60d10e036ac0fc43ab3095ad22314b502ef5c65dc43c9cbcd1c2f99ab40",
+      "size": 404004,
+      "source_commit": "48a8a2bf44ef9818edc2f070c848417938816002",
+      "source_path": "_ref/OpenBuilds_STEP/orig/STEP Parts Library 1.5/1 - Linear Rail/V-Slot 40x40x500 Linear Rail.step",
+      "source_repository": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP",
+      "source_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2040x40x500%20Linear%20Rail.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Rail",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "aluminium-extrusions"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021"
+      }
+    },
+    {
+      "id": "aluminium-extrusions",
+      "label": "Aluminium Extrusions",
+      "path": [
+        "Hardware",
+        "Aluminium Extrusions"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "V-Slot Poland lists this extrusion at 500 mm. Confirm end condition, length tolerance and slot shape before pairing connectors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gross price per rail, excluding shipping. Nominal stock length. End preparation and length tolerance unconfirmed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured."
+    }
+  ],
+  "description_html": "",
+  "description_text": "V-Slot Poland lists this extrusion at 500 mm. Confirm end condition, length tolerance and slot shape before pairing connectors.\n\nGross price per rail, excluding shipping. Nominal stock length. End preparation and length tolerance unconfirmed.\n\nThe STEP shows the nominal OpenBuilds section and listed length. It omits secondary machining, threading and finish. The exact supplier section has not been measured.",
+  "first_seen": "2026-12-29T22:18:26Z",
+  "id": "v-slot-poland-v-slot-4040-sr-500mm",
+  "last_seen": "2026-12-29T22:18:26Z",
+  "manufacturer": "OpenBuilds",
+  "measurements": [
+    {
+      "applies_to": "V-SLOT-4040-SR-500MM",
+      "label": "Section width",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "V-SLOT-4040-SR-500MM",
+      "label": "Section height",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "V-SLOT-4040-SR-500MM",
+      "label": "Stock length",
+      "numeric_value": "500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller nominal profile size",
+        "source_url": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021"
+      },
+      "raw_value": "500 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "OpenBuilds V-Slot 40x40 × 500 mm rail · silver anodized · V-SLOT-4040-SR-500MM",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "42.41",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:18:26Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021"
+    }
+  ],
+  "part_numbers": [
+    "V-SLOT-4040-SR-500MM"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Original STEP Parts Library 1.5 geometry",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/1%20-%20Linear%20Rail/V-Slot%2040x40x500%20Linear%20Rail.step"
+    },
+    {
+      "kind": "documentation",
+      "title": "OpenBuilds attribution and mirror notice",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt"
+    },
+    {
+      "kind": "documentation",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_22357_500_500/Profil-aluminiowy-V-Slot-4040-T5-SREBRNY.png"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "V-SLOT-4040-SR-500MM"
+  ],
+  "source_tables": [],
+  "specifications": {
+    "CAD rights": "This design incorporates OpenBuilds, LLC design work(s) shared Open Source under the CC BY-SA 4.0 License. STEP Parts Library 1.5 by Rob Stehlik, mirror by mirage335. Reference and derived view under CC BY-SA 4.0.",
+    "CAD source": "Unmodified legacy OpenBuilds library solid.",
+    "Finish": "silver anodized",
+    "Library part": "V-Slot 40x40x500 Linear Rail.step",
+    "Nominal length": "500 mm",
+    "Nominal section": "40x40 mm",
+    "Preview": "Shortened section view in neutral finish. STEP retains nominal length.",
+    "Quantity": "1 finished length",
+    "STEP extent (XYZ)": "40 × 40 × 500 mm",
+    "Seller brand": "OpenBuilds",
+    "Seller code": "V-SLOT-4040-SR-500MM",
+    "Stock size": "40x40x500 mm",
+    "Supplier": "V-Slot Poland"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "v-slot",
+    "40x40",
+    "4040",
+    "500mm",
+    "aluminum-extrusion",
+    "aluminium-extrusion",
+    "linear-rail",
+    "openbuilds"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_22357_500_500/Profil-aluminiowy-V-Slot-4040-T5-SREBRNY.png",
+      "part_number": "V-SLOT-4040-SR-500MM",
+      "price": "42.41",
+      "region": "eu",
+      "sku": "V-SLOT-4040-SR-500MM",
+      "store_id": "v-slot-poland",
+      "title": "OpenBuilds V-Slot 40x40 × 500 mm rail · silver anodized · V-SLOT-4040-SR-500MM",
+      "url": "https://vslot-poland.com/en_US/p/V-Slot-4040-aluminum-profile-SILVER-500MM/2021",
+      "variant_id": "V-SLOT-4040-SR-500MM"
+    }
+  ]
+}

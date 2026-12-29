@@ -1,0 +1,187 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/en_US/p/M5-45-mm-screws-with-flat-head-25-pcs/855",
+      "product_id": "855",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [],
+      "blob_path": "data/blobs/sha256/a1/a1df2e77bea2a72b744936b80092b27d3db1faaa58341881805175524c63c534.png",
+      "id": "image-74f8ba5ff1a6e69a898f",
+      "kind": "image",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-low-profile-m5x45-view.png",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "image",
+      "sha256": "a1df2e77bea2a72b744936b80092b27d3db1faaa58341881805175524c63c534",
+      "size": 39616,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/a1/a1df2e77bea2a72b744936b80092b27d3db1faaa58341881805175524c63c534.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/a1/a1df2e77bea2a72b744936b80092b27d3db1faaa58341881805175524c63c534.png"
+    },
+    {
+      "applies_to_skus": [
+        "M545MM"
+      ],
+      "blob_path": "data/blobs/sha256/be/be13e81ad774be1344de1fda28b1c597712fbb7d4b2f9a0dfa73ad1ec97c0689.step",
+      "id": "model-6fa7a0fd3ed5cb37b0e3",
+      "kind": "model",
+      "license_url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-low-profile-m5x45-size-reference.step",
+      "retrieved_at": "2026-12-29T22:28:00Z",
+      "rights_status": "licensed",
+      "role": "component",
+      "sha256": "be13e81ad774be1344de1fda28b1c597712fbb7d4b2f9a0dfa73ad1ec97c0689",
+      "size": 32397,
+      "source_commit": "7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee",
+      "source_path": "data/blobs/sha256/be/be13e81ad774be1344de1fda28b1c597712fbb7d4b2f9a0dfa73ad1ec97c0689.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/7aed0490f7a04d63dd2be8d2cc90aec143fcd4ee/data/blobs/sha256/be/be13e81ad774be1344de1fda28b1c597712fbb7d4b2f9a0dfa73ad1ec97c0689.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "V-Slot M5 x 45 mm low profile socket screw",
+      "quantity": "25",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/en_US/p/M5-45-mm-screws-with-flat-head-25-pcs/855"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The shop calls the head flat in the title and classifies it as low profile. Verify the seating face and head dimensions before sizing the recess. Price includes 23% tax."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nominal reference only. Confirm head height and diameter, drive size and clearance. Length is measured below the head."
+    }
+  ],
+  "description_html": "",
+  "description_text": "The shop calls the head flat in the title and classifies it as low profile. Verify the seating face and head dimensions before sizing the recess. Price includes 23% tax.\n\nNominal reference only. Confirm head height and diameter, drive size and clearance. Length is measured below the head.",
+  "first_seen": "2026-12-29T22:24:49Z",
+  "id": "v-slot-poland-low-profile-m5x45",
+  "last_seen": "2026-12-29T22:24:49Z",
+  "manufacturer": "V-SLOT",
+  "measurements": [
+    {
+      "applies_to": "M545MM",
+      "label": "Length",
+      "numeric_value": "45.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier product listing",
+        "source_url": "https://vslot-poland.com/en_US/p/M5-45-mm-screws-with-flat-head-25-pcs/855"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "V-Slot M5x45 mm low profile socket screw · M545MM · 25 pcs",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "3.79",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:24:49Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/en_US/p/M5-45-mm-screws-with-flat-head-25-pcs/855"
+    }
+  ],
+  "part_numbers": [
+    "M545MM"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Original STEP Parts Library 1.5 geometry",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/orig/STEP%20Parts%20Library%201.5/9%20-%20Screws/Low%20Profile%20Screw%20M5.step"
+    },
+    {
+      "kind": "documentation",
+      "title": "OpenBuilds attribution and mirror notice",
+      "url": "https://github.com/mirage335/templates-lib-OpenBuilds_STEP/blob/48a8a2bf44ef9818edc2f070c848417938816002/_ref/OpenBuilds_STEP/license.txt"
+    },
+    {
+      "kind": "documentation",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_2871_500_500/Sruba-M5-45-mm.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "M545MM"
+  ],
+  "source_tables": [],
+  "specifications": {
+    "CAD rights": "This design incorporates OpenBuilds, LLC design work(s) shared Open Source under the CC BY-SA 4.0 License. STEP Parts Library 1.5 by Rob Stehlik, mirror by mirage335. Reference and derived view under CC BY-SA 4.0.",
+    "CAD source": "Adapted M5 reference with nominal shank length, 9 × 1.5 mm head and simplified 3 mm hex recess. Confirm seller geometry.",
+    "Drive": "Hex socket",
+    "Length": "45 mm",
+    "Library part": "Low Profile Screw M5.step",
+    "Preview": "Representative 12 mm layout model in neutral finish.",
+    "Profile": "V-Slot and C-Beam",
+    "STEP extent (XYZ)": "9 × 9 × 46.5 mm",
+    "Sales quantity": "25 pcs",
+    "Seller code": "M545MM",
+    "Supplier": "V-Slot Poland",
+    "Thread": "M5"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "low-profile-screw",
+    "extrusion-accessories",
+    "20-series",
+    "v-slot"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_2871_500_500/Sruba-M5-45-mm.jpg",
+      "part_number": "M545MM",
+      "price": "3.79",
+      "region": "eu",
+      "sku": "M545MM",
+      "store_id": "v-slot-poland",
+      "title": "V-Slot M5x45 mm low profile socket screw · M545MM · 25 pcs",
+      "url": "https://vslot-poland.com/en_US/p/M5-45-mm-screws-with-flat-head-25-pcs/855",
+      "variant_id": "1235"
+    }
+  ]
+}
