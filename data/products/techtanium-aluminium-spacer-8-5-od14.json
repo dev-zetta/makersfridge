@@ -1,0 +1,246 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium",
+      "product_id": "techtanium-aluminium-spacer-8-5-od14",
+      "region": "eu",
+      "store_id": "techtanium",
+      "supplier_id": "techtanium"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-14x8.5x2"
+      ],
+      "blob_path": "data/blobs/sha256/63/63ada071fcf747160748aefad35f6c39eb2dac35000f1d96c5a908abe55f32bc.png",
+      "id": "image-1a0a7e20ecebcbc99e7c",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "techtanium-aluminium-spacer-8-5-od14-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "63ada071fcf747160748aefad35f6c39eb2dac35000f1d96c5a908abe55f32bc",
+      "size": 36136,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/63/63ada071fcf747160748aefad35f6c39eb2dac35000f1d96c5a908abe55f32bc.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/63/63ada071fcf747160748aefad35f6c39eb2dac35000f1d96c5a908abe55f32bc.png"
+    },
+    {
+      "applies_to_skus": [
+        "OST-D1001-6-14x8.5x2"
+      ],
+      "blob_path": "data/blobs/sha256/28/2895126350510cec95525e3d0631e0015e5586674bc0874aa01565087df1e74d.step",
+      "id": "model-4054aa8784a02207a78c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "techtanium-ost-d1001-6-14x8-5x2-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2895126350510cec95525e3d0631e0015e5586674bc0874aa01565087df1e74d",
+      "size": 9315,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/28/2895126350510cec95525e3d0631e0015e5586674bc0874aa01565087df1e74d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/28/2895126350510cec95525e3d0631e0015e5586674bc0874aa01565087df1e74d.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Aluminium spacer",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "spacers"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium"
+      }
+    },
+    {
+      "id": "spacers",
+      "label": "Spacers",
+      "path": [
+        "Hardware",
+        "Spacers"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Dimensions are bore × outside diameter × length. Check bore clearance, end parallelism and actual tolerance before using as a bearing spacer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single-piece price including German VAT, excluding delivery. Check quantity breaks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Dimensions are bore × outside diameter × length. Check bore clearance, end parallelism and actual tolerance before using as a bearing spacer.\n\nSingle-piece price including German VAT, excluding delivery. Check quantity breaks.\n\nOriginal layout STEP in millimetres. Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "techtanium-aluminium-spacer-8-5-od14",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Techtanium",
+  "measurements": [
+    {
+      "applies_to": "OST-D1001-6-14x8.5x2",
+      "label": "Bore",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-14x8.5x2",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-14x8.5x2",
+      "label": "Length",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-14x8.5x2",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "OST-D1001-6-14x8.5x2",
+      "label": "Outside diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for OST-D1001-6-14x8.5x2",
+        "source_url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Aluminium spacer · 8.5 mm bore × 14 mm OD",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "1.26",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "store_id": "techtanium",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium"
+    }
+  ],
+  "part_numbers": [
+    "OST-D1001-6-14x8.5x2"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://techtanium.de/distanzhuelsen-aluminium"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://techtanium.de/media/image/product/231682/lg/distanzhuelse-vollmaterial-85-x-14-x-2-mm-aluminium.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "OST-D1001-6-14x8.5x2"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Length (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://techtanium.de/distanzhuelsen-aluminium"
+      },
+      "rows": [
+        [
+          "OST-D1001-6-14x8.5x2",
+          "8.5",
+          "2",
+          "14"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "8.5 mm",
+    "CAD": "Nominal annular solid. Confirm edge breaks, tolerances, material and contact area.",
+    "Finish": "Unspecified",
+    "GTIN": "4067442551077",
+    "Length": "2 mm",
+    "Material or class": "Aluminium",
+    "Options (mm)": "8.5x14x2",
+    "Outside diameter": "14 mm",
+    "Series": "Aluminium spacer",
+    "Size basis": "Bore",
+    "Supplier": "Techtanium"
+  },
+  "supplier_id": "techtanium",
+  "tags": [
+    "aluminium-spacer",
+    "sleeve",
+    "unthreaded-spacer",
+    "aluminum",
+    "tube"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://techtanium.de/media/image/product/231682/lg/distanzhuelse-vollmaterial-85-x-14-x-2-mm-aluminium.jpg",
+      "part_number": "OST-D1001-6-14x8.5x2",
+      "price": "1.26",
+      "region": "eu",
+      "sku": "OST-D1001-6-14x8.5x2",
+      "store_id": "techtanium",
+      "title": "Aluminium spacer · 8.5x14x2 mm · Aluminium · OST-D1001-6-14x8.5x2",
+      "url": "https://techtanium.de/Distanzhuelse-Vollmaterial-85-x-14-x-2-mm-Aluminium",
+      "variant_id": "OST-D1001-6-14x8.5x2"
+    }
+  ]
+}

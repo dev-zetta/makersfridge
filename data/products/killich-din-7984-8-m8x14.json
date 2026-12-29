@@ -1,0 +1,325 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://eshop.killich.cz/detail/imbus-m8x14-zinek-8-8-nizka-hlava-din-7984",
+      "product_id": "killich-din-7984-8-m8x14",
+      "region": "eu",
+      "store_id": "killich",
+      "supplier_id": "killich"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "79845508014"
+      ],
+      "blob_path": "data/blobs/sha256/5a/5a038e13e570c79e661d932461b23b9f033606b011ef90c11c5887e0404d5007.png",
+      "id": "image-2028bb924182639732d0",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "killich-din-7984-8-m8x14-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "5a038e13e570c79e661d932461b23b9f033606b011ef90c11c5887e0404d5007",
+      "size": 42403,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/5a/5a038e13e570c79e661d932461b23b9f033606b011ef90c11c5887e0404d5007.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/5a/5a038e13e570c79e661d932461b23b9f033606b011ef90c11c5887e0404d5007.png"
+    },
+    {
+      "applies_to_skus": [
+        "79845508014"
+      ],
+      "blob_path": "data/blobs/sha256/04/041b95f0c11a8eeca216693dc8bce57c076860a06cb1f2c0af13c69ff9524f5e.step",
+      "id": "model-9d56f636545a567ec392",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "killich-79845508014-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "041b95f0c11a8eeca216693dc8bce57c076860a06cb1f2c0af13c69ff9524f5e",
+      "size": 32489,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/04/041b95f0c11a8eeca216693dc8bce57c076860a06cb1f2c0af13c69ff9524f5e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/04/041b95f0c11a8eeca216693dc8bce57c076860a06cb1f2c0af13c69ff9524f5e.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Low head socket screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m8x14-zinek-8-8-nizka-hlava-din-7984"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Prices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Unflanged low head. Check the actual bearing area and projection before substituting."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Prices are net CZK per piece at the small-quantity or sole displayed rate. Minimum line value CZK 50 before VAT. Confirm pack multiples and current stock.\n\nUnflanged low head. Check the actual bearing area and projection before substituting.\n\nOriginal layout STEP in millimetres. Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted.",
+  "first_seen": "2026-12-29T22:19:53Z",
+  "id": "killich-din-7984-8-m8x14",
+  "last_seen": "2026-12-29T22:19:53Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "79845508014",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 79845508014",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m8x14-zinek-8-8-nizka-hlava-din-7984"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79845508014",
+      "label": "Length",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 79845508014",
+        "source_url": "https://eshop.killich.cz/detail/imbus-m8x14-zinek-8-8-nizka-hlava-din-7984"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79845508014",
+      "label": "Head height",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 79845508014",
+        "source_url": "https://eshop.killich.cz/Content/custom/documents/din7984.pdf"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79845508014",
+      "label": "Head diameter",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 79845508014",
+        "source_url": "https://eshop.killich.cz/Content/custom/documents/din7984.pdf"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79845508014",
+      "label": "Hex socket across flats",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 79845508014",
+        "source_url": "https://eshop.killich.cz/Content/custom/documents/din7984.pdf"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "79845508014",
+      "label": "Socket depth",
+      "numeric_value": "3.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 79845508014",
+        "source_url": "https://eshop.killich.cz/Content/custom/documents/din7984.pdf"
+      },
+      "raw_value": "3.8 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 7984 M8x14 low head socket screw",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "3.0043",
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:19:53Z",
+      "store_id": "killich",
+      "url": "https://eshop.killich.cz/detail/imbus-m8x14-zinek-8-8-nizka-hlava-din-7984"
+    }
+  ],
+  "part_numbers": [
+    "79845508014"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://eshop.killich.cz/detail/imbus-m8x14-zinek-8-8-nizka-hlava-din-7984"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://eshop.killich.cz/Content/custom/documents/din7984.pdf"
+    },
+    {
+      "kind": "documentation",
+      "title": "Seller listing",
+      "url": "https://eshop.killich.cz/kategorie/spojovaci-material-imbusy-vnitrni-sestihran-din-7984-imbus-nizky?page=4"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7984.jpg?v=20250410135658"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "79845508014"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Thread diameter (mm)",
+        "Length (mm)",
+        "Head height (mm)",
+        "Head diameter (mm)",
+        "Hex socket across flats (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/Content/custom/documents/din7984.pdf"
+      },
+      "rows": [
+        [
+          "79845508014",
+          "8",
+          "14",
+          "5",
+          "13",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Socket depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://eshop.killich.cz/Content/custom/documents/din7984.pdf"
+      },
+      "rows": [
+        [
+          "79845508014",
+          "3.8"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Finish",
+        "Pack (pcs)",
+        "Below pack CZK/100 net",
+        "Pack or sole CZK/100 net"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller terms at review",
+        "source_url": "https://eshop.killich.cz/kategorie/spojovaci-material-imbusy-vnitrni-sestihran-din-7984-imbus-nizky?page=4"
+      },
+      "rows": [
+        [
+          "79845508014",
+          "Zinc",
+          "200",
+          "300.43",
+          "187.77"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted.",
+    "Drive type": "Internal hexagon",
+    "Finish": "Zinc",
+    "Head diameter": "13 mm",
+    "Head height": "5 mm",
+    "Head type": "Low cylindrical, unflanged",
+    "Hex socket across flats": "5 mm",
+    "Hex socket depth t": "3.8 mm",
+    "Length": "14 mm",
+    "Material or class": "8.8",
+    "Options (mm)": "M8x14",
+    "Price basis": "CZK per piece at below-pack rate, excludes VAT",
+    "Prices": "300.43 CZK per 100 below 200 pieces. 187.77 CZK per 100 from 200 pieces. Net, minimum 50 CZK per line.",
+    "Screw material": "Zinc plated steel",
+    "Series": "DIN 7984",
+    "Size basis": "Thread diameter",
+    "Socket depth": "3.8 mm",
+    "Supplier": "Killich",
+    "Thread": "M8",
+    "Thread diameter": "8 mm"
+  },
+  "supplier_id": "killich",
+  "tags": [
+    "din-7984",
+    "socket-head",
+    "low-profile",
+    "m8"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://eshop.killich.cz/Content/custom/img_products_thumb/din7984.jpg?v=20250410135658",
+      "part_number": "79845508014",
+      "price": "3.0043",
+      "region": "eu",
+      "sku": "79845508014",
+      "store_id": "killich",
+      "title": "Low head socket screw · M8x14 mm · Zinc · 79845508014",
+      "url": "https://eshop.killich.cz/detail/imbus-m8x14-zinek-8-8-nizka-hlava-din-7984",
+      "variant_id": "79845508014"
+    }
+  ]
+}

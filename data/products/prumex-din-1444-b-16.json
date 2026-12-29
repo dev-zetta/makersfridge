@@ -1,0 +1,883 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "prumex-din-1444-b-16",
+      "product_id": "prumex-din-1444-b-16",
+      "region": "eu",
+      "store_id": "prumex",
+      "supplier_id": "prumex"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "862864"
+      ],
+      "blob_path": "data/blobs/sha256/75/75772dac483ed1382a5f43e1821e44ac2667b27783e51591ed0d83fc4780f62d.png",
+      "id": "image-4f9537e6d91c167c5ff0",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "prumex-din-1444-b-16-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "75772dac483ed1382a5f43e1821e44ac2667b27783e51591ed0d83fc4780f62d",
+      "size": 38217,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/75/75772dac483ed1382a5f43e1821e44ac2667b27783e51591ed0d83fc4780f62d.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/75/75772dac483ed1382a5f43e1821e44ac2667b27783e51591ed0d83fc4780f62d.png"
+    },
+    {
+      "applies_to_skus": [
+        "862861"
+      ],
+      "blob_path": "data/blobs/sha256/89/89c4bcb3313e37b69daf03a94d12068fb95315b69d97849b7af196b6c01435f4.step",
+      "id": "model-11fe1de849686c366126",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-862861-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "89c4bcb3313e37b69daf03a94d12068fb95315b69d97849b7af196b6c01435f4",
+      "size": 36681,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/89/89c4bcb3313e37b69daf03a94d12068fb95315b69d97849b7af196b6c01435f4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/89/89c4bcb3313e37b69daf03a94d12068fb95315b69d97849b7af196b6c01435f4.step"
+    },
+    {
+      "applies_to_skus": [
+        "862862"
+      ],
+      "blob_path": "data/blobs/sha256/e3/e3d384ba1685fd5a7dff6bde095b14c55504a5efef30b4b1d2ddb9bef1ed1142.step",
+      "id": "model-a171e4d1ecde7bcf2c22",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-862862-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e3d384ba1685fd5a7dff6bde095b14c55504a5efef30b4b1d2ddb9bef1ed1142",
+      "size": 36681,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/e3/e3d384ba1685fd5a7dff6bde095b14c55504a5efef30b4b1d2ddb9bef1ed1142.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/e3/e3d384ba1685fd5a7dff6bde095b14c55504a5efef30b4b1d2ddb9bef1ed1142.step"
+    },
+    {
+      "applies_to_skus": [
+        "862863"
+      ],
+      "blob_path": "data/blobs/sha256/c7/c75751917ef2a6659951c961e2e5cb7df1e58b82633d02989463574059d6fdf8.step",
+      "id": "model-6e5e302d311a41a99110",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-862863-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c75751917ef2a6659951c961e2e5cb7df1e58b82633d02989463574059d6fdf8",
+      "size": 36681,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/c7/c75751917ef2a6659951c961e2e5cb7df1e58b82633d02989463574059d6fdf8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/c7/c75751917ef2a6659951c961e2e5cb7df1e58b82633d02989463574059d6fdf8.step"
+    },
+    {
+      "applies_to_skus": [
+        "862864"
+      ],
+      "blob_path": "data/blobs/sha256/90/90ad8764819561d0594b41d924df54acfabbf0e79d8c58fa439cfe5e85cded79.step",
+      "id": "model-0052048473e6bfc4712d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-862864-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "90ad8764819561d0594b41d924df54acfabbf0e79d8c58fa439cfe5e85cded79",
+      "size": 36681,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/90/90ad8764819561d0594b41d924df54acfabbf0e79d8c58fa439cfe5e85cded79.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/90/90ad8764819561d0594b41d924df54acfabbf0e79d8c58fa439cfe5e85cded79.step"
+    },
+    {
+      "applies_to_skus": [
+        "862865"
+      ],
+      "blob_path": "data/blobs/sha256/e1/e1adc2925eedf65c8870b7d90d565a926764dd0502375645f226b8e16c7882c8.step",
+      "id": "model-e120f75a435fb05d439e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-862865-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e1adc2925eedf65c8870b7d90d565a926764dd0502375645f226b8e16c7882c8",
+      "size": 36681,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/e1/e1adc2925eedf65c8870b7d90d565a926764dd0502375645f226b8e16c7882c8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/e1/e1adc2925eedf65c8870b7d90d565a926764dd0502375645f226b8e16c7882c8.step"
+    },
+    {
+      "applies_to_skus": [
+        "862866"
+      ],
+      "blob_path": "data/blobs/sha256/5a/5ac98d46f97ddfdb98a29f1409b680f9bbd5c5c9eafe0046d42c2cac86e09851.step",
+      "id": "model-b95eb5c12fcbd6ebdbe3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "prumex-862866-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5ac98d46f97ddfdb98a29f1409b680f9bbd5c5c9eafe0046d42c2cac86e09851",
+      "size": 36681,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/5a/5ac98d46f97ddfdb98a29f1409b680f9bbd5c5c9eafe0046d42c2cac86e09851.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/5a/5ac98d46f97ddfdb98a29f1409b680f9bbd5c5c9eafe0046d42c2cac86e09851.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Clevis pin",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x40x34x4-pozink/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sizes are shank diameter × underhead length. Order a matching retainer separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Single-piece price including Czech VAT. Use the listed cross-hole centre distance from the underside of the head. Confirm mating pin size and tolerances."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Nominal shank, listed cross-hole and reference head dimensions. End chamfers and tolerances are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sizes are shank diameter × underhead length. Order a matching retainer separately.\n\nSingle-piece price including Czech VAT. Use the listed cross-hole centre distance from the underside of the head. Confirm mating pin size and tolerances.\n\nOriginal layout STEP in millimetres. Nominal shank, listed cross-hole and reference head dimensions. End chamfers and tolerances are omitted.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "prumex-din-1444-b-16",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "862861",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862861",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x40x34x4-pozink/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862861",
+      "label": "Underhead length",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862861",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x40x34x4-pozink/"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862861",
+      "label": "Head height",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862861",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862861",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862861",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862861",
+      "label": "Cross bore",
+      "numeric_value": "4.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862861",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x40x34x4-pozink/"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862861",
+      "label": "Underhead to hole centre",
+      "numeric_value": "34.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862861",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x40x34x4-pozink/"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862862",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862862",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x45x39x4-pozink/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862862",
+      "label": "Underhead length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862862",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x45x39x4-pozink/"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862862",
+      "label": "Head height",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862862",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862862",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862862",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862862",
+      "label": "Cross bore",
+      "numeric_value": "4.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862862",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x45x39x4-pozink/"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862862",
+      "label": "Underhead to hole centre",
+      "numeric_value": "39.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862862",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x45x39x4-pozink/"
+      },
+      "raw_value": "39 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862863",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862863",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x50x44x4-pozink/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862863",
+      "label": "Underhead length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862863",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x50x44x4-pozink/"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862863",
+      "label": "Head height",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862863",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862863",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862863",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862863",
+      "label": "Cross bore",
+      "numeric_value": "4.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862863",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x50x44x4-pozink/"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862863",
+      "label": "Underhead to hole centre",
+      "numeric_value": "44.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862863",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x50x44x4-pozink/"
+      },
+      "raw_value": "44 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862864",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862864",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x55x49x4-pozink/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862864",
+      "label": "Underhead length",
+      "numeric_value": "55",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862864",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x55x49x4-pozink/"
+      },
+      "raw_value": "55 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862864",
+      "label": "Head height",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862864",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862864",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862864",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862864",
+      "label": "Cross bore",
+      "numeric_value": "4.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862864",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x55x49x4-pozink/"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862864",
+      "label": "Underhead to hole centre",
+      "numeric_value": "49.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862864",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x55x49x4-pozink/"
+      },
+      "raw_value": "49 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862865",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862865",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x60x54x4-pozink/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862865",
+      "label": "Underhead length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862865",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x60x54x4-pozink/"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862865",
+      "label": "Head height",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862865",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862865",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862865",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862865",
+      "label": "Cross bore",
+      "numeric_value": "4.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862865",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x60x54x4-pozink/"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862865",
+      "label": "Underhead to hole centre",
+      "numeric_value": "54.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862865",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x60x54x4-pozink/"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862866",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862866",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x65x59x4-pozink/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862866",
+      "label": "Underhead length",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862866",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x65x59x4-pozink/"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862866",
+      "label": "Head height",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862866",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862866",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862866",
+        "source_url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862866",
+      "label": "Cross bore",
+      "numeric_value": "4.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862866",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x65x59x4-pozink/"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "862866",
+      "label": "Underhead to hole centre",
+      "numeric_value": "59.0",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 862866",
+        "source_url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x65x59x4-pozink/"
+      },
+      "raw_value": "59 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DIN 1444 B clevis pin · 16 mm shank",
+  "offers": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "store_id": "prumex",
+      "url": "https://www.prumex.cz/din-1444b/"
+    }
+  ],
+  "part_numbers": [
+    "862861",
+    "862862",
+    "862863",
+    "862864",
+    "862865",
+    "862866"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Example size. See individual variants for order links.",
+      "url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x40x34x4-pozink/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://www.prumex.cz/din-1444b/"
+    },
+    {
+      "kind": "documentation",
+      "title": "Head reference",
+      "url": "https://www.dmpsteel.sk/kz/data/DIN_1444B_pdf#page=1"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.prumex.cz/content/images/product/list/205934.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "862861",
+    "862862",
+    "862863",
+    "862864",
+    "862865",
+    "862866"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Shank diameter (mm)",
+        "Underhead length (mm)",
+        "Head height (mm)",
+        "Head diameter (mm)",
+        "Cross bore (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.prumex.cz/din-1444b/"
+      },
+      "rows": [
+        [
+          "862861",
+          "16",
+          "40",
+          "4.5",
+          "25",
+          "4.0"
+        ],
+        [
+          "862862",
+          "16",
+          "45",
+          "4.5",
+          "25",
+          "4.0"
+        ],
+        [
+          "862863",
+          "16",
+          "50",
+          "4.5",
+          "25",
+          "4.0"
+        ],
+        [
+          "862864",
+          "16",
+          "55",
+          "4.5",
+          "25",
+          "4.0"
+        ],
+        [
+          "862865",
+          "16",
+          "60",
+          "4.5",
+          "25",
+          "4.0"
+        ],
+        [
+          "862866",
+          "16",
+          "65",
+          "4.5",
+          "25",
+          "4.0"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Underhead to hole centre (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.prumex.cz/din-1444b/"
+      },
+      "rows": [
+        [
+          "862861",
+          "34.0"
+        ],
+        [
+          "862862",
+          "39.0"
+        ],
+        [
+          "862863",
+          "44.0"
+        ],
+        [
+          "862864",
+          "49.0"
+        ],
+        [
+          "862865",
+          "54.0"
+        ],
+        [
+          "862866",
+          "59.0"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal shank, listed cross-hole and reference head dimensions. End chamfers and tolerances are omitted.",
+    "Cross bore": "4 mm",
+    "Finish": "Zinc",
+    "Head diameter": "25 mm",
+    "Head height": "4.5 mm",
+    "Material or class": "Steel",
+    "Options (mm)": "16x40, 16x45, 16x50, 16x55, 16x60, 16x65",
+    "Series": "DIN 1444 B",
+    "Shank diameter": "16 mm",
+    "Shank fit": "h11",
+    "Size basis": "Shank diameter",
+    "Supplier": "Prumex"
+  },
+  "supplier_id": "prumex",
+  "tags": [
+    "din-1444-b",
+    "pivot",
+    "cross-hole",
+    "iso-2341"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/205934.jpg",
+      "part_number": "862861",
+      "price": "49.75",
+      "region": "eu",
+      "sku": "862861",
+      "store_id": "prumex",
+      "title": "Clevis pin · 16x40 mm · Zinc · 862861",
+      "url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x40x34x4-pozink/",
+      "variant_id": "862861"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/205936.jpg",
+      "part_number": "862862",
+      "price": "52.70",
+      "region": "eu",
+      "sku": "862862",
+      "store_id": "prumex",
+      "title": "Clevis pin · 16x45 mm · Zinc · 862862",
+      "url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x45x39x4-pozink/",
+      "variant_id": "862862"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/205938.jpg",
+      "part_number": "862863",
+      "price": "48.02",
+      "region": "eu",
+      "sku": "862863",
+      "store_id": "prumex",
+      "title": "Clevis pin · 16x50 mm · Zinc · 862863",
+      "url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x50x44x4-pozink/",
+      "variant_id": "862863"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/205940.jpg",
+      "part_number": "862864",
+      "price": "62.51",
+      "region": "eu",
+      "sku": "862864",
+      "store_id": "prumex",
+      "title": "Clevis pin · 16x55 mm · Zinc · 862864",
+      "url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x55x49x4-pozink/",
+      "variant_id": "862864"
+    },
+    {
+      "available": false,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/205942.jpg",
+      "part_number": "862865",
+      "price": "38.22",
+      "region": "eu",
+      "sku": "862865",
+      "store_id": "prumex",
+      "title": "Clevis pin · 16x60 mm · Zinc · 862865",
+      "url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x60x54x4-pozink/",
+      "variant_id": "862865"
+    },
+    {
+      "available": true,
+      "currency": "CZK",
+      "image_url": "https://www.prumex.cz/content/images/product/list/205944.jpg",
+      "part_number": "862866",
+      "price": "74.61",
+      "region": "eu",
+      "sku": "862866",
+      "store_id": "prumex",
+      "title": "Clevis pin · 16x65 mm · Zinc · 862866",
+      "url": "https://www.prumex.cz/cep-s-hlavou-din-1444b-16x65x59x4-pozink/",
+      "variant_id": "862866"
+    }
+  ]
+}

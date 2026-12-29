@@ -1,0 +1,335 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.ruland.com/msp-15-f.html",
+      "product_id": "ruland-msp-15-f",
+      "region": "us",
+      "store_id": "ruland",
+      "supplier_id": "ruland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "MSP-15-F"
+      ],
+      "blob_path": "data/blobs/sha256/63/63adcca3ca973fc41b13e266632a30fe22680cd9d3a8b5a2dc210636e233572c.png",
+      "id": "image-a2168637cec522b84596",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "ruland-msp-15-f-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "63adcca3ca973fc41b13e266632a30fe22680cd9d3a8b5a2dc210636e233572c",
+      "size": 27632,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/63/63adcca3ca973fc41b13e266632a30fe22680cd9d3a8b5a2dc210636e233572c.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/63/63adcca3ca973fc41b13e266632a30fe22680cd9d3a8b5a2dc210636e233572c.png"
+    },
+    {
+      "applies_to_skus": [
+        "MSP-15-F"
+      ],
+      "blob_path": "data/blobs/sha256/74/74c9b04a43c5789aaace5eb3caca2a6295dc871e9c4d74bef4baa66c3baae58e.step",
+      "id": "model-c939806d1bb27baa44f4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ruland-msp-15-f-clearance.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "74c9b04a43c5789aaace5eb3caca2a6295dc871e9c4d74bef4baa66c3baae58e",
+      "size": 9340,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/74/74c9b04a43c5789aaace5eb3caca2a6295dc871e9c4d74bef4baa66c3baae58e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/74/74c9b04a43c5789aaace5eb3caca2a6295dc871e9c4d74bef4baa66c3baae58e.step"
+    }
+  ],
+  "box_contents": [],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sizes use shaft bore × body OD × width. Confirm retention under the actual axial and dynamic loads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use matched halves and check both split gaps. Allow the stated clearance diameter for the screw hardware plus room for tool access. Verify shaft fit before use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dimensions from indexed manufacturer listings. Reconfirm current specifications with Ruland."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Manufacturer reference. Price, pack and stock unverified."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sizes use shaft bore × body OD × width. Confirm retention under the actual axial and dynamic loads.\n\nUse matched halves and check both split gaps. Allow the stated clearance diameter for the screw hardware plus room for tool access. Verify shaft fit before use.\n\nDimensions from indexed manufacturer listings. Reconfirm current specifications with Ruland.\n\nManufacturer reference. Price, pack and stock unverified.\n\nOriginal layout STEP in millimetres. Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted.",
+  "first_seen": "2026-12-29T22:55:00Z",
+  "id": "ruland-msp-15-f",
+  "last_seen": "2026-12-29T22:55:00Z",
+  "manufacturer": "Ruland",
+  "measurements": [
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Body outside diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Body width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Hardware clearance diameter C max",
+      "numeric_value": "39.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "39.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Split gap",
+      "numeric_value": "1.59",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "1.59 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Screw diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Screw length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Screw location R",
+      "numeric_value": "12.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "12.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MSP-15-F",
+      "label": "Hex key",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for MSP-15-F",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "MSP-15-F two-piece clamp shaft collar · 15 mm bore",
+  "offers": [],
+  "part_numbers": [
+    "MSP-15-F"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.ruland.com/msp-15-f.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "MSP-15-F"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Body outside diameter (mm)",
+        "Body width (mm)",
+        "Hardware clearance diameter C max (mm)",
+        "Split gap (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "rows": [
+        [
+          "MSP-15-F",
+          "15",
+          "34",
+          "13",
+          "39.3",
+          "1.59"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Screw diameter (mm)",
+        "Screw length (mm)",
+        "Screw location R (mm)",
+        "Hex key (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.ruland.com/msp-15-f.html"
+      },
+      "rows": [
+        [
+          "MSP-15-F",
+          "5",
+          "16",
+          "12.5",
+          "4"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Body outside diameter": "34 mm",
+    "Body width": "13 mm",
+    "Bore": "15 mm",
+    "Bore tolerance": "+0.050 mm / +0.012 mm",
+    "CAD": "Annular space reservation at nominal bore and width. The OD equals the hardware clearance diameter C. Screws, slots and driver access are omitted.",
+    "Clearance diameter C max": "39.3 mm",
+    "Finish": "Hot black oxide, oil impregnated",
+    "Hardware clearance diameter C max": "39.3 mm",
+    "Hex key": "4 mm",
+    "Hex wrench size": "4.0 mm",
+    "Material or class": "1215 carbon steel",
+    "Options (mm)": "15x34x13",
+    "Recommended split gap": "1.59 mm",
+    "Screw": "M5 x 16",
+    "Screw count": "2",
+    "Screw diameter": "5 mm",
+    "Screw length": "16 mm",
+    "Screw location R": "12.5 mm",
+    "Screw material": "Alloy Steel",
+    "Series": "MSP-15-F",
+    "Shaft tolerance": "+0.000 mm / -0.013 mm",
+    "Size basis": "Bore",
+    "Split gap": "1.59 mm",
+    "Supplier": "Ruland",
+    "Supply": "Manufacturer reference. Price, pack and stock unverified.",
+    "Width tolerance": "+0.076 mm / -0.254 mm"
+  },
+  "supplier_id": "ruland",
+  "tags": [
+    "two-piece-collar",
+    "shaft-collar",
+    "double-split",
+    "msp-15-f"
+  ],
+  "variants": [
+    {
+      "part_number": "MSP-15-F",
+      "region": "us",
+      "sku": "MSP-15-F",
+      "store_id": "ruland",
+      "title": "Two-piece clamp shaft collar · 15x34x13 mm · Hot black oxide, oil impregnated · MSP-15-F",
+      "url": "https://www.ruland.com/msp-15-f.html",
+      "variant_id": "MSP-15-F"
+    }
+  ]
+}

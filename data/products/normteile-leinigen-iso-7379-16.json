@@ -1,0 +1,1938 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "normteile-leinigen-iso-7379-16",
+      "product_id": "normteile-leinigen-iso-7379-16",
+      "region": "eu",
+      "store_id": "normteile-leinigen",
+      "supplier_id": "normteile-leinigen"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "7379-16-M12-55"
+      ],
+      "blob_path": "data/blobs/sha256/de/de48132d0a2f7e00b74f67ae8993073d3353633e8f9aa5eec49caec4ac8d3435.png",
+      "id": "image-ae2a31fbcea755ff86f7",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "normteile-leinigen-iso-7379-16-view.png",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "de48132d0a2f7e00b74f67ae8993073d3353633e8f9aa5eec49caec4ac8d3435",
+      "size": 39551,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/de/de48132d0a2f7e00b74f67ae8993073d3353633e8f9aa5eec49caec4ac8d3435.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/de/de48132d0a2f7e00b74f67ae8993073d3353633e8f9aa5eec49caec4ac8d3435.png"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-25"
+      ],
+      "blob_path": "data/blobs/sha256/62/62b17202b82e828e66e5dae4503d6d4817c4f83622264930b38f33dbba35fb77.step",
+      "id": "model-9323da7d62dffce6a248",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-25-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "62b17202b82e828e66e5dae4503d6d4817c4f83622264930b38f33dbba35fb77",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/62/62b17202b82e828e66e5dae4503d6d4817c4f83622264930b38f33dbba35fb77.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/62/62b17202b82e828e66e5dae4503d6d4817c4f83622264930b38f33dbba35fb77.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-30"
+      ],
+      "blob_path": "data/blobs/sha256/dc/dc3f3d2502c9c065b2e211a60dd407b9a9e78378f6f543d8c052ecdbc22362d3.step",
+      "id": "model-c4991f291bfe40ccd54a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-30-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dc3f3d2502c9c065b2e211a60dd407b9a9e78378f6f543d8c052ecdbc22362d3",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/dc/dc3f3d2502c9c065b2e211a60dd407b9a9e78378f6f543d8c052ecdbc22362d3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/dc/dc3f3d2502c9c065b2e211a60dd407b9a9e78378f6f543d8c052ecdbc22362d3.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-35"
+      ],
+      "blob_path": "data/blobs/sha256/4c/4c36e4ac66c30d16305b28fe026c183132189c9d23ce171e197a9e990390041c.step",
+      "id": "model-68070f6b31989f6cb5d6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-35-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4c36e4ac66c30d16305b28fe026c183132189c9d23ce171e197a9e990390041c",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/4c/4c36e4ac66c30d16305b28fe026c183132189c9d23ce171e197a9e990390041c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/4c/4c36e4ac66c30d16305b28fe026c183132189c9d23ce171e197a9e990390041c.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-40"
+      ],
+      "blob_path": "data/blobs/sha256/98/98c293b09459588e1b142f5ea119c70f6300d18e06173e9491cbbf0031fe70b2.step",
+      "id": "model-f957c343dc2ac1348914",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-40-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "98c293b09459588e1b142f5ea119c70f6300d18e06173e9491cbbf0031fe70b2",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/98/98c293b09459588e1b142f5ea119c70f6300d18e06173e9491cbbf0031fe70b2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/98/98c293b09459588e1b142f5ea119c70f6300d18e06173e9491cbbf0031fe70b2.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-45"
+      ],
+      "blob_path": "data/blobs/sha256/c1/c191579c7ca2cb819ee54bd8b49208a9568e75abde1f6905e1620e570b2d3c2a.step",
+      "id": "model-fa82230f3e18c69e8e21",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-45-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c191579c7ca2cb819ee54bd8b49208a9568e75abde1f6905e1620e570b2d3c2a",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/c1/c191579c7ca2cb819ee54bd8b49208a9568e75abde1f6905e1620e570b2d3c2a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/c1/c191579c7ca2cb819ee54bd8b49208a9568e75abde1f6905e1620e570b2d3c2a.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-50"
+      ],
+      "blob_path": "data/blobs/sha256/66/6673f11f864d77c756ee16c77f1b077c362eea68b9b3794927e6644c6e28f7e8.step",
+      "id": "model-dfe32c6a8618fc3ce2ff",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-50-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "6673f11f864d77c756ee16c77f1b077c362eea68b9b3794927e6644c6e28f7e8",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/66/6673f11f864d77c756ee16c77f1b077c362eea68b9b3794927e6644c6e28f7e8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/66/6673f11f864d77c756ee16c77f1b077c362eea68b9b3794927e6644c6e28f7e8.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-55"
+      ],
+      "blob_path": "data/blobs/sha256/30/3097ff31c3dd041b46eca56cfee87789b974ac9b4bf58331f81d2f40b0a1b610.step",
+      "id": "model-55148220d9379d181c21",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-55-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3097ff31c3dd041b46eca56cfee87789b974ac9b4bf58331f81d2f40b0a1b610",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/30/3097ff31c3dd041b46eca56cfee87789b974ac9b4bf58331f81d2f40b0a1b610.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/30/3097ff31c3dd041b46eca56cfee87789b974ac9b4bf58331f81d2f40b0a1b610.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-60"
+      ],
+      "blob_path": "data/blobs/sha256/ab/ab70d8cd7114797e78b69c6032fc792979ed2d0a25d6213f26a37157d8d1fe51.step",
+      "id": "model-d8b8f6bde16e22198f07",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-60-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ab70d8cd7114797e78b69c6032fc792979ed2d0a25d6213f26a37157d8d1fe51",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/ab/ab70d8cd7114797e78b69c6032fc792979ed2d0a25d6213f26a37157d8d1fe51.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/ab/ab70d8cd7114797e78b69c6032fc792979ed2d0a25d6213f26a37157d8d1fe51.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-65"
+      ],
+      "blob_path": "data/blobs/sha256/a4/a43a8cd3aa45e4b56272370f23becb9e63f9951f55eecb3c71c400fb4f04dee5.step",
+      "id": "model-bb571d643fe477b68aed",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-65-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a43a8cd3aa45e4b56272370f23becb9e63f9951f55eecb3c71c400fb4f04dee5",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/a4/a43a8cd3aa45e4b56272370f23becb9e63f9951f55eecb3c71c400fb4f04dee5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/a4/a43a8cd3aa45e4b56272370f23becb9e63f9951f55eecb3c71c400fb4f04dee5.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-70"
+      ],
+      "blob_path": "data/blobs/sha256/34/34a5bdebd3980dfab472ebdecb6514c2bfdbffb6cc15f468f59c044ee6a13c39.step",
+      "id": "model-074756ce791d2e105d2c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-70-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "34a5bdebd3980dfab472ebdecb6514c2bfdbffb6cc15f468f59c044ee6a13c39",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/34/34a5bdebd3980dfab472ebdecb6514c2bfdbffb6cc15f468f59c044ee6a13c39.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/34/34a5bdebd3980dfab472ebdecb6514c2bfdbffb6cc15f468f59c044ee6a13c39.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-80"
+      ],
+      "blob_path": "data/blobs/sha256/c4/c4198e18ba1083edb1d89f24febb307e08f4b5c2b73c7ec66bbdb385c5e31d1a.step",
+      "id": "model-4ec8795e0a1345726f37",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-80-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c4198e18ba1083edb1d89f24febb307e08f4b5c2b73c7ec66bbdb385c5e31d1a",
+      "size": 36308,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/c4/c4198e18ba1083edb1d89f24febb307e08f4b5c2b73c7ec66bbdb385c5e31d1a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/c4/c4198e18ba1083edb1d89f24febb307e08f4b5c2b73c7ec66bbdb385c5e31d1a.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-90"
+      ],
+      "blob_path": "data/blobs/sha256/35/35522336dc64ed51ca5d1a1a9b2c96b42b6ddd6c4bcc0e515ded397fe01e30f6.step",
+      "id": "model-b4faf64228ab9ec31d15",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-90-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "35522336dc64ed51ca5d1a1a9b2c96b42b6ddd6c4bcc0e515ded397fe01e30f6",
+      "size": 36323,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/35/35522336dc64ed51ca5d1a1a9b2c96b42b6ddd6c4bcc0e515ded397fe01e30f6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/35/35522336dc64ed51ca5d1a1a9b2c96b42b6ddd6c4bcc0e515ded397fe01e30f6.step"
+    },
+    {
+      "applies_to_skus": [
+        "7379-16-M12-100"
+      ],
+      "blob_path": "data/blobs/sha256/79/798b54a81f6bac4133e0cfb04a8adc945a379814ba41c07ad632ddb60b875c1d.step",
+      "id": "model-a9f59f5389c05cf0fee6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "normteile-leinigen-7379-16-m12-100-nominal.step",
+      "retrieved_at": "2026-12-29T22:55:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "798b54a81f6bac4133e0cfb04a8adc945a379814ba41c07ad632ddb60b875c1d",
+      "size": 36359,
+      "source_commit": "73bb341f834fe845b665f5aa6c0450fece33a029",
+      "source_path": "data/blobs/sha256/79/798b54a81f6bac4133e0cfb04a8adc945a379814ba41c07ad632ddb60b875c1d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/73bb341f834fe845b665f5aa6c0450fece33a029/data/blobs/sha256/79/798b54a81f6bac4133e0cfb04a8adc945a379814ba41c07ad632ddb60b875c1d.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "Shoulder screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "Fasteners"
+  ],
+  "category_assignments": [
+    {
+      "id": "fasteners",
+      "label": "Fasteners",
+      "path": [
+        "Hardware",
+        "Fasteners"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-25"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sizes use the ground shoulder diameter and length. The thread diameter is smaller. Order by Ganter article number and verify the actual shoulder, relief and seating faces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Price per screw including German VAT, excluding delivery. Ground shoulder with f9 fit. Check relief and shoulder contact before setting torque. Grade alone does not determine permitted torque."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original layout STEP in millimetres. Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted. Socket depth is illustrative at half head height."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sizes use the ground shoulder diameter and length. The thread diameter is smaller. Order by Ganter article number and verify the actual shoulder, relief and seating faces.\n\nPrice per screw including German VAT, excluding delivery. Ground shoulder with f9 fit. Check relief and shoulder contact before setting torque. Grade alone does not determine permitted torque.\n\nOriginal layout STEP in millimetres. Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted. Socket depth is illustrative at half head height.",
+  "first_seen": "2026-12-29T22:49:46Z",
+  "id": "normteile-leinigen-iso-7379-16",
+  "last_seen": "2026-12-29T22:49:46Z",
+  "manufacturer": "Ganter",
+  "measurements": [
+    {
+      "applies_to": "7379-16-M12-25",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-25",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-25",
+      "label": "Shoulder length",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-25",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-25",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-25",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-25",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-25",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-25",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-25",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-25",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-25",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-30",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-30",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-30",
+      "label": "Shoulder length",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-30",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-30",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-30",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-30",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-30",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-30",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-30",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-30",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-30",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-35",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-35",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-35",
+      "label": "Shoulder length",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-35",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-35",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-35",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-35",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-35",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-35",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-35",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-35",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-35",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-40",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-40",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-40",
+      "label": "Shoulder length",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-40",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-40",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-40",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-40",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-40",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-40",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-40",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-40",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-40",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-45",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-45",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-45",
+      "label": "Shoulder length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-45",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-45",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-45",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-45",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-45",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-45",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-45",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-45",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-45",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-50",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-50",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-50",
+      "label": "Shoulder length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-50",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-50",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-50",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-50",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-50",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-50",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-50",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-50",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-50",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-55",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-55",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-55",
+      "label": "Shoulder length",
+      "numeric_value": "55",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-55",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "55 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-55",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-55",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-55",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-55",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-55",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-55",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-55",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-55",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-60",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-60",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-60",
+      "label": "Shoulder length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-60",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-60",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-60",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-60",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-60",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-60",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-60",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-60",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-60",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-65",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-65",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-65",
+      "label": "Shoulder length",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-65",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-65",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-65",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-65",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-65",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-65",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-65",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-65",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-65",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-70",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-70",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-70",
+      "label": "Shoulder length",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-70",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-70",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-70",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-70",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-70",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-70",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-70",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-70",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-70",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-80",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-80",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-80",
+      "label": "Shoulder length",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-80",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-80",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-80",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-80",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-80",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-80",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-80",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-80",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-80",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-90",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-90",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-90",
+      "label": "Shoulder length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-90",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-90",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-90",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-90",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-90",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-90",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-90",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-90",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-90",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-100",
+      "label": "Shoulder diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-100",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-100",
+      "label": "Shoulder length",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-100",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-100",
+      "label": "Head height",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-100",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-100",
+      "label": "Head diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-100",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-100",
+      "label": "Hex socket across flats",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-100",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "7379-16-M12-100",
+      "label": "Threaded end projection",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Product dimensions for 7379-16-M12-100",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "ISO 7379 shoulder screw · 16 mm shoulder, M12",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-29T22:49:46Z",
+      "store_id": "normteile-leinigen",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-25"
+    }
+  ],
+  "part_numbers": [
+    "ISO 7379-16-M12-25",
+    "ISO 7379-16-M12-30",
+    "ISO 7379-16-M12-35",
+    "ISO 7379-16-M12-40",
+    "ISO 7379-16-M12-45",
+    "ISO 7379-16-M12-50",
+    "ISO 7379-16-M12-55",
+    "ISO 7379-16-M12-60",
+    "ISO 7379-16-M12-65",
+    "ISO 7379-16-M12-70",
+    "ISO 7379-16-M12-80",
+    "ISO 7379-16-M12-90",
+    "ISO 7379-16-M12-100"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Example size. See individual variants for order links.",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-25"
+    },
+    {
+      "kind": "documentation",
+      "title": "Technical reference or product family",
+      "url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+    },
+    {
+      "kind": "documentation",
+      "title": "Ganter dimensional table",
+      "url": "https://live-katalog.ganternorm.com/pdf/ganter/EN/7379.pdf"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier photo or representative family image",
+      "url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "7379-16-M12-25",
+    "7379-16-M12-30",
+    "7379-16-M12-35",
+    "7379-16-M12-40",
+    "7379-16-M12-45",
+    "7379-16-M12-50",
+    "7379-16-M12-55",
+    "7379-16-M12-60",
+    "7379-16-M12-65",
+    "7379-16-M12-70",
+    "7379-16-M12-80",
+    "7379-16-M12-90",
+    "7379-16-M12-100"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Shoulder diameter (mm)",
+        "Shoulder length (mm)",
+        "Head height (mm)",
+        "Head diameter (mm)",
+        "Hex socket across flats (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "rows": [
+        [
+          "7379-16-M12-25",
+          "16",
+          "25",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-30",
+          "16",
+          "30",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-35",
+          "16",
+          "35",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-40",
+          "16",
+          "40",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-45",
+          "16",
+          "45",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-50",
+          "16",
+          "50",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-55",
+          "16",
+          "55",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-60",
+          "16",
+          "60",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-65",
+          "16",
+          "65",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-70",
+          "16",
+          "70",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-80",
+          "16",
+          "80",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-90",
+          "16",
+          "90",
+          "11",
+          "24",
+          "8"
+        ],
+        [
+          "7379-16-M12-100",
+          "16",
+          "100",
+          "11",
+          "24",
+          "8"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Threaded end projection (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Size schedule with individual listing links on variants",
+        "source_url": "https://www.elesa-ganter.com/siteassets/PDF/EN/ISO%207379.pdf#page=2"
+      },
+      "rows": [
+        [
+          "7379-16-M12-25",
+          "18"
+        ],
+        [
+          "7379-16-M12-30",
+          "18"
+        ],
+        [
+          "7379-16-M12-35",
+          "18"
+        ],
+        [
+          "7379-16-M12-40",
+          "18"
+        ],
+        [
+          "7379-16-M12-45",
+          "18"
+        ],
+        [
+          "7379-16-M12-50",
+          "18"
+        ],
+        [
+          "7379-16-M12-55",
+          "18"
+        ],
+        [
+          "7379-16-M12-60",
+          "18"
+        ],
+        [
+          "7379-16-M12-65",
+          "18"
+        ],
+        [
+          "7379-16-M12-70",
+          "18"
+        ],
+        [
+          "7379-16-M12-80",
+          "18"
+        ],
+        [
+          "7379-16-M12-90",
+          "18"
+        ],
+        [
+          "7379-16-M12-100",
+          "18"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-25"
+      },
+      "rows": [
+        [
+          "7379-16-M12-25",
+          "4045525620780"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-30"
+      },
+      "rows": [
+        [
+          "7379-16-M12-30",
+          "4045525620797"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-35"
+      },
+      "rows": [
+        [
+          "7379-16-M12-35",
+          "4045525620803"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-40"
+      },
+      "rows": [
+        [
+          "7379-16-M12-40",
+          "4045525620810"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-45"
+      },
+      "rows": [
+        [
+          "7379-16-M12-45",
+          "4045525620827"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-50"
+      },
+      "rows": [
+        [
+          "7379-16-M12-50",
+          "4045525620834"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-M12-Schaftdurchmesser-16f9-x-Schaftlaenge-l1-55-mm-Stahl/7379-16-M12-55"
+      },
+      "rows": [
+        [
+          "7379-16-M12-55",
+          "4045525620841"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-60"
+      },
+      "rows": [
+        [
+          "7379-16-M12-60",
+          "4045525620858"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-65"
+      },
+      "rows": [
+        [
+          "7379-16-M12-65",
+          "4045525620865"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-70"
+      },
+      "rows": [
+        [
+          "7379-16-M12-70",
+          "4045525620872"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-80"
+      },
+      "rows": [
+        [
+          "7379-16-M12-80",
+          "4045525620889"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-90"
+      },
+      "rows": [
+        [
+          "7379-16-M12-90",
+          "4045525620896"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Seller option",
+        "source_url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-100"
+      },
+      "rows": [
+        [
+          "7379-16-M12-100",
+          "4045525620902"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Smooth nominal thread envelope. Relief, fillets, edge breaks and tolerances are omitted. Socket depth is illustrative at half head height.",
+    "Drive type": "Internal hexagon",
+    "Finish": "Blackened",
+    "Head diameter": "24 mm",
+    "Head height": "11 mm",
+    "Hex socket across flats": "8 mm",
+    "Material or class": "12.9",
+    "Options (mm)": "16x25 shoulder, M12 end, 16x30 shoulder, M12 end, 16x35 shoulder, M12 end, 16x40 shoulder, M12 end, 16x45 shoulder, M12 end, 16x50 shoulder, M12 end, 16x55 shoulder, M12 end, 16x60 shoulder, M12 end, 16x65 shoulder, M12 end, 16x70 shoulder, M12 end, 16x80 shoulder, M12 end, 16x90 shoulder, M12 end, 16x100 shoulder, M12 end",
+    "Price basis": "EUR per piece including German VAT, excludes delivery",
+    "Screw material": "Blackened steel",
+    "Series": "ISO 7379",
+    "Shoulder and thread codes": "ISO 7379-16-M12-25, ISO 7379-16-M12-30, ISO 7379-16-M12-35, ISO 7379-16-M12-40, ISO 7379-16-M12-45, ISO 7379-16-M12-50, ISO 7379-16-M12-55, ISO 7379-16-M12-60, ISO 7379-16-M12-65, ISO 7379-16-M12-70, ISO 7379-16-M12-80, ISO 7379-16-M12-90, ISO 7379-16-M12-100",
+    "Shoulder diameter": "16 mm",
+    "Shoulder fit": "f9, ground",
+    "Shoulder length tolerance": "0 to +0.25 mm",
+    "Size basis": "Shoulder diameter",
+    "Supplier": "Normteile Leinigen",
+    "Thread": "M12",
+    "Thread detail": "Nominal threaded end projection includes relief. Confirm usable thread before sizing engagement.",
+    "Threaded end projection": "18 mm"
+  },
+  "supplier_id": "normteile-leinigen",
+  "tags": [
+    "iso-7379",
+    "shoulder-bolt",
+    "pivot",
+    "precision",
+    "m12"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-25",
+      "price": "2.88",
+      "region": "eu",
+      "sku": "7379-16-M12-25",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x25 shoulder, M12 end mm · Blackened · 7379-16-M12-25",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-25",
+      "variant_id": "7379-16-M12-25"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-30",
+      "price": "3.02",
+      "region": "eu",
+      "sku": "7379-16-M12-30",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x30 shoulder, M12 end mm · Blackened · 7379-16-M12-30",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-30",
+      "variant_id": "7379-16-M12-30"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-35",
+      "price": "3.27",
+      "region": "eu",
+      "sku": "7379-16-M12-35",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x35 shoulder, M12 end mm · Blackened · 7379-16-M12-35",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-35",
+      "variant_id": "7379-16-M12-35"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-40",
+      "price": "3.33",
+      "region": "eu",
+      "sku": "7379-16-M12-40",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x40 shoulder, M12 end mm · Blackened · 7379-16-M12-40",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-40",
+      "variant_id": "7379-16-M12-40"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-45",
+      "price": "3.46",
+      "region": "eu",
+      "sku": "7379-16-M12-45",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x45 shoulder, M12 end mm · Blackened · 7379-16-M12-45",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-45",
+      "variant_id": "7379-16-M12-45"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-50",
+      "price": "3.64",
+      "region": "eu",
+      "sku": "7379-16-M12-50",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x50 shoulder, M12 end mm · Blackened · 7379-16-M12-50",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-50",
+      "variant_id": "7379-16-M12-50"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/e8/6b/fb/1768820775/ISO-7379-Passschrauben-Stahl-mit-Bund.jpg?ts=1768820775",
+      "part_number": "ISO 7379-16-M12-55",
+      "price": "3.84",
+      "region": "eu",
+      "sku": "7379-16-M12-55",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x55 shoulder, M12 end mm · Blackened · 7379-16-M12-55",
+      "url": "https://www.normteile-leinigen.de/Passschraube-M12-Schaftdurchmesser-16f9-x-Schaftlaenge-l1-55-mm-Stahl/7379-16-M12-55",
+      "variant_id": "7379-16-M12-55"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-60",
+      "price": "3.92",
+      "region": "eu",
+      "sku": "7379-16-M12-60",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x60 shoulder, M12 end mm · Blackened · 7379-16-M12-60",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-60",
+      "variant_id": "7379-16-M12-60"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-65",
+      "price": "4.17",
+      "region": "eu",
+      "sku": "7379-16-M12-65",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x65 shoulder, M12 end mm · Blackened · 7379-16-M12-65",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-65",
+      "variant_id": "7379-16-M12-65"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-70",
+      "price": "4.28",
+      "region": "eu",
+      "sku": "7379-16-M12-70",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x70 shoulder, M12 end mm · Blackened · 7379-16-M12-70",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-70",
+      "variant_id": "7379-16-M12-70"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-80",
+      "price": "4.51",
+      "region": "eu",
+      "sku": "7379-16-M12-80",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x80 shoulder, M12 end mm · Blackened · 7379-16-M12-80",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-80",
+      "variant_id": "7379-16-M12-80"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-90",
+      "price": "4.94",
+      "region": "eu",
+      "sku": "7379-16-M12-90",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x90 shoulder, M12 end mm · Blackened · 7379-16-M12-90",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-90",
+      "variant_id": "7379-16-M12-90"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.normteile-leinigen.de/media/02/e7/3b/1614926417/Passschraub_ISO_7379_12.9_Stahl.jpg?ts=1616303753",
+      "part_number": "ISO 7379-16-M12-100",
+      "price": "5.18",
+      "region": "eu",
+      "sku": "7379-16-M12-100",
+      "store_id": "normteile-leinigen",
+      "title": "Shoulder screw · 16x100 shoulder, M12 end mm · Blackened · 7379-16-M12-100",
+      "url": "https://www.normteile-leinigen.de/Passschraube-ISO-7379-mit-Passung-f9/7379-16-M12-100",
+      "variant_id": "7379-16-M12-100"
+    }
+  ]
+}
