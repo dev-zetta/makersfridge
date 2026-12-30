@@ -1,0 +1,294 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.pololu.com/product/1998",
+      "product_id": "pololu-mounting-hub-1998",
+      "region": "us",
+      "store_id": "pololu",
+      "supplier_id": "pololu"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "1998"
+      ],
+      "blob_path": "data/blobs/sha256/6e/6ed639fc328d4a5d4f861af08c05ae64d0447300033752776403e4de20a25ca8.png",
+      "id": "image-04859e47d2ff15e9dc82",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "pololu-mounting-hub-1998-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "6ed639fc328d4a5d4f861af08c05ae64d0447300033752776403e4de20a25ca8",
+      "size": 32903,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/6e/6ed639fc328d4a5d4f861af08c05ae64d0447300033752776403e4de20a25ca8.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/6e/6ed639fc328d4a5d4f861af08c05ae64d0447300033752776403e4de20a25ca8.png"
+    },
+    {
+      "applies_to_skus": [
+        "1998"
+      ],
+      "blob_path": "data/blobs/sha256/e7/e711aa05358604be3dc755d9fe7a9323ee6a571fa0e8c1bfd83ba1e7ba2291fe.step",
+      "id": "model-452241a645ba056b381a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "pololu-1998-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e711aa05358604be3dc755d9fe7a9323ee6a571fa0e8c1bfd83ba1e7ba2291fe",
+      "size": 24140,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e7/e711aa05358604be3dc755d9fe7a9323ee6a571fa0e8c1bfd83ba1e7ba2291fe.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e7/e711aa05358604be3dc755d9fe7a9323ee6a571fa0e8c1bfd83ba1e7ba2291fe.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "mounting hub",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.pololu.com/product/1998"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.pololu.com/product/1998"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Universal aluminum mounting hub pair · 5 mm shaft · 4 × M3. Check mounting circle and face thread against the plate drawing. Verify set screw retention on the chosen shaft and allow access to the hex key."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. One hub. Face holes use nominal thread major diameters on the listed circle. Threads, radial screws, flats and edge breaks omitted. See manufacturer STEP and drawing for detail."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Universal aluminum mounting hub pair · 5 mm shaft · 4 × M3. Check mounting circle and face thread against the plate drawing. Verify set screw retention on the chosen shaft and allow access to the hex key.\n\nOriginal STEP reference in millimetres. One hub. Face holes use nominal thread major diameters on the listed circle. Threads, radial screws, flats and edge breaks omitted. See manufacturer STEP and drawing for detail.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "pololu-mounting-hub-1998",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Pololu",
+  "measurements": [
+    {
+      "applies_to": "1998",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1998",
+        "source_url": "https://www.pololu.com/product/1998"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1998",
+      "label": "Outside diameter",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1998",
+        "source_url": "https://www.pololu.com/product/1998"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1998",
+      "label": "Flange thickness",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1998",
+        "source_url": "https://www.pololu.com/product/1998"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1998",
+      "label": "Overall length",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1998",
+        "source_url": "https://www.pololu.com/product/1998"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1998",
+      "label": "Mounting PCD",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1998",
+        "source_url": "https://www.pololu.com/product/1998"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Pololu · Universal aluminum mounting hub pair · 5 mm shaft · 4 × M3 · 1998",
+  "offers": [
+    {
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "11.49",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "pololu",
+      "url": "https://www.pololu.com/product/1998"
+    }
+  ],
+  "part_numbers": [
+    "1998"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.pololu.com/product/1998"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 1998",
+      "url": "https://a.pololu-files.com/picture/0J2468.1200x627.jpg?48f58383f75147660070803af59277ee"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://www.pololu.com/file/0J665/1998-5mm-m3-hub-dimensions.pdf"
+    },
+    {
+      "kind": "documentation",
+      "title": "Manufacturer STEP",
+      "url": "https://www.pololu.com/file/0J1154/pololu-universal-aluminum-mounting-hub-for-5mm-shaft-m3-holes.step"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "1998"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Flange thickness (mm)",
+        "Overall length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.pololu.com/product/1998"
+      },
+      "rows": [
+        [
+          "1998",
+          "5",
+          "19",
+          "5",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Mounting PCD (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.pololu.com/product/1998"
+      },
+      "rows": [
+        [
+          "1998",
+          "12.7"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "5 mm",
+    "CAD": "One hub. Face holes use nominal thread major diameters on the listed circle. Threads, radial screws, flats and edge breaks omitted. See manufacturer STEP and drawing for detail.",
+    "Face holes": "4",
+    "Face thread": "M3",
+    "Flange thickness": "5 mm",
+    "Mounting PCD": "12.7 mm",
+    "Order codes": "1998",
+    "Outside diameter": "19 mm",
+    "Overall length": "5 mm",
+    "PCD basis": "Twice R6.35",
+    "Pack": "2 aluminum hubs, 2 set screws and 1 hex key",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 1998. Confirm actual product appearance with the seller.",
+    "Price basis": "One pair",
+    "Product series": "Universal aluminum mounting hub",
+    "Radial set screw": "M3",
+    "Supplier": "Pololu",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "pololu",
+  "tags": [
+    "mounting-hub",
+    "shaft-hub",
+    "flange",
+    "robotics"
+  ],
+  "variants": [
+    {
+      "currency": "USD",
+      "image_url": "https://a.pololu-files.com/picture/0J2468.1200x627.jpg?48f58383f75147660070803af59277ee",
+      "part_number": "1998",
+      "price": "11.49",
+      "region": "us",
+      "sku": "1998",
+      "store_id": "pololu",
+      "title": "Universal aluminum mounting hub pair · 5 mm shaft · 4 × M3 · 1998",
+      "url": "https://www.pololu.com/product/1998",
+      "variant_id": "1998"
+    }
+  ]
+}

@@ -1,0 +1,2344 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-spur-gear-pom-m1",
+      "product_id": "maedler-spur-gear-pom-m1",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "29301200"
+      ],
+      "blob_path": "data/blobs/sha256/c0/c09d1ebad029a0ff21d1bfa988c71829545b6a581f8254250294ad0bfe3502d2.png",
+      "id": "image-e6c46bdcee6348bdec96",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-spur-gear-pom-m1-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "c09d1ebad029a0ff21d1bfa988c71829545b6a581f8254250294ad0bfe3502d2",
+      "size": 45962,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/c0/c09d1ebad029a0ff21d1bfa988c71829545b6a581f8254250294ad0bfe3502d2.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/c0/c09d1ebad029a0ff21d1bfa988c71829545b6a581f8254250294ad0bfe3502d2.png"
+    },
+    {
+      "applies_to_skus": [
+        "29301200"
+      ],
+      "blob_path": "data/blobs/sha256/4a/4a0294e71694567b14fcfca63a6d3bcee37013daf197b46f6d690528ab7bf372.step",
+      "id": "model-93c8279db22a86c71f84",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29301200-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4a0294e71694567b14fcfca63a6d3bcee37013daf197b46f6d690528ab7bf372",
+      "size": 14656,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4a/4a0294e71694567b14fcfca63a6d3bcee37013daf197b46f6d690528ab7bf372.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4a/4a0294e71694567b14fcfca63a6d3bcee37013daf197b46f6d690528ab7bf372.step"
+    },
+    {
+      "applies_to_skus": [
+        "29301500"
+      ],
+      "blob_path": "data/blobs/sha256/f8/f8f5171ffbe7b5673ec62279bd4e58ace493b14a1fd4a5472d6fd2fb8f88bf7f.step",
+      "id": "model-1277a226e9f0e4fde239",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29301500-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f8f5171ffbe7b5673ec62279bd4e58ace493b14a1fd4a5472d6fd2fb8f88bf7f",
+      "size": 14664,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f8/f8f5171ffbe7b5673ec62279bd4e58ace493b14a1fd4a5472d6fd2fb8f88bf7f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f8/f8f5171ffbe7b5673ec62279bd4e58ace493b14a1fd4a5472d6fd2fb8f88bf7f.step"
+    },
+    {
+      "applies_to_skus": [
+        "29301600"
+      ],
+      "blob_path": "data/blobs/sha256/17/1728128dd41e975152af8113b2c690bdfd5678a99a1ea7df8e01480bbbb26e20.step",
+      "id": "model-fc3f35cf4714607c64f9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29301600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1728128dd41e975152af8113b2c690bdfd5678a99a1ea7df8e01480bbbb26e20",
+      "size": 14656,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/17/1728128dd41e975152af8113b2c690bdfd5678a99a1ea7df8e01480bbbb26e20.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/17/1728128dd41e975152af8113b2c690bdfd5678a99a1ea7df8e01480bbbb26e20.step"
+    },
+    {
+      "applies_to_skus": [
+        "29301800"
+      ],
+      "blob_path": "data/blobs/sha256/b5/b508a9bb6878ada8196e8c4f506f67cb89df674d12bb813ed449e53d4a9d312c.step",
+      "id": "model-4ff9cc2d8a417f564ae6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29301800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b508a9bb6878ada8196e8c4f506f67cb89df674d12bb813ed449e53d4a9d312c",
+      "size": 14664,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b5/b508a9bb6878ada8196e8c4f506f67cb89df674d12bb813ed449e53d4a9d312c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b5/b508a9bb6878ada8196e8c4f506f67cb89df674d12bb813ed449e53d4a9d312c.step"
+    },
+    {
+      "applies_to_skus": [
+        "29302000"
+      ],
+      "blob_path": "data/blobs/sha256/1e/1e68045c823c27a3174a6c8a64d8df8841089502ac106acad966fc092b21683c.step",
+      "id": "model-2b92708aa9fed1f9185b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29302000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1e68045c823c27a3174a6c8a64d8df8841089502ac106acad966fc092b21683c",
+      "size": 14676,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/1e/1e68045c823c27a3174a6c8a64d8df8841089502ac106acad966fc092b21683c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/1e/1e68045c823c27a3174a6c8a64d8df8841089502ac106acad966fc092b21683c.step"
+    },
+    {
+      "applies_to_skus": [
+        "29302400"
+      ],
+      "blob_path": "data/blobs/sha256/4e/4e084680e24e13b1769d225907b7bf041a01d699777e85fcbe8bb3f27305acd5.step",
+      "id": "model-bf326f7325dd13c12f50",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29302400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4e084680e24e13b1769d225907b7bf041a01d699777e85fcbe8bb3f27305acd5",
+      "size": 14676,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4e/4e084680e24e13b1769d225907b7bf041a01d699777e85fcbe8bb3f27305acd5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4e/4e084680e24e13b1769d225907b7bf041a01d699777e85fcbe8bb3f27305acd5.step"
+    },
+    {
+      "applies_to_skus": [
+        "29303000"
+      ],
+      "blob_path": "data/blobs/sha256/fd/fd794059117889fab52378f8979ccb8f62448a073c832b0ba101afb69db44351.step",
+      "id": "model-381c76987cc1860d6e1e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29303000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fd794059117889fab52378f8979ccb8f62448a073c832b0ba101afb69db44351",
+      "size": 14676,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/fd/fd794059117889fab52378f8979ccb8f62448a073c832b0ba101afb69db44351.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/fd/fd794059117889fab52378f8979ccb8f62448a073c832b0ba101afb69db44351.step"
+    },
+    {
+      "applies_to_skus": [
+        "29303200"
+      ],
+      "blob_path": "data/blobs/sha256/26/263a9ba20efe8dd4f4b4eee9e89d9eff80a3dbd593bc0ef049da24c512218d6a.step",
+      "id": "model-890485fab354d8ea36a2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29303200-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "263a9ba20efe8dd4f4b4eee9e89d9eff80a3dbd593bc0ef049da24c512218d6a",
+      "size": 14656,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/26/263a9ba20efe8dd4f4b4eee9e89d9eff80a3dbd593bc0ef049da24c512218d6a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/26/263a9ba20efe8dd4f4b4eee9e89d9eff80a3dbd593bc0ef049da24c512218d6a.step"
+    },
+    {
+      "applies_to_skus": [
+        "29303600"
+      ],
+      "blob_path": "data/blobs/sha256/e7/e75c7b65d441a023197360f90fabef5ddaaaf83910f438bd69fb8833bcebe9c5.step",
+      "id": "model-0a3e839496a64c402251",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29303600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e75c7b65d441a023197360f90fabef5ddaaaf83910f438bd69fb8833bcebe9c5",
+      "size": 14653,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e7/e75c7b65d441a023197360f90fabef5ddaaaf83910f438bd69fb8833bcebe9c5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e7/e75c7b65d441a023197360f90fabef5ddaaaf83910f438bd69fb8833bcebe9c5.step"
+    },
+    {
+      "applies_to_skus": [
+        "29304000"
+      ],
+      "blob_path": "data/blobs/sha256/f5/f5ce8a7c0629569443c754c9ad55acb0333c96481c6397b1d6400e0abfea56cc.step",
+      "id": "model-da6b1029c252556773dc",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29304000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f5ce8a7c0629569443c754c9ad55acb0333c96481c6397b1d6400e0abfea56cc",
+      "size": 14656,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f5/f5ce8a7c0629569443c754c9ad55acb0333c96481c6397b1d6400e0abfea56cc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f5/f5ce8a7c0629569443c754c9ad55acb0333c96481c6397b1d6400e0abfea56cc.step"
+    },
+    {
+      "applies_to_skus": [
+        "29304800"
+      ],
+      "blob_path": "data/blobs/sha256/c2/c2a5493a233e4bdf072be564748707b2f64fc69bdae6994e9d4d0c5b71a18c27.step",
+      "id": "model-a77a07d79b877557b361",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29304800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c2a5493a233e4bdf072be564748707b2f64fc69bdae6994e9d4d0c5b71a18c27",
+      "size": 14668,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/c2/c2a5493a233e4bdf072be564748707b2f64fc69bdae6994e9d4d0c5b71a18c27.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/c2/c2a5493a233e4bdf072be564748707b2f64fc69bdae6994e9d4d0c5b71a18c27.step"
+    },
+    {
+      "applies_to_skus": [
+        "29305000"
+      ],
+      "blob_path": "data/blobs/sha256/64/649a8f1b8ddc331ef8eb3a75f916c09d0b6829047a61675fb920815bf8abde66.step",
+      "id": "model-a3e7d58d8bbcacb685d4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29305000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "649a8f1b8ddc331ef8eb3a75f916c09d0b6829047a61675fb920815bf8abde66",
+      "size": 14668,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/64/649a8f1b8ddc331ef8eb3a75f916c09d0b6829047a61675fb920815bf8abde66.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/64/649a8f1b8ddc331ef8eb3a75f916c09d0b6829047a61675fb920815bf8abde66.step"
+    },
+    {
+      "applies_to_skus": [
+        "29306000"
+      ],
+      "blob_path": "data/blobs/sha256/7c/7c8ac4a3edf56fcb70f96937dcf657e41ae403e7f6919bf6ee85cf7c0b1219ee.step",
+      "id": "model-b9c4c59f9ad3fc2cf2ff",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29306000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7c8ac4a3edf56fcb70f96937dcf657e41ae403e7f6919bf6ee85cf7c0b1219ee",
+      "size": 14680,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7c/7c8ac4a3edf56fcb70f96937dcf657e41ae403e7f6919bf6ee85cf7c0b1219ee.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7c/7c8ac4a3edf56fcb70f96937dcf657e41ae403e7f6919bf6ee85cf7c0b1219ee.step"
+    },
+    {
+      "applies_to_skus": [
+        "29308000"
+      ],
+      "blob_path": "data/blobs/sha256/e1/e16d704df0b2819914650ac7500aff7019028c0cae54b9f445aac00a17d965f3.step",
+      "id": "model-b2dd0f191fe5cf156972",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29308000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e16d704df0b2819914650ac7500aff7019028c0cae54b9f445aac00a17d965f3",
+      "size": 14668,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e1/e16d704df0b2819914650ac7500aff7019028c0cae54b9f445aac00a17d965f3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e1/e16d704df0b2819914650ac7500aff7019028c0cae54b9f445aac00a17d965f3.step"
+    },
+    {
+      "applies_to_skus": [
+        "29310000"
+      ],
+      "blob_path": "data/blobs/sha256/f4/f49f540285684cdbb88b2cd2058d7335cbac9a27ca01c03d5857da277c4c0bd9.step",
+      "id": "model-fa7f39a334e0438a2cb9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-29310000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f49f540285684cdbb88b2cd2058d7335cbac9a27ca01c03d5857da277c4c0bd9",
+      "size": 14665,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f4/f49f540285684cdbb88b2cd2058d7335cbac9a27ca01c03d5857da277c4c0bd9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f4/f49f540285684cdbb88b2cd2058d7335cbac9a27ca01c03d5857da277c4c0bd9.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "spur gear",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/29301200"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/29301200"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · POM m1 · spur gear. Specify torque transfer and axial retention separately. Check centre distance and backlash."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · POM m1 · spur gear. Specify torque transfer and axial retention separately. Check centre distance and backlash.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-spur-gear-pom-m1",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "29301200",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301200",
+      "label": "Outside diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301200",
+      "label": "Pitch diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301200",
+      "label": "Hub diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301200",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301200",
+      "label": "Overall width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301200",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301500",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301500",
+      "label": "Outside diameter",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301500",
+      "label": "Pitch diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301500",
+      "label": "Hub diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301500",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301500",
+      "label": "Overall width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301500",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301600",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301600",
+      "label": "Outside diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301600",
+      "label": "Pitch diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301600",
+      "label": "Hub diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301600",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301600",
+      "label": "Overall width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301600",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301800",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301800",
+      "label": "Outside diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301800",
+      "label": "Pitch diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301800",
+      "label": "Hub diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301800",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301800",
+      "label": "Overall width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29301800",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29301800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302000",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302000",
+      "label": "Outside diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302000",
+      "label": "Pitch diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302000",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302000",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302400",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302400",
+      "label": "Outside diameter",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302400",
+      "label": "Pitch diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302400",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302400",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302400",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29302400",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29302400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303000",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303000",
+      "label": "Outside diameter",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303000",
+      "label": "Pitch diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303000",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303000",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303200",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303200",
+      "label": "Outside diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303200",
+      "label": "Pitch diameter",
+      "numeric_value": "32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303200",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303200",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303200",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303200",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303600",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303600",
+      "label": "Outside diameter",
+      "numeric_value": "38",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "38 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303600",
+      "label": "Pitch diameter",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303600",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303600",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303600",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29303600",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29303600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304000",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304000",
+      "label": "Outside diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304000",
+      "label": "Pitch diameter",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304000",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304000",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304800",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304800",
+      "label": "Outside diameter",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304800",
+      "label": "Pitch diameter",
+      "numeric_value": "48",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "48 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304800",
+      "label": "Hub diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304800",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304800",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29304800",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29304800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29305000",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29305000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29305000",
+      "label": "Outside diameter",
+      "numeric_value": "52",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29305000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "52 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29305000",
+      "label": "Pitch diameter",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29305000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29305000",
+      "label": "Hub diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29305000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29305000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29305000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29305000",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29305000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29305000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29305000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29306000",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29306000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29306000",
+      "label": "Outside diameter",
+      "numeric_value": "62",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29306000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "62 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29306000",
+      "label": "Pitch diameter",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29306000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29306000",
+      "label": "Hub diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29306000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29306000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29306000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29306000",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29306000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29306000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29306000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29308000",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29308000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29308000",
+      "label": "Outside diameter",
+      "numeric_value": "82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29308000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29308000",
+      "label": "Pitch diameter",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29308000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29308000",
+      "label": "Hub diameter",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29308000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29308000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29308000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29308000",
+      "label": "Overall width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29308000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29308000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29308000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29310000",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29310000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29310000",
+      "label": "Outside diameter",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29310000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29310000",
+      "label": "Pitch diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29310000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29310000",
+      "label": "Hub diameter",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29310000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29310000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29310000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29310000",
+      "label": "Overall width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29310000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "29310000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 29310000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · POM m1 · spur gear",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+    }
+  ],
+  "part_numbers": [
+    "29301200",
+    "29301500",
+    "29301600",
+    "29301800",
+    "29302000",
+    "29302400",
+    "29303000",
+    "29303200",
+    "29303600",
+    "29304000",
+    "29304800",
+    "29305000",
+    "29306000",
+    "29308000",
+    "29310000"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29301200",
+      "url": "https://www.maedler.de/Article/29301200"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 29301200 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29301500",
+      "url": "https://www.maedler.de/Article/29301500"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29301600",
+      "url": "https://www.maedler.de/Article/29301600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29301800",
+      "url": "https://www.maedler.de/Article/29301800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29302000",
+      "url": "https://www.maedler.de/Article/29302000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29302400",
+      "url": "https://www.maedler.de/Article/29302400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29303000",
+      "url": "https://www.maedler.de/Article/29303000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29303200",
+      "url": "https://www.maedler.de/Article/29303200"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29303600",
+      "url": "https://www.maedler.de/Article/29303600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29304000",
+      "url": "https://www.maedler.de/Article/29304000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29304800",
+      "url": "https://www.maedler.de/Article/29304800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29305000",
+      "url": "https://www.maedler.de/Article/29305000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29306000",
+      "url": "https://www.maedler.de/Article/29306000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29308000",
+      "url": "https://www.maedler.de/Article/29308000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 29310000",
+      "url": "https://www.maedler.de/Article/29310000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_246.pdf"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "29301200",
+    "29301500",
+    "29301600",
+    "29301800",
+    "29302000",
+    "29302400",
+    "29303000",
+    "29303200",
+    "29303600",
+    "29304000",
+    "29304800",
+    "29305000",
+    "29306000",
+    "29308000",
+    "29310000"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "rows": [
+        [
+          "29301200",
+          "POM spur gear m1, 12T, 5 mm JS10 bore"
+        ],
+        [
+          "29301500",
+          "POM spur gear m1, 15T, 5 mm JS10 bore"
+        ],
+        [
+          "29301600",
+          "POM spur gear m1, 16T, 5 mm JS10 bore"
+        ],
+        [
+          "29301800",
+          "POM spur gear m1, 18T, 5 mm JS10 bore"
+        ],
+        [
+          "29302000",
+          "POM spur gear m1, 20T, 5 mm JS10 bore"
+        ],
+        [
+          "29302400",
+          "POM spur gear m1, 24T, 5 mm JS10 bore"
+        ],
+        [
+          "29303000",
+          "POM spur gear m1, 30T, 5 mm JS10 bore"
+        ],
+        [
+          "29303200",
+          "POM spur gear m1, 32T, 6 mm JS10 bore"
+        ],
+        [
+          "29303600",
+          "POM spur gear m1, 36T, 6 mm JS10 bore"
+        ],
+        [
+          "29304000",
+          "POM spur gear m1, 40T, 6 mm JS10 bore"
+        ],
+        [
+          "29304800",
+          "POM spur gear m1, 48T, 6 mm JS10 bore"
+        ],
+        [
+          "29305000",
+          "POM spur gear m1, 50T, 6 mm JS10 bore"
+        ],
+        [
+          "29306000",
+          "POM spur gear m1, 60T, 6 mm JS10 bore"
+        ],
+        [
+          "29308000",
+          "POM spur gear m1, 80T, 10 mm JS10 bore"
+        ],
+        [
+          "29310000",
+          "POM spur gear m1, 100T, 10 mm JS10 bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "rows": [
+        [
+          "29301200",
+          "5",
+          "14",
+          "12",
+          "10"
+        ],
+        [
+          "29301500",
+          "5",
+          "17",
+          "15",
+          "12"
+        ],
+        [
+          "29301600",
+          "5",
+          "18",
+          "16",
+          "12"
+        ],
+        [
+          "29301800",
+          "5",
+          "20",
+          "18",
+          "12"
+        ],
+        [
+          "29302000",
+          "5",
+          "22",
+          "20",
+          "15"
+        ],
+        [
+          "29302400",
+          "5",
+          "26",
+          "24",
+          "15"
+        ],
+        [
+          "29303000",
+          "5",
+          "32",
+          "30",
+          "15"
+        ],
+        [
+          "29303200",
+          "6",
+          "34",
+          "32",
+          "18"
+        ],
+        [
+          "29303600",
+          "6",
+          "38",
+          "36",
+          "18"
+        ],
+        [
+          "29304000",
+          "6",
+          "42",
+          "40",
+          "18"
+        ],
+        [
+          "29304800",
+          "6",
+          "50",
+          "48",
+          "20"
+        ],
+        [
+          "29305000",
+          "6",
+          "52",
+          "50",
+          "20"
+        ],
+        [
+          "29306000",
+          "6",
+          "62",
+          "60",
+          "25"
+        ],
+        [
+          "29308000",
+          "10",
+          "82",
+          "80",
+          "50"
+        ],
+        [
+          "29310000",
+          "10",
+          "102",
+          "100",
+          "50"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Module (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "rows": [
+        [
+          "29301200",
+          "10",
+          "16",
+          "1"
+        ],
+        [
+          "29301500",
+          "10",
+          "16",
+          "1"
+        ],
+        [
+          "29301600",
+          "10",
+          "16",
+          "1"
+        ],
+        [
+          "29301800",
+          "10",
+          "16",
+          "1"
+        ],
+        [
+          "29302000",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29302400",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29303000",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29303200",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29303600",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29304000",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29304800",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29305000",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29306000",
+          "10",
+          "18",
+          "1"
+        ],
+        [
+          "29308000",
+          "10",
+          "20",
+          "1"
+        ],
+        [
+          "29310000",
+          "10",
+          "20",
+          "1"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1050/stirnzahnraeder-kunststoff-pom-gefraest-modul-1"
+      },
+      "rows": [
+        [
+          "29301200",
+          "12"
+        ],
+        [
+          "29301500",
+          "15"
+        ],
+        [
+          "29301600",
+          "16"
+        ],
+        [
+          "29301800",
+          "18"
+        ],
+        [
+          "29302000",
+          "20"
+        ],
+        [
+          "29302400",
+          "24"
+        ],
+        [
+          "29303000",
+          "30"
+        ],
+        [
+          "29303200",
+          "32"
+        ],
+        [
+          "29303600",
+          "36"
+        ],
+        [
+          "29304000",
+          "40"
+        ],
+        [
+          "29304800",
+          "48"
+        ],
+        [
+          "29305000",
+          "50"
+        ],
+        [
+          "29306000",
+          "60"
+        ],
+        [
+          "29308000",
+          "80"
+        ],
+        [
+          "29310000",
+          "100"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Plain JS10",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh.",
+    "Face width": "10 mm",
+    "Hub": "Single sided",
+    "Image scope": "Series illustration",
+    "Interface family": "m1-20deg-spur",
+    "Material": "POM",
+    "Module": "1 mm",
+    "Order codes": "29301200, 29301500, 29301600, 29301800, 29302000, 29302400, 29303000, 29303200, 29303600, 29304000, 29304800, 29305000, 29306000, 29308000, 29310000",
+    "Overall width basis": "Calculated b + NL per drawing",
+    "Pack": "1 pc",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pressure angle": "20°",
+    "Preview": "Original layout reference for 29301200. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "POM m1",
+    "Supplier": "Mädler",
+    "Tooth form": "External spur"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "spur-gear",
+    "gear",
+    "involute"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29301200",
+      "region": "eu",
+      "sku": "29301200",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 12T, 5 mm JS10 bore · 29301200",
+      "url": "https://www.maedler.de/Article/29301200",
+      "variant_id": "29301200"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29301500",
+      "region": "eu",
+      "sku": "29301500",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 15T, 5 mm JS10 bore · 29301500",
+      "url": "https://www.maedler.de/Article/29301500",
+      "variant_id": "29301500"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29301600",
+      "region": "eu",
+      "sku": "29301600",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 16T, 5 mm JS10 bore · 29301600",
+      "url": "https://www.maedler.de/Article/29301600",
+      "variant_id": "29301600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29301800",
+      "region": "eu",
+      "sku": "29301800",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 18T, 5 mm JS10 bore · 29301800",
+      "url": "https://www.maedler.de/Article/29301800",
+      "variant_id": "29301800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29302000",
+      "region": "eu",
+      "sku": "29302000",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 20T, 5 mm JS10 bore · 29302000",
+      "url": "https://www.maedler.de/Article/29302000",
+      "variant_id": "29302000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29302400",
+      "region": "eu",
+      "sku": "29302400",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 24T, 5 mm JS10 bore · 29302400",
+      "url": "https://www.maedler.de/Article/29302400",
+      "variant_id": "29302400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29303000",
+      "region": "eu",
+      "sku": "29303000",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 30T, 5 mm JS10 bore · 29303000",
+      "url": "https://www.maedler.de/Article/29303000",
+      "variant_id": "29303000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29303200",
+      "region": "eu",
+      "sku": "29303200",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 32T, 6 mm JS10 bore · 29303200",
+      "url": "https://www.maedler.de/Article/29303200",
+      "variant_id": "29303200"
+    },
+    {
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29303600",
+      "region": "eu",
+      "sku": "29303600",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 36T, 6 mm JS10 bore · 29303600",
+      "url": "https://www.maedler.de/Article/29303600",
+      "variant_id": "29303600"
+    },
+    {
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29304000",
+      "region": "eu",
+      "sku": "29304000",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 40T, 6 mm JS10 bore · 29304000",
+      "url": "https://www.maedler.de/Article/29304000",
+      "variant_id": "29304000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29304800",
+      "region": "eu",
+      "sku": "29304800",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 48T, 6 mm JS10 bore · 29304800",
+      "url": "https://www.maedler.de/Article/29304800",
+      "variant_id": "29304800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29305000",
+      "region": "eu",
+      "sku": "29305000",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 50T, 6 mm JS10 bore · 29305000",
+      "url": "https://www.maedler.de/Article/29305000",
+      "variant_id": "29305000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29306000",
+      "region": "eu",
+      "sku": "29306000",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 60T, 6 mm JS10 bore · 29306000",
+      "url": "https://www.maedler.de/Article/29306000",
+      "variant_id": "29306000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29308000",
+      "region": "eu",
+      "sku": "29308000",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 80T, 10 mm JS10 bore · 29308000",
+      "url": "https://www.maedler.de/Article/29308000",
+      "variant_id": "29308000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PomV6.jpg",
+      "part_number": "29310000",
+      "region": "eu",
+      "sku": "29310000",
+      "store_id": "maedler",
+      "title": "POM spur gear m1, 100T, 10 mm JS10 bore · 29310000",
+      "url": "https://www.maedler.de/Article/29310000",
+      "variant_id": "29310000"
+    }
+  ]
+}

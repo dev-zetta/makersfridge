@@ -1,0 +1,386 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "product_id": "vallder-lead-nut-1214006",
+      "region": "eu",
+      "store_id": "vallder",
+      "supplier_id": "vallder"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "1214006"
+      ],
+      "blob_path": "data/blobs/sha256/14/145201a820c264a8c6b94964fa8d3c844fa8781c70b345ad078ab0203a8e7df2.png",
+      "id": "image-9e4eb0a952c1843dabda",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "vallder-lead-nut-1214006-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "145201a820c264a8c6b94964fa8d3c844fa8781c70b345ad078ab0203a8e7df2",
+      "size": 41685,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/14/145201a820c264a8c6b94964fa8d3c844fa8781c70b345ad078ab0203a8e7df2.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/14/145201a820c264a8c6b94964fa8d3c844fa8781c70b345ad078ab0203a8e7df2.png"
+    },
+    {
+      "applies_to_skus": [
+        "1214006"
+      ],
+      "blob_path": "data/blobs/sha256/e2/e27c009efe2d539f8ce506d5856cca3e59af0f42c523ae6796e17014325a43d0.step",
+      "id": "model-13325684e05094591e26",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "vallder-1214006-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e27c009efe2d539f8ce506d5856cca3e59af0f42c523ae6796e17014325a43d0",
+      "size": 31672,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e2/e27c009efe2d539f8ce506d5856cca3e59af0f42c523ae6796e17014325a43d0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e2/e27c009efe2d539f8ce506d5856cca3e59af0f42c523ae6796e17014325a43d0.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead nut",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tr8x8(P2) brass nut. Confirm thread hand, backlash and mounting pattern before substitution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Flanged nut along Z with nominal screw major diameter as a plain opening. Mounting holes only where bolt circle and hole diameter are documented. Threads and chamfers omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nTr8x8(P2) brass nut. Confirm thread hand, backlash and mounting pattern before substitution.\n\nOriginal STEP reference in millimetres. Flanged nut along Z with nominal screw major diameter as a plain opening. Mounting holes only where bolt circle and hole diameter are documented. Threads and chamfers omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "vallder-lead-nut-1214006",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Vallder",
+  "measurements": [
+    {
+      "applies_to": "1214006",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Flange diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Length",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Body diameter",
+      "numeric_value": "10.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "10.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Flange thickness",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Narrow section length",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Bolt circle",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214006",
+      "label": "Hole diameter",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214006",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Vallder · Tr8x8(P2) brass nut · 1214006",
+  "offers": [
+    {
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "1.05",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "vallder",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+    }
+  ],
+  "part_numbers": [
+    "1214006"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 1214006",
+      "url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-Nut.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-Nut-size.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "1214006"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Pitch (mm)",
+        "Lead (mm)",
+        "Flange diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "rows": [
+        [
+          "1214006",
+          "8",
+          "2",
+          "8",
+          "22"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Body diameter (mm)",
+        "Flange thickness (mm)",
+        "Narrow section length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "rows": [
+        [
+          "1214006",
+          "15",
+          "10.2",
+          "3.5",
+          "10"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bolt circle (mm)",
+        "Hole diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "rows": [
+        [
+          "1214006",
+          "16",
+          "3.5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Body diameter": "10.2 mm",
+    "Bolt circle": "16 mm",
+    "CAD": "Flanged nut along Z with nominal screw major diameter as a plain opening. Mounting holes only where bolt circle and hole diameter are documented. Threads and chamfers omitted.",
+    "Diameter": "8 mm",
+    "Flange diameter": "22 mm",
+    "Flange thickness": "3.5 mm",
+    "Hand": "Unconfirmed",
+    "Hole diameter": "3.5 mm",
+    "Interface family": "Tr8x8-P2",
+    "Lead": "8 mm",
+    "Length": "15 mm",
+    "Material": "Brass",
+    "Mounting holes": "4",
+    "Narrow section length": "10 mm",
+    "Order codes": "1214006",
+    "Pack": "1 nut",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "2 mm",
+    "Preview": "Original layout reference for 1214006. Confirm actual product appearance with the seller.",
+    "Price basis": "Excludes tax",
+    "Product series": "T8",
+    "Same nominal lead": "HARD-ACME-8-281, HARD-ACME-8-1070, HARD-ACME-8-1570, 1214001, 1214002, 1214003, 1214004, 1214005, 1214007, HW1004SC, HW1006SC, HW1003SC, HW1663SC",
+    "Seller series": "T8-2, four starts",
+    "Starts": "4",
+    "Supplier": "Vallder",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Tr8x8(P2)"
+  },
+  "supplier_id": "vallder",
+  "tags": [
+    "lead-nut",
+    "trapezoidal",
+    "t8"
+  ],
+  "variants": [
+    {
+      "currency": "EUR",
+      "image_url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-Nut.jpg",
+      "part_number": "1214006",
+      "price": "1.05",
+      "region": "eu",
+      "sku": "1214006",
+      "store_id": "vallder",
+      "title": "Tr8x8(P2) brass nut · 1214006",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "variant_id": "1214006"
+    }
+  ]
+}

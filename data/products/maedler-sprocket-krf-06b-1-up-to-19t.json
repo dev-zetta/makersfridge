@@ -1,0 +1,4854 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-sprocket-krf-06b-1-up-to-19t",
+      "product_id": "maedler-sprocket-krf-06b-1-up-to-19t",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "10181210"
+      ],
+      "blob_path": "data/blobs/sha256/dc/dc6821508a58524acbeb5d468d56323213fab0fb63a2082c24eb51dc72115199.png",
+      "id": "image-f5d40da9459b702fe385",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-sprocket-krf-06b-1-up-to-19t-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "dc6821508a58524acbeb5d468d56323213fab0fb63a2082c24eb51dc72115199",
+      "size": 46661,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/dc/dc6821508a58524acbeb5d468d56323213fab0fb63a2082c24eb51dc72115199.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/dc/dc6821508a58524acbeb5d468d56323213fab0fb63a2082c24eb51dc72115199.png"
+    },
+    {
+      "applies_to_skus": [
+        "10181210"
+      ],
+      "blob_path": "data/blobs/sha256/e5/e56e71079260dc195bb08da67a12acdb650e1fa0ba0b0bd8b9be80eaa4eed874.step",
+      "id": "model-69ce0e7430c10a48e554",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181210-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e56e71079260dc195bb08da67a12acdb650e1fa0ba0b0bd8b9be80eaa4eed874",
+      "size": 14680,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e5/e56e71079260dc195bb08da67a12acdb650e1fa0ba0b0bd8b9be80eaa4eed874.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e5/e56e71079260dc195bb08da67a12acdb650e1fa0ba0b0bd8b9be80eaa4eed874.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181212"
+      ],
+      "blob_path": "data/blobs/sha256/0e/0e504befb04567bf9c7f32ac6a01b003ef6de2c5cdef173f0562c052f7b3b14a.step",
+      "id": "model-1ed6ade3d231ab792f96",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181212-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0e504befb04567bf9c7f32ac6a01b003ef6de2c5cdef173f0562c052f7b3b14a",
+      "size": 14668,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/0e/0e504befb04567bf9c7f32ac6a01b003ef6de2c5cdef173f0562c052f7b3b14a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/0e/0e504befb04567bf9c7f32ac6a01b003ef6de2c5cdef173f0562c052f7b3b14a.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181214"
+      ],
+      "blob_path": "data/blobs/sha256/8d/8df574370ebdbe38e301684974361245ad025fffd48b87639ef2d0d31b9583b7.step",
+      "id": "model-c86792289e617f85e6ac",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181214-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8df574370ebdbe38e301684974361245ad025fffd48b87639ef2d0d31b9583b7",
+      "size": 14680,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8d/8df574370ebdbe38e301684974361245ad025fffd48b87639ef2d0d31b9583b7.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8d/8df574370ebdbe38e301684974361245ad025fffd48b87639ef2d0d31b9583b7.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181215"
+      ],
+      "blob_path": "data/blobs/sha256/96/9603d81cd97cfb86b678699b494c39235ba4f4f185a8fdaa95d6fff3e9f24ca1.step",
+      "id": "model-b06b2f1340fc34267ea9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181215-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9603d81cd97cfb86b678699b494c39235ba4f4f185a8fdaa95d6fff3e9f24ca1",
+      "size": 14676,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/96/9603d81cd97cfb86b678699b494c39235ba4f4f185a8fdaa95d6fff3e9f24ca1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/96/9603d81cd97cfb86b678699b494c39235ba4f4f185a8fdaa95d6fff3e9f24ca1.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181216"
+      ],
+      "blob_path": "data/blobs/sha256/12/126725d1f0620fd0c37e2fcc27ceb24db0f34fde9661d7eb0e0cdf69ffcfab91.step",
+      "id": "model-8531c62582d91c00a86a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181216-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "126725d1f0620fd0c37e2fcc27ceb24db0f34fde9661d7eb0e0cdf69ffcfab91",
+      "size": 14680,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/12/126725d1f0620fd0c37e2fcc27ceb24db0f34fde9661d7eb0e0cdf69ffcfab91.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/12/126725d1f0620fd0c37e2fcc27ceb24db0f34fde9661d7eb0e0cdf69ffcfab91.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181512"
+      ],
+      "blob_path": "data/blobs/sha256/55/559f251a2f69c0f124743c625df5b8f7f2c040aa268787ec19287c56583f7f42.step",
+      "id": "model-d2b2bb87c31a372472e7",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181512-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "559f251a2f69c0f124743c625df5b8f7f2c040aa268787ec19287c56583f7f42",
+      "size": 14684,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/55/559f251a2f69c0f124743c625df5b8f7f2c040aa268787ec19287c56583f7f42.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/55/559f251a2f69c0f124743c625df5b8f7f2c040aa268787ec19287c56583f7f42.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181514"
+      ],
+      "blob_path": "data/blobs/sha256/0b/0b241cdeb1026537517f523925121b7ff68815ab4dcd3eb3758b2b1b6392526b.step",
+      "id": "model-e0223e7f176b78ce22de",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181514-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0b241cdeb1026537517f523925121b7ff68815ab4dcd3eb3758b2b1b6392526b",
+      "size": 14684,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/0b/0b241cdeb1026537517f523925121b7ff68815ab4dcd3eb3758b2b1b6392526b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/0b/0b241cdeb1026537517f523925121b7ff68815ab4dcd3eb3758b2b1b6392526b.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181515"
+      ],
+      "blob_path": "data/blobs/sha256/06/06f14b2927775384c4befe336b49cb41a71e068045ddd23f12c2f57df3583344.step",
+      "id": "model-7d984004aca6333246f9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181515-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "06f14b2927775384c4befe336b49cb41a71e068045ddd23f12c2f57df3583344",
+      "size": 14692,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/06/06f14b2927775384c4befe336b49cb41a71e068045ddd23f12c2f57df3583344.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/06/06f14b2927775384c4befe336b49cb41a71e068045ddd23f12c2f57df3583344.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181516"
+      ],
+      "blob_path": "data/blobs/sha256/38/386fd35c54a77d1a99762a01c3098aae04493e135ec2e6003b28ef5a4c970f6e.step",
+      "id": "model-a0b2036306a172c9f8e2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181516-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "386fd35c54a77d1a99762a01c3098aae04493e135ec2e6003b28ef5a4c970f6e",
+      "size": 14684,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/38/386fd35c54a77d1a99762a01c3098aae04493e135ec2e6003b28ef5a4c970f6e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/38/386fd35c54a77d1a99762a01c3098aae04493e135ec2e6003b28ef5a4c970f6e.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181518"
+      ],
+      "blob_path": "data/blobs/sha256/21/21c8273100ee594db93087167c35017bf059b2bc0766441aa96eb207b87902ea.step",
+      "id": "model-2102b4d4efd9bac2f116",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181518-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "21c8273100ee594db93087167c35017bf059b2bc0766441aa96eb207b87902ea",
+      "size": 14684,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/21/21c8273100ee594db93087167c35017bf059b2bc0766441aa96eb207b87902ea.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/21/21c8273100ee594db93087167c35017bf059b2bc0766441aa96eb207b87902ea.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181520"
+      ],
+      "blob_path": "data/blobs/sha256/c7/c7a2faa026b9e298f54326816f02cb6955278cb8e2378fad6f56b403c668d2c9.step",
+      "id": "model-8f394877b5a1334c6f63",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181520-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c7a2faa026b9e298f54326816f02cb6955278cb8e2378fad6f56b403c668d2c9",
+      "size": 14688,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/c7/c7a2faa026b9e298f54326816f02cb6955278cb8e2378fad6f56b403c668d2c9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/c7/c7a2faa026b9e298f54326816f02cb6955278cb8e2378fad6f56b403c668d2c9.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181525"
+      ],
+      "blob_path": "data/blobs/sha256/3c/3c8af64e84bbff43757af618815e1c3ce512a4760388a651da612298c248629b.step",
+      "id": "model-aba740b8a511867775d6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181525-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3c8af64e84bbff43757af618815e1c3ce512a4760388a651da612298c248629b",
+      "size": 14700,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/3c/3c8af64e84bbff43757af618815e1c3ce512a4760388a651da612298c248629b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/3c/3c8af64e84bbff43757af618815e1c3ce512a4760388a651da612298c248629b.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181612"
+      ],
+      "blob_path": "data/blobs/sha256/84/845031967dcd707093e14fa077125d7725906bf3cda0f66c24142d3a357aec1e.step",
+      "id": "model-a1febc03bcc08ca2e2b4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181612-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "845031967dcd707093e14fa077125d7725906bf3cda0f66c24142d3a357aec1e",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/84/845031967dcd707093e14fa077125d7725906bf3cda0f66c24142d3a357aec1e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/84/845031967dcd707093e14fa077125d7725906bf3cda0f66c24142d3a357aec1e.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181614"
+      ],
+      "blob_path": "data/blobs/sha256/06/06105a18a6a8f577b63f32ae6d98ecbfdb7028763bd7570e1394d69ae030ee7e.step",
+      "id": "model-fad89c0a0007c783a610",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181614-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "06105a18a6a8f577b63f32ae6d98ecbfdb7028763bd7570e1394d69ae030ee7e",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/06/06105a18a6a8f577b63f32ae6d98ecbfdb7028763bd7570e1394d69ae030ee7e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/06/06105a18a6a8f577b63f32ae6d98ecbfdb7028763bd7570e1394d69ae030ee7e.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181615"
+      ],
+      "blob_path": "data/blobs/sha256/99/9923752d4799ed9b8c15558e311e478b675c03ae75b3f29b4f48d1eb38a9436b.step",
+      "id": "model-ebb53f767922fc6b2da4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181615-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9923752d4799ed9b8c15558e311e478b675c03ae75b3f29b4f48d1eb38a9436b",
+      "size": 14704,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/99/9923752d4799ed9b8c15558e311e478b675c03ae75b3f29b4f48d1eb38a9436b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/99/9923752d4799ed9b8c15558e311e478b675c03ae75b3f29b4f48d1eb38a9436b.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181616"
+      ],
+      "blob_path": "data/blobs/sha256/8c/8c5e1d9eb521355dda4aa69fafccb7fabb2e4b70d28b96b0f7c651a623730197.step",
+      "id": "model-1971c06f7e0c50c23480",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181616-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8c5e1d9eb521355dda4aa69fafccb7fabb2e4b70d28b96b0f7c651a623730197",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8c/8c5e1d9eb521355dda4aa69fafccb7fabb2e4b70d28b96b0f7c651a623730197.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8c/8c5e1d9eb521355dda4aa69fafccb7fabb2e4b70d28b96b0f7c651a623730197.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181618"
+      ],
+      "blob_path": "data/blobs/sha256/c3/c387c138edc38d23b3f5b58d0a47efca7ae71ddedac8dfe9a5bce4384777007a.step",
+      "id": "model-8b60d31c8de15dfe2361",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181618-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c387c138edc38d23b3f5b58d0a47efca7ae71ddedac8dfe9a5bce4384777007a",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/c3/c387c138edc38d23b3f5b58d0a47efca7ae71ddedac8dfe9a5bce4384777007a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/c3/c387c138edc38d23b3f5b58d0a47efca7ae71ddedac8dfe9a5bce4384777007a.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181620"
+      ],
+      "blob_path": "data/blobs/sha256/9b/9bff6a984670008aee1497c310372dcf591fe4c07a617d3b328586122a915469.step",
+      "id": "model-5fc6ff33148f6de3fdac",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181620-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9bff6a984670008aee1497c310372dcf591fe4c07a617d3b328586122a915469",
+      "size": 14704,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/9b/9bff6a984670008aee1497c310372dcf591fe4c07a617d3b328586122a915469.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/9b/9bff6a984670008aee1497c310372dcf591fe4c07a617d3b328586122a915469.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181625"
+      ],
+      "blob_path": "data/blobs/sha256/d6/d6e762533b3fb5b749901a0340ece8aa3251e45f569f9b9673ae1997406e6fe0.step",
+      "id": "model-5e7b433674913b8f8ccc",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181625-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d6e762533b3fb5b749901a0340ece8aa3251e45f569f9b9673ae1997406e6fe0",
+      "size": 14700,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/d6/d6e762533b3fb5b749901a0340ece8aa3251e45f569f9b9673ae1997406e6fe0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/d6/d6e762533b3fb5b749901a0340ece8aa3251e45f569f9b9673ae1997406e6fe0.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181812"
+      ],
+      "blob_path": "data/blobs/sha256/40/40f0d4621e46aa9e2de382461983b880b8d749cdf1f3b077fa700046501a657d.step",
+      "id": "model-79e0b185f84af202eba5",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181812-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "40f0d4621e46aa9e2de382461983b880b8d749cdf1f3b077fa700046501a657d",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/40/40f0d4621e46aa9e2de382461983b880b8d749cdf1f3b077fa700046501a657d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/40/40f0d4621e46aa9e2de382461983b880b8d749cdf1f3b077fa700046501a657d.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181814"
+      ],
+      "blob_path": "data/blobs/sha256/df/dfd9d61a4da5c77aa75d0e4a3d3162217de77ab9954e503256d4dc6e5a74c969.step",
+      "id": "model-436b2f48e73521cad134",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181814-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dfd9d61a4da5c77aa75d0e4a3d3162217de77ab9954e503256d4dc6e5a74c969",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/df/dfd9d61a4da5c77aa75d0e4a3d3162217de77ab9954e503256d4dc6e5a74c969.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/df/dfd9d61a4da5c77aa75d0e4a3d3162217de77ab9954e503256d4dc6e5a74c969.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181815"
+      ],
+      "blob_path": "data/blobs/sha256/ac/ac61abc6cd05c3eb224c7518fce055423d6ec8a1db67b520eeadd49784fff0b7.step",
+      "id": "model-111d4f0972c06d308719",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181815-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ac61abc6cd05c3eb224c7518fce055423d6ec8a1db67b520eeadd49784fff0b7",
+      "size": 14704,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ac/ac61abc6cd05c3eb224c7518fce055423d6ec8a1db67b520eeadd49784fff0b7.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ac/ac61abc6cd05c3eb224c7518fce055423d6ec8a1db67b520eeadd49784fff0b7.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181816"
+      ],
+      "blob_path": "data/blobs/sha256/2c/2c5b44da0f0fee33393a28afbdc980307b9e73a703b3222cb49be7521dbd7b6d.step",
+      "id": "model-c4a2dcc08f070aa5c08f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181816-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2c5b44da0f0fee33393a28afbdc980307b9e73a703b3222cb49be7521dbd7b6d",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/2c/2c5b44da0f0fee33393a28afbdc980307b9e73a703b3222cb49be7521dbd7b6d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/2c/2c5b44da0f0fee33393a28afbdc980307b9e73a703b3222cb49be7521dbd7b6d.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181818"
+      ],
+      "blob_path": "data/blobs/sha256/d6/d67b18fbea5f9f581fae7d6a717a7b5ba92c21042ad9ab60e3a23817f9a0671e.step",
+      "id": "model-840112cfc595524ca9af",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181818-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d67b18fbea5f9f581fae7d6a717a7b5ba92c21042ad9ab60e3a23817f9a0671e",
+      "size": 14696,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/d6/d67b18fbea5f9f581fae7d6a717a7b5ba92c21042ad9ab60e3a23817f9a0671e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/d6/d67b18fbea5f9f581fae7d6a717a7b5ba92c21042ad9ab60e3a23817f9a0671e.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181820"
+      ],
+      "blob_path": "data/blobs/sha256/49/4919a055b6f6c321fc18fe1dbb8080566760862a832b6c0dbb3001c1da77f67a.step",
+      "id": "model-4483615bf7939fcb379c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181820-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4919a055b6f6c321fc18fe1dbb8080566760862a832b6c0dbb3001c1da77f67a",
+      "size": 14704,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/49/4919a055b6f6c321fc18fe1dbb8080566760862a832b6c0dbb3001c1da77f67a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/49/4919a055b6f6c321fc18fe1dbb8080566760862a832b6c0dbb3001c1da77f67a.step"
+    },
+    {
+      "applies_to_skus": [
+        "10181825"
+      ],
+      "blob_path": "data/blobs/sha256/01/01c48f87b0fd9ae085197dd9176ddb6cbca56ef679ea303da94765147bfc0779.step",
+      "id": "model-aab4554e1924b54a3c76",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10181825-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "01c48f87b0fd9ae085197dd9176ddb6cbca56ef679ea303da94765147bfc0779",
+      "size": 14712,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/01/01c48f87b0fd9ae085197dd9176ddb6cbca56ef679ea303da94765147bfc0779.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/01/01c48f87b0fd9ae085197dd9176ddb6cbca56ef679ea303da94765147bfc0779.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "sprocket",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10181210"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10181210"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · KRF 06B-1 up to 19T · sprocket. Check the shaft, key fit and axial retention. Refer to the form drawing for hub relief."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · KRF 06B-1 up to 19T · sprocket. Check the shaft, key fit and axial retention. Refer to the form drawing for hub relief.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-sprocket-krf-06b-1-up-to-19t",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "10181210",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Outside diameter",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Pitch diameter",
+      "numeric_value": "36.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "36.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Hub diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Keyway width",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Keyway depth",
+      "numeric_value": "1.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "1.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181210",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181210",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Outside diameter",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Pitch diameter",
+      "numeric_value": "36.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "36.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Hub diameter",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Keyway width",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Keyway depth",
+      "numeric_value": "1.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "1.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181212",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181212",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Bore",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Outside diameter",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Pitch diameter",
+      "numeric_value": "36.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "36.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Hub diameter",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181214",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181214",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Outside diameter",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Pitch diameter",
+      "numeric_value": "36.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "36.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Hub diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181215",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181215",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Outside diameter",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Pitch diameter",
+      "numeric_value": "36.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "36.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Hub diameter",
+      "numeric_value": "31",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "31 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181216",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181216",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Outside diameter",
+      "numeric_value": "49.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "49.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Hub diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Keyway width",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Keyway depth",
+      "numeric_value": "1.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "1.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181512",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181512",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Bore",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Outside diameter",
+      "numeric_value": "49.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "49.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Hub diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181514",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181514",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Outside diameter",
+      "numeric_value": "49.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "49.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Hub diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181515",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181515",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Outside diameter",
+      "numeric_value": "49.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "49.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Hub diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181516",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181516",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Bore",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Outside diameter",
+      "numeric_value": "49.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "49.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Hub diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181518",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181518",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Outside diameter",
+      "numeric_value": "49.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "49.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Hub diameter",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181520",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Outside diameter",
+      "numeric_value": "49.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "49.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Hub diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181525",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Outside diameter",
+      "numeric_value": "52.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "52.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Hub diameter",
+      "numeric_value": "37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Keyway width",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Keyway depth",
+      "numeric_value": "1.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "1.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181612",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181612",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Bore",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Outside diameter",
+      "numeric_value": "52.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "52.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Hub diameter",
+      "numeric_value": "37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181614",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181614",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Outside diameter",
+      "numeric_value": "52.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "52.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Hub diameter",
+      "numeric_value": "37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181615",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181615",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Outside diameter",
+      "numeric_value": "52.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "52.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Hub diameter",
+      "numeric_value": "37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181616",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181616",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Bore",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Outside diameter",
+      "numeric_value": "52.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "52.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Hub diameter",
+      "numeric_value": "37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181618",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181618",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Outside diameter",
+      "numeric_value": "52.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "52.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Hub diameter",
+      "numeric_value": "37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181620",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Outside diameter",
+      "numeric_value": "52.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "52.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Hub diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181625",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Outside diameter",
+      "numeric_value": "58.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "58.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181812",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181812",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Bore",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Outside diameter",
+      "numeric_value": "58.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "58.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181814",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181814",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Outside diameter",
+      "numeric_value": "58.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "58.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181815",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181815",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Outside diameter",
+      "numeric_value": "58.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "58.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Keyway width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Keyway depth",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181816",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181816",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Bore",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Outside diameter",
+      "numeric_value": "58.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "58.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181818",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181818",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Outside diameter",
+      "numeric_value": "58.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "58.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181820",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181820",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Outside diameter",
+      "numeric_value": "58.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "58.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10181825",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10181825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · KRF 06B-1 up to 19T · sprocket",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+    }
+  ],
+  "part_numbers": [
+    "10181210",
+    "10181212",
+    "10181214",
+    "10181215",
+    "10181216",
+    "10181512",
+    "10181514",
+    "10181515",
+    "10181516",
+    "10181518",
+    "10181520",
+    "10181525",
+    "10181612",
+    "10181614",
+    "10181615",
+    "10181616",
+    "10181618",
+    "10181620",
+    "10181625",
+    "10181812",
+    "10181814",
+    "10181815",
+    "10181816",
+    "10181818",
+    "10181820",
+    "10181825"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181210",
+      "url": "https://www.maedler.de/Article/10181210"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 10181210 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181212",
+      "url": "https://www.maedler.de/Article/10181212"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181214",
+      "url": "https://www.maedler.de/Article/10181214"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181215",
+      "url": "https://www.maedler.de/Article/10181215"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181216",
+      "url": "https://www.maedler.de/Article/10181216"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181512",
+      "url": "https://www.maedler.de/Article/10181512"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181514",
+      "url": "https://www.maedler.de/Article/10181514"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181515",
+      "url": "https://www.maedler.de/Article/10181515"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181516",
+      "url": "https://www.maedler.de/Article/10181516"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181518",
+      "url": "https://www.maedler.de/Article/10181518"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181520",
+      "url": "https://www.maedler.de/Article/10181520"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181525",
+      "url": "https://www.maedler.de/Article/10181525"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181612",
+      "url": "https://www.maedler.de/Article/10181612"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181614",
+      "url": "https://www.maedler.de/Article/10181614"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181615",
+      "url": "https://www.maedler.de/Article/10181615"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181616",
+      "url": "https://www.maedler.de/Article/10181616"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181618",
+      "url": "https://www.maedler.de/Article/10181618"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181620",
+      "url": "https://www.maedler.de/Article/10181620"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181625",
+      "url": "https://www.maedler.de/Article/10181625"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181812",
+      "url": "https://www.maedler.de/Article/10181812"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181814",
+      "url": "https://www.maedler.de/Article/10181814"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181815",
+      "url": "https://www.maedler.de/Article/10181815"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181816",
+      "url": "https://www.maedler.de/Article/10181816"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181818",
+      "url": "https://www.maedler.de/Article/10181818"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181820",
+      "url": "https://www.maedler.de/Article/10181820"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10181825",
+      "url": "https://www.maedler.de/Article/10181825"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_74.pdf"
+    },
+    {
+      "kind": "documentation",
+      "title": "Chain table",
+      "url": "https://www.maedler.de/product/1643/1615/640/einfach-rollenketten-standard"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "10181210",
+    "10181212",
+    "10181214",
+    "10181215",
+    "10181216",
+    "10181512",
+    "10181514",
+    "10181515",
+    "10181516",
+    "10181518",
+    "10181520",
+    "10181525",
+    "10181612",
+    "10181614",
+    "10181615",
+    "10181616",
+    "10181618",
+    "10181620",
+    "10181625",
+    "10181812",
+    "10181814",
+    "10181815",
+    "10181816",
+    "10181818",
+    "10181820",
+    "10181825"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "rows": [
+        [
+          "10181210",
+          "06B-1 keyed sprocket, 12T, 10 mm H7 bore"
+        ],
+        [
+          "10181212",
+          "06B-1 keyed sprocket, 12T, 12 mm H7 bore"
+        ],
+        [
+          "10181214",
+          "06B-1 keyed sprocket, 12T, 14 mm H7 bore"
+        ],
+        [
+          "10181215",
+          "06B-1 keyed sprocket, 12T, 15 mm H7 bore"
+        ],
+        [
+          "10181216",
+          "06B-1 keyed sprocket, 12T, 16 mm H7 bore"
+        ],
+        [
+          "10181512",
+          "06B-1 keyed sprocket, 15T, 12 mm H7 bore"
+        ],
+        [
+          "10181514",
+          "06B-1 keyed sprocket, 15T, 14 mm H7 bore"
+        ],
+        [
+          "10181515",
+          "06B-1 keyed sprocket, 15T, 15 mm H7 bore"
+        ],
+        [
+          "10181516",
+          "06B-1 keyed sprocket, 15T, 16 mm H7 bore"
+        ],
+        [
+          "10181518",
+          "06B-1 keyed sprocket, 15T, 18 mm H7 bore"
+        ],
+        [
+          "10181520",
+          "06B-1 keyed sprocket, 15T, 20 mm H7 bore"
+        ],
+        [
+          "10181525",
+          "06B-1 keyed sprocket, 15T, 25 mm H7 bore"
+        ],
+        [
+          "10181612",
+          "06B-1 keyed sprocket, 16T, 12 mm H7 bore"
+        ],
+        [
+          "10181614",
+          "06B-1 keyed sprocket, 16T, 14 mm H7 bore"
+        ],
+        [
+          "10181615",
+          "06B-1 keyed sprocket, 16T, 15 mm H7 bore"
+        ],
+        [
+          "10181616",
+          "06B-1 keyed sprocket, 16T, 16 mm H7 bore"
+        ],
+        [
+          "10181618",
+          "06B-1 keyed sprocket, 16T, 18 mm H7 bore"
+        ],
+        [
+          "10181620",
+          "06B-1 keyed sprocket, 16T, 20 mm H7 bore"
+        ],
+        [
+          "10181625",
+          "06B-1 keyed sprocket, 16T, 25 mm H7 bore"
+        ],
+        [
+          "10181812",
+          "06B-1 keyed sprocket, 18T, 12 mm H7 bore"
+        ],
+        [
+          "10181814",
+          "06B-1 keyed sprocket, 18T, 14 mm H7 bore"
+        ],
+        [
+          "10181815",
+          "06B-1 keyed sprocket, 18T, 15 mm H7 bore"
+        ],
+        [
+          "10181816",
+          "06B-1 keyed sprocket, 18T, 16 mm H7 bore"
+        ],
+        [
+          "10181818",
+          "06B-1 keyed sprocket, 18T, 18 mm H7 bore"
+        ],
+        [
+          "10181820",
+          "06B-1 keyed sprocket, 18T, 20 mm H7 bore"
+        ],
+        [
+          "10181825",
+          "06B-1 keyed sprocket, 18T, 25 mm H7 bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "rows": [
+        [
+          "10181210",
+          "10",
+          "40",
+          "36.8",
+          "25"
+        ],
+        [
+          "10181212",
+          "12",
+          "40",
+          "36.8",
+          "26"
+        ],
+        [
+          "10181214",
+          "14",
+          "40",
+          "36.8",
+          "29"
+        ],
+        [
+          "10181215",
+          "15",
+          "40",
+          "36.8",
+          "30"
+        ],
+        [
+          "10181216",
+          "16",
+          "40",
+          "36.8",
+          "31"
+        ],
+        [
+          "10181512",
+          "12",
+          "49.3",
+          "45.81",
+          "34"
+        ],
+        [
+          "10181514",
+          "14",
+          "49.3",
+          "45.81",
+          "34"
+        ],
+        [
+          "10181515",
+          "15",
+          "49.3",
+          "45.81",
+          "34"
+        ],
+        [
+          "10181516",
+          "16",
+          "49.3",
+          "45.81",
+          "34"
+        ],
+        [
+          "10181518",
+          "18",
+          "49.3",
+          "45.81",
+          "34"
+        ],
+        [
+          "10181520",
+          "20",
+          "49.3",
+          "45.81",
+          "36"
+        ],
+        [
+          "10181525",
+          "25",
+          "49.3",
+          "45.81",
+          "42"
+        ],
+        [
+          "10181612",
+          "12",
+          "52.3",
+          "48.82",
+          "37"
+        ],
+        [
+          "10181614",
+          "14",
+          "52.3",
+          "48.82",
+          "37"
+        ],
+        [
+          "10181615",
+          "15",
+          "52.3",
+          "48.82",
+          "37"
+        ],
+        [
+          "10181616",
+          "16",
+          "52.3",
+          "48.82",
+          "37"
+        ],
+        [
+          "10181618",
+          "18",
+          "52.3",
+          "48.82",
+          "37"
+        ],
+        [
+          "10181620",
+          "20",
+          "52.3",
+          "48.82",
+          "37"
+        ],
+        [
+          "10181625",
+          "25",
+          "52.3",
+          "48.82",
+          "42"
+        ],
+        [
+          "10181812",
+          "12",
+          "58.3",
+          "54.85",
+          "43"
+        ],
+        [
+          "10181814",
+          "14",
+          "58.3",
+          "54.85",
+          "43"
+        ],
+        [
+          "10181815",
+          "15",
+          "58.3",
+          "54.85",
+          "43"
+        ],
+        [
+          "10181816",
+          "16",
+          "58.3",
+          "54.85",
+          "43"
+        ],
+        [
+          "10181818",
+          "18",
+          "58.3",
+          "54.85",
+          "43"
+        ],
+        [
+          "10181820",
+          "20",
+          "58.3",
+          "54.85",
+          "43"
+        ],
+        [
+          "10181825",
+          "25",
+          "58.3",
+          "54.85",
+          "43"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Keyway width (mm)",
+        "Keyway depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "rows": [
+        [
+          "10181210",
+          "5.3",
+          "25",
+          "3",
+          "1.4"
+        ],
+        [
+          "10181212",
+          "5.3",
+          "25",
+          "4",
+          "1.8"
+        ],
+        [
+          "10181214",
+          "5.3",
+          "25",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181215",
+          "5.3",
+          "25",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181216",
+          "5.3",
+          "25",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181512",
+          "5.3",
+          "25",
+          "4",
+          "1.8"
+        ],
+        [
+          "10181514",
+          "5.3",
+          "25",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181515",
+          "5.3",
+          "25",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181516",
+          "5.3",
+          "25",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181518",
+          "5.3",
+          "25",
+          "6",
+          "2.8"
+        ],
+        [
+          "10181520",
+          "5.3",
+          "25",
+          "6",
+          "2.8"
+        ],
+        [
+          "10181525",
+          "5.3",
+          "25",
+          "8",
+          "3.3"
+        ],
+        [
+          "10181612",
+          "5.3",
+          "28",
+          "4",
+          "1.8"
+        ],
+        [
+          "10181614",
+          "5.3",
+          "28",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181615",
+          "5.3",
+          "28",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181616",
+          "5.3",
+          "28",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181618",
+          "5.3",
+          "28",
+          "6",
+          "2.8"
+        ],
+        [
+          "10181620",
+          "5.3",
+          "28",
+          "6",
+          "2.8"
+        ],
+        [
+          "10181625",
+          "5.3",
+          "28",
+          "8",
+          "3.3"
+        ],
+        [
+          "10181812",
+          "5.3",
+          "28",
+          "8",
+          "3.3"
+        ],
+        [
+          "10181814",
+          "5.3",
+          "28",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181815",
+          "5.3",
+          "28",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181816",
+          "5.3",
+          "28",
+          "5",
+          "2.3"
+        ],
+        [
+          "10181818",
+          "5.3",
+          "28",
+          "6",
+          "2.8"
+        ],
+        [
+          "10181820",
+          "5.3",
+          "28",
+          "6",
+          "2.8"
+        ],
+        [
+          "10181825",
+          "5.3",
+          "28",
+          "8",
+          "3.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "rows": [
+        [
+          "10181210",
+          "9.525"
+        ],
+        [
+          "10181212",
+          "9.525"
+        ],
+        [
+          "10181214",
+          "9.525"
+        ],
+        [
+          "10181215",
+          "9.525"
+        ],
+        [
+          "10181216",
+          "9.525"
+        ],
+        [
+          "10181512",
+          "9.525"
+        ],
+        [
+          "10181514",
+          "9.525"
+        ],
+        [
+          "10181515",
+          "9.525"
+        ],
+        [
+          "10181516",
+          "9.525"
+        ],
+        [
+          "10181518",
+          "9.525"
+        ],
+        [
+          "10181520",
+          "9.525"
+        ],
+        [
+          "10181525",
+          "9.525"
+        ],
+        [
+          "10181612",
+          "9.525"
+        ],
+        [
+          "10181614",
+          "9.525"
+        ],
+        [
+          "10181615",
+          "9.525"
+        ],
+        [
+          "10181616",
+          "9.525"
+        ],
+        [
+          "10181618",
+          "9.525"
+        ],
+        [
+          "10181620",
+          "9.525"
+        ],
+        [
+          "10181625",
+          "9.525"
+        ],
+        [
+          "10181812",
+          "9.525"
+        ],
+        [
+          "10181814",
+          "9.525"
+        ],
+        [
+          "10181815",
+          "9.525"
+        ],
+        [
+          "10181816",
+          "9.525"
+        ],
+        [
+          "10181818",
+          "9.525"
+        ],
+        [
+          "10181820",
+          "9.525"
+        ],
+        [
+          "10181825",
+          "9.525"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth",
+        "Form",
+        "Set screws"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "rows": [
+        [
+          "10181210",
+          "12",
+          "A",
+          "2 × M3 ISO 4029, 90° apart"
+        ],
+        [
+          "10181212",
+          "12",
+          "B",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181214",
+          "12",
+          "B",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181215",
+          "12",
+          "B",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181216",
+          "12",
+          "B",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181512",
+          "15",
+          "A",
+          "2 × M3 ISO 4029, 90° apart"
+        ],
+        [
+          "10181514",
+          "15",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181515",
+          "15",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181516",
+          "15",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181518",
+          "15",
+          "A",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10181520",
+          "15",
+          "A",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10181525",
+          "15",
+          "B",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10181612",
+          "16",
+          "A",
+          "2 × M3 ISO 4029, 90° apart"
+        ],
+        [
+          "10181614",
+          "16",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181615",
+          "16",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181616",
+          "16",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181618",
+          "16",
+          "A",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10181620",
+          "16",
+          "A",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10181625",
+          "16",
+          "B",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10181812",
+          "18",
+          "A",
+          "2 × M3 ISO 4029, 90° apart"
+        ],
+        [
+          "10181814",
+          "18",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181815",
+          "18",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181816",
+          "18",
+          "A",
+          "2 × M4 ISO 4029, 90° apart"
+        ],
+        [
+          "10181818",
+          "18",
+          "A",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10181820",
+          "18",
+          "A",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10181825",
+          "18",
+          "A",
+          "2 × M6 ISO 4029, 90° apart"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Price basis"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-06-b-1-teilung-38-x-732"
+      },
+      "rows": [
+        [
+          "10181210",
+          "—"
+        ],
+        [
+          "10181212",
+          "—"
+        ],
+        [
+          "10181214",
+          "—"
+        ],
+        [
+          "10181215",
+          "First tier per piece"
+        ],
+        [
+          "10181216",
+          "—"
+        ],
+        [
+          "10181512",
+          "—"
+        ],
+        [
+          "10181514",
+          "—"
+        ],
+        [
+          "10181515",
+          "First tier per piece"
+        ],
+        [
+          "10181516",
+          "—"
+        ],
+        [
+          "10181518",
+          "—"
+        ],
+        [
+          "10181520",
+          "—"
+        ],
+        [
+          "10181525",
+          "—"
+        ],
+        [
+          "10181612",
+          "—"
+        ],
+        [
+          "10181614",
+          "—"
+        ],
+        [
+          "10181615",
+          "—"
+        ],
+        [
+          "10181616",
+          "—"
+        ],
+        [
+          "10181618",
+          "—"
+        ],
+        [
+          "10181620",
+          "—"
+        ],
+        [
+          "10181625",
+          "—"
+        ],
+        [
+          "10181812",
+          "—"
+        ],
+        [
+          "10181814",
+          "—"
+        ],
+        [
+          "10181815",
+          "—"
+        ],
+        [
+          "10181816",
+          "—"
+        ],
+        [
+          "10181818",
+          "—"
+        ],
+        [
+          "10181820",
+          "—"
+        ],
+        [
+          "10181825",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Finished H7, DIN 6885/1 keyway",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+    "Chain size": "06B-1",
+    "Face width": "5.3 mm",
+    "Image scope": "Series illustration",
+    "Interface family": "06B-1",
+    "Matching chain": "10100000",
+    "Material": "C45 steel, induction hardened teeth ~50 HRC",
+    "Order codes": "10181210, 10181212, 10181214, 10181215, 10181216, 10181512, 10181514, 10181515, 10181516, 10181518, 10181520, 10181525, 10181612, 10181614, 10181615, 10181616, 10181618, 10181620, 10181625, 10181812, 10181814, 10181815, 10181816, 10181818, 10181820, 10181825",
+    "Pack": "1 sprocket with 2 set screws",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "9.525 mm",
+    "Preview": "Original layout reference for 10181210. Confirm actual product appearance with the seller.",
+    "Price": "Listed for selected options only",
+    "Product series": "KRF 06B-1",
+    "Strands": "1",
+    "Supplier": "Mädler"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "sprocket",
+    "roller-chain",
+    "chain-drive"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181210",
+      "region": "eu",
+      "sku": "10181210",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 12T, 10 mm H7 bore · 10181210",
+      "url": "https://www.maedler.de/Article/10181210",
+      "variant_id": "10181210"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181212",
+      "region": "eu",
+      "sku": "10181212",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 12T, 12 mm H7 bore · 10181212",
+      "url": "https://www.maedler.de/Article/10181212",
+      "variant_id": "10181212"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181214",
+      "region": "eu",
+      "sku": "10181214",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 12T, 14 mm H7 bore · 10181214",
+      "url": "https://www.maedler.de/Article/10181214",
+      "variant_id": "10181214"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181215",
+      "price": "17.81",
+      "region": "eu",
+      "sku": "10181215",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 12T, 15 mm H7 bore · 10181215",
+      "url": "https://www.maedler.de/Article/10181215",
+      "variant_id": "10181215"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181216",
+      "region": "eu",
+      "sku": "10181216",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 12T, 16 mm H7 bore · 10181216",
+      "url": "https://www.maedler.de/Article/10181216",
+      "variant_id": "10181216"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181512",
+      "region": "eu",
+      "sku": "10181512",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 15T, 12 mm H7 bore · 10181512",
+      "url": "https://www.maedler.de/Article/10181512",
+      "variant_id": "10181512"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181514",
+      "region": "eu",
+      "sku": "10181514",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 15T, 14 mm H7 bore · 10181514",
+      "url": "https://www.maedler.de/Article/10181514",
+      "variant_id": "10181514"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181515",
+      "price": "18.36",
+      "region": "eu",
+      "sku": "10181515",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 15T, 15 mm H7 bore · 10181515",
+      "url": "https://www.maedler.de/Article/10181515",
+      "variant_id": "10181515"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181516",
+      "region": "eu",
+      "sku": "10181516",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 15T, 16 mm H7 bore · 10181516",
+      "url": "https://www.maedler.de/Article/10181516",
+      "variant_id": "10181516"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181518",
+      "region": "eu",
+      "sku": "10181518",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 15T, 18 mm H7 bore · 10181518",
+      "url": "https://www.maedler.de/Article/10181518",
+      "variant_id": "10181518"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181520",
+      "region": "eu",
+      "sku": "10181520",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 15T, 20 mm H7 bore · 10181520",
+      "url": "https://www.maedler.de/Article/10181520",
+      "variant_id": "10181520"
+    },
+    {
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181525",
+      "region": "eu",
+      "sku": "10181525",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 15T, 25 mm H7 bore · 10181525",
+      "url": "https://www.maedler.de/Article/10181525",
+      "variant_id": "10181525"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181612",
+      "region": "eu",
+      "sku": "10181612",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 16T, 12 mm H7 bore · 10181612",
+      "url": "https://www.maedler.de/Article/10181612",
+      "variant_id": "10181612"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181614",
+      "region": "eu",
+      "sku": "10181614",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 16T, 14 mm H7 bore · 10181614",
+      "url": "https://www.maedler.de/Article/10181614",
+      "variant_id": "10181614"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181615",
+      "region": "eu",
+      "sku": "10181615",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 16T, 15 mm H7 bore · 10181615",
+      "url": "https://www.maedler.de/Article/10181615",
+      "variant_id": "10181615"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181616",
+      "region": "eu",
+      "sku": "10181616",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 16T, 16 mm H7 bore · 10181616",
+      "url": "https://www.maedler.de/Article/10181616",
+      "variant_id": "10181616"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181618",
+      "region": "eu",
+      "sku": "10181618",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 16T, 18 mm H7 bore · 10181618",
+      "url": "https://www.maedler.de/Article/10181618",
+      "variant_id": "10181618"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181620",
+      "region": "eu",
+      "sku": "10181620",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 16T, 20 mm H7 bore · 10181620",
+      "url": "https://www.maedler.de/Article/10181620",
+      "variant_id": "10181620"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181625",
+      "region": "eu",
+      "sku": "10181625",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 16T, 25 mm H7 bore · 10181625",
+      "url": "https://www.maedler.de/Article/10181625",
+      "variant_id": "10181625"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181812",
+      "region": "eu",
+      "sku": "10181812",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 18T, 12 mm H7 bore · 10181812",
+      "url": "https://www.maedler.de/Article/10181812",
+      "variant_id": "10181812"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181814",
+      "region": "eu",
+      "sku": "10181814",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 18T, 14 mm H7 bore · 10181814",
+      "url": "https://www.maedler.de/Article/10181814",
+      "variant_id": "10181814"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181815",
+      "region": "eu",
+      "sku": "10181815",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 18T, 15 mm H7 bore · 10181815",
+      "url": "https://www.maedler.de/Article/10181815",
+      "variant_id": "10181815"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181816",
+      "region": "eu",
+      "sku": "10181816",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 18T, 16 mm H7 bore · 10181816",
+      "url": "https://www.maedler.de/Article/10181816",
+      "variant_id": "10181816"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181818",
+      "region": "eu",
+      "sku": "10181818",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 18T, 18 mm H7 bore · 10181818",
+      "url": "https://www.maedler.de/Article/10181818",
+      "variant_id": "10181818"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181820",
+      "region": "eu",
+      "sku": "10181820",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 18T, 20 mm H7 bore · 10181820",
+      "url": "https://www.maedler.de/Article/10181820",
+      "variant_id": "10181820"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10181825",
+      "region": "eu",
+      "sku": "10181825",
+      "store_id": "maedler",
+      "title": "06B-1 keyed sprocket, 18T, 25 mm H7 bore · 10181825",
+      "url": "https://www.maedler.de/Article/10181825",
+      "variant_id": "10181825"
+    }
+  ]
+}

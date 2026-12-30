@@ -1,0 +1,339 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead",
+      "product_id": "reprap-europe-lead-nut-p8t4",
+      "region": "eu",
+      "store_id": "reprap-europe",
+      "supplier_id": "reprap-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "P8T4"
+      ],
+      "blob_path": "data/blobs/sha256/d6/d61fea675f4c0bcc69d6ecdd272a8905db191849d052dc91f1ff4d4e48595e68.png",
+      "id": "image-bd74c5487cbb6abdfea2",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "reprap-europe-lead-nut-p8t4-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "d61fea675f4c0bcc69d6ecdd272a8905db191849d052dc91f1ff4d4e48595e68",
+      "size": 35226,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/d6/d61fea675f4c0bcc69d6ecdd272a8905db191849d052dc91f1ff4d4e48595e68.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/d6/d61fea675f4c0bcc69d6ecdd272a8905db191849d052dc91f1ff4d4e48595e68.png"
+    },
+    {
+      "applies_to_skus": [
+        "P8T4"
+      ],
+      "blob_path": "data/blobs/sha256/ee/ee303d11455a463ea91b0887a879895de46b2d8d6f1475c783ad37b096e7bb6a.step",
+      "id": "model-2f2fa7e789dba52278f3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "reprap-europe-p8t4-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ee303d11455a463ea91b0887a879895de46b2d8d6f1475c783ad37b096e7bb6a",
+      "size": 17059,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ee/ee303d11455a463ea91b0887a879895de46b2d8d6f1475c783ad37b096e7bb6a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ee/ee303d11455a463ea91b0887a879895de46b2d8d6f1475c783ad37b096e7bb6a.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead nut",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tr8x4(P2) brass flange nut. Confirm thread hand, backlash and mounting pattern before substitution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Flanged nut along Z with nominal screw major diameter as a plain opening. Mounting holes only where bolt circle and hole diameter are documented. Threads and chamfers omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nTr8x4(P2) brass flange nut. Confirm thread hand, backlash and mounting pattern before substitution.\n\nOriginal STEP reference in millimetres. Flanged nut along Z with nominal screw major diameter as a plain opening. Mounting holes only where bolt circle and hole diameter are documented. Threads and chamfers omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "reprap-europe-lead-nut-p8t4",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Generic",
+  "measurements": [
+    {
+      "applies_to": "P8T4",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P8T4",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P8T4",
+      "label": "Lead",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P8T4",
+      "label": "Length",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P8T4",
+      "label": "Flange diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P8T4",
+      "label": "Narrow section length",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P8T4",
+      "label": "Body diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P8T4",
+      "label": "Flange thickness",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P8T4",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Generic · Tr8x4(P2) brass flange nut · P8T4",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "3.70",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "reprap-europe",
+      "url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+    }
+  ],
+  "part_numbers": [
+    "P8T4"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · P8T4",
+      "url": "https://reprap.pt/images/produtos/varoes/P8T842_1.jpeg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://reprap.pt//images/produtos/2024_10/TR8Nut.png"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "P8T4"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Pitch (mm)",
+        "Lead (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "rows": [
+        [
+          "P8T4",
+          "8",
+          "2",
+          "4",
+          "15"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Flange diameter (mm)",
+        "Narrow section length (mm)",
+        "Body diameter (mm)",
+        "Flange thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead"
+      },
+      "rows": [
+        [
+          "P8T4",
+          "22",
+          "10",
+          "10",
+          "3.5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Body diameter": "10 mm",
+    "CAD": "Flanged nut along Z with nominal screw major diameter as a plain opening. Mounting holes only where bolt circle and hole diameter are documented. Threads and chamfers omitted.",
+    "Diameter": "8 mm",
+    "Flange diameter": "22 mm",
+    "Flange thickness": "3.5 mm",
+    "Hand": "Unconfirmed",
+    "Interface family": "Tr8x4-P2",
+    "Lead": "4 mm",
+    "Length": "15 mm",
+    "Mounting": "M3",
+    "Narrow section length": "10 mm",
+    "Order codes": "P8T4",
+    "Pack": "1 nut",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "2 mm",
+    "Preview": "Original layout reference for P8T4. Confirm actual product appearance with the seller.",
+    "Product series": "T8",
+    "Same nominal lead": "VT8P4350, VT8P4300, VT8P4250, VT8P4200, VT8P4400, VT8P4500, VT8P4600",
+    "Starts": "2",
+    "Supplier": "RepRap Europe",
+    "Thread": "Tr8x4(P2)"
+  },
+  "supplier_id": "reprap-europe",
+  "tags": [
+    "lead-nut",
+    "trapezoidal",
+    "t8"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://reprap.pt/images/produtos/varoes/P8T842_1.jpeg",
+      "part_number": "P8T4",
+      "price": "3.70",
+      "region": "eu",
+      "sku": "P8T4",
+      "store_id": "reprap-europe",
+      "title": "Tr8x4(P2) brass flange nut · P8T4",
+      "url": "https://reprap.eu/produto/?id=2318&nome=T8+Brass+Lead+Screw+Trapezoidal+Nut+2mm+Pitch+%7C+4mm+Lead",
+      "variant_id": "P8T4"
+    }
+  ]
+}

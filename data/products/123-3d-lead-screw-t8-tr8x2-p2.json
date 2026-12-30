@@ -1,0 +1,512 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "123-3d-lead-screw-t8-tr8x2-p2",
+      "product_id": "123-3d-lead-screw-t8-tr8x2-p2",
+      "region": "uk",
+      "store_id": "123-3d",
+      "supplier_id": "123-3d"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "DLS00003"
+      ],
+      "blob_path": "data/blobs/sha256/ce/cef25ec6cdb93cb866ad5adad6c01e214790ddaa3da21ae9947f8122cc7e350d.png",
+      "id": "image-ee34021ea8293e886ba3",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "123-3d-lead-screw-t8-tr8x2-p2-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "cef25ec6cdb93cb866ad5adad6c01e214790ddaa3da21ae9947f8122cc7e350d",
+      "size": 34181,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ce/cef25ec6cdb93cb866ad5adad6c01e214790ddaa3da21ae9947f8122cc7e350d.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ce/cef25ec6cdb93cb866ad5adad6c01e214790ddaa3da21ae9947f8122cc7e350d.png"
+    },
+    {
+      "applies_to_skus": [
+        "DLS00003"
+      ],
+      "blob_path": "data/blobs/sha256/ce/ce2aeae271ffa6f5d58c27f16e8c45a4484a0e07bc6c7d05849ecf88c1573e7f.step",
+      "id": "model-57430466f4d2b20adf12",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "123-3d-dls00003-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ce2aeae271ffa6f5d58c27f16e8c45a4484a0e07bc6c7d05849ecf88c1573e7f",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ce/ce2aeae271ffa6f5d58c27f16e8c45a4484a0e07bc6c7d05849ecf88c1573e7f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ce/ce2aeae271ffa6f5d58c27f16e8c45a4484a0e07bc6c7d05849ecf88c1573e7f.step"
+    },
+    {
+      "applies_to_skus": [
+        "DLS00009"
+      ],
+      "blob_path": "data/blobs/sha256/f9/f96eb6c443948eb7ed770bbc57129944dacbf10e51e49f8c9c2d1cc555760689.step",
+      "id": "model-ef4b43ebb435ceb79fc5",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "123-3d-dls00009-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f96eb6c443948eb7ed770bbc57129944dacbf10e51e49f8c9c2d1cc555760689",
+      "size": 5670,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f9/f96eb6c443948eb7ed770bbc57129944dacbf10e51e49f8c9c2d1cc555760689.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f9/f96eb6c443948eb7ed770bbc57129944dacbf10e51e49f8c9c2d1cc555760689.step"
+    },
+    {
+      "applies_to_skus": [
+        "DLS00004"
+      ],
+      "blob_path": "data/blobs/sha256/2b/2bd7509f26da5fe9bd346026ac4194e33f6ff4291d188aae5bb1096f077911aa.step",
+      "id": "model-80a74d4d585a7e1bd0fc",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "123-3d-dls00004-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2bd7509f26da5fe9bd346026ac4194e33f6ff4291d188aae5bb1096f077911aa",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/2b/2bd7509f26da5fe9bd346026ac4194e33f6ff4291d188aae5bb1096f077911aa.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/2b/2bd7509f26da5fe9bd346026ac4194e33f6ff4291d188aae5bb1096f077911aa.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578407688"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578407688"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "123-3D · T8 Tr8x2-P2 · lead screw. Verify thread hand, fit and end geometry before ordering. No turned ends assumed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\n123-3D · T8 Tr8x2-P2 · lead screw. Verify thread hand, fit and end geometry before ordering. No turned ends assumed.\n\nOriginal STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "123-3d-lead-screw-t8-tr8x2-p2",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "123-3D",
+  "measurements": [
+    {
+      "applies_to": "DLS00003",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00003",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00003",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00003",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00003",
+      "label": "Lead",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00003",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00003",
+      "label": "Length",
+      "numeric_value": "300",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00003",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "300 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00009",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00009",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00009",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00009",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00009",
+      "label": "Lead",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00009",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00009",
+      "label": "Length",
+      "numeric_value": "1000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00009",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "1000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00004",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00004",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00004",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00004",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00004",
+      "label": "Lead",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00004",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "DLS00004",
+      "label": "Length",
+      "numeric_value": "500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for DLS00004",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "raw_value": "500 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "123-3D · T8 Tr8x2-P2 · lead screw",
+  "offers": [
+    {
+      "available": true,
+      "currency": "GBP",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "uk",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "123-3d",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+    }
+  ],
+  "part_numbers": [
+    "DLS00003",
+    "DLS00009",
+    "DLS00004"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · DLS00003",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578407688"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · DLS00003",
+      "url": "https://www.123-3d.co.uk/cdn/shop/files/DLS00003_01.jpg?v=1786076874&width=1920"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · DLS00009",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578440456"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · DLS00009",
+      "url": "https://www.123-3d.co.uk/cdn/shop/files/DLS00009_01.jpg?v=1786076874&width=1920"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · DLS00004",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578473224"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · DLS00004",
+      "url": "https://www.123-3d.co.uk/cdn/shop/files/DLS00004_01.jpg?v=1786076875&width=1920"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "DLS00003",
+    "DLS00009",
+    "DLS00004"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "rows": [
+        [
+          "DLS00003",
+          "Tr8x2(P2) lead screw 300 mm"
+        ],
+        [
+          "DLS00009",
+          "Tr8x2(P2) lead screw 1000 mm"
+        ],
+        [
+          "DLS00004",
+          "Tr8x2(P2) lead screw 500 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Pitch (mm)",
+        "Lead (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "rows": [
+        [
+          "DLS00003",
+          "8",
+          "2",
+          "2",
+          "300"
+        ],
+        [
+          "DLS00009",
+          "8",
+          "2",
+          "2",
+          "1000"
+        ],
+        [
+          "DLS00004",
+          "8",
+          "2",
+          "2",
+          "500"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "GTIN"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm"
+      },
+      "rows": [
+        [
+          "DLS00003",
+          "8718237055268"
+        ],
+        [
+          "DLS00009",
+          "8718237055312"
+        ],
+        [
+          "DLS00004",
+          "8719345003417"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+    "Diameter": "8 mm",
+    "End finish": "Unspecified. No journals assumed.",
+    "Hand": "Unconfirmed",
+    "Interface family": "Tr8x2-P2",
+    "Lead": "2 mm",
+    "Order codes": "DLS00003, DLS00009, DLS00004",
+    "Pack": "1 screw",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "2 mm",
+    "Pitch basis": "TR8x2 single-start designation",
+    "Preview": "Original layout reference for DLS00003. Confirm actual product appearance with the seller.",
+    "Product series": "T8",
+    "Same lead nuts": "P8T2, T8P2MM, T8P2POM",
+    "Starts": "1",
+    "Supplier": "123-3D",
+    "Thread": "Tr8x2(P2)",
+    "Travel per revolution": "2 mm"
+  },
+  "supplier_id": "123-3d",
+  "tags": [
+    "lead-screw",
+    "trapezoidal",
+    "t8"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "GBP",
+      "image_url": "https://www.123-3d.co.uk/cdn/shop/files/DLS00003_01.jpg?v=1786076874&width=1920",
+      "part_number": "DLS00003",
+      "price": "8.25",
+      "region": "uk",
+      "sku": "DLS00003",
+      "store_id": "123-3d",
+      "title": "Tr8x2(P2) lead screw 300 mm · DLS00003",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578407688",
+      "variant_id": "DLS00003"
+    },
+    {
+      "available": true,
+      "currency": "GBP",
+      "image_url": "https://www.123-3d.co.uk/cdn/shop/files/DLS00009_01.jpg?v=1786076874&width=1920",
+      "part_number": "DLS00009",
+      "price": "32.95",
+      "region": "uk",
+      "sku": "DLS00009",
+      "store_id": "123-3d",
+      "title": "Tr8x2(P2) lead screw 1000 mm · DLS00009",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578440456",
+      "variant_id": "DLS00009"
+    },
+    {
+      "available": true,
+      "currency": "GBP",
+      "image_url": "https://www.123-3d.co.uk/cdn/shop/files/DLS00004_01.jpg?v=1786076875&width=1920",
+      "part_number": "DLS00004",
+      "price": "15.75",
+      "region": "uk",
+      "sku": "DLS00004",
+      "store_id": "123-3d",
+      "title": "Tr8x2(P2) lead screw 500 mm · DLS00004",
+      "url": "https://www.123-3d.co.uk/products/leadscrew-tr8x2-8-mm?variant=58386578473224",
+      "variant_id": "DLS00004"
+    }
+  ]
+}

@@ -1,0 +1,3333 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-sprocket-krf-12b-1-up-to-19t",
+      "product_id": "maedler-sprocket-krf-12b-1-up-to-19t",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "10781220"
+      ],
+      "blob_path": "data/blobs/sha256/ac/acd8358f5286772e6c7947d3067cbc03a55fef63eddab8429ebe25736cf7b4eb.png",
+      "id": "image-fe3171f821c56e3890a5",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-sprocket-krf-12b-1-up-to-19t-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "acd8358f5286772e6c7947d3067cbc03a55fef63eddab8429ebe25736cf7b4eb",
+      "size": 43874,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ac/acd8358f5286772e6c7947d3067cbc03a55fef63eddab8429ebe25736cf7b4eb.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ac/acd8358f5286772e6c7947d3067cbc03a55fef63eddab8429ebe25736cf7b4eb.png"
+    },
+    {
+      "applies_to_skus": [
+        "10781220"
+      ],
+      "blob_path": "data/blobs/sha256/67/67b1465dd05f21aba8fa231b5936e7f17ce374555eedf01924a042d86452d6ed.step",
+      "id": "model-626b9ab8ebaf8782e3ec",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781220-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "67b1465dd05f21aba8fa231b5936e7f17ce374555eedf01924a042d86452d6ed",
+      "size": 14699,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/67/67b1465dd05f21aba8fa231b5936e7f17ce374555eedf01924a042d86452d6ed.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/67/67b1465dd05f21aba8fa231b5936e7f17ce374555eedf01924a042d86452d6ed.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781225"
+      ],
+      "blob_path": "data/blobs/sha256/12/12f492057eb615f615709d22ed65ee953b44c4e5ffe7e1f96ccdfd41b2d41461.step",
+      "id": "model-877abf0a8195637f1a97",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781225-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "12f492057eb615f615709d22ed65ee953b44c4e5ffe7e1f96ccdfd41b2d41461",
+      "size": 14707,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/12/12f492057eb615f615709d22ed65ee953b44c4e5ffe7e1f96ccdfd41b2d41461.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/12/12f492057eb615f615709d22ed65ee953b44c4e5ffe7e1f96ccdfd41b2d41461.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781230"
+      ],
+      "blob_path": "data/blobs/sha256/59/59835ee513c773eb0344c9805964316808006040ad0cd976319c6cae0d735506.step",
+      "id": "model-f98960eead3c86c4d66b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781230-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "59835ee513c773eb0344c9805964316808006040ad0cd976319c6cae0d735506",
+      "size": 14699,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/59/59835ee513c773eb0344c9805964316808006040ad0cd976319c6cae0d735506.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/59/59835ee513c773eb0344c9805964316808006040ad0cd976319c6cae0d735506.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781235"
+      ],
+      "blob_path": "data/blobs/sha256/fd/fde81b8e48b9bf0fea9620f50e73b7d13b2ea189070fb859b3563ce35fbcbef5.step",
+      "id": "model-4562dc9a905efc0f1187",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781235-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fde81b8e48b9bf0fea9620f50e73b7d13b2ea189070fb859b3563ce35fbcbef5",
+      "size": 14707,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/fd/fde81b8e48b9bf0fea9620f50e73b7d13b2ea189070fb859b3563ce35fbcbef5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/fd/fde81b8e48b9bf0fea9620f50e73b7d13b2ea189070fb859b3563ce35fbcbef5.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781520"
+      ],
+      "blob_path": "data/blobs/sha256/16/1672e47c86529cf091f9d2753b4634acd869625c5270b3934f7bf16e8f19d1b3.step",
+      "id": "model-0ef1171a658222d9297d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781520-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1672e47c86529cf091f9d2753b4634acd869625c5270b3934f7bf16e8f19d1b3",
+      "size": 14691,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/16/1672e47c86529cf091f9d2753b4634acd869625c5270b3934f7bf16e8f19d1b3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/16/1672e47c86529cf091f9d2753b4634acd869625c5270b3934f7bf16e8f19d1b3.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781525"
+      ],
+      "blob_path": "data/blobs/sha256/24/24b32a6b75143153189df7d6ca8f5d23d4dc9fdbf0a4911b36bb4084e8c1b7cb.step",
+      "id": "model-992ba5983fabb22de7ef",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781525-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "24b32a6b75143153189df7d6ca8f5d23d4dc9fdbf0a4911b36bb4084e8c1b7cb",
+      "size": 14699,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/24/24b32a6b75143153189df7d6ca8f5d23d4dc9fdbf0a4911b36bb4084e8c1b7cb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/24/24b32a6b75143153189df7d6ca8f5d23d4dc9fdbf0a4911b36bb4084e8c1b7cb.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781530"
+      ],
+      "blob_path": "data/blobs/sha256/e1/e1ec4aa8d444303b990d68cc92ae661279d059ef38719bd29691ea9da3386c30.step",
+      "id": "model-92e2c4a9c3d505922910",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781530-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e1ec4aa8d444303b990d68cc92ae661279d059ef38719bd29691ea9da3386c30",
+      "size": 14691,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e1/e1ec4aa8d444303b990d68cc92ae661279d059ef38719bd29691ea9da3386c30.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e1/e1ec4aa8d444303b990d68cc92ae661279d059ef38719bd29691ea9da3386c30.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781535"
+      ],
+      "blob_path": "data/blobs/sha256/a7/a7777c01a9ec514b5f344d355f2f2a5936af9d3b9b6d0144ccae9afc87517373.step",
+      "id": "model-ce7b37ea872fde24ce1f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781535-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a7777c01a9ec514b5f344d355f2f2a5936af9d3b9b6d0144ccae9afc87517373",
+      "size": 14699,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a7/a7777c01a9ec514b5f344d355f2f2a5936af9d3b9b6d0144ccae9afc87517373.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a7/a7777c01a9ec514b5f344d355f2f2a5936af9d3b9b6d0144ccae9afc87517373.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781540"
+      ],
+      "blob_path": "data/blobs/sha256/a2/a29650bff5295c4079ab374871d3f2353a027c6039c2d1f1b17fa2636c996658.step",
+      "id": "model-b1b67d2894a022c74137",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781540-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a29650bff5295c4079ab374871d3f2353a027c6039c2d1f1b17fa2636c996658",
+      "size": 14691,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a2/a29650bff5295c4079ab374871d3f2353a027c6039c2d1f1b17fa2636c996658.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a2/a29650bff5295c4079ab374871d3f2353a027c6039c2d1f1b17fa2636c996658.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781620"
+      ],
+      "blob_path": "data/blobs/sha256/10/1015a99a0a0c583ae8a569499673131039f549707a96cf4886434f1d01703e3c.step",
+      "id": "model-365ba436d90f107bb27f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781620-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1015a99a0a0c583ae8a569499673131039f549707a96cf4886434f1d01703e3c",
+      "size": 14705,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/10/1015a99a0a0c583ae8a569499673131039f549707a96cf4886434f1d01703e3c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/10/1015a99a0a0c583ae8a569499673131039f549707a96cf4886434f1d01703e3c.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781625"
+      ],
+      "blob_path": "data/blobs/sha256/a4/a473fddb198906e38d007bf424e0f17b8841dec4288c439c417665f2b3bde6fe.step",
+      "id": "model-05913dac14f82622eb87",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781625-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a473fddb198906e38d007bf424e0f17b8841dec4288c439c417665f2b3bde6fe",
+      "size": 14701,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a4/a473fddb198906e38d007bf424e0f17b8841dec4288c439c417665f2b3bde6fe.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a4/a473fddb198906e38d007bf424e0f17b8841dec4288c439c417665f2b3bde6fe.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781630"
+      ],
+      "blob_path": "data/blobs/sha256/8d/8db1b87b26b5aec8606ef931492e8fca604ee52f31f4b0c016af062919cb172d.step",
+      "id": "model-8b4cccd3249df1246d2b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781630-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8db1b87b26b5aec8606ef931492e8fca604ee52f31f4b0c016af062919cb172d",
+      "size": 14705,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8d/8db1b87b26b5aec8606ef931492e8fca604ee52f31f4b0c016af062919cb172d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8d/8db1b87b26b5aec8606ef931492e8fca604ee52f31f4b0c016af062919cb172d.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781635"
+      ],
+      "blob_path": "data/blobs/sha256/fb/fbb6b3ae94f608f459932af62e5360b20f16fe927b2cd071ae4280ccd9a7dc9b.step",
+      "id": "model-3c3cbdb0b6a67670f6ee",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781635-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fbb6b3ae94f608f459932af62e5360b20f16fe927b2cd071ae4280ccd9a7dc9b",
+      "size": 14713,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/fb/fbb6b3ae94f608f459932af62e5360b20f16fe927b2cd071ae4280ccd9a7dc9b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/fb/fbb6b3ae94f608f459932af62e5360b20f16fe927b2cd071ae4280ccd9a7dc9b.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781640"
+      ],
+      "blob_path": "data/blobs/sha256/c1/c17438616baa51249ed57f2b52f8cc8626b15ac043d17613d98b7083bb59dd86.step",
+      "id": "model-b9711f5a5cc3c5ce86b2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781640-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c17438616baa51249ed57f2b52f8cc8626b15ac043d17613d98b7083bb59dd86",
+      "size": 14705,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/c1/c17438616baa51249ed57f2b52f8cc8626b15ac043d17613d98b7083bb59dd86.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/c1/c17438616baa51249ed57f2b52f8cc8626b15ac043d17613d98b7083bb59dd86.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781825"
+      ],
+      "blob_path": "data/blobs/sha256/8a/8a18f037eab1758d1a1ff9e720f459fe894c4badc909654f65f4942f145395b1.step",
+      "id": "model-a84479ffa02b14ad5791",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781825-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8a18f037eab1758d1a1ff9e720f459fe894c4badc909654f65f4942f145395b1",
+      "size": 14691,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8a/8a18f037eab1758d1a1ff9e720f459fe894c4badc909654f65f4942f145395b1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8a/8a18f037eab1758d1a1ff9e720f459fe894c4badc909654f65f4942f145395b1.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781830"
+      ],
+      "blob_path": "data/blobs/sha256/b5/b5b7a82101f23a7d1bbb7d2be95fd764e659ad252a82dd6364d135d04cd5b3c6.step",
+      "id": "model-da754f9de98e9a091ac3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781830-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b5b7a82101f23a7d1bbb7d2be95fd764e659ad252a82dd6364d135d04cd5b3c6",
+      "size": 14683,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b5/b5b7a82101f23a7d1bbb7d2be95fd764e659ad252a82dd6364d135d04cd5b3c6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b5/b5b7a82101f23a7d1bbb7d2be95fd764e659ad252a82dd6364d135d04cd5b3c6.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781835"
+      ],
+      "blob_path": "data/blobs/sha256/52/527d7ce6aa763e638f8dbc59b38dcaca3bbf73b7e26d4a6f6f6d47bb103b5f67.step",
+      "id": "model-597d2fdfb611ef54970e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781835-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "527d7ce6aa763e638f8dbc59b38dcaca3bbf73b7e26d4a6f6f6d47bb103b5f67",
+      "size": 14691,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/52/527d7ce6aa763e638f8dbc59b38dcaca3bbf73b7e26d4a6f6f6d47bb103b5f67.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/52/527d7ce6aa763e638f8dbc59b38dcaca3bbf73b7e26d4a6f6f6d47bb103b5f67.step"
+    },
+    {
+      "applies_to_skus": [
+        "10781840"
+      ],
+      "blob_path": "data/blobs/sha256/43/43d4c5bde338ab4e21800f2128554682a1cd94943c843ce85992a93ab8757d79.step",
+      "id": "model-447314f115a3f1262b48",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10781840-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "43d4c5bde338ab4e21800f2128554682a1cd94943c843ce85992a93ab8757d79",
+      "size": 14683,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/43/43d4c5bde338ab4e21800f2128554682a1cd94943c843ce85992a93ab8757d79.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/43/43d4c5bde338ab4e21800f2128554682a1cd94943c843ce85992a93ab8757d79.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "sprocket",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10781220"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10781220"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · KRF 12B-1 up to 19T · sprocket. Check the shaft, key fit and axial retention. Refer to the form drawing for hub relief."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · KRF 12B-1 up to 19T · sprocket. Check the shaft, key fit and axial retention. Refer to the form drawing for hub relief.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-sprocket-krf-12b-1-up-to-19t",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "10781220",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Outside diameter",
+      "numeric_value": "81.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "81.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Pitch diameter",
+      "numeric_value": "73.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "73.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Hub diameter",
+      "numeric_value": "52",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "52 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781220",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781220",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Outside diameter",
+      "numeric_value": "81.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "81.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Pitch diameter",
+      "numeric_value": "73.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "73.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Hub diameter",
+      "numeric_value": "52",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "52 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781225",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781225",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Outside diameter",
+      "numeric_value": "81.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "81.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Pitch diameter",
+      "numeric_value": "73.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "73.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Hub diameter",
+      "numeric_value": "52",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "52 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781230",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781230",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Bore",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Outside diameter",
+      "numeric_value": "81.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "81.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Pitch diameter",
+      "numeric_value": "73.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "73.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Hub diameter",
+      "numeric_value": "56",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "56 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Keyway width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781235",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781235",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Outside diameter",
+      "numeric_value": "99.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "99.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Pitch diameter",
+      "numeric_value": "91.63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "91.63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781520",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781520",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Outside diameter",
+      "numeric_value": "99.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "99.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Pitch diameter",
+      "numeric_value": "91.63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "91.63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781525",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781525",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Outside diameter",
+      "numeric_value": "99.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "99.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Pitch diameter",
+      "numeric_value": "91.63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "91.63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781530",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781530",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Bore",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Outside diameter",
+      "numeric_value": "99.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "99.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Pitch diameter",
+      "numeric_value": "91.63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "91.63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Keyway width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781535",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781535",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Outside diameter",
+      "numeric_value": "99.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "99.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Pitch diameter",
+      "numeric_value": "91.63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "91.63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Keyway width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781540",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781540",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Outside diameter",
+      "numeric_value": "105.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "105.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Pitch diameter",
+      "numeric_value": "97.65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "97.65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Hub diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Keyway depth",
+      "numeric_value": "2.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "2.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781620",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781620",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Outside diameter",
+      "numeric_value": "105.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "105.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Pitch diameter",
+      "numeric_value": "97.65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "97.65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781625",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781625",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Outside diameter",
+      "numeric_value": "105.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "105.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Pitch diameter",
+      "numeric_value": "97.65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "97.65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Hub diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781630",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781630",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Bore",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Outside diameter",
+      "numeric_value": "105.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "105.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Pitch diameter",
+      "numeric_value": "97.65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "97.65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Hub diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Keyway width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781635",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781635",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Outside diameter",
+      "numeric_value": "105.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "105.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Pitch diameter",
+      "numeric_value": "97.65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "97.65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Hub diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Keyway width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781640",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781640",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Outside diameter",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Pitch diameter",
+      "numeric_value": "109.71",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "109.71 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Hub diameter",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781825",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781825",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Outside diameter",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Pitch diameter",
+      "numeric_value": "109.71",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "109.71 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Hub diameter",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781830",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781830",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Bore",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Outside diameter",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Pitch diameter",
+      "numeric_value": "109.71",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "109.71 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Hub diameter",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Keyway width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781835",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781835",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Outside diameter",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Pitch diameter",
+      "numeric_value": "109.71",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "109.71 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Hub diameter",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Face width",
+      "numeric_value": "11.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "11.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Keyway width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Keyway depth",
+      "numeric_value": "3.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "3.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10781840",
+      "label": "Pitch",
+      "numeric_value": "19.05",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10781840",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "raw_value": "19.05 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · KRF 12B-1 up to 19T · sprocket",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+    }
+  ],
+  "part_numbers": [
+    "10781220",
+    "10781225",
+    "10781230",
+    "10781235",
+    "10781520",
+    "10781525",
+    "10781530",
+    "10781535",
+    "10781540",
+    "10781620",
+    "10781625",
+    "10781630",
+    "10781635",
+    "10781640",
+    "10781825",
+    "10781830",
+    "10781835",
+    "10781840"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781220",
+      "url": "https://www.maedler.de/Article/10781220"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 10781220 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781225",
+      "url": "https://www.maedler.de/Article/10781225"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781230",
+      "url": "https://www.maedler.de/Article/10781230"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781235",
+      "url": "https://www.maedler.de/Article/10781235"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781520",
+      "url": "https://www.maedler.de/Article/10781520"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781525",
+      "url": "https://www.maedler.de/Article/10781525"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781530",
+      "url": "https://www.maedler.de/Article/10781530"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781535",
+      "url": "https://www.maedler.de/Article/10781535"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781540",
+      "url": "https://www.maedler.de/Article/10781540"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781620",
+      "url": "https://www.maedler.de/Article/10781620"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781625",
+      "url": "https://www.maedler.de/Article/10781625"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781630",
+      "url": "https://www.maedler.de/Article/10781630"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781635",
+      "url": "https://www.maedler.de/Article/10781635"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781640",
+      "url": "https://www.maedler.de/Article/10781640"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781825",
+      "url": "https://www.maedler.de/Article/10781825"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781830",
+      "url": "https://www.maedler.de/Article/10781830"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781835",
+      "url": "https://www.maedler.de/Article/10781835"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10781840",
+      "url": "https://www.maedler.de/Article/10781840"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_83.pdf"
+    },
+    {
+      "kind": "documentation",
+      "title": "Chain table",
+      "url": "https://www.maedler.de/product/1643/1615/640/einfach-rollenketten-standard"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "10781220",
+    "10781225",
+    "10781230",
+    "10781235",
+    "10781520",
+    "10781525",
+    "10781530",
+    "10781535",
+    "10781540",
+    "10781620",
+    "10781625",
+    "10781630",
+    "10781635",
+    "10781640",
+    "10781825",
+    "10781830",
+    "10781835",
+    "10781840"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "rows": [
+        [
+          "10781220",
+          "12B-1 keyed sprocket, 12T, 20 mm H7 bore"
+        ],
+        [
+          "10781225",
+          "12B-1 keyed sprocket, 12T, 25 mm H7 bore"
+        ],
+        [
+          "10781230",
+          "12B-1 keyed sprocket, 12T, 30 mm H7 bore"
+        ],
+        [
+          "10781235",
+          "12B-1 keyed sprocket, 12T, 35 mm H7 bore"
+        ],
+        [
+          "10781520",
+          "12B-1 keyed sprocket, 15T, 20 mm H7 bore"
+        ],
+        [
+          "10781525",
+          "12B-1 keyed sprocket, 15T, 25 mm H7 bore"
+        ],
+        [
+          "10781530",
+          "12B-1 keyed sprocket, 15T, 30 mm H7 bore"
+        ],
+        [
+          "10781535",
+          "12B-1 keyed sprocket, 15T, 35 mm H7 bore"
+        ],
+        [
+          "10781540",
+          "12B-1 keyed sprocket, 15T, 40 mm H7 bore"
+        ],
+        [
+          "10781620",
+          "12B-1 keyed sprocket, 16T, 20 mm H7 bore"
+        ],
+        [
+          "10781625",
+          "12B-1 keyed sprocket, 16T, 25 mm H7 bore"
+        ],
+        [
+          "10781630",
+          "12B-1 keyed sprocket, 16T, 30 mm H7 bore"
+        ],
+        [
+          "10781635",
+          "12B-1 keyed sprocket, 16T, 35 mm H7 bore"
+        ],
+        [
+          "10781640",
+          "12B-1 keyed sprocket, 16T, 40 mm H7 bore"
+        ],
+        [
+          "10781825",
+          "12B-1 keyed sprocket, 18T, 25 mm H7 bore"
+        ],
+        [
+          "10781830",
+          "12B-1 keyed sprocket, 18T, 30 mm H7 bore"
+        ],
+        [
+          "10781835",
+          "12B-1 keyed sprocket, 18T, 35 mm H7 bore"
+        ],
+        [
+          "10781840",
+          "12B-1 keyed sprocket, 18T, 40 mm H7 bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "rows": [
+        [
+          "10781220",
+          "20",
+          "81.5",
+          "73.6",
+          "52"
+        ],
+        [
+          "10781225",
+          "25",
+          "81.5",
+          "73.6",
+          "52"
+        ],
+        [
+          "10781230",
+          "30",
+          "81.5",
+          "73.6",
+          "52"
+        ],
+        [
+          "10781235",
+          "35",
+          "81.5",
+          "73.6",
+          "56"
+        ],
+        [
+          "10781520",
+          "20",
+          "99.8",
+          "91.63",
+          "70"
+        ],
+        [
+          "10781525",
+          "25",
+          "99.8",
+          "91.63",
+          "70"
+        ],
+        [
+          "10781530",
+          "30",
+          "99.8",
+          "91.63",
+          "70"
+        ],
+        [
+          "10781535",
+          "35",
+          "99.8",
+          "91.63",
+          "70"
+        ],
+        [
+          "10781540",
+          "40",
+          "99.8",
+          "91.63",
+          "70"
+        ],
+        [
+          "10781620",
+          "20",
+          "105.5",
+          "97.65",
+          "75"
+        ],
+        [
+          "10781625",
+          "25",
+          "105.5",
+          "97.65",
+          "70"
+        ],
+        [
+          "10781630",
+          "30",
+          "105.5",
+          "97.65",
+          "75"
+        ],
+        [
+          "10781635",
+          "35",
+          "105.5",
+          "97.65",
+          "75"
+        ],
+        [
+          "10781640",
+          "40",
+          "105.5",
+          "97.65",
+          "75"
+        ],
+        [
+          "10781825",
+          "25",
+          "118",
+          "109.71",
+          "80"
+        ],
+        [
+          "10781830",
+          "30",
+          "118",
+          "109.71",
+          "80"
+        ],
+        [
+          "10781835",
+          "35",
+          "118",
+          "109.71",
+          "80"
+        ],
+        [
+          "10781840",
+          "40",
+          "118",
+          "109.71",
+          "80"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Keyway width (mm)",
+        "Keyway depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "rows": [
+        [
+          "10781220",
+          "11.1",
+          "35",
+          "6",
+          "2.8"
+        ],
+        [
+          "10781225",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781230",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781235",
+          "11.1",
+          "35",
+          "10",
+          "3.3"
+        ],
+        [
+          "10781520",
+          "11.1",
+          "35",
+          "6",
+          "2.8"
+        ],
+        [
+          "10781525",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781530",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781535",
+          "11.1",
+          "35",
+          "10",
+          "3.3"
+        ],
+        [
+          "10781540",
+          "11.1",
+          "35",
+          "12",
+          "3.3"
+        ],
+        [
+          "10781620",
+          "11.1",
+          "35",
+          "6",
+          "2.8"
+        ],
+        [
+          "10781625",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781630",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781635",
+          "11.1",
+          "35",
+          "10",
+          "3.3"
+        ],
+        [
+          "10781640",
+          "11.1",
+          "35",
+          "12",
+          "3.3"
+        ],
+        [
+          "10781825",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781830",
+          "11.1",
+          "35",
+          "8",
+          "3.3"
+        ],
+        [
+          "10781835",
+          "11.1",
+          "35",
+          "10",
+          "3.3"
+        ],
+        [
+          "10781840",
+          "11.1",
+          "35",
+          "12",
+          "3.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "rows": [
+        [
+          "10781220",
+          "19.05"
+        ],
+        [
+          "10781225",
+          "19.05"
+        ],
+        [
+          "10781230",
+          "19.05"
+        ],
+        [
+          "10781235",
+          "19.05"
+        ],
+        [
+          "10781520",
+          "19.05"
+        ],
+        [
+          "10781525",
+          "19.05"
+        ],
+        [
+          "10781530",
+          "19.05"
+        ],
+        [
+          "10781535",
+          "19.05"
+        ],
+        [
+          "10781540",
+          "19.05"
+        ],
+        [
+          "10781620",
+          "19.05"
+        ],
+        [
+          "10781625",
+          "19.05"
+        ],
+        [
+          "10781630",
+          "19.05"
+        ],
+        [
+          "10781635",
+          "19.05"
+        ],
+        [
+          "10781640",
+          "19.05"
+        ],
+        [
+          "10781825",
+          "19.05"
+        ],
+        [
+          "10781830",
+          "19.05"
+        ],
+        [
+          "10781835",
+          "19.05"
+        ],
+        [
+          "10781840",
+          "19.05"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth",
+        "Set screws"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/438/kettenraeder-krf-12-b-1-teilung-34-x-716"
+      },
+      "rows": [
+        [
+          "10781220",
+          "12",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10781225",
+          "12",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781230",
+          "12",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781235",
+          "12",
+          "2 × M8 ISO 4029, 90° apart"
+        ],
+        [
+          "10781520",
+          "15",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10781525",
+          "15",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781530",
+          "15",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781535",
+          "15",
+          "2 × M8 ISO 4029, 90° apart"
+        ],
+        [
+          "10781540",
+          "15",
+          "2 × M10 ISO 4029, 90° apart"
+        ],
+        [
+          "10781620",
+          "16",
+          "2 × M5 ISO 4029, 90° apart"
+        ],
+        [
+          "10781625",
+          "16",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781630",
+          "16",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781635",
+          "16",
+          "2 × M8 ISO 4029, 90° apart"
+        ],
+        [
+          "10781640",
+          "16",
+          "2 × M10 ISO 4029, 90° apart"
+        ],
+        [
+          "10781825",
+          "18",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781830",
+          "18",
+          "2 × M6 ISO 4029, 90° apart"
+        ],
+        [
+          "10781835",
+          "18",
+          "2 × M8 ISO 4029, 90° apart"
+        ],
+        [
+          "10781840",
+          "18",
+          "2 × M10 ISO 4029, 90° apart"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Finished H7, DIN 6885/1 keyway",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+    "Chain size": "12B-1",
+    "Face width": "11.1 mm",
+    "Form": "A",
+    "Image scope": "Series illustration",
+    "Interface family": "12B-1",
+    "Matching chain": "10700000",
+    "Material": "C45 steel, induction hardened teeth ~50 HRC",
+    "Order codes": "10781220, 10781225, 10781230, 10781235, 10781520, 10781525, 10781530, 10781535, 10781540, 10781620, 10781625, 10781630, 10781635, 10781640, 10781825, 10781830, 10781835, 10781840",
+    "Overall width": "35 mm",
+    "Pack": "1 sprocket with 2 set screws",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "19.05 mm",
+    "Preview": "Original layout reference for 10781220. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "KRF 12B-1",
+    "Strands": "1",
+    "Supplier": "Mädler"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "sprocket",
+    "roller-chain",
+    "chain-drive"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781220",
+      "region": "eu",
+      "sku": "10781220",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 12T, 20 mm H7 bore · 10781220",
+      "url": "https://www.maedler.de/Article/10781220",
+      "variant_id": "10781220"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781225",
+      "region": "eu",
+      "sku": "10781225",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 12T, 25 mm H7 bore · 10781225",
+      "url": "https://www.maedler.de/Article/10781225",
+      "variant_id": "10781225"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781230",
+      "region": "eu",
+      "sku": "10781230",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 12T, 30 mm H7 bore · 10781230",
+      "url": "https://www.maedler.de/Article/10781230",
+      "variant_id": "10781230"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781235",
+      "region": "eu",
+      "sku": "10781235",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 12T, 35 mm H7 bore · 10781235",
+      "url": "https://www.maedler.de/Article/10781235",
+      "variant_id": "10781235"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781520",
+      "region": "eu",
+      "sku": "10781520",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 15T, 20 mm H7 bore · 10781520",
+      "url": "https://www.maedler.de/Article/10781520",
+      "variant_id": "10781520"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781525",
+      "region": "eu",
+      "sku": "10781525",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 15T, 25 mm H7 bore · 10781525",
+      "url": "https://www.maedler.de/Article/10781525",
+      "variant_id": "10781525"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781530",
+      "region": "eu",
+      "sku": "10781530",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 15T, 30 mm H7 bore · 10781530",
+      "url": "https://www.maedler.de/Article/10781530",
+      "variant_id": "10781530"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781535",
+      "region": "eu",
+      "sku": "10781535",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 15T, 35 mm H7 bore · 10781535",
+      "url": "https://www.maedler.de/Article/10781535",
+      "variant_id": "10781535"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781540",
+      "region": "eu",
+      "sku": "10781540",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 15T, 40 mm H7 bore · 10781540",
+      "url": "https://www.maedler.de/Article/10781540",
+      "variant_id": "10781540"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781620",
+      "region": "eu",
+      "sku": "10781620",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 16T, 20 mm H7 bore · 10781620",
+      "url": "https://www.maedler.de/Article/10781620",
+      "variant_id": "10781620"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781625",
+      "region": "eu",
+      "sku": "10781625",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 16T, 25 mm H7 bore · 10781625",
+      "url": "https://www.maedler.de/Article/10781625",
+      "variant_id": "10781625"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781630",
+      "region": "eu",
+      "sku": "10781630",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 16T, 30 mm H7 bore · 10781630",
+      "url": "https://www.maedler.de/Article/10781630",
+      "variant_id": "10781630"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781635",
+      "region": "eu",
+      "sku": "10781635",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 16T, 35 mm H7 bore · 10781635",
+      "url": "https://www.maedler.de/Article/10781635",
+      "variant_id": "10781635"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781640",
+      "region": "eu",
+      "sku": "10781640",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 16T, 40 mm H7 bore · 10781640",
+      "url": "https://www.maedler.de/Article/10781640",
+      "variant_id": "10781640"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781825",
+      "region": "eu",
+      "sku": "10781825",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 18T, 25 mm H7 bore · 10781825",
+      "url": "https://www.maedler.de/Article/10781825",
+      "variant_id": "10781825"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781830",
+      "region": "eu",
+      "sku": "10781830",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 18T, 30 mm H7 bore · 10781830",
+      "url": "https://www.maedler.de/Article/10781830",
+      "variant_id": "10781830"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781835",
+      "region": "eu",
+      "sku": "10781835",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 18T, 35 mm H7 bore · 10781835",
+      "url": "https://www.maedler.de/Article/10781835",
+      "variant_id": "10781835"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRF_farbig.jpg",
+      "part_number": "10781840",
+      "region": "eu",
+      "sku": "10781840",
+      "store_id": "maedler",
+      "title": "12B-1 keyed sprocket, 18T, 40 mm H7 bore · 10781840",
+      "url": "https://www.maedler.de/Article/10781840",
+      "variant_id": "10781840"
+    }
+  ]
+}

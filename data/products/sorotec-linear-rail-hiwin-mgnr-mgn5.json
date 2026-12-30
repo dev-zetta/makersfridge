@@ -1,0 +1,769 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "sorotec-linear-rail-hiwin-mgnr-mgn5",
+      "product_id": "sorotec-linear-rail-hiwin-mgnr-mgn5",
+      "region": "eu",
+      "store_id": "sorotec",
+      "supplier_id": "sorotec"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZFW.MGNR05.10"
+      ],
+      "blob_path": "data/blobs/sha256/80/800e81ae4b38611f464c74075e7481751ce28ba5200dcfa62a5588b0db2282dd.png",
+      "id": "image-97d13fa4420ebac78bde",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "sorotec-linear-rail-hiwin-mgnr-mgn5-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "800e81ae4b38611f464c74075e7481751ce28ba5200dcfa62a5588b0db2282dd",
+      "size": 26044,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/80/800e81ae4b38611f464c74075e7481751ce28ba5200dcfa62a5588b0db2282dd.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/80/800e81ae4b38611f464c74075e7481751ce28ba5200dcfa62a5588b0db2282dd.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZFW.MGNR05.10"
+      ],
+      "blob_path": "data/blobs/sha256/92/9215f8e96174b54899e8d278d345ea5e7fb99811692f332c74e881e4f230ca1e.step",
+      "id": "model-143a9bacdc5d117d7b9f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "sorotec-zfw-mgnr05-10-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9215f8e96174b54899e8d278d345ea5e7fb99811692f332c74e881e4f230ca1e",
+      "size": 15484,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/92/9215f8e96174b54899e8d278d345ea5e7fb99811692f332c74e881e4f230ca1e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/92/9215f8e96174b54899e8d278d345ea5e7fb99811692f332c74e881e4f230ca1e.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZFW.MGNR05.15"
+      ],
+      "blob_path": "data/blobs/sha256/18/185aebe40dfd653c71cc4f3a03b62831f20a3d012c9f4c3a0246a5b747c97024.step",
+      "id": "model-2dd5cce4958df16e50d3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "sorotec-zfw-mgnr05-15-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "185aebe40dfd653c71cc4f3a03b62831f20a3d012c9f4c3a0246a5b747c97024",
+      "size": 15484,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/18/185aebe40dfd653c71cc4f3a03b62831f20a3d012c9f4c3a0246a5b747c97024.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/18/185aebe40dfd653c71cc4f3a03b62831f20a3d012c9f4c3a0246a5b747c97024.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZFW.MGNR05.20"
+      ],
+      "blob_path": "data/blobs/sha256/a9/a9652a4e2990053c09dad1a60cb24b83f13f3371c5ad37b40e4487a40757face.step",
+      "id": "model-7819ae101d53d9edb439",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "sorotec-zfw-mgnr05-20-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a9652a4e2990053c09dad1a60cb24b83f13f3371c5ad37b40e4487a40757face",
+      "size": 15510,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a9/a9652a4e2990053c09dad1a60cb24b83f13f3371c5ad37b40e4487a40757face.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a9/a9652a4e2990053c09dad1a60cb24b83f13f3371c5ad37b40e4487a40757face.step"
+    },
+    {
+      "applies_to_skus": [
+        "ZFW.MGNR05.25"
+      ],
+      "blob_path": "data/blobs/sha256/0c/0c7749e4097cc26bfc7f61e8103843aa4a39e4ad7025a6d8c4177b68ea134a82.step",
+      "id": "model-35a11e440974a6338812",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "sorotec-zfw-mgnr05-25-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0c7749e4097cc26bfc7f61e8103843aa4a39e4ad7025a6d8c4177b68ea134a82",
+      "size": 15510,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/0c/0c7749e4097cc26bfc7f61e8103843aa4a39e4ad7025a6d8c4177b68ea134a82.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/0c/0c7749e4097cc26bfc7f61e8103843aa4a39e4ad7025a6d8c4177b68ea134a82.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "linear rail",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "HIWIN · MGNR MGN5 · linear rail. End offsets unspecified. Verify first and last hole locations on this cut length and confirm carriage fit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Rectangular stock envelope, X along travel. Hole offsets unconfirmed. Mounting holes, raceways and end details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nHIWIN · MGNR MGN5 · linear rail. End offsets unspecified. Verify first and last hole locations on this cut length and confirm carriage fit.\n\nOriginal STEP reference in millimetres. Rectangular stock envelope, X along travel. Hole offsets unconfirmed. Mounting holes, raceways and end details omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "sorotec-linear-rail-hiwin-mgnr-mgn5",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "HIWIN",
+  "measurements": [
+    {
+      "applies_to": "ZFW.MGNR05.10",
+      "label": "Width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.10",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.10",
+      "label": "Height",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.10",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.10",
+      "label": "Hole diameter",
+      "numeric_value": "2.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.10",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "2.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.10",
+      "label": "Counterbore diameter",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.10",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.10",
+      "label": "Counterbore depth",
+      "numeric_value": "0.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.10",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "0.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.10",
+      "label": "Hole pitch",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.10",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.10",
+      "label": "Length",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.10",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.15",
+      "label": "Width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.15",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.15",
+      "label": "Height",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.15",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.15",
+      "label": "Hole diameter",
+      "numeric_value": "2.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.15",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "2.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.15",
+      "label": "Counterbore diameter",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.15",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.15",
+      "label": "Counterbore depth",
+      "numeric_value": "0.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.15",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "0.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.15",
+      "label": "Hole pitch",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.15",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.15",
+      "label": "Length",
+      "numeric_value": "150",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.15",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "150 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.20",
+      "label": "Width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.20",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.20",
+      "label": "Height",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.20",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.20",
+      "label": "Hole diameter",
+      "numeric_value": "2.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.20",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "2.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.20",
+      "label": "Counterbore diameter",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.20",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.20",
+      "label": "Counterbore depth",
+      "numeric_value": "0.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.20",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "0.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.20",
+      "label": "Hole pitch",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.20",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.20",
+      "label": "Length",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.20",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.25",
+      "label": "Width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.25",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.25",
+      "label": "Height",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.25",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.25",
+      "label": "Hole diameter",
+      "numeric_value": "2.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.25",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "2.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.25",
+      "label": "Counterbore diameter",
+      "numeric_value": "3.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.25",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "3.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.25",
+      "label": "Counterbore depth",
+      "numeric_value": "0.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.25",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "0.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.25",
+      "label": "Hole pitch",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.25",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGNR05.25",
+      "label": "Length",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGNR05.25",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HIWIN · MGNR MGN5 · linear rail",
+  "offers": [
+    {
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "sorotec",
+      "url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+    }
+  ],
+  "part_numbers": [
+    "ZFW.MGNR05.10",
+    "ZFW.MGNR05.15",
+    "ZFW.MGNR05.20",
+    "ZFW.MGNR05.25"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · ZFW.MGNR05.10 · representative",
+      "url": "https://www.sorotec.de/shop/images/product_images/info_images/9089_0.png"
+    },
+    {
+      "kind": "documentation",
+      "title": "HIWIN dimensions",
+      "url": "https://hiwin.com/wp-content/uploads/2026/08/HIWIN-Linear-Guideway-Catalog-1.pdf#page=93"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZFW.MGNR05.10",
+    "ZFW.MGNR05.15",
+    "ZFW.MGNR05.20",
+    "ZFW.MGNR05.25"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "rows": [
+        [
+          "ZFW.MGNR05.10",
+          "HIWIN MGNR05 miniature rail 100 mm"
+        ],
+        [
+          "ZFW.MGNR05.15",
+          "HIWIN MGNR05 miniature rail 150 mm"
+        ],
+        [
+          "ZFW.MGNR05.20",
+          "HIWIN MGNR05 miniature rail 200 mm"
+        ],
+        [
+          "ZFW.MGNR05.25",
+          "HIWIN MGNR05 miniature rail 250 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Width (mm)",
+        "Height (mm)",
+        "Hole diameter (mm)",
+        "Counterbore diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "rows": [
+        [
+          "ZFW.MGNR05.10",
+          "5",
+          "3.6",
+          "2.4",
+          "3.6"
+        ],
+        [
+          "ZFW.MGNR05.15",
+          "5",
+          "3.6",
+          "2.4",
+          "3.6"
+        ],
+        [
+          "ZFW.MGNR05.20",
+          "5",
+          "3.6",
+          "2.4",
+          "3.6"
+        ],
+        [
+          "ZFW.MGNR05.25",
+          "5",
+          "3.6",
+          "2.4",
+          "3.6"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Counterbore depth (mm)",
+        "Hole pitch (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "rows": [
+        [
+          "ZFW.MGNR05.10",
+          "0.8",
+          "15",
+          "100"
+        ],
+        [
+          "ZFW.MGNR05.15",
+          "0.8",
+          "15",
+          "150"
+        ],
+        [
+          "ZFW.MGNR05.20",
+          "0.8",
+          "15",
+          "200"
+        ],
+        [
+          "ZFW.MGNR05.25",
+          "0.8",
+          "15",
+          "250"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Mounting holes"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/"
+      },
+      "rows": [
+        [
+          "ZFW.MGNR05.10",
+          "6"
+        ],
+        [
+          "ZFW.MGNR05.15",
+          "10"
+        ],
+        [
+          "ZFW.MGNR05.20",
+          "13"
+        ],
+        [
+          "ZFW.MGNR05.25",
+          "16"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Block references": "ZFW.MGN05CZ0HM, MGN05HZ0HM",
+    "CAD": "Rectangular stock envelope, X along travel. Hole offsets unconfirmed. Mounting holes, raceways and end details omitted.",
+    "Counterbore depth": "0.8 mm",
+    "Counterbore diameter": "3.6 mm",
+    "End finish": "Supplier-cut length, holes included",
+    "Height": "3.6 mm",
+    "Hole diameter": "2.4 mm",
+    "Hole pitch": "15 mm",
+    "Image basis": "Series illustration",
+    "Interface family": "MGN5",
+    "Order codes": "ZFW.MGNR05.10, ZFW.MGNR05.15, ZFW.MGNR05.20, ZFW.MGNR05.25",
+    "Pack": "1 rail, block separate",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for ZFW.MGNR05.10. Confirm actual product appearance with the seller.",
+    "Price basis": "Includes 19% VAT, excludes shipping",
+    "Product series": "HIWIN MGNR",
+    "Supplier": "Sorotec",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Width": "5 mm"
+  },
+  "supplier_id": "sorotec",
+  "tags": [
+    "linear-rail",
+    "linear-guide",
+    "mgn",
+    "mgnr"
+  ],
+  "variants": [
+    {
+      "currency": "EUR",
+      "image_url": "https://www.sorotec.de/shop/images/product_images/info_images/9089_0.png",
+      "part_number": "ZFW.MGNR05.10",
+      "price": "30.00",
+      "region": "eu",
+      "sku": "ZFW.MGNR05.10",
+      "store_id": "sorotec",
+      "title": "HIWIN MGNR05 miniature rail 100 mm · ZFW.MGNR05.10",
+      "url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/",
+      "variant_id": "ZFW.MGNR05.10"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://www.sorotec.de/shop/images/product_images/info_images/9089_0.png",
+      "part_number": "ZFW.MGNR05.15",
+      "price": "42.00",
+      "region": "eu",
+      "sku": "ZFW.MGNR05.15",
+      "store_id": "sorotec",
+      "title": "HIWIN MGNR05 miniature rail 150 mm · ZFW.MGNR05.15",
+      "url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/",
+      "variant_id": "ZFW.MGNR05.15"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://www.sorotec.de/shop/images/product_images/info_images/9089_0.png",
+      "part_number": "ZFW.MGNR05.20",
+      "price": "52.00",
+      "region": "eu",
+      "sku": "ZFW.MGNR05.20",
+      "store_id": "sorotec",
+      "title": "HIWIN MGNR05 miniature rail 200 mm · ZFW.MGNR05.20",
+      "url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/",
+      "variant_id": "ZFW.MGNR05.20"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://www.sorotec.de/shop/images/product_images/info_images/9089_0.png",
+      "part_number": "ZFW.MGNR05.25",
+      "price": "62.00",
+      "region": "eu",
+      "sku": "ZFW.MGNR05.25",
+      "store_id": "sorotec",
+      "title": "HIWIN MGNR05 miniature rail 250 mm · ZFW.MGNR05.25",
+      "url": "https://www.sorotec.de/shop/CNC-Mechanics/linear-technology/profile-rail-guides/Linear-technology--Hiwin/Linear-Guideways/series-mgn-r/mgnr5/",
+      "variant_id": "ZFW.MGNR05.25"
+    }
+  ]
+}

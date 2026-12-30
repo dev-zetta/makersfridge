@@ -1,0 +1,2347 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-spur-gear-11smn30-c-steel-m0-7",
+      "product_id": "maedler-spur-gear-11smn30-c-steel-m0-7",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "21201200"
+      ],
+      "blob_path": "data/blobs/sha256/3e/3eace8a6958a237737af1b15f9ef2788cca896c9daeb5535def45215db299189.png",
+      "id": "image-ccdff62606bf87ac57d8",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-spur-gear-11smn30-c-steel-m0-7-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "3eace8a6958a237737af1b15f9ef2788cca896c9daeb5535def45215db299189",
+      "size": 45582,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/3e/3eace8a6958a237737af1b15f9ef2788cca896c9daeb5535def45215db299189.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/3e/3eace8a6958a237737af1b15f9ef2788cca896c9daeb5535def45215db299189.png"
+    },
+    {
+      "applies_to_skus": [
+        "21201200"
+      ],
+      "blob_path": "data/blobs/sha256/f7/f7a3e05561bf6c69b26824ddad38441faa5f3424b38e634591c739504e60c195.step",
+      "id": "model-fc88b7ecd7bc65e73169",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21201200-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f7a3e05561bf6c69b26824ddad38441faa5f3424b38e634591c739504e60c195",
+      "size": 14657,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f7/f7a3e05561bf6c69b26824ddad38441faa5f3424b38e634591c739504e60c195.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f7/f7a3e05561bf6c69b26824ddad38441faa5f3424b38e634591c739504e60c195.step"
+    },
+    {
+      "applies_to_skus": [
+        "21201500"
+      ],
+      "blob_path": "data/blobs/sha256/ff/ffa2e7199aba5f4c2ef58b30e1aab19de0113bccd89738f799201bcf6c562095.step",
+      "id": "model-e3308fda1dad91d20961",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21201500-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ffa2e7199aba5f4c2ef58b30e1aab19de0113bccd89738f799201bcf6c562095",
+      "size": 14665,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ff/ffa2e7199aba5f4c2ef58b30e1aab19de0113bccd89738f799201bcf6c562095.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ff/ffa2e7199aba5f4c2ef58b30e1aab19de0113bccd89738f799201bcf6c562095.step"
+    },
+    {
+      "applies_to_skus": [
+        "21201600"
+      ],
+      "blob_path": "data/blobs/sha256/86/863e603465c05199f64ac97642ab01ebd9548b5d79ef11e8fd0ff75f32a44726.step",
+      "id": "model-a4cc7788d486afe1e947",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21201600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "863e603465c05199f64ac97642ab01ebd9548b5d79ef11e8fd0ff75f32a44726",
+      "size": 14649,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/86/863e603465c05199f64ac97642ab01ebd9548b5d79ef11e8fd0ff75f32a44726.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/86/863e603465c05199f64ac97642ab01ebd9548b5d79ef11e8fd0ff75f32a44726.step"
+    },
+    {
+      "applies_to_skus": [
+        "21201800"
+      ],
+      "blob_path": "data/blobs/sha256/86/8632006c5a5906e3b56fa13ca025f003cf8fdae8e69a194242eee74a7837344e.step",
+      "id": "model-d44eed0af20ad05e6543",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21201800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8632006c5a5906e3b56fa13ca025f003cf8fdae8e69a194242eee74a7837344e",
+      "size": 14641,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/86/8632006c5a5906e3b56fa13ca025f003cf8fdae8e69a194242eee74a7837344e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/86/8632006c5a5906e3b56fa13ca025f003cf8fdae8e69a194242eee74a7837344e.step"
+    },
+    {
+      "applies_to_skus": [
+        "21202000"
+      ],
+      "blob_path": "data/blobs/sha256/71/71ac51080caa469ad0e9aaedf58487a327b44503a30109da8ab1adb513f8cacf.step",
+      "id": "model-8b8dc715bde00eb529b6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21202000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "71ac51080caa469ad0e9aaedf58487a327b44503a30109da8ab1adb513f8cacf",
+      "size": 14649,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/71/71ac51080caa469ad0e9aaedf58487a327b44503a30109da8ab1adb513f8cacf.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/71/71ac51080caa469ad0e9aaedf58487a327b44503a30109da8ab1adb513f8cacf.step"
+    },
+    {
+      "applies_to_skus": [
+        "21202400"
+      ],
+      "blob_path": "data/blobs/sha256/42/421e155f9c1f92abfb5d8e2801153ac73e7d86f0179bef92753345483db874e2.step",
+      "id": "model-6a5be8f5845ad0f60060",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21202400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "421e155f9c1f92abfb5d8e2801153ac73e7d86f0179bef92753345483db874e2",
+      "size": 14649,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/42/421e155f9c1f92abfb5d8e2801153ac73e7d86f0179bef92753345483db874e2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/42/421e155f9c1f92abfb5d8e2801153ac73e7d86f0179bef92753345483db874e2.step"
+    },
+    {
+      "applies_to_skus": [
+        "21203000"
+      ],
+      "blob_path": "data/blobs/sha256/54/54f562aa6feb77942f05bfd554ad7e53b3de4b732da739ebdf6611b9073a1b41.step",
+      "id": "model-31f1a3bafaa84eae1fac",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21203000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "54f562aa6feb77942f05bfd554ad7e53b3de4b732da739ebdf6611b9073a1b41",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/54/54f562aa6feb77942f05bfd554ad7e53b3de4b732da739ebdf6611b9073a1b41.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/54/54f562aa6feb77942f05bfd554ad7e53b3de4b732da739ebdf6611b9073a1b41.step"
+    },
+    {
+      "applies_to_skus": [
+        "21203200"
+      ],
+      "blob_path": "data/blobs/sha256/47/47fa7fbdba68604a81b1be8bca533021694b9acc21f5c125bc6eb1d2446c8ea4.step",
+      "id": "model-5eef7a267255b8754865",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21203200-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "47fa7fbdba68604a81b1be8bca533021694b9acc21f5c125bc6eb1d2446c8ea4",
+      "size": 14677,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/47/47fa7fbdba68604a81b1be8bca533021694b9acc21f5c125bc6eb1d2446c8ea4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/47/47fa7fbdba68604a81b1be8bca533021694b9acc21f5c125bc6eb1d2446c8ea4.step"
+    },
+    {
+      "applies_to_skus": [
+        "21203600"
+      ],
+      "blob_path": "data/blobs/sha256/ee/ee87322a5b31fd9b69b8e12ef2a3bfd071004b609cc6bae1821ec795ecae6f56.step",
+      "id": "model-1c48b146147b4260fda4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21203600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ee87322a5b31fd9b69b8e12ef2a3bfd071004b609cc6bae1821ec795ecae6f56",
+      "size": 14677,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ee/ee87322a5b31fd9b69b8e12ef2a3bfd071004b609cc6bae1821ec795ecae6f56.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ee/ee87322a5b31fd9b69b8e12ef2a3bfd071004b609cc6bae1821ec795ecae6f56.step"
+    },
+    {
+      "applies_to_skus": [
+        "21204000"
+      ],
+      "blob_path": "data/blobs/sha256/05/0598b206a91a2c44cb5a17274bd7ffb7e2d1be8e138b6d0b3c24a1c59d72a36b.step",
+      "id": "model-0b5ee15e71e6a5f17c69",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21204000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0598b206a91a2c44cb5a17274bd7ffb7e2d1be8e138b6d0b3c24a1c59d72a36b",
+      "size": 14665,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/05/0598b206a91a2c44cb5a17274bd7ffb7e2d1be8e138b6d0b3c24a1c59d72a36b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/05/0598b206a91a2c44cb5a17274bd7ffb7e2d1be8e138b6d0b3c24a1c59d72a36b.step"
+    },
+    {
+      "applies_to_skus": [
+        "21204800"
+      ],
+      "blob_path": "data/blobs/sha256/85/854e7672fc1bc72bf95cbae239c5fc4b4dcc2d2b8b465aa6f11c9c07be8db045.step",
+      "id": "model-5da9bf5d6958ec746b71",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21204800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "854e7672fc1bc72bf95cbae239c5fc4b4dcc2d2b8b465aa6f11c9c07be8db045",
+      "size": 14657,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/85/854e7672fc1bc72bf95cbae239c5fc4b4dcc2d2b8b465aa6f11c9c07be8db045.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/85/854e7672fc1bc72bf95cbae239c5fc4b4dcc2d2b8b465aa6f11c9c07be8db045.step"
+    },
+    {
+      "applies_to_skus": [
+        "21205000"
+      ],
+      "blob_path": "data/blobs/sha256/1a/1a2136ded844b90c3ba4b65a5235bd3a42f35472f5d050523c377afa563b8abe.step",
+      "id": "model-1efd75e0bd278885cb81",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21205000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1a2136ded844b90c3ba4b65a5235bd3a42f35472f5d050523c377afa563b8abe",
+      "size": 14657,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/1a/1a2136ded844b90c3ba4b65a5235bd3a42f35472f5d050523c377afa563b8abe.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/1a/1a2136ded844b90c3ba4b65a5235bd3a42f35472f5d050523c377afa563b8abe.step"
+    },
+    {
+      "applies_to_skus": [
+        "21206000"
+      ],
+      "blob_path": "data/blobs/sha256/1e/1e9e654f853a0fe76e4430ce2b067d89a416c2a71402009f58a32c9347ebd0f8.step",
+      "id": "model-d6c3f6e91889f1c5f455",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21206000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1e9e654f853a0fe76e4430ce2b067d89a416c2a71402009f58a32c9347ebd0f8",
+      "size": 14651,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/1e/1e9e654f853a0fe76e4430ce2b067d89a416c2a71402009f58a32c9347ebd0f8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/1e/1e9e654f853a0fe76e4430ce2b067d89a416c2a71402009f58a32c9347ebd0f8.step"
+    },
+    {
+      "applies_to_skus": [
+        "21208000"
+      ],
+      "blob_path": "data/blobs/sha256/b1/b11fe76a606fcc4525748da72915b07b0b2d536c59effb16e264ecdf83da1ae3.step",
+      "id": "model-20e90de494450fe1b514",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21208000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b11fe76a606fcc4525748da72915b07b0b2d536c59effb16e264ecdf83da1ae3",
+      "size": 14669,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b1/b11fe76a606fcc4525748da72915b07b0b2d536c59effb16e264ecdf83da1ae3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b1/b11fe76a606fcc4525748da72915b07b0b2d536c59effb16e264ecdf83da1ae3.step"
+    },
+    {
+      "applies_to_skus": [
+        "21210000"
+      ],
+      "blob_path": "data/blobs/sha256/b6/b638c8f83548dc148b20badab86a659de59911d2115e3c7cfb28f403a72ab172.step",
+      "id": "model-00c1755fedca8d1b497a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-21210000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b638c8f83548dc148b20badab86a659de59911d2115e3c7cfb28f403a72ab172",
+      "size": 14681,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b6/b638c8f83548dc148b20badab86a659de59911d2115e3c7cfb28f403a72ab172.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b6/b638c8f83548dc148b20badab86a659de59911d2115e3c7cfb28f403a72ab172.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "spur gear",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/21201200"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/21201200"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · 11SMn30+C steel m0.7 · spur gear. Specify torque transfer and axial retention separately. Check centre distance and backlash."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · 11SMn30+C steel m0.7 · spur gear. Specify torque transfer and axial retention separately. Check centre distance and backlash.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-spur-gear-11smn30-c-steel-m0-7",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "21201200",
+      "label": "Bore",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201200",
+      "label": "Outside diameter",
+      "numeric_value": "9.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "9.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201200",
+      "label": "Pitch diameter",
+      "numeric_value": "8.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "8.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201200",
+      "label": "Hub diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201200",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201200",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201200",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201500",
+      "label": "Bore",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201500",
+      "label": "Outside diameter",
+      "numeric_value": "11.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201500",
+      "label": "Pitch diameter",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201500",
+      "label": "Hub diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201500",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201500",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201500",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201600",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201600",
+      "label": "Outside diameter",
+      "numeric_value": "12.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "12.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201600",
+      "label": "Pitch diameter",
+      "numeric_value": "11.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201600",
+      "label": "Hub diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201600",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201600",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201600",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201800",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201800",
+      "label": "Outside diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201800",
+      "label": "Pitch diameter",
+      "numeric_value": "12.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "12.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201800",
+      "label": "Hub diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201800",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201800",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21201800",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21201800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202000",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202000",
+      "label": "Outside diameter",
+      "numeric_value": "15.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "15.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202000",
+      "label": "Pitch diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202000",
+      "label": "Hub diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202000",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202000",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202000",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202400",
+      "label": "Bore",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202400",
+      "label": "Outside diameter",
+      "numeric_value": "18.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "18.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202400",
+      "label": "Pitch diameter",
+      "numeric_value": "16.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "16.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202400",
+      "label": "Hub diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202400",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202400",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21202400",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21202400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203000",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203000",
+      "label": "Outside diameter",
+      "numeric_value": "22.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "22.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203000",
+      "label": "Pitch diameter",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203000",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203000",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203000",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203000",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203200",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203200",
+      "label": "Outside diameter",
+      "numeric_value": "23.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "23.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203200",
+      "label": "Pitch diameter",
+      "numeric_value": "22.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "22.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203200",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203200",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203200",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203200",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203200",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203600",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203600",
+      "label": "Outside diameter",
+      "numeric_value": "26.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "26.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203600",
+      "label": "Pitch diameter",
+      "numeric_value": "25.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "25.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203600",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203600",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203600",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21203600",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21203600",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204000",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204000",
+      "label": "Outside diameter",
+      "numeric_value": "29.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "29.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204000",
+      "label": "Pitch diameter",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204000",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204000",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204000",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204000",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204800",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204800",
+      "label": "Outside diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204800",
+      "label": "Pitch diameter",
+      "numeric_value": "33.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "33.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204800",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204800",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204800",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21204800",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21204800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21205000",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21205000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21205000",
+      "label": "Outside diameter",
+      "numeric_value": "36.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21205000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "36.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21205000",
+      "label": "Pitch diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21205000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21205000",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21205000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21205000",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21205000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21205000",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21205000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21205000",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21205000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21206000",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21206000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21206000",
+      "label": "Outside diameter",
+      "numeric_value": "43.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21206000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "43.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21206000",
+      "label": "Pitch diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21206000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21206000",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21206000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21206000",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21206000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21206000",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21206000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21206000",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21206000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21208000",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21208000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21208000",
+      "label": "Outside diameter",
+      "numeric_value": "57.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21208000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "57.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21208000",
+      "label": "Pitch diameter",
+      "numeric_value": "56",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21208000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "56 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21208000",
+      "label": "Hub diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21208000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21208000",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21208000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21208000",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21208000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21208000",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21208000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21210000",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21210000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21210000",
+      "label": "Outside diameter",
+      "numeric_value": "71.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21210000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "71.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21210000",
+      "label": "Pitch diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21210000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21210000",
+      "label": "Hub diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21210000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21210000",
+      "label": "Face width",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21210000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21210000",
+      "label": "Overall width",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21210000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "21210000",
+      "label": "Module",
+      "numeric_value": "0.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 21210000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "raw_value": "0.7 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · 11SMn30+C steel m0.7 · spur gear",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+    }
+  ],
+  "part_numbers": [
+    "21201200",
+    "21201500",
+    "21201600",
+    "21201800",
+    "21202000",
+    "21202400",
+    "21203000",
+    "21203200",
+    "21203600",
+    "21204000",
+    "21204800",
+    "21205000",
+    "21206000",
+    "21208000",
+    "21210000"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21201200",
+      "url": "https://www.maedler.de/Article/21201200"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 21201200 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21201500",
+      "url": "https://www.maedler.de/Article/21201500"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21201600",
+      "url": "https://www.maedler.de/Article/21201600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21201800",
+      "url": "https://www.maedler.de/Article/21201800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21202000",
+      "url": "https://www.maedler.de/Article/21202000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21202400",
+      "url": "https://www.maedler.de/Article/21202400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21203000",
+      "url": "https://www.maedler.de/Article/21203000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21203200",
+      "url": "https://www.maedler.de/Article/21203200"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21203600",
+      "url": "https://www.maedler.de/Article/21203600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21204000",
+      "url": "https://www.maedler.de/Article/21204000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21204800",
+      "url": "https://www.maedler.de/Article/21204800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21205000",
+      "url": "https://www.maedler.de/Article/21205000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21206000",
+      "url": "https://www.maedler.de/Article/21206000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21208000",
+      "url": "https://www.maedler.de/Article/21208000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 21210000",
+      "url": "https://www.maedler.de/Article/21210000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_260.pdf"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "21201200",
+    "21201500",
+    "21201600",
+    "21201800",
+    "21202000",
+    "21202400",
+    "21203000",
+    "21203200",
+    "21203600",
+    "21204000",
+    "21204800",
+    "21205000",
+    "21206000",
+    "21208000",
+    "21210000"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "rows": [
+        [
+          "21201200",
+          "11SMn30+C steel spur gear m0.7, 12T, 3 mm H7 bore"
+        ],
+        [
+          "21201500",
+          "11SMn30+C steel spur gear m0.7, 15T, 3 mm H7 bore"
+        ],
+        [
+          "21201600",
+          "11SMn30+C steel spur gear m0.7, 16T, 4 mm H7 bore"
+        ],
+        [
+          "21201800",
+          "11SMn30+C steel spur gear m0.7, 18T, 4 mm H7 bore"
+        ],
+        [
+          "21202000",
+          "11SMn30+C steel spur gear m0.7, 20T, 4 mm H7 bore"
+        ],
+        [
+          "21202400",
+          "11SMn30+C steel spur gear m0.7, 24T, 4 mm H7 bore"
+        ],
+        [
+          "21203000",
+          "11SMn30+C steel spur gear m0.7, 30T, 5 mm H7 bore"
+        ],
+        [
+          "21203200",
+          "11SMn30+C steel spur gear m0.7, 32T, 5 mm H7 bore"
+        ],
+        [
+          "21203600",
+          "11SMn30+C steel spur gear m0.7, 36T, 5 mm H7 bore"
+        ],
+        [
+          "21204000",
+          "11SMn30+C steel spur gear m0.7, 40T, 5 mm H7 bore"
+        ],
+        [
+          "21204800",
+          "11SMn30+C steel spur gear m0.7, 48T, 6 mm H7 bore"
+        ],
+        [
+          "21205000",
+          "11SMn30+C steel spur gear m0.7, 50T, 6 mm H7 bore"
+        ],
+        [
+          "21206000",
+          "11SMn30+C steel spur gear m0.7, 60T, 6 mm H7 bore"
+        ],
+        [
+          "21208000",
+          "11SMn30+C steel spur gear m0.7, 80T, 6 mm H7 bore"
+        ],
+        [
+          "21210000",
+          "11SMn30+C steel spur gear m0.7, 100T, 8 mm H7 bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "rows": [
+        [
+          "21201200",
+          "3",
+          "9.8",
+          "8.4",
+          "8"
+        ],
+        [
+          "21201500",
+          "3",
+          "11.9",
+          "10.5",
+          "8"
+        ],
+        [
+          "21201600",
+          "4",
+          "12.6",
+          "11.2",
+          "10"
+        ],
+        [
+          "21201800",
+          "4",
+          "14",
+          "12.6",
+          "10"
+        ],
+        [
+          "21202000",
+          "4",
+          "15.4",
+          "14",
+          "10"
+        ],
+        [
+          "21202400",
+          "4",
+          "18.2",
+          "16.8",
+          "12"
+        ],
+        [
+          "21203000",
+          "5",
+          "22.4",
+          "21",
+          "15"
+        ],
+        [
+          "21203200",
+          "5",
+          "23.8",
+          "22.4",
+          "15"
+        ],
+        [
+          "21203600",
+          "5",
+          "26.6",
+          "25.2",
+          "15"
+        ],
+        [
+          "21204000",
+          "5",
+          "29.4",
+          "28",
+          "18"
+        ],
+        [
+          "21204800",
+          "6",
+          "35",
+          "33.6",
+          "18"
+        ],
+        [
+          "21205000",
+          "6",
+          "36.4",
+          "35",
+          "18"
+        ],
+        [
+          "21206000",
+          "6",
+          "43.4",
+          "42",
+          "18"
+        ],
+        [
+          "21208000",
+          "6",
+          "57.4",
+          "56",
+          "20"
+        ],
+        [
+          "21210000",
+          "8",
+          "71.4",
+          "70",
+          "25"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Module (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "rows": [
+        [
+          "21201200",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21201500",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21201600",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21201800",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21202000",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21202400",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21203000",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21203200",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21203600",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21204000",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21204800",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21205000",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21206000",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21208000",
+          "5",
+          "11",
+          "0.7"
+        ],
+        [
+          "21210000",
+          "5",
+          "11",
+          "0.7"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1076/stirnzahnraeder-aus-stahl-modul-07"
+      },
+      "rows": [
+        [
+          "21201200",
+          "12"
+        ],
+        [
+          "21201500",
+          "15"
+        ],
+        [
+          "21201600",
+          "16"
+        ],
+        [
+          "21201800",
+          "18"
+        ],
+        [
+          "21202000",
+          "20"
+        ],
+        [
+          "21202400",
+          "24"
+        ],
+        [
+          "21203000",
+          "30"
+        ],
+        [
+          "21203200",
+          "32"
+        ],
+        [
+          "21203600",
+          "36"
+        ],
+        [
+          "21204000",
+          "40"
+        ],
+        [
+          "21204800",
+          "48"
+        ],
+        [
+          "21205000",
+          "50"
+        ],
+        [
+          "21206000",
+          "60"
+        ],
+        [
+          "21208000",
+          "80"
+        ],
+        [
+          "21210000",
+          "100"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Plain H7",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh.",
+    "Face width": "5 mm",
+    "Hub": "Single sided",
+    "Image scope": "Series illustration",
+    "Interface family": "m0.7-20deg-spur",
+    "Material": "11SMn30+C steel",
+    "Module": "0.7 mm",
+    "Order codes": "21201200, 21201500, 21201600, 21201800, 21202000, 21202400, 21203000, 21203200, 21203600, 21204000, 21204800, 21205000, 21206000, 21208000, 21210000",
+    "Overall width": "11 mm",
+    "Overall width basis": "Calculated b + NL per drawing",
+    "Pack": "1 pc",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pressure angle": "20°",
+    "Preview": "Original layout reference for 21201200. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "11SMn30+C steel m0.7",
+    "Supplier": "Mädler",
+    "Tooth form": "External spur"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "spur-gear",
+    "gear",
+    "involute"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21201200",
+      "region": "eu",
+      "sku": "21201200",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 12T, 3 mm H7 bore · 21201200",
+      "url": "https://www.maedler.de/Article/21201200",
+      "variant_id": "21201200"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21201500",
+      "region": "eu",
+      "sku": "21201500",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 15T, 3 mm H7 bore · 21201500",
+      "url": "https://www.maedler.de/Article/21201500",
+      "variant_id": "21201500"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21201600",
+      "region": "eu",
+      "sku": "21201600",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 16T, 4 mm H7 bore · 21201600",
+      "url": "https://www.maedler.de/Article/21201600",
+      "variant_id": "21201600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21201800",
+      "region": "eu",
+      "sku": "21201800",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 18T, 4 mm H7 bore · 21201800",
+      "url": "https://www.maedler.de/Article/21201800",
+      "variant_id": "21201800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21202000",
+      "region": "eu",
+      "sku": "21202000",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 20T, 4 mm H7 bore · 21202000",
+      "url": "https://www.maedler.de/Article/21202000",
+      "variant_id": "21202000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21202400",
+      "region": "eu",
+      "sku": "21202400",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 24T, 4 mm H7 bore · 21202400",
+      "url": "https://www.maedler.de/Article/21202400",
+      "variant_id": "21202400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21203000",
+      "region": "eu",
+      "sku": "21203000",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 30T, 5 mm H7 bore · 21203000",
+      "url": "https://www.maedler.de/Article/21203000",
+      "variant_id": "21203000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21203200",
+      "region": "eu",
+      "sku": "21203200",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 32T, 5 mm H7 bore · 21203200",
+      "url": "https://www.maedler.de/Article/21203200",
+      "variant_id": "21203200"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21203600",
+      "region": "eu",
+      "sku": "21203600",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 36T, 5 mm H7 bore · 21203600",
+      "url": "https://www.maedler.de/Article/21203600",
+      "variant_id": "21203600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21204000",
+      "region": "eu",
+      "sku": "21204000",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 40T, 5 mm H7 bore · 21204000",
+      "url": "https://www.maedler.de/Article/21204000",
+      "variant_id": "21204000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21204800",
+      "region": "eu",
+      "sku": "21204800",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 48T, 6 mm H7 bore · 21204800",
+      "url": "https://www.maedler.de/Article/21204800",
+      "variant_id": "21204800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21205000",
+      "region": "eu",
+      "sku": "21205000",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 50T, 6 mm H7 bore · 21205000",
+      "url": "https://www.maedler.de/Article/21205000",
+      "variant_id": "21205000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21206000",
+      "region": "eu",
+      "sku": "21206000",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 60T, 6 mm H7 bore · 21206000",
+      "url": "https://www.maedler.de/Article/21206000",
+      "variant_id": "21206000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21208000",
+      "region": "eu",
+      "sku": "21208000",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 80T, 6 mm H7 bore · 21208000",
+      "url": "https://www.maedler.de/Article/21208000",
+      "variant_id": "21208000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_schmal_St.jpg",
+      "part_number": "21210000",
+      "region": "eu",
+      "sku": "21210000",
+      "store_id": "maedler",
+      "title": "11SMn30+C steel spur gear m0.7, 100T, 8 mm H7 bore · 21210000",
+      "url": "https://www.maedler.de/Article/21210000",
+      "variant_id": "21210000"
+    }
+  ]
+}

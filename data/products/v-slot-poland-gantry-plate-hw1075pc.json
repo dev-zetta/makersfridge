@@ -1,0 +1,237 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/mini-v-gantry-plate",
+      "product_id": "v-slot-poland-gantry-plate-hw1075pc",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "HW1075PC"
+      ],
+      "blob_path": "data/blobs/sha256/7d/7d18b91eeed430ed5e3a7103b36d42bf4d02c2927da0c5eac53c7fe503c79b7d.png",
+      "id": "image-b21c1b7b0f703232febe",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-gantry-plate-hw1075pc-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "7d18b91eeed430ed5e3a7103b36d42bf4d02c2927da0c5eac53c7fe503c79b7d",
+      "size": 24157,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7d/7d18b91eeed430ed5e3a7103b36d42bf4d02c2927da0c5eac53c7fe503c79b7d.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7d/7d18b91eeed430ed5e3a7103b36d42bf4d02c2927da0c5eac53c7fe503c79b7d.png"
+    },
+    {
+      "applies_to_skus": [
+        "HW1075PC"
+      ],
+      "blob_path": "data/blobs/sha256/f7/f76d4ba2e92f2ee11d8673c55fc8e1dec506e30c5ca361e2ce317ee453df2d56.step",
+      "id": "model-b0069fdd9524fce5afef",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-hw1075pc-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f76d4ba2e92f2ee11d8673c55fc8e1dec506e30c5ca361e2ce317ee453df2d56",
+      "size": 15499,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f7/f76d4ba2e92f2ee11d8673c55fc8e1dec506e30c5ca361e2ce317ee453df2d56.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f7/f76d4ba2e92f2ee11d8673c55fc8e1dec506e30c5ca361e2ce317ee453df2d56.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "gantry plate",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/mini-v-gantry-plate"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/mini-v-gantry-plate"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Mini V V3 gantry plate 50 × 50 × 6.35 mm. Check wheel stack and fastening pattern against the V3 drawing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Rectangular plate envelope only. Holes, recesses, hardware, slots and edge reliefs omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Mini V V3 gantry plate 50 × 50 × 6.35 mm. Check wheel stack and fastening pattern against the V3 drawing.\n\nOriginal STEP reference in millimetres. Rectangular plate envelope only. Holes, recesses, hardware, slots and edge reliefs omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "v-slot-poland-gantry-plate-hw1075pc",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "V-SLOT",
+  "measurements": [
+    {
+      "applies_to": "HW1075PC",
+      "label": "Length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1075PC",
+        "source_url": "https://vslot-poland.com/mini-v-gantry-plate"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1075PC",
+      "label": "Width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1075PC",
+        "source_url": "https://vslot-poland.com/mini-v-gantry-plate"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1075PC",
+      "label": "Thickness",
+      "numeric_value": "6.35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1075PC",
+        "source_url": "https://vslot-poland.com/mini-v-gantry-plate"
+      },
+      "raw_value": "6.35 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "V-SLOT · Mini V V3 gantry plate 50 × 50 × 6.35 mm · HW1075PC",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "6.89",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/mini-v-gantry-plate"
+    }
+  ],
+  "part_numbers": [
+    "HW1075PC"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://vslot-poland.com/mini-v-gantry-plate"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · HW1075PC",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_0f37709e2e87b3177cd1143c80306898_500_500.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HW1075PC"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vslot-poland.com/mini-v-gantry-plate"
+      },
+      "rows": [
+        [
+          "HW1075PC",
+          "50",
+          "50",
+          "6.35"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Rectangular plate envelope only. Holes, recesses, hardware, slots and edge reliefs omitted.",
+    "EAN": "5905090637875",
+    "Length": "50 mm",
+    "Material": "6063-T6 aluminium",
+    "Order codes": "HW1075PC",
+    "Pack": "1 plate",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for HW1075PC. Confirm actual product appearance with the seller.",
+    "Price basis": "Includes 23% tax, excludes shipping",
+    "Product series": "Mini V",
+    "Supplier": "V-SLOT Poland",
+    "Thickness": "6.35 mm",
+    "Threads": "M5",
+    "Wheels": "Mini V or Xtreme Mini V",
+    "Width": "50 mm"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "gantry-plate"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_0f37709e2e87b3177cd1143c80306898_500_500.jpg",
+      "part_number": "HW1075PC",
+      "price": "6.89",
+      "region": "eu",
+      "sku": "HW1075PC",
+      "store_id": "v-slot-poland",
+      "title": "Mini V V3 gantry plate 50 × 50 × 6.35 mm · HW1075PC",
+      "url": "https://vslot-poland.com/mini-v-gantry-plate",
+      "variant_id": "HW1075PC"
+    }
+  ]
+}

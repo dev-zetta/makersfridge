@@ -1,0 +1,237 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/vslot-gantry-plate-20mm",
+      "product_id": "v-slot-poland-gantry-plate-hw2432pc",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "HW2432PC"
+      ],
+      "blob_path": "data/blobs/sha256/44/4479a4b7b25ffc8e276eff9386ff3912c2424dc6fa2adde7bca03d6cf3b4a8b8.png",
+      "id": "image-09845da505233a3ee80c",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-gantry-plate-hw2432pc-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "4479a4b7b25ffc8e276eff9386ff3912c2424dc6fa2adde7bca03d6cf3b4a8b8",
+      "size": 23462,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/44/4479a4b7b25ffc8e276eff9386ff3912c2424dc6fa2adde7bca03d6cf3b4a8b8.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/44/4479a4b7b25ffc8e276eff9386ff3912c2424dc6fa2adde7bca03d6cf3b4a8b8.png"
+    },
+    {
+      "applies_to_skus": [
+        "HW2432PC"
+      ],
+      "blob_path": "data/blobs/sha256/f3/f3e7aa414f87d28243983e56560e31fc0cdd5c430a446ba18b0d70dba6777476.step",
+      "id": "model-b62baa95fc4fb88e5f3a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-hw2432pc-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f3e7aa414f87d28243983e56560e31fc0cdd5c430a446ba18b0d70dba6777476",
+      "size": 15525,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f3/f3e7aa414f87d28243983e56560e31fc0cdd5c430a446ba18b0d70dba6777476.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f3/f3e7aa414f87d28243983e56560e31fc0cdd5c430a446ba18b0d70dba6777476.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "gantry plate",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "V-Slot 20 mm gantry plate 65 × 65 × 3 mm. Check fastener positions, wheel spacing and eccentric adjustment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Rectangular plate envelope only. Holes, recesses, hardware, slots and edge reliefs omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "V-Slot 20 mm gantry plate 65 × 65 × 3 mm. Check fastener positions, wheel spacing and eccentric adjustment.\n\nOriginal STEP reference in millimetres. Rectangular plate envelope only. Holes, recesses, hardware, slots and edge reliefs omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "v-slot-poland-gantry-plate-hw2432pc",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "V-SLOT",
+  "measurements": [
+    {
+      "applies_to": "HW2432PC",
+      "label": "Length",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW2432PC",
+        "source_url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW2432PC",
+      "label": "Width",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW2432PC",
+        "source_url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW2432PC",
+      "label": "Thickness",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW2432PC",
+        "source_url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "V-SLOT · V-Slot 20 mm gantry plate 65 × 65 × 3 mm · HW2432PC",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "8.32",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+    }
+  ],
+  "part_numbers": [
+    "HW2432PC"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · HW2432PC",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_12795_500_500/20220203_094551.png"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HW2432PC"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Thickness (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vslot-poland.com/vslot-gantry-plate-20mm"
+      },
+      "rows": [
+        [
+          "HW2432PC",
+          "65",
+          "65",
+          "3"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Rectangular plate envelope only. Holes, recesses, hardware, slots and edge reliefs omitted.",
+    "EAN": "6276108243890",
+    "Length": "65 mm",
+    "Material": "6061-T5 aluminium",
+    "Order codes": "HW2432PC",
+    "Pack": "1 plate",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for HW2432PC. Confirm actual product appearance with the seller.",
+    "Price basis": "Includes 23% tax, excludes shipping",
+    "Product series": "V-Slot",
+    "Profile face": "20 mm",
+    "Supplier": "V-SLOT Poland",
+    "Thickness": "3 mm",
+    "Wheels": "Full-size V wheels",
+    "Width": "65 mm"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "gantry-plate"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_12795_500_500/20220203_094551.png",
+      "part_number": "HW2432PC",
+      "price": "8.32",
+      "region": "eu",
+      "sku": "HW2432PC",
+      "store_id": "v-slot-poland",
+      "title": "V-Slot 20 mm gantry plate 65 × 65 × 3 mm · HW2432PC",
+      "url": "https://vslot-poland.com/vslot-gantry-plate-20mm",
+      "variant_id": "HW2432PC"
+    }
+  ]
+}

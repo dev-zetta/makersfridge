@@ -1,0 +1,1764 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "skf-rod-end-sa-e",
+      "product_id": "skf-rod-end-sa-e",
+      "region": "global",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SA 6 E"
+      ],
+      "blob_path": "data/blobs/sha256/bc/bccf90b17779278ee44c1fd3884da2fd0b3d2d034a65a7f0d886194684860eba.png",
+      "id": "image-db66d7506b796bb7026a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-rod-end-sa-e-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "bccf90b17779278ee44c1fd3884da2fd0b3d2d034a65a7f0d886194684860eba",
+      "size": 38159,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/bc/bccf90b17779278ee44c1fd3884da2fd0b3d2d034a65a7f0d886194684860eba.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/bc/bccf90b17779278ee44c1fd3884da2fd0b3d2d034a65a7f0d886194684860eba.png"
+    },
+    {
+      "applies_to_skus": [
+        "SA 6 E"
+      ],
+      "blob_path": "data/blobs/sha256/8c/8c79554db42a261b5938c0b3fba1c625080f73dceb0d7c085b23c46ab420f2a5.step",
+      "id": "model-da296cd0872e541c61de",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-6-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8c79554db42a261b5938c0b3fba1c625080f73dceb0d7c085b23c46ab420f2a5",
+      "size": 73058,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8c/8c79554db42a261b5938c0b3fba1c625080f73dceb0d7c085b23c46ab420f2a5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8c/8c79554db42a261b5938c0b3fba1c625080f73dceb0d7c085b23c46ab420f2a5.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 6 E"
+      ],
+      "blob_path": "data/blobs/sha256/b8/b88fd9d7c07a4884e33fabdc53812e8153f2a4ca46ff219c6a519b10355add38.step",
+      "id": "model-c6a9488e519fe361dd0a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-6-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b88fd9d7c07a4884e33fabdc53812e8153f2a4ca46ff219c6a519b10355add38",
+      "size": 73058,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b8/b88fd9d7c07a4884e33fabdc53812e8153f2a4ca46ff219c6a519b10355add38.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b8/b88fd9d7c07a4884e33fabdc53812e8153f2a4ca46ff219c6a519b10355add38.step"
+    },
+    {
+      "applies_to_skus": [
+        "SA 8 E"
+      ],
+      "blob_path": "data/blobs/sha256/72/727cf962ff6cd433d52ec63a139801aeeaaf69931960cbeff2ba17be1ce9b677.step",
+      "id": "model-d087c306a1de2df59c88",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-8-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "727cf962ff6cd433d52ec63a139801aeeaaf69931960cbeff2ba17be1ce9b677",
+      "size": 75667,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/72/727cf962ff6cd433d52ec63a139801aeeaaf69931960cbeff2ba17be1ce9b677.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/72/727cf962ff6cd433d52ec63a139801aeeaaf69931960cbeff2ba17be1ce9b677.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 8 E"
+      ],
+      "blob_path": "data/blobs/sha256/8d/8d7d30f54480878cedfc512d13462fc75591cb46894287ad8c868398d15419c9.step",
+      "id": "model-6d82a077f547d22f8ca4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-8-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8d7d30f54480878cedfc512d13462fc75591cb46894287ad8c868398d15419c9",
+      "size": 75667,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8d/8d7d30f54480878cedfc512d13462fc75591cb46894287ad8c868398d15419c9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8d/8d7d30f54480878cedfc512d13462fc75591cb46894287ad8c868398d15419c9.step"
+    },
+    {
+      "applies_to_skus": [
+        "SA 10 E"
+      ],
+      "blob_path": "data/blobs/sha256/34/34fd512a92fa0bf6ee98e05dea10f080bb85826a70edbfa81551b5180b02ead3.step",
+      "id": "model-14282a020182480b2f9a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-10-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "34fd512a92fa0bf6ee98e05dea10f080bb85826a70edbfa81551b5180b02ead3",
+      "size": 102818,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/34/34fd512a92fa0bf6ee98e05dea10f080bb85826a70edbfa81551b5180b02ead3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/34/34fd512a92fa0bf6ee98e05dea10f080bb85826a70edbfa81551b5180b02ead3.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 10 E"
+      ],
+      "blob_path": "data/blobs/sha256/87/871bc11d16ab03ca37c368b606cd771744090121297b679c5cc96c699b7c4195.step",
+      "id": "model-7cdfdec6e3fd14076dcb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-10-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "871bc11d16ab03ca37c368b606cd771744090121297b679c5cc96c699b7c4195",
+      "size": 102818,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/87/871bc11d16ab03ca37c368b606cd771744090121297b679c5cc96c699b7c4195.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/87/871bc11d16ab03ca37c368b606cd771744090121297b679c5cc96c699b7c4195.step"
+    },
+    {
+      "applies_to_skus": [
+        "SA 12 E"
+      ],
+      "blob_path": "data/blobs/sha256/a0/a0758114c2a1d045048e4dc226bfbe5d0e8f5957d44037968373dbd50e8e1ed1.step",
+      "id": "model-d5f461a75e1b735b06be",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-12-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a0758114c2a1d045048e4dc226bfbe5d0e8f5957d44037968373dbd50e8e1ed1",
+      "size": 81157,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a0/a0758114c2a1d045048e4dc226bfbe5d0e8f5957d44037968373dbd50e8e1ed1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a0/a0758114c2a1d045048e4dc226bfbe5d0e8f5957d44037968373dbd50e8e1ed1.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 12 E"
+      ],
+      "blob_path": "data/blobs/sha256/14/1449034e124e35c8c2e79baab6a293f94006d9ec58422b8e69c9cdecce44f81d.step",
+      "id": "model-3cbe506556804617743d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-12-e-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1449034e124e35c8c2e79baab6a293f94006d9ec58422b8e69c9cdecce44f81d",
+      "size": 81157,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/14/1449034e124e35c8c2e79baab6a293f94006d9ec58422b8e69c9cdecce44f81d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/14/1449034e124e35c8c2e79baab6a293f94006d9ec58422b8e69c9cdecce44f81d.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "rod end",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF · SA E · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF · SA E · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently.\n\nOriginal STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "skf-rod-end-sa-e",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "SA 6 E",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Head diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Inner ring width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Head width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Eye centre height",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Thread diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Thread pitch",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Sphere diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Thread length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 6 E",
+      "label": "Maximum length",
+      "numeric_value": "49",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "49 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Head diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Inner ring width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Head width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Eye centre height",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Thread diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Thread pitch",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Sphere diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Thread length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 6 E",
+      "label": "Maximum length",
+      "numeric_value": "49",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 6 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "49 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Inner ring width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Head width",
+      "numeric_value": "6.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Eye centre height",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Thread pitch",
+      "numeric_value": "1.25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Sphere diameter",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Thread length",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 8 E",
+      "label": "Maximum length",
+      "numeric_value": "56",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "56 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Inner ring width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Head width",
+      "numeric_value": "6.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "6.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Eye centre height",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Thread pitch",
+      "numeric_value": "1.25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Sphere diameter",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Thread length",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 8 E",
+      "label": "Maximum length",
+      "numeric_value": "56",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 8 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "56 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Head diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Inner ring width",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Head width",
+      "numeric_value": "7.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "7.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Eye centre height",
+      "numeric_value": "48",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "48 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Thread diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Sphere diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Thread length",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 10 E",
+      "label": "Maximum length",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Head diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Inner ring width",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Head width",
+      "numeric_value": "7.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "7.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Eye centre height",
+      "numeric_value": "48",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "48 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Thread diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Sphere diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Thread length",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 10 E",
+      "label": "Maximum length",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 10 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Head diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Inner ring width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Head width",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Eye centre height",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Thread diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Thread pitch",
+      "numeric_value": "1.75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Sphere diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Thread length",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 12 E",
+      "label": "Maximum length",
+      "numeric_value": "73",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "73 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Head diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Inner ring width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Head width",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Eye centre height",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Thread diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Thread pitch",
+      "numeric_value": "1.75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Sphere diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Thread length",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 12 E",
+      "label": "Maximum length",
+      "numeric_value": "73",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 12 E",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "73 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF · SA E · rod end",
+  "offers": [],
+  "part_numbers": [
+    "SA 6 E",
+    "SAL 6 E",
+    "SA 8 E",
+    "SAL 8 E",
+    "SA 10 E",
+    "SAL 10 E",
+    "SA 12 E",
+    "SAL 12 E"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+    },
+    {
+      "kind": "documentation",
+      "title": "Additional dimensions",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=181"
+    },
+    {
+      "kind": "documentation",
+      "title": "Pitch table",
+      "url": "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SA 6 E",
+    "SAL 6 E",
+    "SA 8 E",
+    "SAL 8 E",
+    "SA 10 E",
+    "SAL 10 E",
+    "SA 12 E",
+    "SAL 12 E"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 6 E",
+          "SKF SA 6 E rod end · 6 mm bore · male M6 × 1 RH"
+        ],
+        [
+          "SAL 6 E",
+          "SKF SAL 6 E rod end · 6 mm bore · male M6 × 1 LH"
+        ],
+        [
+          "SA 8 E",
+          "SKF SA 8 E rod end · 8 mm bore · male M8 × 1.25 RH"
+        ],
+        [
+          "SAL 8 E",
+          "SKF SAL 8 E rod end · 8 mm bore · male M8 × 1.25 LH"
+        ],
+        [
+          "SA 10 E",
+          "SKF SA 10 E rod end · 10 mm bore · male M10 × 1.5 RH"
+        ],
+        [
+          "SAL 10 E",
+          "SKF SAL 10 E rod end · 10 mm bore · male M10 × 1.5 LH"
+        ],
+        [
+          "SA 12 E",
+          "SKF SA 12 E rod end · 12 mm bore · male M12 × 1.75 RH"
+        ],
+        [
+          "SAL 12 E",
+          "SKF SAL 12 E rod end · 12 mm bore · male M12 × 1.75 LH"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Head diameter (mm)",
+        "Inner ring width (mm)",
+        "Head width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 6 E",
+          "6",
+          "22",
+          "6",
+          "4.5"
+        ],
+        [
+          "SAL 6 E",
+          "6",
+          "22",
+          "6",
+          "4.5"
+        ],
+        [
+          "SA 8 E",
+          "8",
+          "25",
+          "8",
+          "6.5"
+        ],
+        [
+          "SAL 8 E",
+          "8",
+          "25",
+          "8",
+          "6.5"
+        ],
+        [
+          "SA 10 E",
+          "10",
+          "30",
+          "9",
+          "7.5"
+        ],
+        [
+          "SAL 10 E",
+          "10",
+          "30",
+          "9",
+          "7.5"
+        ],
+        [
+          "SA 12 E",
+          "12",
+          "35",
+          "10",
+          "8.5"
+        ],
+        [
+          "SAL 12 E",
+          "12",
+          "35",
+          "10",
+          "8.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Eye centre height (mm)",
+        "Thread diameter (mm)",
+        "Thread pitch (mm)",
+        "Sphere diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 6 E",
+          "36",
+          "6",
+          "1",
+          "10"
+        ],
+        [
+          "SAL 6 E",
+          "36",
+          "6",
+          "1",
+          "10"
+        ],
+        [
+          "SA 8 E",
+          "42",
+          "8",
+          "1.25",
+          "13"
+        ],
+        [
+          "SAL 8 E",
+          "42",
+          "8",
+          "1.25",
+          "13"
+        ],
+        [
+          "SA 10 E",
+          "48",
+          "10",
+          "1.5",
+          "16"
+        ],
+        [
+          "SAL 10 E",
+          "48",
+          "10",
+          "1.5",
+          "16"
+        ],
+        [
+          "SA 12 E",
+          "54",
+          "12",
+          "1.75",
+          "18"
+        ],
+        [
+          "SAL 12 E",
+          "54",
+          "12",
+          "1.75",
+          "18"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Thread length (mm)",
+        "Maximum length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 6 E",
+          "16",
+          "49"
+        ],
+        [
+          "SAL 6 E",
+          "16",
+          "49"
+        ],
+        [
+          "SA 8 E",
+          "21",
+          "56"
+        ],
+        [
+          "SAL 8 E",
+          "21",
+          "56"
+        ],
+        [
+          "SA 10 E",
+          "26",
+          "65"
+        ],
+        [
+          "SAL 10 E",
+          "26",
+          "65"
+        ],
+        [
+          "SA 12 E",
+          "28",
+          "73"
+        ],
+        [
+          "SAL 12 E",
+          "28",
+          "73"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Thread hand",
+        "Thread",
+        "Tilt angle"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 6 E",
+          "RH",
+          "M6 × 1 RH",
+          "13°"
+        ],
+        [
+          "SAL 6 E",
+          "LH",
+          "M6 × 1 LH",
+          "13°"
+        ],
+        [
+          "SA 8 E",
+          "RH",
+          "M8 × 1.25 RH",
+          "15°"
+        ],
+        [
+          "SAL 8 E",
+          "LH",
+          "M8 × 1.25 LH",
+          "15°"
+        ],
+        [
+          "SA 10 E",
+          "RH",
+          "M10 × 1.5 RH",
+          "12°"
+        ],
+        [
+          "SAL 10 E",
+          "LH",
+          "M10 × 1.5 LH",
+          "12°"
+        ],
+        [
+          "SA 12 E",
+          "RH",
+          "M12 × 1.75 RH",
+          "10°"
+        ],
+        [
+          "SAL 12 E",
+          "LH",
+          "M12 × 1.75 LH",
+          "10°"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Dynamic C",
+        "Static C0",
+        "Mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 6 E",
+          "3.4 kN",
+          "8.15 kN",
+          "0.017 kg"
+        ],
+        [
+          "SAL 6 E",
+          "3.4 kN",
+          "8.15 kN",
+          "0.017 kg"
+        ],
+        [
+          "SA 8 E",
+          "5.5 kN",
+          "12.9 kN",
+          "0.029 kg"
+        ],
+        [
+          "SAL 8 E",
+          "5.5 kN",
+          "12.9 kN",
+          "0.029 kg"
+        ],
+        [
+          "SA 10 E",
+          "8.15 kN",
+          "18.3 kN",
+          "0.053 kg"
+        ],
+        [
+          "SAL 10 E",
+          "8.15 kN",
+          "18.3 kN",
+          "0.053 kg"
+        ],
+        [
+          "SA 12 E",
+          "10.8 kN",
+          "24.5 kN",
+          "0.078 kg"
+        ],
+        [
+          "SAL 12 E",
+          "10.8 kN",
+          "24.5 kN",
+          "0.078 kg"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Interface family",
+        "Opposite thread hand"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 6 E",
+          "SA-6-E",
+          "SAL 6 E"
+        ],
+        [
+          "SAL 6 E",
+          "SA-6-E",
+          "SA 6 E"
+        ],
+        [
+          "SA 8 E",
+          "SA-8-E",
+          "SAL 8 E"
+        ],
+        [
+          "SAL 8 E",
+          "SA-8-E",
+          "SA 8 E"
+        ],
+        [
+          "SA 10 E",
+          "SA-10-E",
+          "SAL 10 E"
+        ],
+        [
+          "SAL 10 E",
+          "SA-10-E",
+          "SA 10 E"
+        ],
+        [
+          "SA 12 E",
+          "SA-12-E",
+          "SAL 12 E"
+        ],
+        [
+          "SAL 12 E",
+          "SA-12-E",
+          "SA 12 E"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+    "Contact": "steel/steel",
+    "Limits": "Head diameter and head width are maxima. Thread length is minimum.",
+    "Order codes": "SA 6 E, SAL 6 E, SA 8 E, SAL 8 E, SA 10 E, SAL 10 E, SA 12 E, SAL 12 E",
+    "Pack": "One assembly for selection. Verify sales quantity.",
+    "Pitch basis": "DIN 13 coarse pitch for unqualified metric thread",
+    "Preview": "Original layout reference for SA 6 E. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "SA E",
+    "Relubrication": "No relubrication facility",
+    "Supplier": "SKF",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread fit": "6g",
+    "Thread type": "Male"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "rod-end",
+    "tie-rod",
+    "spherical-bearing",
+    "linkage"
+  ],
+  "variants": [
+    {
+      "part_number": "SA 6 E",
+      "region": "global",
+      "sku": "SA 6 E",
+      "store_id": "skf",
+      "title": "SKF SA 6 E rod end · 6 mm bore · male M6 × 1 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 6 E"
+    },
+    {
+      "part_number": "SAL 6 E",
+      "region": "global",
+      "sku": "SAL 6 E",
+      "store_id": "skf",
+      "title": "SKF SAL 6 E rod end · 6 mm bore · male M6 × 1 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 6 E"
+    },
+    {
+      "part_number": "SA 8 E",
+      "region": "global",
+      "sku": "SA 8 E",
+      "store_id": "skf",
+      "title": "SKF SA 8 E rod end · 8 mm bore · male M8 × 1.25 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 8 E"
+    },
+    {
+      "part_number": "SAL 8 E",
+      "region": "global",
+      "sku": "SAL 8 E",
+      "store_id": "skf",
+      "title": "SKF SAL 8 E rod end · 8 mm bore · male M8 × 1.25 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 8 E"
+    },
+    {
+      "part_number": "SA 10 E",
+      "region": "global",
+      "sku": "SA 10 E",
+      "store_id": "skf",
+      "title": "SKF SA 10 E rod end · 10 mm bore · male M10 × 1.5 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 10 E"
+    },
+    {
+      "part_number": "SAL 10 E",
+      "region": "global",
+      "sku": "SAL 10 E",
+      "store_id": "skf",
+      "title": "SKF SAL 10 E rod end · 10 mm bore · male M10 × 1.5 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 10 E"
+    },
+    {
+      "part_number": "SA 12 E",
+      "region": "global",
+      "sku": "SA 12 E",
+      "store_id": "skf",
+      "title": "SKF SA 12 E rod end · 12 mm bore · male M12 × 1.75 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 12 E"
+    },
+    {
+      "part_number": "SAL 12 E",
+      "region": "global",
+      "sku": "SAL 12 E",
+      "store_id": "skf",
+      "title": "SKF SAL 12 E rod end · 12 mm bore · male M12 × 1.75 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 12 E"
+    }
+  ]
+}

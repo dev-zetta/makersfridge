@@ -1,0 +1,1438 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-spur-gear-precision-m1-up-to-29t",
+      "product_id": "maedler-spur-gear-precision-m1-up-to-29t",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "22481800"
+      ],
+      "blob_path": "data/blobs/sha256/42/423aa307e2c898550f470dab7361cfa11acb41a66328d9f974b15368915e5ba4.png",
+      "id": "image-47bb0057a204b97de645",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-spur-gear-precision-m1-up-to-29t-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "423aa307e2c898550f470dab7361cfa11acb41a66328d9f974b15368915e5ba4",
+      "size": 47513,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/42/423aa307e2c898550f470dab7361cfa11acb41a66328d9f974b15368915e5ba4.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/42/423aa307e2c898550f470dab7361cfa11acb41a66328d9f974b15368915e5ba4.png"
+    },
+    {
+      "applies_to_skus": [
+        "22481800"
+      ],
+      "blob_path": "data/blobs/sha256/c2/c20e12c9fb232e7b5062a8e6835397280fab2ba186d7cbd8bca63b0044b90098.step",
+      "id": "model-5b3f2d17829df141f701",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-22481800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c20e12c9fb232e7b5062a8e6835397280fab2ba186d7cbd8bca63b0044b90098",
+      "size": 17077,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/c2/c20e12c9fb232e7b5062a8e6835397280fab2ba186d7cbd8bca63b0044b90098.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/c2/c20e12c9fb232e7b5062a8e6835397280fab2ba186d7cbd8bca63b0044b90098.step"
+    },
+    {
+      "applies_to_skus": [
+        "22482000"
+      ],
+      "blob_path": "data/blobs/sha256/49/49d9cee4aaba0b517497b80a8ced707f6000896c2b4a5489dd64e035aa281a55.step",
+      "id": "model-8ce7c23b6d03ade1b444",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-22482000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "49d9cee4aaba0b517497b80a8ced707f6000896c2b4a5489dd64e035aa281a55",
+      "size": 17077,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/49/49d9cee4aaba0b517497b80a8ced707f6000896c2b4a5489dd64e035aa281a55.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/49/49d9cee4aaba0b517497b80a8ced707f6000896c2b4a5489dd64e035aa281a55.step"
+    },
+    {
+      "applies_to_skus": [
+        "22482010"
+      ],
+      "blob_path": "data/blobs/sha256/8f/8f8dc52fb79bc60e10b35e5e4f47a92b1334ba502f9f941acf5df784689bbf4e.step",
+      "id": "model-4b6b28e17cc5f13cb1e4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-22482010-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8f8dc52fb79bc60e10b35e5e4f47a92b1334ba502f9f941acf5df784689bbf4e",
+      "size": 17077,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8f/8f8dc52fb79bc60e10b35e5e4f47a92b1334ba502f9f941acf5df784689bbf4e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8f/8f8dc52fb79bc60e10b35e5e4f47a92b1334ba502f9f941acf5df784689bbf4e.step"
+    },
+    {
+      "applies_to_skus": [
+        "22482400"
+      ],
+      "blob_path": "data/blobs/sha256/7e/7e61c46333a43228fd00b845b0aa2077135e4ccf419f1cc060f3e4b4beac77df.step",
+      "id": "model-7d46760a2d0e26a1c360",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-22482400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7e61c46333a43228fd00b845b0aa2077135e4ccf419f1cc060f3e4b4beac77df",
+      "size": 17061,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7e/7e61c46333a43228fd00b845b0aa2077135e4ccf419f1cc060f3e4b4beac77df.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7e/7e61c46333a43228fd00b845b0aa2077135e4ccf419f1cc060f3e4b4beac77df.step"
+    },
+    {
+      "applies_to_skus": [
+        "22482412"
+      ],
+      "blob_path": "data/blobs/sha256/1b/1b9a33ea2627fe814c691154c736af80525c61feec22638b69f9e8464501e4af.step",
+      "id": "model-830443edd5fc43990ad8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-22482412-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1b9a33ea2627fe814c691154c736af80525c61feec22638b69f9e8464501e4af",
+      "size": 17061,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/1b/1b9a33ea2627fe814c691154c736af80525c61feec22638b69f9e8464501e4af.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/1b/1b9a33ea2627fe814c691154c736af80525c61feec22638b69f9e8464501e4af.step"
+    },
+    {
+      "applies_to_skus": [
+        "22482500"
+      ],
+      "blob_path": "data/blobs/sha256/ef/ef57448e3ebdeea8c3d753ca5488abcce9cabced13ce4ee390cc1ccebb2f99a2.step",
+      "id": "model-2b1e0f682558c8829c51",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-22482500-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ef57448e3ebdeea8c3d753ca5488abcce9cabced13ce4ee390cc1ccebb2f99a2",
+      "size": 17085,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ef/ef57448e3ebdeea8c3d753ca5488abcce9cabced13ce4ee390cc1ccebb2f99a2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ef/ef57448e3ebdeea8c3d753ca5488abcce9cabced13ce4ee390cc1ccebb2f99a2.step"
+    },
+    {
+      "applies_to_skus": [
+        "22482512"
+      ],
+      "blob_path": "data/blobs/sha256/ea/eabc25fea659e972ab70250e897eed763ce0cb02ba096eff1e74728168b3d3cf.step",
+      "id": "model-152b5564bee06ff5e5d4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-22482512-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "eabc25fea659e972ab70250e897eed763ce0cb02ba096eff1e74728168b3d3cf",
+      "size": 17085,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ea/eabc25fea659e972ab70250e897eed763ce0cb02ba096eff1e74728168b3d3cf.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ea/eabc25fea659e972ab70250e897eed763ce0cb02ba096eff1e74728168b3d3cf.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "spur gear",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/22481800"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/22481800"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · Precision m1 up to 29T · spur gear. Keyway angle relative to the teeth is unspecified. Check shaft, key capacity, centre distance and backlash separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · Precision m1 up to 29T · spur gear. Keyway angle relative to the teeth is unspecified. Check shaft, key capacity, centre distance and backlash separately.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-spur-gear-precision-m1-up-to-29t",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "22481800",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Outside diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Pitch diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Hub left projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Hub right projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22481800",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22481800",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Outside diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Pitch diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Hub left projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Hub right projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482000",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482000",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Outside diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Pitch diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Hub left projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Hub right projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482010",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482010",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Outside diameter",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Pitch diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Hub left projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Hub right projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482400",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482400",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Outside diameter",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Pitch diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Hub left projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Hub right projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482412",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482412",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Outside diameter",
+      "numeric_value": "27",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "27 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Pitch diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Hub diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Hub left projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Hub right projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482500",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482500",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Outside diameter",
+      "numeric_value": "27",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "27 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Pitch diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Hub diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Face width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Hub left projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Hub right projection",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "22482512",
+      "label": "Module",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 22482512",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · Precision m1 up to 29T · spur gear",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+    }
+  ],
+  "part_numbers": [
+    "22481800",
+    "22482000",
+    "22482010",
+    "22482400",
+    "22482412",
+    "22482500",
+    "22482512"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 22481800",
+      "url": "https://www.maedler.de/Article/22481800"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 22481800 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 22482000",
+      "url": "https://www.maedler.de/Article/22482000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 22482010",
+      "url": "https://www.maedler.de/Article/22482010"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 22482400",
+      "url": "https://www.maedler.de/Article/22482400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 22482412",
+      "url": "https://www.maedler.de/Article/22482412"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 22482500",
+      "url": "https://www.maedler.de/Article/22482500"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 22482512",
+      "url": "https://www.maedler.de/Article/22482512"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K44_N212.pdf"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "22481800",
+    "22482000",
+    "22482010",
+    "22482400",
+    "22482412",
+    "22482500",
+    "22482512"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "rows": [
+        [
+          "22481800",
+          "Precision spur gear m1, 18T, 8 mm H6 keyed bore"
+        ],
+        [
+          "22482000",
+          "Precision spur gear m1, 20T, 8 mm H6 keyed bore"
+        ],
+        [
+          "22482010",
+          "Precision spur gear m1, 20T, 10 mm H6 keyed bore"
+        ],
+        [
+          "22482400",
+          "Precision spur gear m1, 24T, 10 mm H6 keyed bore"
+        ],
+        [
+          "22482412",
+          "Precision spur gear m1, 24T, 12 mm H6 keyed bore"
+        ],
+        [
+          "22482500",
+          "Precision spur gear m1, 25T, 10 mm H6 keyed bore"
+        ],
+        [
+          "22482512",
+          "Precision spur gear m1, 25T, 12 mm H6 keyed bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "rows": [
+        [
+          "22481800",
+          "8",
+          "20",
+          "18",
+          "15"
+        ],
+        [
+          "22482000",
+          "8",
+          "22",
+          "20",
+          "15"
+        ],
+        [
+          "22482010",
+          "10",
+          "22",
+          "20",
+          "15"
+        ],
+        [
+          "22482400",
+          "10",
+          "26",
+          "24",
+          "18"
+        ],
+        [
+          "22482412",
+          "12",
+          "26",
+          "24",
+          "18"
+        ],
+        [
+          "22482500",
+          "10",
+          "27",
+          "25",
+          "20"
+        ],
+        [
+          "22482512",
+          "12",
+          "27",
+          "25",
+          "20"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Hub left projection (mm)",
+        "Hub right projection (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "rows": [
+        [
+          "22481800",
+          "10",
+          "13",
+          "1.5",
+          "1.5"
+        ],
+        [
+          "22482000",
+          "10",
+          "13",
+          "1.5",
+          "1.5"
+        ],
+        [
+          "22482010",
+          "10",
+          "13",
+          "1.5",
+          "1.5"
+        ],
+        [
+          "22482400",
+          "10",
+          "13",
+          "1.5",
+          "1.5"
+        ],
+        [
+          "22482412",
+          "10",
+          "13",
+          "1.5",
+          "1.5"
+        ],
+        [
+          "22482500",
+          "10",
+          "13",
+          "1.5",
+          "1.5"
+        ],
+        [
+          "22482512",
+          "10",
+          "13",
+          "1.5",
+          "1.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Module (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "rows": [
+        [
+          "22481800",
+          "1"
+        ],
+        [
+          "22482000",
+          "1"
+        ],
+        [
+          "22482010",
+          "1"
+        ],
+        [
+          "22482400",
+          "1"
+        ],
+        [
+          "22482412",
+          "1"
+        ],
+        [
+          "22482500",
+          "1"
+        ],
+        [
+          "22482512",
+          "1"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth",
+        "Price basis"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1618/1034/1066/praezisions-stirnzahnraeder-gehaertet-und-geschliffen-modul-1"
+      },
+      "rows": [
+        [
+          "22481800",
+          "18",
+          "—"
+        ],
+        [
+          "22482000",
+          "20",
+          "—"
+        ],
+        [
+          "22482010",
+          "20",
+          "—"
+        ],
+        [
+          "22482400",
+          "24",
+          "—"
+        ],
+        [
+          "22482412",
+          "24",
+          "First tier per piece"
+        ],
+        [
+          "22482500",
+          "25",
+          "—"
+        ],
+        [
+          "22482512",
+          "25",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Ground H6, DIN 6885/1 keyway P9",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways and edge details. Check the supplier drawing before specifying a fit or mesh.",
+    "Face width": "10 mm",
+    "Hub": "Both sides",
+    "Hub left projection": "1.5 mm",
+    "Hub right projection": "1.5 mm",
+    "Image scope": "Series illustration",
+    "Interface family": "m1-20deg-spur",
+    "Material": "16MnCr5 steel, case hardened 58 ± 2 HRC",
+    "Module": "1 mm",
+    "Order codes": "22481800, 22482000, 22482010, 22482400, 22482412, 22482500, 22482512",
+    "Overall width": "13 mm",
+    "Pack": "1 pc",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pressure angle": "20°",
+    "Preview": "Original layout reference for 22481800. Confirm actual product appearance with the seller.",
+    "Price": "Listed for selected options only",
+    "Product series": "Precision m1",
+    "Quality": "7e25",
+    "Supplier": "Mädler",
+    "Tooth form": "External spur"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "spur-gear",
+    "gear",
+    "involute"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg",
+      "part_number": "22481800",
+      "region": "eu",
+      "sku": "22481800",
+      "store_id": "maedler",
+      "title": "Precision spur gear m1, 18T, 8 mm H6 keyed bore · 22481800",
+      "url": "https://www.maedler.de/Article/22481800",
+      "variant_id": "22481800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg",
+      "part_number": "22482000",
+      "region": "eu",
+      "sku": "22482000",
+      "store_id": "maedler",
+      "title": "Precision spur gear m1, 20T, 8 mm H6 keyed bore · 22482000",
+      "url": "https://www.maedler.de/Article/22482000",
+      "variant_id": "22482000"
+    },
+    {
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg",
+      "part_number": "22482010",
+      "region": "eu",
+      "sku": "22482010",
+      "store_id": "maedler",
+      "title": "Precision spur gear m1, 20T, 10 mm H6 keyed bore · 22482010",
+      "url": "https://www.maedler.de/Article/22482010",
+      "variant_id": "22482010"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg",
+      "part_number": "22482400",
+      "region": "eu",
+      "sku": "22482400",
+      "store_id": "maedler",
+      "title": "Precision spur gear m1, 24T, 10 mm H6 keyed bore · 22482400",
+      "url": "https://www.maedler.de/Article/22482400",
+      "variant_id": "22482400"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg",
+      "part_number": "22482412",
+      "price": "117.20",
+      "region": "eu",
+      "sku": "22482412",
+      "store_id": "maedler",
+      "title": "Precision spur gear m1, 24T, 12 mm H6 keyed bore · 22482412",
+      "url": "https://www.maedler.de/Article/22482412",
+      "variant_id": "22482412"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg",
+      "part_number": "22482500",
+      "region": "eu",
+      "sku": "22482500",
+      "store_id": "maedler",
+      "title": "Precision spur gear m1, 25T, 10 mm H6 keyed bore · 22482500",
+      "url": "https://www.maedler.de/Article/22482500",
+      "variant_id": "22482500"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/Stira_PraeziV2.jpg",
+      "part_number": "22482512",
+      "region": "eu",
+      "sku": "22482512",
+      "store_id": "maedler",
+      "title": "Precision spur gear m1, 25T, 12 mm H6 keyed bore · 22482512",
+      "url": "https://www.maedler.de/Article/22482512",
+      "variant_id": "22482512"
+    }
+  ]
+}

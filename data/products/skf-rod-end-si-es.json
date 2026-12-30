@@ -1,0 +1,2463 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "skf-rod-end-si-es",
+      "product_id": "skf-rod-end-si-es",
+      "region": "global",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SI 15 ES"
+      ],
+      "blob_path": "data/blobs/sha256/ba/ba6b6d34d9c33f56977d3a8c3346fb55e694fa1c45b79745ab61d56fd0150934.png",
+      "id": "image-2b427de1d9b224b26746",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-rod-end-si-es-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "ba6b6d34d9c33f56977d3a8c3346fb55e694fa1c45b79745ab61d56fd0150934",
+      "size": 41324,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ba/ba6b6d34d9c33f56977d3a8c3346fb55e694fa1c45b79745ab61d56fd0150934.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ba/ba6b6d34d9c33f56977d3a8c3346fb55e694fa1c45b79745ab61d56fd0150934.png"
+    },
+    {
+      "applies_to_skus": [
+        "SI 15 ES"
+      ],
+      "blob_path": "data/blobs/sha256/bb/bb98527c6943ef10e6992522c5ed80ca0907a32a73c78df6573f72f4897be830.step",
+      "id": "model-68ae00bbe896416ecd9f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-15-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "bb98527c6943ef10e6992522c5ed80ca0907a32a73c78df6573f72f4897be830",
+      "size": 101765,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/bb/bb98527c6943ef10e6992522c5ed80ca0907a32a73c78df6573f72f4897be830.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/bb/bb98527c6943ef10e6992522c5ed80ca0907a32a73c78df6573f72f4897be830.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 15 ES"
+      ],
+      "blob_path": "data/blobs/sha256/e0/e0f340b4ad0559cb99da47b6ab749d9bcdfeb37fea3f249f80d4952d664a9fa9.step",
+      "id": "model-fcd5baf021d8a0fa41de",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-15-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e0f340b4ad0559cb99da47b6ab749d9bcdfeb37fea3f249f80d4952d664a9fa9",
+      "size": 101767,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e0/e0f340b4ad0559cb99da47b6ab749d9bcdfeb37fea3f249f80d4952d664a9fa9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e0/e0f340b4ad0559cb99da47b6ab749d9bcdfeb37fea3f249f80d4952d664a9fa9.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 17 ES"
+      ],
+      "blob_path": "data/blobs/sha256/ff/ff23ecf88c22e85a67832381cc86b075f7943366ee2185d47a4069698cea9be6.step",
+      "id": "model-a59917feddf4cb3c7807",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-17-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ff23ecf88c22e85a67832381cc86b075f7943366ee2185d47a4069698cea9be6",
+      "size": 100846,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ff/ff23ecf88c22e85a67832381cc86b075f7943366ee2185d47a4069698cea9be6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ff/ff23ecf88c22e85a67832381cc86b075f7943366ee2185d47a4069698cea9be6.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 17 ES"
+      ],
+      "blob_path": "data/blobs/sha256/cf/cfa50535b59eb71d62a5b27c72a3de48f981db24307d66e05bdf392b1aaa80f9.step",
+      "id": "model-5718947fbe0794c2ce7f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-17-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "cfa50535b59eb71d62a5b27c72a3de48f981db24307d66e05bdf392b1aaa80f9",
+      "size": 100846,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/cf/cfa50535b59eb71d62a5b27c72a3de48f981db24307d66e05bdf392b1aaa80f9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/cf/cfa50535b59eb71d62a5b27c72a3de48f981db24307d66e05bdf392b1aaa80f9.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 20 ES"
+      ],
+      "blob_path": "data/blobs/sha256/13/13f260c4d2e4af766501b9efae7c9ed0e3e2dcf2078e8fb1670f3810f4b54516.step",
+      "id": "model-81e9e2ae3b6a5ff5fc44",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-20-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "13f260c4d2e4af766501b9efae7c9ed0e3e2dcf2078e8fb1670f3810f4b54516",
+      "size": 105554,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/13/13f260c4d2e4af766501b9efae7c9ed0e3e2dcf2078e8fb1670f3810f4b54516.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/13/13f260c4d2e4af766501b9efae7c9ed0e3e2dcf2078e8fb1670f3810f4b54516.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 20 ES"
+      ],
+      "blob_path": "data/blobs/sha256/b7/b7ae4821b0f487f1f87b05d1871c1f429b63690bf6ced5794450cf0275c685f7.step",
+      "id": "model-2a9888db59437e99d140",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-20-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b7ae4821b0f487f1f87b05d1871c1f429b63690bf6ced5794450cf0275c685f7",
+      "size": 105554,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b7/b7ae4821b0f487f1f87b05d1871c1f429b63690bf6ced5794450cf0275c685f7.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b7/b7ae4821b0f487f1f87b05d1871c1f429b63690bf6ced5794450cf0275c685f7.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 25 ES"
+      ],
+      "blob_path": "data/blobs/sha256/4b/4b7de4fa2879d58a6b3bd2ba7e5ab6ec28df2ed9f4ce01d6a21fd01b59559f13.step",
+      "id": "model-69f7f34073b4766c15dd",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-25-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4b7de4fa2879d58a6b3bd2ba7e5ab6ec28df2ed9f4ce01d6a21fd01b59559f13",
+      "size": 104579,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4b/4b7de4fa2879d58a6b3bd2ba7e5ab6ec28df2ed9f4ce01d6a21fd01b59559f13.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4b/4b7de4fa2879d58a6b3bd2ba7e5ab6ec28df2ed9f4ce01d6a21fd01b59559f13.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 25 ES"
+      ],
+      "blob_path": "data/blobs/sha256/64/64a6f6f2c871f9d86a9bd5025934489d8a75274c7c32a0b00583c1a231f4ef23.step",
+      "id": "model-ca0ac43e027c6dd13dce",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-25-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "64a6f6f2c871f9d86a9bd5025934489d8a75274c7c32a0b00583c1a231f4ef23",
+      "size": 104579,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/64/64a6f6f2c871f9d86a9bd5025934489d8a75274c7c32a0b00583c1a231f4ef23.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/64/64a6f6f2c871f9d86a9bd5025934489d8a75274c7c32a0b00583c1a231f4ef23.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 30 ES"
+      ],
+      "blob_path": "data/blobs/sha256/75/755d7be34805c74e16cb6310fa5176f04f70835724e84adbec9ea357db7e0fab.step",
+      "id": "model-3699b61aa12968e5bad0",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-30-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "755d7be34805c74e16cb6310fa5176f04f70835724e84adbec9ea357db7e0fab",
+      "size": 105141,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/75/755d7be34805c74e16cb6310fa5176f04f70835724e84adbec9ea357db7e0fab.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/75/755d7be34805c74e16cb6310fa5176f04f70835724e84adbec9ea357db7e0fab.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 30 ES"
+      ],
+      "blob_path": "data/blobs/sha256/f6/f68213700ff2ac4aa5b0e0fe0ced5898506efda4758a16c263624795cb207ec2.step",
+      "id": "model-d941c2cad739bda0d231",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-30-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f68213700ff2ac4aa5b0e0fe0ced5898506efda4758a16c263624795cb207ec2",
+      "size": 105141,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f6/f68213700ff2ac4aa5b0e0fe0ced5898506efda4758a16c263624795cb207ec2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f6/f68213700ff2ac4aa5b0e0fe0ced5898506efda4758a16c263624795cb207ec2.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "rod end",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF · SI ES · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF · SI ES · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently.\n\nOriginal STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "skf-rod-end-si-es",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Head diameter",
+      "numeric_value": "41",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "41 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Inner ring width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Head width",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Eye centre height",
+      "numeric_value": "61",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "61 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Thread diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Shank diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Across flats",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Thread length",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 ES",
+      "label": "Maximum length",
+      "numeric_value": "83",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "83 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Head diameter",
+      "numeric_value": "41",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "41 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Inner ring width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Head width",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Eye centre height",
+      "numeric_value": "61",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "61 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Thread diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Shank diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Across flats",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Thread length",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 ES",
+      "label": "Maximum length",
+      "numeric_value": "83",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "83 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Bore",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Head diameter",
+      "numeric_value": "47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Inner ring width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Head width",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Eye centre height",
+      "numeric_value": "67",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "67 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Thread diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Shank diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Across flats",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Thread length",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 ES",
+      "label": "Maximum length",
+      "numeric_value": "92",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "92 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Bore",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Head diameter",
+      "numeric_value": "47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Inner ring width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Head width",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Eye centre height",
+      "numeric_value": "67",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "67 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Thread diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Shank diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Across flats",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Thread length",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 ES",
+      "label": "Maximum length",
+      "numeric_value": "92",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "92 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Head diameter",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Inner ring width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Head width",
+      "numeric_value": "13.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "13.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Eye centre height",
+      "numeric_value": "77",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "77 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Thread diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Shank diameter",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Across flats",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Thread length",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 ES",
+      "label": "Maximum length",
+      "numeric_value": "106",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "106 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Head diameter",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Inner ring width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Head width",
+      "numeric_value": "13.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "13.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Eye centre height",
+      "numeric_value": "77",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "77 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Thread diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Shank diameter",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Across flats",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Thread length",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 ES",
+      "label": "Maximum length",
+      "numeric_value": "106",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "106 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Head diameter",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Inner ring width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Head width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Eye centre height",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Thread diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "35.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "35.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Shank diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Across flats",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Thread length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 ES",
+      "label": "Maximum length",
+      "numeric_value": "128",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "128 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Head diameter",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Inner ring width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Head width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Eye centre height",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Thread diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "35.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "35.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Shank diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Across flats",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Thread length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 ES",
+      "label": "Maximum length",
+      "numeric_value": "128",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "128 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Head diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Inner ring width",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Head width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Eye centre height",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Thread diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "40.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "40.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Shank diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Across flats",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Thread length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 ES",
+      "label": "Maximum length",
+      "numeric_value": "149",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "149 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Head diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Inner ring width",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Head width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Eye centre height",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Thread diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "40.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "40.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Shank diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Across flats",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Thread length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 ES",
+      "label": "Maximum length",
+      "numeric_value": "149",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "raw_value": "149 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF · SI ES · rod end",
+  "offers": [],
+  "part_numbers": [
+    "SI 15 ES",
+    "SIL 15 ES",
+    "SI 17 ES",
+    "SIL 17 ES",
+    "SI 20 ES",
+    "SIL 20 ES",
+    "SI 25 ES",
+    "SIL 25 ES",
+    "SI 30 ES",
+    "SIL 30 ES"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+    },
+    {
+      "kind": "documentation",
+      "title": "Additional dimensions",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=175"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SI 15 ES",
+    "SIL 15 ES",
+    "SI 17 ES",
+    "SIL 17 ES",
+    "SI 20 ES",
+    "SIL 20 ES",
+    "SI 25 ES",
+    "SIL 25 ES",
+    "SI 30 ES",
+    "SIL 30 ES"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "SKF SI 15 ES rod end · 15 mm bore · female M14 × 2 RH"
+        ],
+        [
+          "SIL 15 ES",
+          "SKF SIL 15 ES rod end · 15 mm bore · female M14 × 2 LH"
+        ],
+        [
+          "SI 17 ES",
+          "SKF SI 17 ES rod end · 17 mm bore · female M16 × 2 RH"
+        ],
+        [
+          "SIL 17 ES",
+          "SKF SIL 17 ES rod end · 17 mm bore · female M16 × 2 LH"
+        ],
+        [
+          "SI 20 ES",
+          "SKF SI 20 ES rod end · 20 mm bore · female M20 × 1.5 RH"
+        ],
+        [
+          "SIL 20 ES",
+          "SKF SIL 20 ES rod end · 20 mm bore · female M20 × 1.5 LH"
+        ],
+        [
+          "SI 25 ES",
+          "SKF SI 25 ES rod end · 25 mm bore · female M24 × 2 RH"
+        ],
+        [
+          "SIL 25 ES",
+          "SKF SIL 25 ES rod end · 25 mm bore · female M24 × 2 LH"
+        ],
+        [
+          "SI 30 ES",
+          "SKF SI 30 ES rod end · 30 mm bore · female M30 × 2 RH"
+        ],
+        [
+          "SIL 30 ES",
+          "SKF SIL 30 ES rod end · 30 mm bore · female M30 × 2 LH"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Head diameter (mm)",
+        "Inner ring width (mm)",
+        "Head width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "15",
+          "41",
+          "12",
+          "10.5"
+        ],
+        [
+          "SIL 15 ES",
+          "15",
+          "41",
+          "12",
+          "10.5"
+        ],
+        [
+          "SI 17 ES",
+          "17",
+          "47",
+          "14",
+          "11.5"
+        ],
+        [
+          "SIL 17 ES",
+          "17",
+          "47",
+          "14",
+          "11.5"
+        ],
+        [
+          "SI 20 ES",
+          "20",
+          "54",
+          "16",
+          "13.5"
+        ],
+        [
+          "SIL 20 ES",
+          "20",
+          "54",
+          "16",
+          "13.5"
+        ],
+        [
+          "SI 25 ES",
+          "25",
+          "65",
+          "20",
+          "18"
+        ],
+        [
+          "SIL 25 ES",
+          "25",
+          "65",
+          "20",
+          "18"
+        ],
+        [
+          "SI 30 ES",
+          "30",
+          "75",
+          "22",
+          "20"
+        ],
+        [
+          "SIL 30 ES",
+          "30",
+          "75",
+          "22",
+          "20"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Eye centre height (mm)",
+        "Thread diameter (mm)",
+        "Thread pitch (mm)",
+        "Sphere diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "61",
+          "14",
+          "2",
+          "22"
+        ],
+        [
+          "SIL 15 ES",
+          "61",
+          "14",
+          "2",
+          "22"
+        ],
+        [
+          "SI 17 ES",
+          "67",
+          "16",
+          "2",
+          "25"
+        ],
+        [
+          "SIL 17 ES",
+          "67",
+          "16",
+          "2",
+          "25"
+        ],
+        [
+          "SI 20 ES",
+          "77",
+          "20",
+          "1.5",
+          "29"
+        ],
+        [
+          "SIL 20 ES",
+          "77",
+          "20",
+          "1.5",
+          "29"
+        ],
+        [
+          "SI 25 ES",
+          "94",
+          "24",
+          "2",
+          "35.5"
+        ],
+        [
+          "SIL 25 ES",
+          "94",
+          "24",
+          "2",
+          "35.5"
+        ],
+        [
+          "SI 30 ES",
+          "110",
+          "30",
+          "2",
+          "40.7"
+        ],
+        [
+          "SIL 30 ES",
+          "110",
+          "30",
+          "2",
+          "40.7"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Shank diameter (mm)",
+        "Across flats (mm)",
+        "Thread length (mm)",
+        "Maximum length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "22",
+          "19",
+          "21",
+          "83"
+        ],
+        [
+          "SIL 15 ES",
+          "22",
+          "19",
+          "21",
+          "83"
+        ],
+        [
+          "SI 17 ES",
+          "25",
+          "22",
+          "24",
+          "92"
+        ],
+        [
+          "SIL 17 ES",
+          "25",
+          "22",
+          "24",
+          "92"
+        ],
+        [
+          "SI 20 ES",
+          "28",
+          "24",
+          "30",
+          "106"
+        ],
+        [
+          "SIL 20 ES",
+          "28",
+          "24",
+          "30",
+          "106"
+        ],
+        [
+          "SI 25 ES",
+          "35",
+          "30",
+          "36",
+          "128"
+        ],
+        [
+          "SIL 25 ES",
+          "35",
+          "30",
+          "36",
+          "128"
+        ],
+        [
+          "SI 30 ES",
+          "42",
+          "36",
+          "45",
+          "149"
+        ],
+        [
+          "SIL 30 ES",
+          "42",
+          "36",
+          "45",
+          "149"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Thread hand",
+        "Thread",
+        "Pitch basis"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "RH",
+          "M14 × 2 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 15 ES",
+          "LH",
+          "M14 × 2 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 17 ES",
+          "RH",
+          "M16 × 2 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 17 ES",
+          "LH",
+          "M16 × 2 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 20 ES",
+          "RH",
+          "M20 × 1.5 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SIL 20 ES",
+          "LH",
+          "M20 × 1.5 LH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SI 25 ES",
+          "RH",
+          "M24 × 2 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SIL 25 ES",
+          "LH",
+          "M24 × 2 LH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SI 30 ES",
+          "RH",
+          "M30 × 2 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SIL 30 ES",
+          "LH",
+          "M30 × 2 LH",
+          "SKF explicit pitch"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Tilt angle",
+        "Dynamic C",
+        "Static C0"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "8°",
+          "17 kN",
+          "37.5 kN"
+        ],
+        [
+          "SIL 15 ES",
+          "8°",
+          "17 kN",
+          "37.5 kN"
+        ],
+        [
+          "SI 17 ES",
+          "10°",
+          "21.2 kN",
+          "44 kN"
+        ],
+        [
+          "SIL 17 ES",
+          "10°",
+          "21.2 kN",
+          "44 kN"
+        ],
+        [
+          "SI 20 ES",
+          "9°",
+          "30 kN",
+          "57 kN"
+        ],
+        [
+          "SIL 20 ES",
+          "9°",
+          "30 kN",
+          "57 kN"
+        ],
+        [
+          "SI 25 ES",
+          "7°",
+          "48 kN",
+          "90 kN"
+        ],
+        [
+          "SIL 25 ES",
+          "7°",
+          "48 kN",
+          "90 kN"
+        ],
+        [
+          "SI 30 ES",
+          "6°",
+          "62 kN",
+          "116 kN"
+        ],
+        [
+          "SIL 30 ES",
+          "6°",
+          "62 kN",
+          "116 kN"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Mass",
+        "Pitch table",
+        "Interface family"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "0.18 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-15-ES"
+        ],
+        [
+          "SIL 15 ES",
+          "0.18 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-15-ES"
+        ],
+        [
+          "SI 17 ES",
+          "0.25 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-17-ES"
+        ],
+        [
+          "SIL 17 ES",
+          "0.25 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-17-ES"
+        ],
+        [
+          "SI 20 ES",
+          "0.36 kg",
+          "—",
+          "SI-20-ES"
+        ],
+        [
+          "SIL 20 ES",
+          "0.36 kg",
+          "—",
+          "SI-20-ES"
+        ],
+        [
+          "SI 25 ES",
+          "0.65 kg",
+          "—",
+          "SI-25-ES"
+        ],
+        [
+          "SIL 25 ES",
+          "0.65 kg",
+          "—",
+          "SI-25-ES"
+        ],
+        [
+          "SI 30 ES",
+          "1.00 kg",
+          "—",
+          "SI-30-ES"
+        ],
+        [
+          "SIL 30 ES",
+          "1.00 kg",
+          "—",
+          "SI-30-ES"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Opposite thread hand"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174"
+      },
+      "rows": [
+        [
+          "SI 15 ES",
+          "SIL 15 ES"
+        ],
+        [
+          "SIL 15 ES",
+          "SI 15 ES"
+        ],
+        [
+          "SI 17 ES",
+          "SIL 17 ES"
+        ],
+        [
+          "SIL 17 ES",
+          "SI 17 ES"
+        ],
+        [
+          "SI 20 ES",
+          "SIL 20 ES"
+        ],
+        [
+          "SIL 20 ES",
+          "SI 20 ES"
+        ],
+        [
+          "SI 25 ES",
+          "SIL 25 ES"
+        ],
+        [
+          "SIL 25 ES",
+          "SI 25 ES"
+        ],
+        [
+          "SI 30 ES",
+          "SIL 30 ES"
+        ],
+        [
+          "SIL 30 ES",
+          "SI 30 ES"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+    "Contact": "steel/steel",
+    "Limits": "Head diameter and head width are maxima. Thread length is minimum.",
+    "Order codes": "SI 15 ES, SIL 15 ES, SI 17 ES, SIL 17 ES, SI 20 ES, SIL 20 ES, SI 25 ES, SIL 25 ES, SI 30 ES, SIL 30 ES",
+    "Pack": "One assembly for selection. Verify sales quantity.",
+    "Preview": "Original layout reference for SI 15 ES. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "SI ES",
+    "Supplier": "SKF",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread fit": "6H",
+    "Thread type": "Female"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "rod-end",
+    "tie-rod",
+    "spherical-bearing",
+    "linkage"
+  ],
+  "variants": [
+    {
+      "part_number": "SI 15 ES",
+      "region": "global",
+      "sku": "SI 15 ES",
+      "store_id": "skf",
+      "title": "SKF SI 15 ES rod end · 15 mm bore · female M14 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SI 15 ES"
+    },
+    {
+      "part_number": "SIL 15 ES",
+      "region": "global",
+      "sku": "SIL 15 ES",
+      "store_id": "skf",
+      "title": "SKF SIL 15 ES rod end · 15 mm bore · female M14 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SIL 15 ES"
+    },
+    {
+      "part_number": "SI 17 ES",
+      "region": "global",
+      "sku": "SI 17 ES",
+      "store_id": "skf",
+      "title": "SKF SI 17 ES rod end · 17 mm bore · female M16 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SI 17 ES"
+    },
+    {
+      "part_number": "SIL 17 ES",
+      "region": "global",
+      "sku": "SIL 17 ES",
+      "store_id": "skf",
+      "title": "SKF SIL 17 ES rod end · 17 mm bore · female M16 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SIL 17 ES"
+    },
+    {
+      "part_number": "SI 20 ES",
+      "region": "global",
+      "sku": "SI 20 ES",
+      "store_id": "skf",
+      "title": "SKF SI 20 ES rod end · 20 mm bore · female M20 × 1.5 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SI 20 ES"
+    },
+    {
+      "part_number": "SIL 20 ES",
+      "region": "global",
+      "sku": "SIL 20 ES",
+      "store_id": "skf",
+      "title": "SKF SIL 20 ES rod end · 20 mm bore · female M20 × 1.5 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SIL 20 ES"
+    },
+    {
+      "part_number": "SI 25 ES",
+      "region": "global",
+      "sku": "SI 25 ES",
+      "store_id": "skf",
+      "title": "SKF SI 25 ES rod end · 25 mm bore · female M24 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SI 25 ES"
+    },
+    {
+      "part_number": "SIL 25 ES",
+      "region": "global",
+      "sku": "SIL 25 ES",
+      "store_id": "skf",
+      "title": "SKF SIL 25 ES rod end · 25 mm bore · female M24 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SIL 25 ES"
+    },
+    {
+      "part_number": "SI 30 ES",
+      "region": "global",
+      "sku": "SI 30 ES",
+      "store_id": "skf",
+      "title": "SKF SI 30 ES rod end · 30 mm bore · female M30 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SI 30 ES"
+    },
+    {
+      "part_number": "SIL 30 ES",
+      "region": "global",
+      "sku": "SIL 30 ES",
+      "store_id": "skf",
+      "title": "SKF SIL 30 ES rod end · 30 mm bore · female M30 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=174",
+      "variant_id": "SIL 30 ES"
+    }
+  ]
+}

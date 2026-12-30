@@ -1,0 +1,1783 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-sprocket-krs-083",
+      "product_id": "maedler-sprocket-krs-083",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "10311000"
+      ],
+      "blob_path": "data/blobs/sha256/4a/4aca525274279501b603af4de4155cd975a8154e35b5c7c28c5b439a51e4042d.png",
+      "id": "image-05ecaf8cdc9a201513a8",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-sprocket-krs-083-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "4aca525274279501b603af4de4155cd975a8154e35b5c7c28c5b439a51e4042d",
+      "size": 40831,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4a/4aca525274279501b603af4de4155cd975a8154e35b5c7c28c5b439a51e4042d.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4a/4aca525274279501b603af4de4155cd975a8154e35b5c7c28c5b439a51e4042d.png"
+    },
+    {
+      "applies_to_skus": [
+        "10311000"
+      ],
+      "blob_path": "data/blobs/sha256/7e/7ef21816f4b02a2e85068c6183f3a4845c9ebf1a42a95212a469f7af3b8b7524.step",
+      "id": "model-5443e85369328ea4de78",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10311000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7ef21816f4b02a2e85068c6183f3a4845c9ebf1a42a95212a469f7af3b8b7524",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7e/7ef21816f4b02a2e85068c6183f3a4845c9ebf1a42a95212a469f7af3b8b7524.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7e/7ef21816f4b02a2e85068c6183f3a4845c9ebf1a42a95212a469f7af3b8b7524.step"
+    },
+    {
+      "applies_to_skus": [
+        "10311200"
+      ],
+      "blob_path": "data/blobs/sha256/4f/4f7ce88953866cc63587dfa41dda6b3b8460d80965ced42932bd85f38116f54b.step",
+      "id": "model-bbd07e1295e3874426f2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10311200-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4f7ce88953866cc63587dfa41dda6b3b8460d80965ced42932bd85f38116f54b",
+      "size": 14694,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4f/4f7ce88953866cc63587dfa41dda6b3b8460d80965ced42932bd85f38116f54b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4f/4f7ce88953866cc63587dfa41dda6b3b8460d80965ced42932bd85f38116f54b.step"
+    },
+    {
+      "applies_to_skus": [
+        "10311400"
+      ],
+      "blob_path": "data/blobs/sha256/ff/ffeed5f3652d0fd191545546c8a1a3bfd18aed5b74789d52df5fe763a41b1cd5.step",
+      "id": "model-1c7ad17e317e73fb8463",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10311400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ffeed5f3652d0fd191545546c8a1a3bfd18aed5b74789d52df5fe763a41b1cd5",
+      "size": 14686,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ff/ffeed5f3652d0fd191545546c8a1a3bfd18aed5b74789d52df5fe763a41b1cd5.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ff/ffeed5f3652d0fd191545546c8a1a3bfd18aed5b74789d52df5fe763a41b1cd5.step"
+    },
+    {
+      "applies_to_skus": [
+        "10311500"
+      ],
+      "blob_path": "data/blobs/sha256/01/0181dd0781b1b5114e6767226685148f471968e923182b5a05327b3c9ae8de7a.step",
+      "id": "model-1cca263ed052942b7c39",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10311500-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0181dd0781b1b5114e6767226685148f471968e923182b5a05327b3c9ae8de7a",
+      "size": 14686,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/01/0181dd0781b1b5114e6767226685148f471968e923182b5a05327b3c9ae8de7a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/01/0181dd0781b1b5114e6767226685148f471968e923182b5a05327b3c9ae8de7a.step"
+    },
+    {
+      "applies_to_skus": [
+        "10311600"
+      ],
+      "blob_path": "data/blobs/sha256/4a/4afa60087f6f055bffb54760784263c43492da71824e821deeb11703f45a7c68.step",
+      "id": "model-1e42fc0f879b18c3cf6f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10311600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4afa60087f6f055bffb54760784263c43492da71824e821deeb11703f45a7c68",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4a/4afa60087f6f055bffb54760784263c43492da71824e821deeb11703f45a7c68.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4a/4afa60087f6f055bffb54760784263c43492da71824e821deeb11703f45a7c68.step"
+    },
+    {
+      "applies_to_skus": [
+        "10311800"
+      ],
+      "blob_path": "data/blobs/sha256/4d/4d88fc0470103f8c011b1546315163761f1901ee0bfde0abecfb7db6c4a56b91.step",
+      "id": "model-252e30dff23822d1baf8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10311800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4d88fc0470103f8c011b1546315163761f1901ee0bfde0abecfb7db6c4a56b91",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4d/4d88fc0470103f8c011b1546315163761f1901ee0bfde0abecfb7db6c4a56b91.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4d/4d88fc0470103f8c011b1546315163761f1901ee0bfde0abecfb7db6c4a56b91.step"
+    },
+    {
+      "applies_to_skus": [
+        "10312000"
+      ],
+      "blob_path": "data/blobs/sha256/5b/5bb0b3cd391191ca87e7070d0024b9eec623b92805e76da411fdb6a05e99501a.step",
+      "id": "model-22871d59056ab196d6da",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10312000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5bb0b3cd391191ca87e7070d0024b9eec623b92805e76da411fdb6a05e99501a",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/5b/5bb0b3cd391191ca87e7070d0024b9eec623b92805e76da411fdb6a05e99501a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/5b/5bb0b3cd391191ca87e7070d0024b9eec623b92805e76da411fdb6a05e99501a.step"
+    },
+    {
+      "applies_to_skus": [
+        "10312400"
+      ],
+      "blob_path": "data/blobs/sha256/a2/a2374584ab3ae4eb57b113e2aa64ce63e14519c07a2db7048736ce4ff50c6c94.step",
+      "id": "model-6ecfb9d2674770d7edf6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10312400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a2374584ab3ae4eb57b113e2aa64ce63e14519c07a2db7048736ce4ff50c6c94",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a2/a2374584ab3ae4eb57b113e2aa64ce63e14519c07a2db7048736ce4ff50c6c94.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a2/a2374584ab3ae4eb57b113e2aa64ce63e14519c07a2db7048736ce4ff50c6c94.step"
+    },
+    {
+      "applies_to_skus": [
+        "10313000"
+      ],
+      "blob_path": "data/blobs/sha256/df/df3cde9bdaedd0960cf93334ccf90a7e0908082ad9ef6b75ae1689b261fdb31d.step",
+      "id": "model-762f7fbd3c96f2caa8d1",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10313000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "df3cde9bdaedd0960cf93334ccf90a7e0908082ad9ef6b75ae1689b261fdb31d",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/df/df3cde9bdaedd0960cf93334ccf90a7e0908082ad9ef6b75ae1689b261fdb31d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/df/df3cde9bdaedd0960cf93334ccf90a7e0908082ad9ef6b75ae1689b261fdb31d.step"
+    },
+    {
+      "applies_to_skus": [
+        "10313600"
+      ],
+      "blob_path": "data/blobs/sha256/e2/e28a2aa17fae56d24085d7394137ede52d3bd4fce254dff9ed956d3da8b749c2.step",
+      "id": "model-8e0e08552a864f56dc30",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10313600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e28a2aa17fae56d24085d7394137ede52d3bd4fce254dff9ed956d3da8b749c2",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e2/e28a2aa17fae56d24085d7394137ede52d3bd4fce254dff9ed956d3da8b749c2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e2/e28a2aa17fae56d24085d7394137ede52d3bd4fce254dff9ed956d3da8b749c2.step"
+    },
+    {
+      "applies_to_skus": [
+        "10314000"
+      ],
+      "blob_path": "data/blobs/sha256/28/2879e637cd8ca8882c9bb9804b520edaa06ecb2fcd8265a0d22ed5220bfdb535.step",
+      "id": "model-b72f8e2b3bad6caf7d9e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10314000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2879e637cd8ca8882c9bb9804b520edaa06ecb2fcd8265a0d22ed5220bfdb535",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/28/2879e637cd8ca8882c9bb9804b520edaa06ecb2fcd8265a0d22ed5220bfdb535.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/28/2879e637cd8ca8882c9bb9804b520edaa06ecb2fcd8265a0d22ed5220bfdb535.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "sprocket",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10311000"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10311000"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · KRS 083 · sprocket. Pilot bore only. Specify final bore and drive retention with the supplier before use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · KRS 083 · sprocket. Pilot bore only. Specify final bore and drive retention with the supplier before use.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-sprocket-krs-083",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "10311000",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311000",
+      "label": "Outside diameter",
+      "numeric_value": "46.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "46.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311000",
+      "label": "Pitch diameter",
+      "numeric_value": "41.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "41.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311000",
+      "label": "Hub diameter",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311000",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311000",
+      "label": "Overall width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311000",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311200",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311200",
+      "label": "Outside diameter",
+      "numeric_value": "53.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "53.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311200",
+      "label": "Pitch diameter",
+      "numeric_value": "49.07",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "49.07 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311200",
+      "label": "Hub diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311200",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311200",
+      "label": "Overall width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311200",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311400",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311400",
+      "label": "Outside diameter",
+      "numeric_value": "62.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "62.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311400",
+      "label": "Pitch diameter",
+      "numeric_value": "57.07",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "57.07 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311400",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311400",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311400",
+      "label": "Overall width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311400",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311500",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311500",
+      "label": "Outside diameter",
+      "numeric_value": "66.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "66.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311500",
+      "label": "Pitch diameter",
+      "numeric_value": "61.09",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "61.09 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311500",
+      "label": "Hub diameter",
+      "numeric_value": "47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311500",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311500",
+      "label": "Overall width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311500",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311600",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311600",
+      "label": "Outside diameter",
+      "numeric_value": "70.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "70.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311600",
+      "label": "Pitch diameter",
+      "numeric_value": "65.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "65.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311600",
+      "label": "Hub diameter",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311600",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311600",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311600",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311800",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311800",
+      "label": "Outside diameter",
+      "numeric_value": "78.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "78.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311800",
+      "label": "Pitch diameter",
+      "numeric_value": "73.14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "73.14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311800",
+      "label": "Hub diameter",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311800",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311800",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10311800",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10311800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312000",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312000",
+      "label": "Outside diameter",
+      "numeric_value": "86.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "86.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312000",
+      "label": "Pitch diameter",
+      "numeric_value": "81.19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "81.19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312000",
+      "label": "Hub diameter",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312000",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312000",
+      "label": "Overall width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312000",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312400",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312400",
+      "label": "Outside diameter",
+      "numeric_value": "103",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "103 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312400",
+      "label": "Pitch diameter",
+      "numeric_value": "97.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "97.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312400",
+      "label": "Hub diameter",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312400",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312400",
+      "label": "Overall width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10312400",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10312400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313000",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313000",
+      "label": "Outside diameter",
+      "numeric_value": "127.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "127.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313000",
+      "label": "Pitch diameter",
+      "numeric_value": "121.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "121.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313000",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313000",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313000",
+      "label": "Overall width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313000",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313600",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313600",
+      "label": "Outside diameter",
+      "numeric_value": "151.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "151.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313600",
+      "label": "Pitch diameter",
+      "numeric_value": "145.72",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "145.72 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313600",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313600",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313600",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10313600",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10313600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10314000",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10314000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10314000",
+      "label": "Outside diameter",
+      "numeric_value": "167.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10314000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "167.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10314000",
+      "label": "Pitch diameter",
+      "numeric_value": "161.87",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10314000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "161.87 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10314000",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10314000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10314000",
+      "label": "Face width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10314000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10314000",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10314000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10314000",
+      "label": "Pitch",
+      "numeric_value": "12.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10314000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "raw_value": "12.7 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · KRS 083 · sprocket",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+    }
+  ],
+  "part_numbers": [
+    "10311000",
+    "10311200",
+    "10311400",
+    "10311500",
+    "10311600",
+    "10311800",
+    "10312000",
+    "10312400",
+    "10313000",
+    "10313600",
+    "10314000"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10311000",
+      "url": "https://www.maedler.de/Article/10311000"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 10311000 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10311200",
+      "url": "https://www.maedler.de/Article/10311200"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10311400",
+      "url": "https://www.maedler.de/Article/10311400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10311500",
+      "url": "https://www.maedler.de/Article/10311500"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10311600",
+      "url": "https://www.maedler.de/Article/10311600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10311800",
+      "url": "https://www.maedler.de/Article/10311800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10312000",
+      "url": "https://www.maedler.de/Article/10312000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10312400",
+      "url": "https://www.maedler.de/Article/10312400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10313000",
+      "url": "https://www.maedler.de/Article/10313000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10313600",
+      "url": "https://www.maedler.de/Article/10313600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10314000",
+      "url": "https://www.maedler.de/Article/10314000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_99.pdf"
+    },
+    {
+      "kind": "documentation",
+      "title": "Chain table",
+      "url": "https://www.maedler.de/product/1643/1615/640/einfach-rollenketten-standard"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "10311000",
+    "10311200",
+    "10311400",
+    "10311500",
+    "10311600",
+    "10311800",
+    "10312000",
+    "10312400",
+    "10313000",
+    "10313600",
+    "10314000"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "rows": [
+        [
+          "10311000",
+          "083 sprocket, 10T, 8 mm pilot bore"
+        ],
+        [
+          "10311200",
+          "083 sprocket, 12T, 8 mm pilot bore"
+        ],
+        [
+          "10311400",
+          "083 sprocket, 14T, 8 mm pilot bore"
+        ],
+        [
+          "10311500",
+          "083 sprocket, 15T, 8 mm pilot bore"
+        ],
+        [
+          "10311600",
+          "083 sprocket, 16T, 10 mm pilot bore"
+        ],
+        [
+          "10311800",
+          "083 sprocket, 18T, 10 mm pilot bore"
+        ],
+        [
+          "10312000",
+          "083 sprocket, 20T, 10 mm pilot bore"
+        ],
+        [
+          "10312400",
+          "083 sprocket, 24T, 12 mm pilot bore"
+        ],
+        [
+          "10313000",
+          "083 sprocket, 30T, 16 mm pilot bore"
+        ],
+        [
+          "10313600",
+          "083 sprocket, 36T, 16 mm pilot bore"
+        ],
+        [
+          "10314000",
+          "083 sprocket, 40T, 16 mm pilot bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "rows": [
+        [
+          "10311000",
+          "8",
+          "46.2",
+          "41.1",
+          "28"
+        ],
+        [
+          "10311200",
+          "8",
+          "53.9",
+          "49.07",
+          "35"
+        ],
+        [
+          "10311400",
+          "8",
+          "62.8",
+          "57.07",
+          "43"
+        ],
+        [
+          "10311500",
+          "8",
+          "66.8",
+          "61.09",
+          "47"
+        ],
+        [
+          "10311600",
+          "10",
+          "70.9",
+          "65.1",
+          "50"
+        ],
+        [
+          "10311800",
+          "10",
+          "78.9",
+          "73.14",
+          "50"
+        ],
+        [
+          "10312000",
+          "10",
+          "86.9",
+          "81.19",
+          "50"
+        ],
+        [
+          "10312400",
+          "12",
+          "103",
+          "97.3",
+          "60"
+        ],
+        [
+          "10313000",
+          "16",
+          "127.5",
+          "121.5",
+          "70"
+        ],
+        [
+          "10313600",
+          "16",
+          "151.7",
+          "145.72",
+          "70"
+        ],
+        [
+          "10314000",
+          "16",
+          "167.8",
+          "161.87",
+          "70"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "rows": [
+        [
+          "10311000",
+          "4.5",
+          "14",
+          "12.7"
+        ],
+        [
+          "10311200",
+          "4.5",
+          "16",
+          "12.7"
+        ],
+        [
+          "10311400",
+          "4.5",
+          "16",
+          "12.7"
+        ],
+        [
+          "10311500",
+          "4.5",
+          "16",
+          "12.7"
+        ],
+        [
+          "10311600",
+          "4.5",
+          "18",
+          "12.7"
+        ],
+        [
+          "10311800",
+          "4.5",
+          "18",
+          "12.7"
+        ],
+        [
+          "10312000",
+          "4.5",
+          "18",
+          "12.7"
+        ],
+        [
+          "10312400",
+          "4.5",
+          "20",
+          "12.7"
+        ],
+        [
+          "10313000",
+          "4.5",
+          "20",
+          "12.7"
+        ],
+        [
+          "10313600",
+          "4.5",
+          "25",
+          "12.7"
+        ],
+        [
+          "10314000",
+          "4.5",
+          "25",
+          "12.7"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-einfach-mit-nabe-083-teilung-12-x-316"
+      },
+      "rows": [
+        [
+          "10311000",
+          "10"
+        ],
+        [
+          "10311200",
+          "12"
+        ],
+        [
+          "10311400",
+          "14"
+        ],
+        [
+          "10311500",
+          "15"
+        ],
+        [
+          "10311600",
+          "16"
+        ],
+        [
+          "10311800",
+          "18"
+        ],
+        [
+          "10312000",
+          "20"
+        ],
+        [
+          "10312400",
+          "24"
+        ],
+        [
+          "10313000",
+          "30"
+        ],
+        [
+          "10313600",
+          "36"
+        ],
+        [
+          "10314000",
+          "40"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Pilot bore",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+    "Chain size": "083",
+    "Face width": "4.5 mm",
+    "Hub": "Single sided",
+    "Image scope": "Series illustration",
+    "Interface family": "083",
+    "Matching chain": "10300000",
+    "Material": "C45 steel, unhardened",
+    "Order codes": "10311000, 10311200, 10311400, 10311500, 10311600, 10311800, 10312000, 10312400, 10313000, 10313600, 10314000",
+    "Pack": "1 pc",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "12.7 mm",
+    "Preview": "Original layout reference for 10311000. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "KRS 083",
+    "Strands": "1",
+    "Supplier": "Mädler"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "sprocket",
+    "roller-chain",
+    "chain-drive"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10311000",
+      "region": "eu",
+      "sku": "10311000",
+      "store_id": "maedler",
+      "title": "083 sprocket, 10T, 8 mm pilot bore · 10311000",
+      "url": "https://www.maedler.de/Article/10311000",
+      "variant_id": "10311000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10311200",
+      "region": "eu",
+      "sku": "10311200",
+      "store_id": "maedler",
+      "title": "083 sprocket, 12T, 8 mm pilot bore · 10311200",
+      "url": "https://www.maedler.de/Article/10311200",
+      "variant_id": "10311200"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10311400",
+      "region": "eu",
+      "sku": "10311400",
+      "store_id": "maedler",
+      "title": "083 sprocket, 14T, 8 mm pilot bore · 10311400",
+      "url": "https://www.maedler.de/Article/10311400",
+      "variant_id": "10311400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10311500",
+      "region": "eu",
+      "sku": "10311500",
+      "store_id": "maedler",
+      "title": "083 sprocket, 15T, 8 mm pilot bore · 10311500",
+      "url": "https://www.maedler.de/Article/10311500",
+      "variant_id": "10311500"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10311600",
+      "region": "eu",
+      "sku": "10311600",
+      "store_id": "maedler",
+      "title": "083 sprocket, 16T, 10 mm pilot bore · 10311600",
+      "url": "https://www.maedler.de/Article/10311600",
+      "variant_id": "10311600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10311800",
+      "region": "eu",
+      "sku": "10311800",
+      "store_id": "maedler",
+      "title": "083 sprocket, 18T, 10 mm pilot bore · 10311800",
+      "url": "https://www.maedler.de/Article/10311800",
+      "variant_id": "10311800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10312000",
+      "region": "eu",
+      "sku": "10312000",
+      "store_id": "maedler",
+      "title": "083 sprocket, 20T, 10 mm pilot bore · 10312000",
+      "url": "https://www.maedler.de/Article/10312000",
+      "variant_id": "10312000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10312400",
+      "region": "eu",
+      "sku": "10312400",
+      "store_id": "maedler",
+      "title": "083 sprocket, 24T, 12 mm pilot bore · 10312400",
+      "url": "https://www.maedler.de/Article/10312400",
+      "variant_id": "10312400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10313000",
+      "region": "eu",
+      "sku": "10313000",
+      "store_id": "maedler",
+      "title": "083 sprocket, 30T, 16 mm pilot bore · 10313000",
+      "url": "https://www.maedler.de/Article/10313000",
+      "variant_id": "10313000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10313600",
+      "region": "eu",
+      "sku": "10313600",
+      "store_id": "maedler",
+      "title": "083 sprocket, 36T, 16 mm pilot bore · 10313600",
+      "url": "https://www.maedler.de/Article/10313600",
+      "variant_id": "10313600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10314000",
+      "region": "eu",
+      "sku": "10314000",
+      "store_id": "maedler",
+      "title": "083 sprocket, 40T, 16 mm pilot bore · 10314000",
+      "url": "https://www.maedler.de/Article/10314000",
+      "variant_id": "10314000"
+    }
+  ]
+}

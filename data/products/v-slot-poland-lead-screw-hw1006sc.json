@@ -1,0 +1,262 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/ACME-lead-screw-8mm",
+      "product_id": "v-slot-poland-lead-screw-hw1006sc",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "HW1006SC"
+      ],
+      "blob_path": "data/blobs/sha256/ee/ee3b7e4edec06757356d254b017be0cfeb394b012500b4f78423c6341e31621e.png",
+      "id": "image-e5e2a2d5b4d950f35a4f",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-lead-screw-hw1006sc-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "ee3b7e4edec06757356d254b017be0cfeb394b012500b4f78423c6341e31621e",
+      "size": 33420,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ee/ee3b7e4edec06757356d254b017be0cfeb394b012500b4f78423c6341e31621e.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ee/ee3b7e4edec06757356d254b017be0cfeb394b012500b4f78423c6341e31621e.png"
+    },
+    {
+      "applies_to_skus": [
+        "HW1006SC"
+      ],
+      "blob_path": "data/blobs/sha256/6e/6e9926b4fce9d8240168c8c5a1d7bdbb74b40ca9ef1e538826b36afd60d1cdd4.step",
+      "id": "model-6a5a48a9fad2f1d06bd9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-hw1006sc-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "6e9926b4fce9d8240168c8c5a1d7bdbb74b40ca9ef1e538826b36afd60d1cdd4",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/6e/6e9926b4fce9d8240168c8c5a1d7bdbb74b40ca9ef1e538826b36afd60d1cdd4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/6e/6e9926b4fce9d8240168c8c5a1d7bdbb74b40ca9ef1e538826b36afd60d1cdd4.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tr8x8(P2) stainless lead screw 540 mm. Verify thread hand, fit and end geometry before ordering. No turned ends assumed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nTr8x8(P2) stainless lead screw 540 mm. Verify thread hand, fit and end geometry before ordering. No turned ends assumed.\n\nOriginal STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "v-slot-poland-lead-screw-hw1006sc",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "V-SLOT",
+  "measurements": [
+    {
+      "applies_to": "HW1006SC",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1006SC",
+        "source_url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1006SC",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1006SC",
+        "source_url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1006SC",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1006SC",
+        "source_url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1006SC",
+      "label": "Length",
+      "numeric_value": "540",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1006SC",
+        "source_url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+      },
+      "raw_value": "540 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "V-SLOT · Tr8x8(P2) stainless lead screw 540 mm · HW1006SC",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "14.75",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+    }
+  ],
+  "part_numbers": [
+    "HW1006SC"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · HW1006SC",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_78c1104faeaeae34cd1b77d0386b021d_500_500.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HW1006SC"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Pitch (mm)",
+        "Lead (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vslot-poland.com/ACME-lead-screw-8mm"
+      },
+      "rows": [
+        [
+          "HW1006SC",
+          "8",
+          "2",
+          "8",
+          "540"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+    "Diameter": "8 mm",
+    "EAN": "6276108245092",
+    "End finish": "Unspecified. No journals assumed.",
+    "Hand": "Unconfirmed",
+    "Interface family": "Tr8x8-P2",
+    "Lead": "8 mm",
+    "Length": "540 mm",
+    "Material": "Stainless steel",
+    "Order codes": "HW1006SC",
+    "Pack": "1 screw",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "2 mm",
+    "Preview": "Original layout reference for HW1006SC. Confirm actual product appearance with the seller.",
+    "Price basis": "Includes 23% tax, excludes shipping",
+    "Product series": "T8",
+    "Same lead nuts": "1214006, P8T8, MK3TPORCA, T8PN8, EP8T8, T8P8MM, HW1021GC, HW1079GC, HW1080GC",
+    "Starts": "4",
+    "Supplier": "V-SLOT Poland",
+    "Thread": "Tr8x8(P2)"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "lead-screw",
+    "trapezoidal",
+    "t8"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_78c1104faeaeae34cd1b77d0386b021d_500_500.jpg",
+      "part_number": "HW1006SC",
+      "price": "14.75",
+      "region": "eu",
+      "sku": "HW1006SC",
+      "store_id": "v-slot-poland",
+      "title": "Tr8x8(P2) stainless lead screw 540 mm · HW1006SC",
+      "url": "https://vslot-poland.com/ACME-lead-screw-8mm",
+      "variant_id": "HW1006SC"
+    }
+  ]
+}

@@ -1,0 +1,1783 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-sprocket-krs-03",
+      "product_id": "maedler-sprocket-krs-03",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "10031000"
+      ],
+      "blob_path": "data/blobs/sha256/48/48c0a734bd8905b5a198af7570c118838d49ef3855fd38eba03b17ff946f6979.png",
+      "id": "image-94a3525dd790823607a6",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-sprocket-krs-03-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "48c0a734bd8905b5a198af7570c118838d49ef3855fd38eba03b17ff946f6979",
+      "size": 44458,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/48/48c0a734bd8905b5a198af7570c118838d49ef3855fd38eba03b17ff946f6979.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/48/48c0a734bd8905b5a198af7570c118838d49ef3855fd38eba03b17ff946f6979.png"
+    },
+    {
+      "applies_to_skus": [
+        "10031000"
+      ],
+      "blob_path": "data/blobs/sha256/73/73d1f549c5d49e9e2623f3578e3140e9ef6d6647323e6cdae7fb6bee4fd74a78.step",
+      "id": "model-2bf256c2aa363b0e1a0e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10031000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "73d1f549c5d49e9e2623f3578e3140e9ef6d6647323e6cdae7fb6bee4fd74a78",
+      "size": 14677,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/73/73d1f549c5d49e9e2623f3578e3140e9ef6d6647323e6cdae7fb6bee4fd74a78.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/73/73d1f549c5d49e9e2623f3578e3140e9ef6d6647323e6cdae7fb6bee4fd74a78.step"
+    },
+    {
+      "applies_to_skus": [
+        "10031200"
+      ],
+      "blob_path": "data/blobs/sha256/76/765946fe855c76c7ed42a7cd050508c158e491c43833845ca0a3dc224b32babd.step",
+      "id": "model-30949f88f65dae736ff6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10031200-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "765946fe855c76c7ed42a7cd050508c158e491c43833845ca0a3dc224b32babd",
+      "size": 14660,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/76/765946fe855c76c7ed42a7cd050508c158e491c43833845ca0a3dc224b32babd.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/76/765946fe855c76c7ed42a7cd050508c158e491c43833845ca0a3dc224b32babd.step"
+    },
+    {
+      "applies_to_skus": [
+        "10031400"
+      ],
+      "blob_path": "data/blobs/sha256/cd/cd66f98f46e72a531e0bf9f5b5f49d907f2d4705f12b08de6a06a124ac4dd1d8.step",
+      "id": "model-ba9d317362a6e3064f4e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10031400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "cd66f98f46e72a531e0bf9f5b5f49d907f2d4705f12b08de6a06a124ac4dd1d8",
+      "size": 14680,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/cd/cd66f98f46e72a531e0bf9f5b5f49d907f2d4705f12b08de6a06a124ac4dd1d8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/cd/cd66f98f46e72a531e0bf9f5b5f49d907f2d4705f12b08de6a06a124ac4dd1d8.step"
+    },
+    {
+      "applies_to_skus": [
+        "10031500"
+      ],
+      "blob_path": "data/blobs/sha256/50/506ce45bfe8813911c80b21a44ef307b5423cc0a8758b237512fa388f0dc7714.step",
+      "id": "model-cdd43324cbaa011b4160",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10031500-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "506ce45bfe8813911c80b21a44ef307b5423cc0a8758b237512fa388f0dc7714",
+      "size": 14668,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/50/506ce45bfe8813911c80b21a44ef307b5423cc0a8758b237512fa388f0dc7714.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/50/506ce45bfe8813911c80b21a44ef307b5423cc0a8758b237512fa388f0dc7714.step"
+    },
+    {
+      "applies_to_skus": [
+        "10031600"
+      ],
+      "blob_path": "data/blobs/sha256/93/93cb561bee3df1da5812bfd4696f128c3be0635b7085083bacda42faeb6bebbd.step",
+      "id": "model-addb6e003248b6ce4509",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10031600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "93cb561bee3df1da5812bfd4696f128c3be0635b7085083bacda42faeb6bebbd",
+      "size": 14657,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/93/93cb561bee3df1da5812bfd4696f128c3be0635b7085083bacda42faeb6bebbd.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/93/93cb561bee3df1da5812bfd4696f128c3be0635b7085083bacda42faeb6bebbd.step"
+    },
+    {
+      "applies_to_skus": [
+        "10031800"
+      ],
+      "blob_path": "data/blobs/sha256/7e/7efa914316a6df72f77dc42dc71a5aad1b220eeb58f2ac6d5e453c7bf89eb6d1.step",
+      "id": "model-8f015e24bfd3d96f0aa3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10031800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7efa914316a6df72f77dc42dc71a5aad1b220eeb58f2ac6d5e453c7bf89eb6d1",
+      "size": 14668,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7e/7efa914316a6df72f77dc42dc71a5aad1b220eeb58f2ac6d5e453c7bf89eb6d1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7e/7efa914316a6df72f77dc42dc71a5aad1b220eeb58f2ac6d5e453c7bf89eb6d1.step"
+    },
+    {
+      "applies_to_skus": [
+        "10032000"
+      ],
+      "blob_path": "data/blobs/sha256/74/74d7d12b1085b6f53bd2ef6a11e1fd2a61c81700374d7fabdc93b9fe30e66d39.step",
+      "id": "model-fd76135b5f91636ef468",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10032000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "74d7d12b1085b6f53bd2ef6a11e1fd2a61c81700374d7fabdc93b9fe30e66d39",
+      "size": 14668,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/74/74d7d12b1085b6f53bd2ef6a11e1fd2a61c81700374d7fabdc93b9fe30e66d39.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/74/74d7d12b1085b6f53bd2ef6a11e1fd2a61c81700374d7fabdc93b9fe30e66d39.step"
+    },
+    {
+      "applies_to_skus": [
+        "10032400"
+      ],
+      "blob_path": "data/blobs/sha256/33/33b2f96aad14d3fa2d10faa7bb70f379894771c6d2378e2eb6c8332ad7b67733.step",
+      "id": "model-4d3d8cfbebe74c5a7a67",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10032400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "33b2f96aad14d3fa2d10faa7bb70f379894771c6d2378e2eb6c8332ad7b67733",
+      "size": 14680,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/33/33b2f96aad14d3fa2d10faa7bb70f379894771c6d2378e2eb6c8332ad7b67733.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/33/33b2f96aad14d3fa2d10faa7bb70f379894771c6d2378e2eb6c8332ad7b67733.step"
+    },
+    {
+      "applies_to_skus": [
+        "10033000"
+      ],
+      "blob_path": "data/blobs/sha256/fb/fbe81c2149b1dff11f0f8ba8c4f9d27a9c6742313ea0a7d5dc48086c893fab53.step",
+      "id": "model-f4965bd1d7a40184baac",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10033000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fbe81c2149b1dff11f0f8ba8c4f9d27a9c6742313ea0a7d5dc48086c893fab53",
+      "size": 14692,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/fb/fbe81c2149b1dff11f0f8ba8c4f9d27a9c6742313ea0a7d5dc48086c893fab53.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/fb/fbe81c2149b1dff11f0f8ba8c4f9d27a9c6742313ea0a7d5dc48086c893fab53.step"
+    },
+    {
+      "applies_to_skus": [
+        "10033600"
+      ],
+      "blob_path": "data/blobs/sha256/dc/dc75f59b97104dcc063c3a74c9578fa62aa19c9b89f714c9c673c5c86f9c83eb.step",
+      "id": "model-3753646f4caefee71cdf",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10033600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dc75f59b97104dcc063c3a74c9578fa62aa19c9b89f714c9c673c5c86f9c83eb",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/dc/dc75f59b97104dcc063c3a74c9578fa62aa19c9b89f714c9c673c5c86f9c83eb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/dc/dc75f59b97104dcc063c3a74c9578fa62aa19c9b89f714c9c673c5c86f9c83eb.step"
+    },
+    {
+      "applies_to_skus": [
+        "10034000"
+      ],
+      "blob_path": "data/blobs/sha256/33/339e10bc19533e8fa06f2c7114a1127ab46261061de074df46c62929f535fe4f.step",
+      "id": "model-c777b1d2e02ce576024b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10034000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "339e10bc19533e8fa06f2c7114a1127ab46261061de074df46c62929f535fe4f",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/33/339e10bc19533e8fa06f2c7114a1127ab46261061de074df46c62929f535fe4f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/33/339e10bc19533e8fa06f2c7114a1127ab46261061de074df46c62929f535fe4f.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "sprocket",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10031000"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10031000"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · KRS 03 · sprocket. Pilot bore only. Specify final bore and drive retention with the supplier before use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · KRS 03 · sprocket. Pilot bore only. Specify final bore and drive retention with the supplier before use.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-sprocket-krs-03",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "10031000",
+      "label": "Bore",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031000",
+      "label": "Outside diameter",
+      "numeric_value": "18.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "18.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031000",
+      "label": "Pitch diameter",
+      "numeric_value": "16.18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "16.18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031000",
+      "label": "Hub diameter",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031000",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031000",
+      "label": "Overall width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031000",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031200",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031200",
+      "label": "Outside diameter",
+      "numeric_value": "21.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "21.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031200",
+      "label": "Pitch diameter",
+      "numeric_value": "19.32",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "19.32 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031200",
+      "label": "Hub diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031200",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031200",
+      "label": "Overall width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031200",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031400",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031400",
+      "label": "Outside diameter",
+      "numeric_value": "24.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "24.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031400",
+      "label": "Pitch diameter",
+      "numeric_value": "22.47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "22.47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031400",
+      "label": "Hub diameter",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031400",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031400",
+      "label": "Overall width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031400",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031500",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031500",
+      "label": "Outside diameter",
+      "numeric_value": "26.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "26.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031500",
+      "label": "Pitch diameter",
+      "numeric_value": "24.04",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "24.04 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031500",
+      "label": "Hub diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031500",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031500",
+      "label": "Overall width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031500",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031600",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031600",
+      "label": "Outside diameter",
+      "numeric_value": "27.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "27.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031600",
+      "label": "Pitch diameter",
+      "numeric_value": "25.63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "25.63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031600",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031600",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031600",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031600",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031800",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031800",
+      "label": "Outside diameter",
+      "numeric_value": "30.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "30.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031800",
+      "label": "Pitch diameter",
+      "numeric_value": "28.79",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "28.79 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031800",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031800",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031800",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10031800",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10031800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032000",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032000",
+      "label": "Outside diameter",
+      "numeric_value": "34.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "34.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032000",
+      "label": "Pitch diameter",
+      "numeric_value": "31.96",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "31.96 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032000",
+      "label": "Hub diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032000",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032000",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032000",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032400",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032400",
+      "label": "Outside diameter",
+      "numeric_value": "40.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "40.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032400",
+      "label": "Pitch diameter",
+      "numeric_value": "38.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "38.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032400",
+      "label": "Hub diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032400",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032400",
+      "label": "Overall width",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10032400",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10032400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033000",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033000",
+      "label": "Outside diameter",
+      "numeric_value": "50.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "50.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033000",
+      "label": "Pitch diameter",
+      "numeric_value": "47.83",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "47.83 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033000",
+      "label": "Hub diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033000",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033000",
+      "label": "Overall width",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033000",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033600",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033600",
+      "label": "Outside diameter",
+      "numeric_value": "59.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "59.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033600",
+      "label": "Pitch diameter",
+      "numeric_value": "57.37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "57.37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033600",
+      "label": "Hub diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033600",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033600",
+      "label": "Overall width",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10033600",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10033600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10034000",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10034000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10034000",
+      "label": "Outside diameter",
+      "numeric_value": "65.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10034000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "65.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10034000",
+      "label": "Pitch diameter",
+      "numeric_value": "63.73",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10034000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "63.73 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10034000",
+      "label": "Hub diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10034000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10034000",
+      "label": "Face width",
+      "numeric_value": "2.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10034000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "2.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10034000",
+      "label": "Overall width",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10034000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10034000",
+      "label": "Pitch",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10034000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · KRS 03 · sprocket",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+    }
+  ],
+  "part_numbers": [
+    "10031000",
+    "10031200",
+    "10031400",
+    "10031500",
+    "10031600",
+    "10031800",
+    "10032000",
+    "10032400",
+    "10033000",
+    "10033600",
+    "10034000"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10031000",
+      "url": "https://www.maedler.de/Article/10031000"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 10031000 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10031200",
+      "url": "https://www.maedler.de/Article/10031200"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10031400",
+      "url": "https://www.maedler.de/Article/10031400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10031500",
+      "url": "https://www.maedler.de/Article/10031500"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10031600",
+      "url": "https://www.maedler.de/Article/10031600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10031800",
+      "url": "https://www.maedler.de/Article/10031800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10032000",
+      "url": "https://www.maedler.de/Article/10032000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10032400",
+      "url": "https://www.maedler.de/Article/10032400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10033000",
+      "url": "https://www.maedler.de/Article/10033000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10033600",
+      "url": "https://www.maedler.de/Article/10033600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10034000",
+      "url": "https://www.maedler.de/Article/10034000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_94.pdf"
+    },
+    {
+      "kind": "documentation",
+      "title": "Chain table",
+      "url": "https://www.maedler.de/product/1643/1615/640/einfach-rollenketten-standard"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "10031000",
+    "10031200",
+    "10031400",
+    "10031500",
+    "10031600",
+    "10031800",
+    "10032000",
+    "10032400",
+    "10033000",
+    "10033600",
+    "10034000"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "rows": [
+        [
+          "10031000",
+          "03 sprocket, 10T, 5 mm pilot bore"
+        ],
+        [
+          "10031200",
+          "03 sprocket, 12T, 6 mm pilot bore"
+        ],
+        [
+          "10031400",
+          "03 sprocket, 14T, 6 mm pilot bore"
+        ],
+        [
+          "10031500",
+          "03 sprocket, 15T, 6 mm pilot bore"
+        ],
+        [
+          "10031600",
+          "03 sprocket, 16T, 8 mm pilot bore"
+        ],
+        [
+          "10031800",
+          "03 sprocket, 18T, 8 mm pilot bore"
+        ],
+        [
+          "10032000",
+          "03 sprocket, 20T, 8 mm pilot bore"
+        ],
+        [
+          "10032400",
+          "03 sprocket, 24T, 8 mm pilot bore"
+        ],
+        [
+          "10033000",
+          "03 sprocket, 30T, 8 mm pilot bore"
+        ],
+        [
+          "10033600",
+          "03 sprocket, 36T, 8 mm pilot bore"
+        ],
+        [
+          "10034000",
+          "03 sprocket, 40T, 8 mm pilot bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "rows": [
+        [
+          "10031000",
+          "5",
+          "18.3",
+          "16.18",
+          "9"
+        ],
+        [
+          "10031200",
+          "6",
+          "21.4",
+          "19.32",
+          "12"
+        ],
+        [
+          "10031400",
+          "6",
+          "24.5",
+          "22.47",
+          "15"
+        ],
+        [
+          "10031500",
+          "6",
+          "26.1",
+          "24.04",
+          "16"
+        ],
+        [
+          "10031600",
+          "8",
+          "27.8",
+          "25.63",
+          "18"
+        ],
+        [
+          "10031800",
+          "8",
+          "30.9",
+          "28.79",
+          "18"
+        ],
+        [
+          "10032000",
+          "8",
+          "34.1",
+          "31.96",
+          "18"
+        ],
+        [
+          "10032400",
+          "8",
+          "40.5",
+          "38.3",
+          "20"
+        ],
+        [
+          "10033000",
+          "8",
+          "50.1",
+          "47.83",
+          "25"
+        ],
+        [
+          "10033600",
+          "8",
+          "59.5",
+          "57.37",
+          "30"
+        ],
+        [
+          "10034000",
+          "8",
+          "65.9",
+          "63.73",
+          "30"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "rows": [
+        [
+          "10031000",
+          "2.3",
+          "10",
+          "5"
+        ],
+        [
+          "10031200",
+          "2.3",
+          "10",
+          "5"
+        ],
+        [
+          "10031400",
+          "2.3",
+          "10",
+          "5"
+        ],
+        [
+          "10031500",
+          "2.3",
+          "10",
+          "5"
+        ],
+        [
+          "10031600",
+          "2.3",
+          "13",
+          "5"
+        ],
+        [
+          "10031800",
+          "2.3",
+          "13",
+          "5"
+        ],
+        [
+          "10032000",
+          "2.3",
+          "13",
+          "5"
+        ],
+        [
+          "10032400",
+          "2.3",
+          "13",
+          "5"
+        ],
+        [
+          "10033000",
+          "2.3",
+          "15",
+          "5"
+        ],
+        [
+          "10033600",
+          "2.3",
+          "15",
+          "5"
+        ],
+        [
+          "10034000",
+          "2.3",
+          "15",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-mit-einseitiger-nabe-iso-03teilung-5-mm"
+      },
+      "rows": [
+        [
+          "10031000",
+          "10"
+        ],
+        [
+          "10031200",
+          "12"
+        ],
+        [
+          "10031400",
+          "14"
+        ],
+        [
+          "10031500",
+          "15"
+        ],
+        [
+          "10031600",
+          "16"
+        ],
+        [
+          "10031800",
+          "18"
+        ],
+        [
+          "10032000",
+          "20"
+        ],
+        [
+          "10032400",
+          "24"
+        ],
+        [
+          "10033000",
+          "30"
+        ],
+        [
+          "10033600",
+          "36"
+        ],
+        [
+          "10034000",
+          "40"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Pilot bore",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+    "Chain size": "03",
+    "Face width": "2.3 mm",
+    "Hub": "Single sided",
+    "Image scope": "Series illustration",
+    "Interface family": "03",
+    "Matching chain": "10030000",
+    "Material": "Low carbon steel",
+    "Order codes": "10031000, 10031200, 10031400, 10031500, 10031600, 10031800, 10032000, 10032400, 10033000, 10033600, 10034000",
+    "Pack": "1 pc",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "5 mm",
+    "Preview": "Original layout reference for 10031000. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "KRS 03",
+    "Strands": "1",
+    "Supplier": "Mädler"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "sprocket",
+    "roller-chain",
+    "chain-drive"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10031000",
+      "region": "eu",
+      "sku": "10031000",
+      "store_id": "maedler",
+      "title": "03 sprocket, 10T, 5 mm pilot bore · 10031000",
+      "url": "https://www.maedler.de/Article/10031000",
+      "variant_id": "10031000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10031200",
+      "region": "eu",
+      "sku": "10031200",
+      "store_id": "maedler",
+      "title": "03 sprocket, 12T, 6 mm pilot bore · 10031200",
+      "url": "https://www.maedler.de/Article/10031200",
+      "variant_id": "10031200"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10031400",
+      "region": "eu",
+      "sku": "10031400",
+      "store_id": "maedler",
+      "title": "03 sprocket, 14T, 6 mm pilot bore · 10031400",
+      "url": "https://www.maedler.de/Article/10031400",
+      "variant_id": "10031400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10031500",
+      "region": "eu",
+      "sku": "10031500",
+      "store_id": "maedler",
+      "title": "03 sprocket, 15T, 6 mm pilot bore · 10031500",
+      "url": "https://www.maedler.de/Article/10031500",
+      "variant_id": "10031500"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10031600",
+      "region": "eu",
+      "sku": "10031600",
+      "store_id": "maedler",
+      "title": "03 sprocket, 16T, 8 mm pilot bore · 10031600",
+      "url": "https://www.maedler.de/Article/10031600",
+      "variant_id": "10031600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10031800",
+      "region": "eu",
+      "sku": "10031800",
+      "store_id": "maedler",
+      "title": "03 sprocket, 18T, 8 mm pilot bore · 10031800",
+      "url": "https://www.maedler.de/Article/10031800",
+      "variant_id": "10031800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10032000",
+      "region": "eu",
+      "sku": "10032000",
+      "store_id": "maedler",
+      "title": "03 sprocket, 20T, 8 mm pilot bore · 10032000",
+      "url": "https://www.maedler.de/Article/10032000",
+      "variant_id": "10032000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10032400",
+      "region": "eu",
+      "sku": "10032400",
+      "store_id": "maedler",
+      "title": "03 sprocket, 24T, 8 mm pilot bore · 10032400",
+      "url": "https://www.maedler.de/Article/10032400",
+      "variant_id": "10032400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10033000",
+      "region": "eu",
+      "sku": "10033000",
+      "store_id": "maedler",
+      "title": "03 sprocket, 30T, 8 mm pilot bore · 10033000",
+      "url": "https://www.maedler.de/Article/10033000",
+      "variant_id": "10033000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10033600",
+      "region": "eu",
+      "sku": "10033600",
+      "store_id": "maedler",
+      "title": "03 sprocket, 36T, 8 mm pilot bore · 10033600",
+      "url": "https://www.maedler.de/Article/10033600",
+      "variant_id": "10033600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_farbig.jpg",
+      "part_number": "10034000",
+      "region": "eu",
+      "sku": "10034000",
+      "store_id": "maedler",
+      "title": "03 sprocket, 40T, 8 mm pilot bore · 10034000",
+      "url": "https://www.maedler.de/Article/10034000",
+      "variant_id": "10034000"
+    }
+  ]
+}

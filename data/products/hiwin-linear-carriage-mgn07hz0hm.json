@@ -1,0 +1,368 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013",
+      "product_id": "hiwin-linear-carriage-mgn07hz0hm",
+      "region": "eu",
+      "store_id": "hiwin",
+      "supplier_id": "hiwin"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "MGN07HZ0HM"
+      ],
+      "blob_path": "data/blobs/sha256/e9/e9cb522ca1da5d3f6ce6f4113686ef424093206d39fd4f64abdc081801a5d351.png",
+      "id": "image-ec0ee263ac1cc6d3e736",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "hiwin-linear-carriage-mgn07hz0hm-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "e9cb522ca1da5d3f6ce6f4113686ef424093206d39fd4f64abdc081801a5d351",
+      "size": 32371,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e9/e9cb522ca1da5d3f6ce6f4113686ef424093206d39fd4f64abdc081801a5d351.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e9/e9cb522ca1da5d3f6ce6f4113686ef424093206d39fd4f64abdc081801a5d351.png"
+    },
+    {
+      "applies_to_skus": [
+        "MGN07HZ0HM"
+      ],
+      "blob_path": "data/blobs/sha256/fc/fc29022a66316fd175eeb9725397081adf326e850451452971e82420622114bf.step",
+      "id": "model-f0c2a6f2b4dc58b4f1c2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "hiwin-mgn07hz0hm-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fc29022a66316fd175eeb9725397081adf326e850451452971e82420622114bf",
+      "size": 45472,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/fc/fc29022a66316fd175eeb9725397081adf326e850451452971e82420622114bf.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/fc/fc29022a66316fd175eeb9725397081adf326e850451452971e82420622114bf.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "linear carriage",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "HIWIN MGN7H 7 mm miniature carriage Z0. Verify rail accuracy, preload, seals and transfer procedure before fitting."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal block L along X at installed height H. Rail channel rectangular, mounting threads plain major-diameter cylinders. Raceways, seals, hardware and maximum end projections omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nHIWIN MGN7H 7 mm miniature carriage Z0. Verify rail accuracy, preload, seals and transfer procedure before fitting.\n\nOriginal STEP reference in millimetres. Nominal block L along X at installed height H. Rail channel rectangular, mounting threads plain major-diameter cylinders. Raceways, seals, hardware and maximum end projections omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "hiwin-linear-carriage-mgn07hz0hm",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "HIWIN",
+  "measurements": [
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Length",
+      "numeric_value": "30.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "30.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Width",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Assembly height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Bottom clearance",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Hole spacing across",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Rail width",
+      "numeric_value": "7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Rail height",
+      "numeric_value": "4.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "4.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Thread depth",
+      "numeric_value": "2.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "2.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Maximum length",
+      "numeric_value": "31.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "31.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "MGN07HZ0HM",
+      "label": "Hole spacing along",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for MGN07HZ0HM",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HIWIN MGN7H 7 mm miniature carriage Z0 · MGN07HZ0HM",
+  "offers": [],
+  "part_numbers": [
+    "MGN07HZ0HM"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+    },
+    {
+      "kind": "documentation",
+      "title": "HIWIN dimensions",
+      "url": "https://hiwin.com/wp-content/uploads/2026/08/HIWIN-Linear-Guideway-Catalog-1.pdf#page=91"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "MGN07HZ0HM"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Assembly height (mm)",
+        "Bottom clearance (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "rows": [
+        [
+          "MGN07HZ0HM",
+          "30.8",
+          "17",
+          "8",
+          "1.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Hole spacing across (mm)",
+        "Rail width (mm)",
+        "Rail height (mm)",
+        "Thread depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "rows": [
+        [
+          "MGN07HZ0HM",
+          "12",
+          "7",
+          "4.8",
+          "2.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Maximum length (mm)",
+        "Hole spacing along (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013"
+      },
+      "rows": [
+        [
+          "MGN07HZ0HM",
+          "31.4",
+          "13"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Accuracy": "H",
+    "Article number": "5-001013",
+    "Assembly height": "8 mm",
+    "Block type": "H long",
+    "Bottom clearance": "1.5 mm",
+    "CAD": "Nominal block L along X at installed height H. Rail channel rectangular, mounting threads plain major-diameter cylinders. Raceways, seals, hardware and maximum end projections omitted.",
+    "Hole spacing across": "12 mm",
+    "Hole spacing along": "13 mm",
+    "Interface family": "MGN7",
+    "Length": "30.8 mm",
+    "Manufacturer code": "MGN07HZ0HM",
+    "Maximum length": "31.4 mm",
+    "Mounting threads": "4 × M2",
+    "Order codes": "MGN07HZ0HM",
+    "Pack": "1 block, rail separate",
+    "Preload": "Z0",
+    "Preview": "Original layout reference for MGN07HZ0HM. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "HIWIN MGN",
+    "Rail": "MGNR07",
+    "Rail height": "4.8 mm",
+    "Rail references": "ZFW.MGNR07.10, ZFW.MGNR07.15, ZFW.MGNR07.20, ZFW.MGNR07.25, ZFW.MGNR07.30, ZFW.MGNR07.40, ZFW.MGNR07.50, ZFW.MGNR07.60",
+    "Rail width": "7 mm",
+    "Supplier": "HIWIN",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread depth": "2.5 mm",
+    "Width": "17 mm"
+  },
+  "supplier_id": "hiwin",
+  "tags": [
+    "linear-carriage",
+    "guide-block",
+    "mgn",
+    "linear-guide"
+  ],
+  "variants": [
+    {
+      "part_number": "MGN07HZ0HM",
+      "region": "eu",
+      "sku": "MGN07HZ0HM",
+      "store_id": "hiwin",
+      "title": "HIWIN MGN7H 7 mm miniature carriage Z0 · MGN07HZ0HM",
+      "url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN07HZ0HM/p/5-001013",
+      "variant_id": "MGN07HZ0HM"
+    }
+  ]
+}

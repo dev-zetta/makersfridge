@@ -1,0 +1,742 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "vallder-lead-screw-t8-tr8x8-p2",
+      "product_id": "vallder-lead-screw-t8-tr8x8-p2",
+      "region": "eu",
+      "store_id": "vallder",
+      "supplier_id": "vallder"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "1214001"
+      ],
+      "blob_path": "data/blobs/sha256/10/1032a292eddad780bbbf6404e9166836d92ed17c192fed98035fdd5edc2554de.png",
+      "id": "image-793bc1644be22fdeeacb",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "vallder-lead-screw-t8-tr8x8-p2-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "1032a292eddad780bbbf6404e9166836d92ed17c192fed98035fdd5edc2554de",
+      "size": 34490,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/10/1032a292eddad780bbbf6404e9166836d92ed17c192fed98035fdd5edc2554de.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/10/1032a292eddad780bbbf6404e9166836d92ed17c192fed98035fdd5edc2554de.png"
+    },
+    {
+      "applies_to_skus": [
+        "1214001"
+      ],
+      "blob_path": "data/blobs/sha256/32/323b09fd227f1b784155632c74061b8c155a1a7bec25afeb4bdd9cc85a06124c.step",
+      "id": "model-3ea05396725a13fbcbac",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "vallder-1214001-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "323b09fd227f1b784155632c74061b8c155a1a7bec25afeb4bdd9cc85a06124c",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/32/323b09fd227f1b784155632c74061b8c155a1a7bec25afeb4bdd9cc85a06124c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/32/323b09fd227f1b784155632c74061b8c155a1a7bec25afeb4bdd9cc85a06124c.step"
+    },
+    {
+      "applies_to_skus": [
+        "1214002"
+      ],
+      "blob_path": "data/blobs/sha256/2e/2ec0cf55b29026bbbe06b77350c5e02b83ffa6092f7e2a1f594b7f8baa280a96.step",
+      "id": "model-cf195ec6fc39aefec574",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "vallder-1214002-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2ec0cf55b29026bbbe06b77350c5e02b83ffa6092f7e2a1f594b7f8baa280a96",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/2e/2ec0cf55b29026bbbe06b77350c5e02b83ffa6092f7e2a1f594b7f8baa280a96.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/2e/2ec0cf55b29026bbbe06b77350c5e02b83ffa6092f7e2a1f594b7f8baa280a96.step"
+    },
+    {
+      "applies_to_skus": [
+        "1214003"
+      ],
+      "blob_path": "data/blobs/sha256/fd/fdcc004ccf019c8df6612b5abaa8990d7d7e3a6adc895c6fe44aa1a726383ffa.step",
+      "id": "model-e655f34ad98a412df44a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "vallder-1214003-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fdcc004ccf019c8df6612b5abaa8990d7d7e3a6adc895c6fe44aa1a726383ffa",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/fd/fdcc004ccf019c8df6612b5abaa8990d7d7e3a6adc895c6fe44aa1a726383ffa.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/fd/fdcc004ccf019c8df6612b5abaa8990d7d7e3a6adc895c6fe44aa1a726383ffa.step"
+    },
+    {
+      "applies_to_skus": [
+        "1214004"
+      ],
+      "blob_path": "data/blobs/sha256/7a/7ada28e19dbcadfa02e1eedffe635a2c8b6f51850a640e0e26226594aef20ba0.step",
+      "id": "model-8f57f674d52539feb4b4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "vallder-1214004-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7ada28e19dbcadfa02e1eedffe635a2c8b6f51850a640e0e26226594aef20ba0",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7a/7ada28e19dbcadfa02e1eedffe635a2c8b6f51850a640e0e26226594aef20ba0.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7a/7ada28e19dbcadfa02e1eedffe635a2c8b6f51850a640e0e26226594aef20ba0.step"
+    },
+    {
+      "applies_to_skus": [
+        "1214005"
+      ],
+      "blob_path": "data/blobs/sha256/a6/a6cb49701c005a3d0aa0bff75e4b78dc5cdd4d9c94385fcc0b325d654b03b29f.step",
+      "id": "model-5e547e117fa9f8a9aee9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "vallder-1214005-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a6cb49701c005a3d0aa0bff75e4b78dc5cdd4d9c94385fcc0b325d654b03b29f",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a6/a6cb49701c005a3d0aa0bff75e4b78dc5cdd4d9c94385fcc0b325d654b03b29f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a6/a6cb49701c005a3d0aa0bff75e4b78dc5cdd4d9c94385fcc0b325d654b03b29f.step"
+    },
+    {
+      "applies_to_skus": [
+        "1214007"
+      ],
+      "blob_path": "data/blobs/sha256/de/de371ebac94b42538d1ebddb67177b3e2fa466e5cc479ca47793751428e9a369.step",
+      "id": "model-99843d55c9860c788b0c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "vallder-1214007-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "de371ebac94b42538d1ebddb67177b3e2fa466e5cc479ca47793751428e9a369",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/de/de371ebac94b42538d1ebddb67177b3e2fa466e5cc479ca47793751428e9a369.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/de/de371ebac94b42538d1ebddb67177b3e2fa466e5cc479ca47793751428e9a369.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Vallder · T8 Tr8x8-P2 · lead screw. Check thread hand, seat, runout and bearing fit before substitution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nVallder · T8 Tr8x8-P2 · lead screw. Check thread hand, seat, runout and bearing fit before substitution.\n\nOriginal STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "vallder-lead-screw-t8-tr8x8-p2",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Vallder",
+  "measurements": [
+    {
+      "applies_to": "1214001",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214001",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214001",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214001",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214001",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214001",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214001",
+      "label": "Length",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214001",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214002",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214002",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214002",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214002",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214002",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214002",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214002",
+      "label": "Length",
+      "numeric_value": "300",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214002",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "300 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214003",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214003",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214003",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214003",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214003",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214003",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214003",
+      "label": "Length",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214003",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214004",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214004",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214004",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214004",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214004",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214004",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214004",
+      "label": "Length",
+      "numeric_value": "500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214004",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214005",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214005",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214005",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214005",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214005",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214005",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214005",
+      "label": "Length",
+      "numeric_value": "700",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214005",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "700 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214007",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214007",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214007",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214007",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214007",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214007",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "1214007",
+      "label": "Length",
+      "numeric_value": "800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 1214007",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "raw_value": "800 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Vallder · T8 Tr8x8-P2 · lead screw",
+  "offers": [
+    {
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "vallder",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+    }
+  ],
+  "part_numbers": [
+    "1214001",
+    "1214002",
+    "1214003",
+    "1214004",
+    "1214005",
+    "1214007"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 1214001",
+      "url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-1.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-dimension.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "1214001",
+    "1214002",
+    "1214003",
+    "1214004",
+    "1214005",
+    "1214007"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "rows": [
+        [
+          "1214001",
+          "Tr8x8(P2) stainless lead screw 250 mm"
+        ],
+        [
+          "1214002",
+          "Tr8x8(P2) stainless lead screw 300 mm"
+        ],
+        [
+          "1214003",
+          "Tr8x8(P2) stainless lead screw 400 mm"
+        ],
+        [
+          "1214004",
+          "Tr8x8(P2) stainless lead screw 500 mm"
+        ],
+        [
+          "1214005",
+          "Tr8x8(P2) stainless lead screw 700 mm"
+        ],
+        [
+          "1214007",
+          "Tr8x8(P2) stainless lead screw 800 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Pitch (mm)",
+        "Lead (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+      },
+      "rows": [
+        [
+          "1214001",
+          "8",
+          "2",
+          "8",
+          "250"
+        ],
+        [
+          "1214002",
+          "8",
+          "2",
+          "8",
+          "300"
+        ],
+        [
+          "1214003",
+          "8",
+          "2",
+          "8",
+          "400"
+        ],
+        [
+          "1214004",
+          "8",
+          "2",
+          "8",
+          "500"
+        ],
+        [
+          "1214005",
+          "8",
+          "2",
+          "8",
+          "700"
+        ],
+        [
+          "1214007",
+          "8",
+          "2",
+          "8",
+          "800"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+    "Diameter": "8 mm",
+    "End finish": "Full thread with end chamfers shown, no turned journals",
+    "Hand": "Unconfirmed",
+    "Interface family": "Tr8x8-P2",
+    "Lead": "8 mm",
+    "Material": "304 stainless steel",
+    "Order codes": "1214001, 1214002, 1214003, 1214004, 1214005, 1214007",
+    "Pack": "1 screw, nut separate",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "2 mm",
+    "Preview": "Original layout reference for 1214001. Confirm actual product appearance with the seller.",
+    "Price basis": "Excludes tax",
+    "Product series": "T8",
+    "Same lead nuts": "1214006, P8T8, MK3TPORCA, T8PN8, EP8T8, T8P8MM, HW1021GC, HW1079GC, HW1080GC",
+    "Seller series": "T8-2, four starts",
+    "Starts": "4",
+    "Supplier": "Vallder",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Tr8x8(P2)",
+    "Thread angle": "30°"
+  },
+  "supplier_id": "vallder",
+  "tags": [
+    "lead-screw",
+    "trapezoidal",
+    "t8"
+  ],
+  "variants": [
+    {
+      "currency": "EUR",
+      "image_url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-1.jpg",
+      "part_number": "1214001",
+      "price": "3.19",
+      "region": "eu",
+      "sku": "1214001",
+      "store_id": "vallder",
+      "title": "Tr8x8(P2) stainless lead screw 250 mm · 1214001",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "variant_id": "1214001"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-1.jpg",
+      "part_number": "1214002",
+      "price": "3.84",
+      "region": "eu",
+      "sku": "1214002",
+      "store_id": "vallder",
+      "title": "Tr8x8(P2) stainless lead screw 300 mm · 1214002",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "variant_id": "1214002"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-1.jpg",
+      "part_number": "1214003",
+      "price": "4.28",
+      "region": "eu",
+      "sku": "1214003",
+      "store_id": "vallder",
+      "title": "Tr8x8(P2) stainless lead screw 400 mm · 1214003",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "variant_id": "1214003"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-1.jpg",
+      "part_number": "1214004",
+      "price": "4.73",
+      "region": "eu",
+      "sku": "1214004",
+      "store_id": "vallder",
+      "title": "Tr8x8(P2) stainless lead screw 500 mm · 1214004",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "variant_id": "1214004"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-1.jpg",
+      "part_number": "1214005",
+      "price": "6.49",
+      "region": "eu",
+      "sku": "1214005",
+      "store_id": "vallder",
+      "title": "Tr8x8(P2) stainless lead screw 700 mm · 1214005",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "variant_id": "1214005"
+    },
+    {
+      "currency": "EUR",
+      "image_url": "https://vallder.com/wp-content/uploads/2024/05/Lead-Screw-Nut-T8-1.jpg",
+      "part_number": "1214007",
+      "price": "7.59",
+      "region": "eu",
+      "sku": "1214007",
+      "store_id": "vallder",
+      "title": "Tr8x8(P2) stainless lead screw 800 mm · 1214007",
+      "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/",
+      "variant_id": "1214007"
+    }
+  ]
+}

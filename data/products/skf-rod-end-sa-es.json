@@ -1,0 +1,2201 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "skf-rod-end-sa-es",
+      "product_id": "skf-rod-end-sa-es",
+      "region": "global",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SA 15 ES"
+      ],
+      "blob_path": "data/blobs/sha256/f9/f9c21227fe2008c2ab3e28d7d02a98643e1b6d2b1ff4137dd80247faae1b6dc2.png",
+      "id": "image-b460d779cd10aa65c881",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-rod-end-sa-es-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f9c21227fe2008c2ab3e28d7d02a98643e1b6d2b1ff4137dd80247faae1b6dc2",
+      "size": 40578,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/f9/f9c21227fe2008c2ab3e28d7d02a98643e1b6d2b1ff4137dd80247faae1b6dc2.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/f9/f9c21227fe2008c2ab3e28d7d02a98643e1b6d2b1ff4137dd80247faae1b6dc2.png"
+    },
+    {
+      "applies_to_skus": [
+        "SA 15 ES"
+      ],
+      "blob_path": "data/blobs/sha256/4d/4d3c9aaf55aa213d46d65387054a8645fcc3588c5bafc02e0134ec98cc6db77e.step",
+      "id": "model-7ed3005603ff735f5ba6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-15-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4d3c9aaf55aa213d46d65387054a8645fcc3588c5bafc02e0134ec98cc6db77e",
+      "size": 106884,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4d/4d3c9aaf55aa213d46d65387054a8645fcc3588c5bafc02e0134ec98cc6db77e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4d/4d3c9aaf55aa213d46d65387054a8645fcc3588c5bafc02e0134ec98cc6db77e.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 15 ES"
+      ],
+      "blob_path": "data/blobs/sha256/02/02787244528e973181f4dfe75443c8cc5474cef92e1adba2e846f74a1e9dac36.step",
+      "id": "model-98458f95c33b474f976c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-15-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "02787244528e973181f4dfe75443c8cc5474cef92e1adba2e846f74a1e9dac36",
+      "size": 106884,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/02/02787244528e973181f4dfe75443c8cc5474cef92e1adba2e846f74a1e9dac36.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/02/02787244528e973181f4dfe75443c8cc5474cef92e1adba2e846f74a1e9dac36.step"
+    },
+    {
+      "applies_to_skus": [
+        "SA 17 ES"
+      ],
+      "blob_path": "data/blobs/sha256/61/61c436c40235acadfc5f381dc8045a4667299a5f00e843f67a1ab89250a5a114.step",
+      "id": "model-8d17f5a4b08830c6b0e6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-17-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "61c436c40235acadfc5f381dc8045a4667299a5f00e843f67a1ab89250a5a114",
+      "size": 82236,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/61/61c436c40235acadfc5f381dc8045a4667299a5f00e843f67a1ab89250a5a114.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/61/61c436c40235acadfc5f381dc8045a4667299a5f00e843f67a1ab89250a5a114.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 17 ES"
+      ],
+      "blob_path": "data/blobs/sha256/7d/7db6414f4bcf6637fa02f9748959e18ed52ace1bbf85140d6b4c94e2288262bf.step",
+      "id": "model-f8e81b87e1553b81c3d9",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-17-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7db6414f4bcf6637fa02f9748959e18ed52ace1bbf85140d6b4c94e2288262bf",
+      "size": 82236,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7d/7db6414f4bcf6637fa02f9748959e18ed52ace1bbf85140d6b4c94e2288262bf.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7d/7db6414f4bcf6637fa02f9748959e18ed52ace1bbf85140d6b4c94e2288262bf.step"
+    },
+    {
+      "applies_to_skus": [
+        "SA 20 ES"
+      ],
+      "blob_path": "data/blobs/sha256/8f/8fefe8302d4aa613c93b18747fdd3bcde1bc3c54bab20b5e4255107b1c4d8691.step",
+      "id": "model-211e6c51ae86f8fce072",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-20-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8fefe8302d4aa613c93b18747fdd3bcde1bc3c54bab20b5e4255107b1c4d8691",
+      "size": 80510,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/8f/8fefe8302d4aa613c93b18747fdd3bcde1bc3c54bab20b5e4255107b1c4d8691.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/8f/8fefe8302d4aa613c93b18747fdd3bcde1bc3c54bab20b5e4255107b1c4d8691.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 20 ES"
+      ],
+      "blob_path": "data/blobs/sha256/7c/7c0aef80a2f6d51152b35f449cb7d1ae10f1f6723b9ebc2488976077e9f76ff1.step",
+      "id": "model-9ec2eb70085ef72f52b8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-20-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7c0aef80a2f6d51152b35f449cb7d1ae10f1f6723b9ebc2488976077e9f76ff1",
+      "size": 80510,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7c/7c0aef80a2f6d51152b35f449cb7d1ae10f1f6723b9ebc2488976077e9f76ff1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7c/7c0aef80a2f6d51152b35f449cb7d1ae10f1f6723b9ebc2488976077e9f76ff1.step"
+    },
+    {
+      "applies_to_skus": [
+        "SA 25 ES"
+      ],
+      "blob_path": "data/blobs/sha256/e5/e5a11dd35f5df6f9d0d48d9adea9c41392bfa6170f75ef28ea92f45872305740.step",
+      "id": "model-e53fc9e4349160b6cba8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-25-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e5a11dd35f5df6f9d0d48d9adea9c41392bfa6170f75ef28ea92f45872305740",
+      "size": 83190,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e5/e5a11dd35f5df6f9d0d48d9adea9c41392bfa6170f75ef28ea92f45872305740.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e5/e5a11dd35f5df6f9d0d48d9adea9c41392bfa6170f75ef28ea92f45872305740.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 25 ES"
+      ],
+      "blob_path": "data/blobs/sha256/3c/3cc8c5973cddaf57e7499019f9b779dac7d0b0e4b5e83231692b27cd9f216676.step",
+      "id": "model-15ed308d064c20f3354f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-25-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3cc8c5973cddaf57e7499019f9b779dac7d0b0e4b5e83231692b27cd9f216676",
+      "size": 83190,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/3c/3cc8c5973cddaf57e7499019f9b779dac7d0b0e4b5e83231692b27cd9f216676.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/3c/3cc8c5973cddaf57e7499019f9b779dac7d0b0e4b5e83231692b27cd9f216676.step"
+    },
+    {
+      "applies_to_skus": [
+        "SA 30 ES"
+      ],
+      "blob_path": "data/blobs/sha256/a7/a70f22fde5b98bd00a422d35dcaf562db90dc04dfdf2f7ac7e939ba916a27578.step",
+      "id": "model-23c26c75d68ba883f74a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sa-30-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a70f22fde5b98bd00a422d35dcaf562db90dc04dfdf2f7ac7e939ba916a27578",
+      "size": 84146,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a7/a70f22fde5b98bd00a422d35dcaf562db90dc04dfdf2f7ac7e939ba916a27578.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a7/a70f22fde5b98bd00a422d35dcaf562db90dc04dfdf2f7ac7e939ba916a27578.step"
+    },
+    {
+      "applies_to_skus": [
+        "SAL 30 ES"
+      ],
+      "blob_path": "data/blobs/sha256/4a/4a3442bedc5696e1495eab59d6b7cb06ac6a6635c1ec479488eb1a7e64d11b7b.step",
+      "id": "model-c44b82f6bab308f815cd",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sal-30-es-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4a3442bedc5696e1495eab59d6b7cb06ac6a6635c1ec479488eb1a7e64d11b7b",
+      "size": 84146,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/4a/4a3442bedc5696e1495eab59d6b7cb06ac6a6635c1ec479488eb1a7e64d11b7b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/4a/4a3442bedc5696e1495eab59d6b7cb06ac6a6635c1ec479488eb1a7e64d11b7b.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "rod end",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF · SA ES · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF · SA ES · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently.\n\nOriginal STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "skf-rod-end-sa-es",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Head diameter",
+      "numeric_value": "41",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "41 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Inner ring width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Head width",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Eye centre height",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Thread diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Thread length",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 15 ES",
+      "label": "Maximum length",
+      "numeric_value": "85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Head diameter",
+      "numeric_value": "41",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "41 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Inner ring width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Head width",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Eye centre height",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Thread diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Thread length",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 15 ES",
+      "label": "Maximum length",
+      "numeric_value": "85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 15 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Bore",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Head diameter",
+      "numeric_value": "47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Inner ring width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Head width",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Eye centre height",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Thread diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Thread length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 17 ES",
+      "label": "Maximum length",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Bore",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Head diameter",
+      "numeric_value": "47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Inner ring width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Head width",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Eye centre height",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Thread diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Thread length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 17 ES",
+      "label": "Maximum length",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 17 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Head diameter",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Inner ring width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Head width",
+      "numeric_value": "13.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "13.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Eye centre height",
+      "numeric_value": "78",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "78 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Thread diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Thread length",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 20 ES",
+      "label": "Maximum length",
+      "numeric_value": "107",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "107 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Head diameter",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Inner ring width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Head width",
+      "numeric_value": "13.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "13.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Eye centre height",
+      "numeric_value": "78",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "78 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Thread diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Thread length",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 20 ES",
+      "label": "Maximum length",
+      "numeric_value": "107",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 20 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "107 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Head diameter",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Inner ring width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Head width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Eye centre height",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Thread diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "35.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "35.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Thread length",
+      "numeric_value": "53",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "53 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 25 ES",
+      "label": "Maximum length",
+      "numeric_value": "128",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "128 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Head diameter",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Inner ring width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Head width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Eye centre height",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Thread diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "35.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "35.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Thread length",
+      "numeric_value": "53",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "53 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 25 ES",
+      "label": "Maximum length",
+      "numeric_value": "128",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 25 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "128 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Head diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Inner ring width",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Head width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Eye centre height",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Thread diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "40.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "40.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Thread length",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SA 30 ES",
+      "label": "Maximum length",
+      "numeric_value": "149",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SA 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "149 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Head diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Inner ring width",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Head width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Eye centre height",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Thread diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Sphere diameter",
+      "numeric_value": "40.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "40.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Thread length",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SAL 30 ES",
+      "label": "Maximum length",
+      "numeric_value": "149",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SAL 30 ES",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "raw_value": "149 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF · SA ES · rod end",
+  "offers": [],
+  "part_numbers": [
+    "SA 15 ES",
+    "SAL 15 ES",
+    "SA 17 ES",
+    "SAL 17 ES",
+    "SA 20 ES",
+    "SAL 20 ES",
+    "SA 25 ES",
+    "SAL 25 ES",
+    "SA 30 ES",
+    "SAL 30 ES"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+    },
+    {
+      "kind": "documentation",
+      "title": "Additional dimensions",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=181"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SA 15 ES",
+    "SAL 15 ES",
+    "SA 17 ES",
+    "SAL 17 ES",
+    "SA 20 ES",
+    "SAL 20 ES",
+    "SA 25 ES",
+    "SAL 25 ES",
+    "SA 30 ES",
+    "SAL 30 ES"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "SKF SA 15 ES rod end · 15 mm bore · male M14 × 2 RH"
+        ],
+        [
+          "SAL 15 ES",
+          "SKF SAL 15 ES rod end · 15 mm bore · male M14 × 2 LH"
+        ],
+        [
+          "SA 17 ES",
+          "SKF SA 17 ES rod end · 17 mm bore · male M16 × 2 RH"
+        ],
+        [
+          "SAL 17 ES",
+          "SKF SAL 17 ES rod end · 17 mm bore · male M16 × 2 LH"
+        ],
+        [
+          "SA 20 ES",
+          "SKF SA 20 ES rod end · 20 mm bore · male M20 × 1.5 RH"
+        ],
+        [
+          "SAL 20 ES",
+          "SKF SAL 20 ES rod end · 20 mm bore · male M20 × 1.5 LH"
+        ],
+        [
+          "SA 25 ES",
+          "SKF SA 25 ES rod end · 25 mm bore · male M24 × 2 RH"
+        ],
+        [
+          "SAL 25 ES",
+          "SKF SAL 25 ES rod end · 25 mm bore · male M24 × 2 LH"
+        ],
+        [
+          "SA 30 ES",
+          "SKF SA 30 ES rod end · 30 mm bore · male M30 × 2 RH"
+        ],
+        [
+          "SAL 30 ES",
+          "SKF SAL 30 ES rod end · 30 mm bore · male M30 × 2 LH"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Head diameter (mm)",
+        "Inner ring width (mm)",
+        "Head width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "15",
+          "41",
+          "12",
+          "10.5"
+        ],
+        [
+          "SAL 15 ES",
+          "15",
+          "41",
+          "12",
+          "10.5"
+        ],
+        [
+          "SA 17 ES",
+          "17",
+          "47",
+          "14",
+          "11.5"
+        ],
+        [
+          "SAL 17 ES",
+          "17",
+          "47",
+          "14",
+          "11.5"
+        ],
+        [
+          "SA 20 ES",
+          "20",
+          "54",
+          "16",
+          "13.5"
+        ],
+        [
+          "SAL 20 ES",
+          "20",
+          "54",
+          "16",
+          "13.5"
+        ],
+        [
+          "SA 25 ES",
+          "25",
+          "65",
+          "20",
+          "18"
+        ],
+        [
+          "SAL 25 ES",
+          "25",
+          "65",
+          "20",
+          "18"
+        ],
+        [
+          "SA 30 ES",
+          "30",
+          "75",
+          "22",
+          "20"
+        ],
+        [
+          "SAL 30 ES",
+          "30",
+          "75",
+          "22",
+          "20"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Eye centre height (mm)",
+        "Thread diameter (mm)",
+        "Thread pitch (mm)",
+        "Sphere diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "63",
+          "14",
+          "2",
+          "22"
+        ],
+        [
+          "SAL 15 ES",
+          "63",
+          "14",
+          "2",
+          "22"
+        ],
+        [
+          "SA 17 ES",
+          "69",
+          "16",
+          "2",
+          "25"
+        ],
+        [
+          "SAL 17 ES",
+          "69",
+          "16",
+          "2",
+          "25"
+        ],
+        [
+          "SA 20 ES",
+          "78",
+          "20",
+          "1.5",
+          "29"
+        ],
+        [
+          "SAL 20 ES",
+          "78",
+          "20",
+          "1.5",
+          "29"
+        ],
+        [
+          "SA 25 ES",
+          "94",
+          "24",
+          "2",
+          "35.5"
+        ],
+        [
+          "SAL 25 ES",
+          "94",
+          "24",
+          "2",
+          "35.5"
+        ],
+        [
+          "SA 30 ES",
+          "110",
+          "30",
+          "2",
+          "40.7"
+        ],
+        [
+          "SAL 30 ES",
+          "110",
+          "30",
+          "2",
+          "40.7"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Thread length (mm)",
+        "Maximum length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "34",
+          "85"
+        ],
+        [
+          "SAL 15 ES",
+          "34",
+          "85"
+        ],
+        [
+          "SA 17 ES",
+          "36",
+          "94"
+        ],
+        [
+          "SAL 17 ES",
+          "36",
+          "94"
+        ],
+        [
+          "SA 20 ES",
+          "43",
+          "107"
+        ],
+        [
+          "SAL 20 ES",
+          "43",
+          "107"
+        ],
+        [
+          "SA 25 ES",
+          "53",
+          "128"
+        ],
+        [
+          "SAL 25 ES",
+          "53",
+          "128"
+        ],
+        [
+          "SA 30 ES",
+          "65",
+          "149"
+        ],
+        [
+          "SAL 30 ES",
+          "65",
+          "149"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Thread hand",
+        "Thread",
+        "Pitch basis"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "RH",
+          "M14 × 2 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SAL 15 ES",
+          "LH",
+          "M14 × 2 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SA 17 ES",
+          "RH",
+          "M16 × 2 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SAL 17 ES",
+          "LH",
+          "M16 × 2 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SA 20 ES",
+          "RH",
+          "M20 × 1.5 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SAL 20 ES",
+          "LH",
+          "M20 × 1.5 LH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SA 25 ES",
+          "RH",
+          "M24 × 2 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SAL 25 ES",
+          "LH",
+          "M24 × 2 LH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SA 30 ES",
+          "RH",
+          "M30 × 2 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SAL 30 ES",
+          "LH",
+          "M30 × 2 LH",
+          "SKF explicit pitch"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Tilt angle",
+        "Dynamic C",
+        "Static C0"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "8°",
+          "17 kN",
+          "28 kN"
+        ],
+        [
+          "SAL 15 ES",
+          "8°",
+          "17 kN",
+          "28 kN"
+        ],
+        [
+          "SA 17 ES",
+          "10°",
+          "21.2 kN",
+          "31 kN"
+        ],
+        [
+          "SAL 17 ES",
+          "10°",
+          "21.2 kN",
+          "31 kN"
+        ],
+        [
+          "SA 20 ES",
+          "9°",
+          "30 kN",
+          "42.5 kN"
+        ],
+        [
+          "SAL 20 ES",
+          "9°",
+          "30 kN",
+          "42.5 kN"
+        ],
+        [
+          "SA 25 ES",
+          "7°",
+          "48 kN",
+          "78 kN"
+        ],
+        [
+          "SAL 25 ES",
+          "7°",
+          "48 kN",
+          "78 kN"
+        ],
+        [
+          "SA 30 ES",
+          "6°",
+          "62 kN",
+          "81.5 kN"
+        ],
+        [
+          "SAL 30 ES",
+          "6°",
+          "62 kN",
+          "81.5 kN"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Mass",
+        "Pitch table",
+        "Interface family"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "0.13 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SA-15-ES"
+        ],
+        [
+          "SAL 15 ES",
+          "0.13 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SA-15-ES"
+        ],
+        [
+          "SA 17 ES",
+          "0.19 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SA-17-ES"
+        ],
+        [
+          "SAL 17 ES",
+          "0.19 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SA-17-ES"
+        ],
+        [
+          "SA 20 ES",
+          "0.32 kg",
+          "—",
+          "SA-20-ES"
+        ],
+        [
+          "SAL 20 ES",
+          "0.32 kg",
+          "—",
+          "SA-20-ES"
+        ],
+        [
+          "SA 25 ES",
+          "0.53 kg",
+          "—",
+          "SA-25-ES"
+        ],
+        [
+          "SAL 25 ES",
+          "0.53 kg",
+          "—",
+          "SA-25-ES"
+        ],
+        [
+          "SA 30 ES",
+          "0.90 kg",
+          "—",
+          "SA-30-ES"
+        ],
+        [
+          "SAL 30 ES",
+          "0.90 kg",
+          "—",
+          "SA-30-ES"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Opposite thread hand"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180"
+      },
+      "rows": [
+        [
+          "SA 15 ES",
+          "SAL 15 ES"
+        ],
+        [
+          "SAL 15 ES",
+          "SA 15 ES"
+        ],
+        [
+          "SA 17 ES",
+          "SAL 17 ES"
+        ],
+        [
+          "SAL 17 ES",
+          "SA 17 ES"
+        ],
+        [
+          "SA 20 ES",
+          "SAL 20 ES"
+        ],
+        [
+          "SAL 20 ES",
+          "SA 20 ES"
+        ],
+        [
+          "SA 25 ES",
+          "SAL 25 ES"
+        ],
+        [
+          "SAL 25 ES",
+          "SA 25 ES"
+        ],
+        [
+          "SA 30 ES",
+          "SAL 30 ES"
+        ],
+        [
+          "SAL 30 ES",
+          "SA 30 ES"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+    "Contact": "steel/steel",
+    "Limits": "Head diameter and head width are maxima. Thread length is minimum.",
+    "Order codes": "SA 15 ES, SAL 15 ES, SA 17 ES, SAL 17 ES, SA 20 ES, SAL 20 ES, SA 25 ES, SAL 25 ES, SA 30 ES, SAL 30 ES",
+    "Pack": "One assembly for selection. Verify sales quantity.",
+    "Preview": "Original layout reference for SA 15 ES. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "SA ES",
+    "Supplier": "SKF",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread fit": "6g",
+    "Thread type": "Male"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "rod-end",
+    "tie-rod",
+    "spherical-bearing",
+    "linkage"
+  ],
+  "variants": [
+    {
+      "part_number": "SA 15 ES",
+      "region": "global",
+      "sku": "SA 15 ES",
+      "store_id": "skf",
+      "title": "SKF SA 15 ES rod end · 15 mm bore · male M14 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 15 ES"
+    },
+    {
+      "part_number": "SAL 15 ES",
+      "region": "global",
+      "sku": "SAL 15 ES",
+      "store_id": "skf",
+      "title": "SKF SAL 15 ES rod end · 15 mm bore · male M14 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 15 ES"
+    },
+    {
+      "part_number": "SA 17 ES",
+      "region": "global",
+      "sku": "SA 17 ES",
+      "store_id": "skf",
+      "title": "SKF SA 17 ES rod end · 17 mm bore · male M16 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 17 ES"
+    },
+    {
+      "part_number": "SAL 17 ES",
+      "region": "global",
+      "sku": "SAL 17 ES",
+      "store_id": "skf",
+      "title": "SKF SAL 17 ES rod end · 17 mm bore · male M16 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 17 ES"
+    },
+    {
+      "part_number": "SA 20 ES",
+      "region": "global",
+      "sku": "SA 20 ES",
+      "store_id": "skf",
+      "title": "SKF SA 20 ES rod end · 20 mm bore · male M20 × 1.5 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 20 ES"
+    },
+    {
+      "part_number": "SAL 20 ES",
+      "region": "global",
+      "sku": "SAL 20 ES",
+      "store_id": "skf",
+      "title": "SKF SAL 20 ES rod end · 20 mm bore · male M20 × 1.5 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 20 ES"
+    },
+    {
+      "part_number": "SA 25 ES",
+      "region": "global",
+      "sku": "SA 25 ES",
+      "store_id": "skf",
+      "title": "SKF SA 25 ES rod end · 25 mm bore · male M24 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 25 ES"
+    },
+    {
+      "part_number": "SAL 25 ES",
+      "region": "global",
+      "sku": "SAL 25 ES",
+      "store_id": "skf",
+      "title": "SKF SAL 25 ES rod end · 25 mm bore · male M24 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 25 ES"
+    },
+    {
+      "part_number": "SA 30 ES",
+      "region": "global",
+      "sku": "SA 30 ES",
+      "store_id": "skf",
+      "title": "SKF SA 30 ES rod end · 30 mm bore · male M30 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SA 30 ES"
+    },
+    {
+      "part_number": "SAL 30 ES",
+      "region": "global",
+      "sku": "SAL 30 ES",
+      "store_id": "skf",
+      "title": "SKF SAL 30 ES rod end · 30 mm bore · male M30 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=180",
+      "variant_id": "SAL 30 ES"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633",
+      "product_id": "v-slot-poland-lead-screw-hw1663sc",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "HW1663SC"
+      ],
+      "blob_path": "data/blobs/sha256/bb/bb6ce8d08d78ba4d916cc5bab5fb49ca4f2653e073e8741c2b4cdeacaef279c0.png",
+      "id": "image-762ff9a9644c5029fb7c",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-lead-screw-hw1663sc-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "bb6ce8d08d78ba4d916cc5bab5fb49ca4f2653e073e8741c2b4cdeacaef279c0",
+      "size": 30054,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/bb/bb6ce8d08d78ba4d916cc5bab5fb49ca4f2653e073e8741c2b4cdeacaef279c0.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/bb/bb6ce8d08d78ba4d916cc5bab5fb49ca4f2653e073e8741c2b4cdeacaef279c0.png"
+    },
+    {
+      "applies_to_skus": [
+        "HW1663SC"
+      ],
+      "blob_path": "data/blobs/sha256/24/2478437fc327002ab8d47b634ded565bcaecb97b7c6ea1f2713fce3b11655c0a.step",
+      "id": "model-19663af87d72f64dc937",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-hw1663sc-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2478437fc327002ab8d47b634ded565bcaecb97b7c6ea1f2713fce3b11655c0a",
+      "size": 5678,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/24/2478437fc327002ab8d47b634ded565bcaecb97b7c6ea1f2713fce3b11655c0a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/24/2478437fc327002ab8d47b634ded565bcaecb97b7c6ea1f2713fce3b11655c0a.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tr8x8(P2) stainless lead screw 1540 mm. Verify thread hand, fit and end geometry before ordering. No turned ends assumed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nTr8x8(P2) stainless lead screw 1540 mm. Verify thread hand, fit and end geometry before ordering. No turned ends assumed.\n\nOriginal STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "v-slot-poland-lead-screw-hw1663sc",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "V-SLOT",
+  "measurements": [
+    {
+      "applies_to": "HW1663SC",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1663SC",
+        "source_url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1663SC",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1663SC",
+        "source_url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1663SC",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1663SC",
+        "source_url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1663SC",
+      "label": "Length",
+      "numeric_value": "1540",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1663SC",
+        "source_url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+      },
+      "raw_value": "1540 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "V-SLOT · Tr8x8(P2) stainless lead screw 1540 mm · HW1663SC",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "59.33",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+    }
+  ],
+  "part_numbers": [
+    "HW1663SC"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · HW1663SC",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_5114_500_500/ACME-8mm-Lead-Screw%2C-1540mm.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HW1663SC"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Pitch (mm)",
+        "Lead (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633"
+      },
+      "rows": [
+        [
+          "HW1663SC",
+          "8",
+          "2",
+          "8",
+          "1540"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+    "Diameter": "8 mm",
+    "EAN": "5905090638599",
+    "End finish": "Unspecified. No journals assumed.",
+    "Hand": "Unconfirmed",
+    "Interface family": "Tr8x8-P2",
+    "Lead": "8 mm",
+    "Length": "1540 mm",
+    "Material": "Stainless steel",
+    "Order codes": "HW1663SC",
+    "Pack": "1 screw",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "2 mm",
+    "Preview": "Original layout reference for HW1663SC. Confirm actual product appearance with the seller.",
+    "Price basis": "Includes 23% tax, excludes shipping",
+    "Product series": "T8",
+    "Same lead nuts": "1214006, P8T8, MK3TPORCA, T8PN8, EP8T8, T8P8MM, HW1021GC, HW1079GC, HW1080GC",
+    "Starts": "4",
+    "Supplier": "V-SLOT Poland",
+    "Thread": "Tr8x8(P2)"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "lead-screw",
+    "trapezoidal",
+    "t8"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_5114_500_500/ACME-8mm-Lead-Screw%2C-1540mm.jpg",
+      "part_number": "HW1663SC",
+      "price": "59.33",
+      "region": "eu",
+      "sku": "HW1663SC",
+      "store_id": "v-slot-poland",
+      "title": "Tr8x8(P2) stainless lead screw 1540 mm · HW1663SC",
+      "url": "https://vslot-poland.com/en_US/p/ACME-8mm-Lead-Screw%2C-1540mm/1633",
+      "variant_id": "HW1663SC"
+    }
+  ]
+}
