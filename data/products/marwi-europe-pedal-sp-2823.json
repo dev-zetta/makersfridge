@@ -1,0 +1,227 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.marwi-eu.com/2823.php",
+      "product_id": "marwi-europe-pedal-sp-2823",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-2823"
+      ],
+      "blob_path": "data/blobs/sha256/fd/fd032b5c63f7c82d71879741888f40cab3bc9217e0df177674e956675898e45c.png",
+      "id": "image-750a65ddbde45e4baa58",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-sp-2823-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "fd032b5c63f7c82d71879741888f40cab3bc9217e0df177674e956675898e45c",
+      "size": 24069,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/fd/fd032b5c63f7c82d71879741888f40cab3bc9217e0df177674e956675898e45c.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/fd/fd032b5c63f7c82d71879741888f40cab3bc9217e0df177674e956675898e45c.png"
+    },
+    {
+      "applies_to_skus": [
+        "SP-2823"
+      ],
+      "blob_path": "data/blobs/sha256/17/178d9049b8f66a14b91a4a4ac59167c3fd6510dbeae9bba896818b1928830c74.step",
+      "id": "model-6f8039d639d2e4cd445f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "marwi-europe-sp-2823-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "178d9049b8f66a14b91a4a4ac59167c3fd6510dbeae9bba896818b1928830c74",
+      "size": 15555,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/17/178d9049b8f66a14b91a4a4ac59167c3fd6510dbeae9bba896818b1928830c74.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/17/178d9049b8f66a14b91a4a4ac59167c3fd6510dbeae9bba896818b1928830c74.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/2823.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/2823.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Non-slip alloy pedals · 103 × 77.5 × 26 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Non-slip alloy pedals · 103 × 77.5 × 26 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty.\n\nOriginal STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-sp-2823",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-2823",
+      "label": "Length",
+      "numeric_value": "103",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2823",
+        "source_url": "https://www.marwi-eu.com/2823.php"
+      },
+      "raw_value": "103 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2823",
+      "label": "Width",
+      "numeric_value": "77.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2823",
+        "source_url": "https://www.marwi-eu.com/2823.php"
+      },
+      "raw_value": "77.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2823",
+      "label": "Height",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2823",
+        "source_url": "https://www.marwi-eu.com/2823.php"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION · Non-slip alloy pedals · 103 × 77.5 × 26 mm · 9/16\" × 20 TPI · SP-2823",
+  "offers": [],
+  "part_numbers": [
+    "SP-2823"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/2823.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2823",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2823-title.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-2823"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/2823.php"
+      },
+      "rows": [
+        [
+          "SP-2823",
+          "103",
+          "77.5",
+          "26"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "CrMo steel",
+    "Bearing": "Ball and cone",
+    "CAD": "One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+    "Height": "26 mm",
+    "Length": "103 mm",
+    "Length basis": "Maximum lateral projection beyond the crank when mounted",
+    "Order codes": "SP-2823",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Pair mass": "270 g",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-2823. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Non-slip alloy threaded",
+    "Range": "Non-slip alloy",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "9/16\" × 20 TPI",
+    "Width": "77.5 mm"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2823-title.jpg",
+      "part_number": "SP-2823",
+      "region": "global",
+      "sku": "SP-2823",
+      "store_id": "marwi-europe",
+      "title": "Non-slip alloy pedals · 103 × 77.5 × 26 mm · 9/16\" × 20 TPI · SP-2823",
+      "url": "https://www.marwi-eu.com/2823.php",
+      "variant_id": "SP-2823"
+    }
+  ]
+}

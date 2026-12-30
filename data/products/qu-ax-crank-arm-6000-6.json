@@ -1,0 +1,190 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks",
+      "product_id": "qu-ax-crank-arm-6000-6",
+      "region": "eu",
+      "store_id": "qu-ax",
+      "supplier_id": "qu-ax"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "6000-6"
+      ],
+      "blob_path": "data/blobs/sha256/ab/ab36243963b93ae9b90b999b9b2905fdfcf0d0a079412ffb63f34371e386e1aa.png",
+      "id": "image-aa661690206e994ff1ac",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "qu-ax-crank-arm-6000-6-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "ab36243963b93ae9b90b999b9b2905fdfcf0d0a079412ffb63f34371e386e1aa",
+      "size": 31024,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/ab/ab36243963b93ae9b90b999b9b2905fdfcf0d0a079412ffb63f34371e386e1aa.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/ab/ab36243963b93ae9b90b999b9b2905fdfcf0d0a079412ffb63f34371e386e1aa.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "crank arm",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Steel square taper cranks · 152 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Steel square taper cranks · 152 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "qu-ax-crank-arm-6000-6",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "QU-AX",
+  "measurements": [
+    {
+      "applies_to": "6000-6",
+      "label": "Crank length",
+      "numeric_value": "152",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 6000-6",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks"
+      },
+      "raw_value": "152 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "QU-AX · Steel square taper cranks · 152 mm · 6000-6",
+  "offers": [
+    {
+      "available": false,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "19.90",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "qu-ax",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks"
+    }
+  ],
+  "part_numbers": [
+    "6000-6"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 6000-6",
+      "url": "https://qu-ax.de/catalog/media/image/product/1858/lg/qu-ax-vierkant-kurbeln.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference for interfaces",
+      "url": "https://qu-ax.de/wp-content/uploads/instructions/cranks-kurbeln-assembly-bedienungsanleitung.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "6000-6"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Crank length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks"
+      },
+      "rows": [
+        [
+          "6000-6",
+          "152"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle interface": "Square taper",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Crank length": "152 mm",
+    "GTIN": "4260025094293",
+    "Order codes": "6000-6",
+    "Pack basis": "One pair of unicycle cranks. Match left and right pedal threads.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 6000-6. Confirm actual product appearance with the seller.",
+    "Product series": "Steel square taper",
+    "Quote basis": "Pair, VAT included, shipping extra. Confirm destination and despatch.",
+    "Supplier": "QU-AX"
+  },
+  "supplier_id": "qu-ax",
+  "tags": [
+    "crank-arm",
+    "crank",
+    "unicycle",
+    "pedal-crank"
+  ],
+  "variants": [
+    {
+      "available": false,
+      "currency": "EUR",
+      "image_url": "https://qu-ax.de/catalog/media/image/product/1858/lg/qu-ax-vierkant-kurbeln.jpg",
+      "part_number": "6000-6",
+      "price": "19.90",
+      "region": "eu",
+      "sku": "6000-6",
+      "store_id": "qu-ax",
+      "title": "Steel square taper cranks · 152 mm · 6000-6",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks",
+      "variant_id": "6000-6"
+    }
+  ]
+}

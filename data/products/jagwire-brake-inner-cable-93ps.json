@@ -1,0 +1,200 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80",
+      "product_id": "jagwire-brake-inner-cable-93ps",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "93PS2000"
+      ],
+      "blob_path": "data/blobs/sha256/cc/cc53f4608dff2787c32e02a2a83b31a32aae83b3f051ad53132059f3b90ef6e7.png",
+      "id": "image-0a90bd089591d3eabe4c",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-inner-cable-93ps-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "cc53f4608dff2787c32e02a2a83b31a32aae83b3f051ad53132059f3b90ef6e7",
+      "size": 25365,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/cc/cc53f4608dff2787c32e02a2a83b31a32aae83b3f051ad53132059f3b90ef6e7.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/cc/cc53f4608dff2787c32e02a2a83b31a32aae83b3f051ad53132059f3b90ef6e7.png"
+    },
+    {
+      "applies_to_skus": [
+        "93PS2000"
+      ],
+      "blob_path": "data/blobs/sha256/be/be920e27c387e2de71ec4f099b4a5bc5510ce08c8c268e5e665fd420588639dd.step",
+      "id": "model-e4cfeb52cfb9e55e964c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "jagwire-93ps2000-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "be920e27c387e2de71ec4f099b4a5bc5510ce08c8c268e5e665fd420588639dd",
+      "size": 5686,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/be/be920e27c387e2de71ec4f099b4a5bc5510ce08c8c268e5e665fd420588639dd.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/be/be920e27c387e2de71ec4f099b4a5bc5510ce08c8c268e5e665fd420588639dd.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake inner cable",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Pro polished stainless brake inner · Campagnolo road · 1.5 × 2000 mm. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Pro polished stainless brake inner · Campagnolo road · 1.5 × 2000 mm. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.\n\nOriginal STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-inner-cable-93ps",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "93PS2000",
+      "label": "Cable diameter",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 93PS2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "93PS2000",
+      "label": "Cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 93PS2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Pro polished stainless brake inner · Campagnolo road · 1.5 × 2000 mm · 93PS2000",
+  "offers": [],
+  "part_numbers": [
+    "93PS2000"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "93PS2000"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Cable diameter (mm)",
+        "Cable length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "rows": [
+        [
+          "93PS2000",
+          "1.5",
+          "2000"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+    "Cable diameter": "1.5 mm",
+    "Cable family": "Campagnolo road",
+    "Cable length": "2000 mm",
+    "Grade": "Pro polished stainless",
+    "Order codes": "93PS2000",
+    "Preview": "Original layout reference for 93PS2000. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "93PS",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-inner-cable",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "93PS2000",
+      "region": "global",
+      "sku": "93PS2000",
+      "store_id": "jagwire",
+      "title": "Pro polished stainless brake inner · Campagnolo road · 1.5 × 2000 mm · 93PS2000",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80",
+      "variant_id": "93PS2000"
+    }
+  ]
+}

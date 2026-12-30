@@ -1,0 +1,491 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-keyed-wheel-gvun-200",
+      "product_id": "blickle-keyed-wheel-gvun-200",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GVUN 200/30H7"
+      ],
+      "blob_path": "data/blobs/sha256/b9/b967c609a74719f7524f5c47f4cd1fc1261f1c0a6f72565c6ff9e118a434a500.png",
+      "id": "image-30976247ec0a77196ff8",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-keyed-wheel-gvun-200-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "b967c609a74719f7524f5c47f4cd1fc1261f1c0a6f72565c6ff9e118a434a500",
+      "size": 36519,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/b9/b967c609a74719f7524f5c47f4cd1fc1261f1c0a6f72565c6ff9e118a434a500.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/b9/b967c609a74719f7524f5c47f4cd1fc1261f1c0a6f72565c6ff9e118a434a500.png"
+    },
+    {
+      "applies_to_skus": [
+        "GVUN 200/30H7"
+      ],
+      "blob_path": "data/blobs/sha256/fe/feaaf66afc810797ed0a1275ca01c51c51eca203bbdf700853e120726cb720f1.step",
+      "id": "model-d0b729153c55612d667d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gvun-200-30h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "feaaf66afc810797ed0a1275ca01c51c51eca203bbdf700853e120726cb720f1",
+      "size": 28509,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/fe/feaaf66afc810797ed0a1275ca01c51c51eca203bbdf700853e120726cb720f1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/fe/feaaf66afc810797ed0a1275ca01c51c51eca203bbdf700853e120726cb720f1.step"
+    },
+    {
+      "applies_to_skus": [
+        "GVUN 202/35H7"
+      ],
+      "blob_path": "data/blobs/sha256/cd/cded532a7fb9efbbb9ab278d2035798aeb76f55c0d0dadcae72443ca7721eec3.step",
+      "id": "model-b231fd76015e1b5ccd1b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gvun-202-35h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "cded532a7fb9efbbb9ab278d2035798aeb76f55c0d0dadcae72443ca7721eec3",
+      "size": 26698,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/cd/cded532a7fb9efbbb9ab278d2035798aeb76f55c0d0dadcae72443ca7721eec3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/cd/cded532a7fb9efbbb9ab278d2035798aeb76f55c0d0dadcae72443ca7721eec3.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "keyed wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gvun-200-30h7-937390"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gvun-200-30h7-937390"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle GVUN · keyed wheels · Ø200 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle GVUN · keyed wheels · Ø200 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-keyed-wheel-gvun-200",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "GVUN 200/30H7",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 200/30H7",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 200/30H7",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 200/30H7",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 200/30H7",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 200/30H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "33.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "33.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 202/35H7",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 202/35H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 202/35H7",
+      "label": "Tread width",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 202/35H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 202/35H7",
+      "label": "Bore",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 202/35H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 202/35H7",
+      "label": "Hub length",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 202/35H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 202/35H7",
+      "label": "Keyway width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 202/35H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 202/35H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "38.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 202/35H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "38.3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle GVUN · keyed wheels · Ø200 mm",
+  "offers": [],
+  "part_numbers": [
+    "GVUN 200/30H7",
+    "GVUN 202/35H7"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GVUN 200/30H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/products/9/93/937/937390/gvun20030h7937390jpg?sc_content=ugc&mh=484&mw=460&hash=3B4D2A3E2D82337E70651563B7124F66"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GVUN 202/35H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE"
+    },
+    {
+      "kind": "documentation",
+      "title": "Dimension convention",
+      "url": "https://www.elesa-ganter.si/siteassets/technical/DIN6885_Keyways_SL.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GVUN 200/30H7",
+    "GVUN 202/35H7"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GVUN 200/30H7",
+          "Keyed PU drive wheel · 200x50 mm · Ø30 mm bore"
+        ],
+        [
+          "GVUN 202/35H7",
+          "Keyed PU drive wheel · 200x80 mm · Ø35 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GVUN 200/30H7",
+          "200",
+          "50",
+          "30",
+          "60"
+        ],
+        [
+          "GVUN 202/35H7",
+          "200",
+          "80",
+          "35",
+          "80"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Keyway width (mm)",
+        "Opposite bore wall to keyway roof (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GVUN 200/30H7",
+          "8",
+          "33.3"
+        ],
+        [
+          "GVUN 202/35H7",
+          "10",
+          "38.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Image scope",
+        "Unit mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GVUN 200/30H7",
+          "937390",
+          "Product page",
+          "4 kg"
+        ],
+        [
+          "GVUN 202/35H7",
+          "937391",
+          "Series illustration only",
+          "—"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Load capacity at 4 km/h",
+        "Load capacity at 10 km/h",
+        "Load capacity at 16 km/h"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GVUN 200/30H7",
+          "900 kg",
+          "630 kg",
+          "360 kg"
+        ],
+        [
+          "GVUN 202/35H7",
+          "1,400 kg",
+          "980 kg",
+          "560 kg"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore fit": "H7 from designation",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+    "Hub height H": "Full dimension including bore, H = d + t2. Confirm key engagement and tolerances on drawing.",
+    "Keyway": "DIN 6885, JS9 width",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "GVUN 200/30H7, GVUN 202/35H7",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for GVUN 200/30H7. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GVUN",
+    "Size search": "200x50, 200x80",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Vulkollan PU",
+    "Wheel centre": "Cast iron",
+    "Wheel diameter": "200 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "keyed-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/products/9/93/937/937390/gvun20030h7937390jpg?sc_content=ugc&mh=484&mw=460&hash=3B4D2A3E2D82337E70651563B7124F66",
+      "part_number": "GVUN 200/30H7",
+      "region": "global",
+      "sku": "GVUN 200/30H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 200x50 mm · Ø30 mm bore · GVUN 200/30H7",
+      "url": "https://www.blickle.com/product/gvun-200-30h7-937390",
+      "variant_id": "GVUN 200/30H7"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GVUN 202/35H7",
+      "region": "global",
+      "sku": "GVUN 202/35H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 200x80 mm · Ø35 mm bore · GVUN 202/35H7",
+      "url": "https://www.blickle.com/product/gvun-202-35h7-937391",
+      "variant_id": "GVUN 202/35H7"
+    }
+  ]
+}

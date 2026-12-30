@@ -1,0 +1,257 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager",
+      "product_id": "dks-pneumatic-wheel-861101",
+      "region": "eu",
+      "store_id": "dks",
+      "supplier_id": "dks"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "861101"
+      ],
+      "blob_path": "data/blobs/sha256/82/8280da094a101be85a6e84a0680bff3d373e69eb8b5ce50f5d7738c0a12a577d.png",
+      "id": "image-0c0105103f5e321904b9",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "dks-pneumatic-wheel-861101-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "8280da094a101be85a6e84a0680bff3d373e69eb8b5ce50f5d7738c0a12a577d",
+      "size": 30648,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/82/8280da094a101be85a6e84a0680bff3d373e69eb8b5ce50f5d7738c0a12a577d.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/82/8280da094a101be85a6e84a0680bff3d373e69eb8b5ce50f5d7738c0a12a577d.png"
+    },
+    {
+      "applies_to_skus": [
+        "861101"
+      ],
+      "blob_path": "data/blobs/sha256/17/17c5059843056c20d52798a0e8bc25439ce124262f5f17eb1abd90318e02c7b1.step",
+      "id": "model-3751203f9133a7ca660b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "dks-861101-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "17c5059843056c20d52798a0e8bc25439ce124262f5f17eb1abd90318e02c7b1",
+      "size": 15274,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/17/17c5059843056c20d52798a0e8bc25439ce124262f5f17eb1abd90318e02c7b1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/17/17c5059843056c20d52798a0e8bc25439ce124262f5f17eb1abd90318e02c7b1.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pneumatic wheel · 200x50 mm · Ø12 mm bore. Confirm end retention, inner spacer, bearing shoulders and lateral loading. The supplier capacity has no confirmed kart duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nPneumatic wheel · 200x50 mm · Ø12 mm bore. Confirm end retention, inner spacer, bearing shoulders and lateral loading. The supplier capacity has no confirmed kart duty.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "dks-pneumatic-wheel-861101",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "DKS",
+  "measurements": [
+    {
+      "applies_to": "861101",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 861101",
+        "source_url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "861101",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 861101",
+        "source_url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "861101",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 861101",
+        "source_url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "861101",
+      "label": "Hub length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 861101",
+        "source_url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "DKS · Pneumatic wheel · 200x50 mm · Ø12 mm bore · 861101",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "27.90",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "dks",
+      "url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+    }
+  ],
+  "part_numbers": [
+    "861101"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "861101"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager"
+      },
+      "rows": [
+        [
+          "861101",
+          "200",
+          "50",
+          "12",
+          "50"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bearing type": "Ball bearing",
+    "Bore": "12 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "EAN": "0762743861101",
+    "Hub length": "50 mm",
+    "Listed capacity": "75 kg",
+    "Maximum inflation": "2 bar",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "861101",
+    "Photo caveat": "The listing shares an image named for another bore. Rely on SKU 861101 and confirm fit.",
+    "Preview": "Original layout reference for 861101. Confirm actual product appearance with the seller.",
+    "Price basis": "Including German VAT, freight extra",
+    "Product series": "8x2",
+    "Rim": "Powder-coated steel sheet",
+    "Shipping": "German addresses only at review",
+    "Size search": "200x50",
+    "Supplier": "DKS",
+    "Tread width": "50 mm",
+    "Tyre": "Grooved black rubber, 2 PR",
+    "Wheel diameter": "200 mm"
+  },
+  "supplier_id": "dks",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "part_number": "861101",
+      "price": "27.90",
+      "region": "eu",
+      "sku": "861101",
+      "store_id": "dks",
+      "title": "Pneumatic wheel · 200x50 mm · Ø12 mm bore · 861101",
+      "url": "https://dks-reifen.de/Luftrad-8x2-200x50-2PR-Rille-Nabe-12x50-mm-Kugellager",
+      "variant_id": "861101"
+    }
+  ]
+}

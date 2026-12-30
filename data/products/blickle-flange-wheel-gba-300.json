@@ -1,0 +1,289 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.blickle.com/product/gba-302-5-754336",
+      "product_id": "blickle-flange-wheel-gba-300",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GBA 302/5"
+      ],
+      "blob_path": "data/blobs/sha256/1f/1fc016e5e8d5650490366528c7e7e7bcb00ae64bb419f5d27c4ccc5a8af1be19.png",
+      "id": "image-8b1dec0680d9f3d9bff2",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-flange-wheel-gba-300-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "1fc016e5e8d5650490366528c7e7e7bcb00ae64bb419f5d27c4ccc5a8af1be19",
+      "size": 39481,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/1f/1fc016e5e8d5650490366528c7e7e7bcb00ae64bb419f5d27c4ccc5a8af1be19.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/1f/1fc016e5e8d5650490366528c7e7e7bcb00ae64bb419f5d27c4ccc5a8af1be19.png"
+    },
+    {
+      "applies_to_skus": [
+        "GBA 302/5"
+      ],
+      "blob_path": "data/blobs/sha256/ed/ed918e3761073adbc5556eb8d4f613b0b170c154d09e95934a50b6090563d079.step",
+      "id": "model-d05189d25059671582ed",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gba-302-5-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ed918e3761073adbc5556eb8d4f613b0b170c154d09e95934a50b6090563d079",
+      "size": 28316,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/ed/ed918e3761073adbc5556eb8d4f613b0b170c154d09e95934a50b6090563d079.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/ed/ed918e3761073adbc5556eb8d4f613b0b170c154d09e95934a50b6090563d079.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "flange wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gba-302-5-754336"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gba-302-5-754336"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bolt-on PU wheel · 300x90 mm. Check centring, offset, fastener seats, hub clearance and torque reaction on the drawing. Wheel width is the tread width. Confirm overall width separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Bolt pattern layout. Wheel OD and tread width bound a solid disc. Assumes through holes equally spaced at the stated PCD with one on +X. Offset, flange depth, hole form and true profile unknown."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBolt-on PU wheel · 300x90 mm. Check centring, offset, fastener seats, hub clearance and torque reaction on the drawing. Wheel width is the tread width. Confirm overall width separately.\n\nOriginal STEP reference in millimetres. Bolt pattern layout. Wheel OD and tread width bound a solid disc. Assumes through holes equally spaced at the stated PCD with one on +X. Offset, flange depth, hole form and true profile unknown.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-flange-wheel-gba-300",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "GBA 302/5",
+      "label": "Wheel diameter",
+      "numeric_value": "300",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBA 302/5",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+      },
+      "raw_value": "300 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBA 302/5",
+      "label": "Tread width",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBA 302/5",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBA 302/5",
+      "label": "Central hole diameter",
+      "numeric_value": "67",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBA 302/5",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+      },
+      "raw_value": "67 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBA 302/5",
+      "label": "Fitting hole diameter",
+      "numeric_value": "16.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBA 302/5",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+      },
+      "raw_value": "16.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBA 302/5",
+      "label": "Pitch circle diameter",
+      "numeric_value": "112",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBA 302/5",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+      },
+      "raw_value": "112 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle · Bolt-on PU wheel · 300x90 mm · GBA 302/5",
+  "offers": [],
+  "part_numbers": [
+    "GBA 302/5"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.blickle.com/product/gba-302-5-754336"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GBA 302/5 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/anflanschraeder/pa-vlea-geva-gsta-gba-anflanschraeder-serien.jpg?h=194&iar=0&w=360&fh=e899a1c6299ad2566a124b747745bb1a&hash=C2BD7BAB79A7F98571995FF98FC47383"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GBA 302/5"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Central hole diameter (mm)",
+        "Fitting hole diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+      },
+      "rows": [
+        [
+          "GBA 302/5",
+          "300",
+          "90",
+          "67",
+          "16.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pitch circle diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/hub-fitting-wheels"
+      },
+      "rows": [
+        [
+          "GBA 302/5",
+          "112"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Article number": "754336",
+    "CAD": "Bolt pattern layout. Wheel OD and tread width bound a solid disc. Assumes through holes equally spaced at the stated PCD with one on +X. Offset, flange depth, hole form and true profile unknown.",
+    "Central hole diameter": "67 mm",
+    "Fitting hole diameter": "16.5 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 10 km/h": "1,450 kg",
+    "Load capacity at 16 km/h": "840 kg",
+    "Load capacity at 4 km/h": "2,100 kg",
+    "Number of fitting holes": "5",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "GBA 302/5",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch circle diameter": "112 mm",
+    "Preview": "Original layout reference for GBA 302/5. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GBA",
+    "Size search": "300x90",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Besthane PU",
+    "Tread width": "90 mm",
+    "Wheel centre": "Cast iron",
+    "Wheel diameter": "300 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "flange-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/anflanschraeder/pa-vlea-geva-gsta-gba-anflanschraeder-serien.jpg?h=194&iar=0&w=360&fh=e899a1c6299ad2566a124b747745bb1a&hash=C2BD7BAB79A7F98571995FF98FC47383",
+      "part_number": "GBA 302/5",
+      "region": "global",
+      "sku": "GBA 302/5",
+      "store_id": "blickle",
+      "title": "Bolt-on PU wheel · 300x90 mm · GBA 302/5",
+      "url": "https://www.blickle.com/product/gba-302-5-754336",
+      "variant_id": "GBA 302/5"
+    }
+  ]
+}

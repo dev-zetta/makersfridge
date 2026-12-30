@@ -1,0 +1,257 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.blickle.com/product/vw-202-20r-620856",
+      "product_id": "blickle-solid-wheel-vw-200",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "VW 202/20R"
+      ],
+      "blob_path": "data/blobs/sha256/25/257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9.png",
+      "id": "image-1fffd41ac8d4c062bf50",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-solid-wheel-vw-200-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9",
+      "size": 35205,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/25/257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/25/257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9.png"
+    },
+    {
+      "applies_to_skus": [
+        "VW 202/20R"
+      ],
+      "blob_path": "data/blobs/sha256/a9/a95a162e55fb28f9ec8e5e8e938c2f82dcb73d8f9b0d66d231faea723514d433.step",
+      "id": "model-6c69e231fa4aab4aa07e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-vw-202-20r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a95a162e55fb28f9ec8e5e8e938c2f82dcb73d8f9b0d66d231faea723514d433",
+      "size": 17111,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/a9/a95a162e55fb28f9ec8e5e8e938c2f82dcb73d8f9b0d66d231faea723514d433.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/a9/a95a162e55fb28f9ec8e5e8e938c2f82dcb73d8f9b0d66d231faea723514d433.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "solid wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vw-202-20r-620856"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vw-202-20r-620856"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Puncture-proof rubber wheel · 200x50 mm · Ø20 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nPuncture-proof rubber wheel · 200x50 mm · Ø20 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-solid-wheel-vw-200",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "VW 202/20R",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 202/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 202/20R",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 202/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 202/20R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 202/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 202/20R",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 202/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle · Puncture-proof rubber wheel · 200x50 mm · Ø20 mm bore · VW 202/20R",
+  "offers": [],
+  "part_numbers": [
+    "VW 202/20R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.blickle.com/product/vw-202-20r-620856"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · VW 202/20R · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vw/vw-raeder.jpg?h=224&iar=0&w=360&fh=2bd7a6ad91d3885c6f80913dc681cfad&hash=9242DA64CBACC8B78E9FE3538431ABC4"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "VW 202/20R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "rows": [
+        [
+          "VW 202/20R",
+          "200",
+          "50",
+          "20",
+          "60"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Article number": "620856",
+    "Bearing type": "roller bearing",
+    "Bore": "20 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "60 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "100 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "VW 202/20R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for VW 202/20R. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "VW",
+    "Size search": "200x50",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Soft rubber, 50 Shore A",
+    "Tread width": "50 mm",
+    "Wheel centre": "Pressed steel",
+    "Wheel diameter": "200 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "solid-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vw/vw-raeder.jpg?h=224&iar=0&w=360&fh=2bd7a6ad91d3885c6f80913dc681cfad&hash=9242DA64CBACC8B78E9FE3538431ABC4",
+      "part_number": "VW 202/20R",
+      "region": "global",
+      "sku": "VW 202/20R",
+      "store_id": "blickle",
+      "title": "Puncture-proof rubber wheel · 200x50 mm · Ø20 mm bore · VW 202/20R",
+      "url": "https://www.blickle.com/product/vw-202-20r-620856",
+      "variant_id": "VW 202/20R"
+    }
+  ]
+}

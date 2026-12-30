@@ -1,0 +1,227 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.marwi-eu.com/687h.php",
+      "product_id": "marwi-europe-pedal-sp-687h",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-687H"
+      ],
+      "blob_path": "data/blobs/sha256/8c/8c483066f833f6af4763a4ca25d9312fa6caf45177cb8b7bc7edc2f8a6105074.png",
+      "id": "image-c4eff05e7e7ed67a6e5a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-sp-687h-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "8c483066f833f6af4763a4ca25d9312fa6caf45177cb8b7bc7edc2f8a6105074",
+      "size": 23973,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/8c/8c483066f833f6af4763a4ca25d9312fa6caf45177cb8b7bc7edc2f8a6105074.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/8c/8c483066f833f6af4763a4ca25d9312fa6caf45177cb8b7bc7edc2f8a6105074.png"
+    },
+    {
+      "applies_to_skus": [
+        "SP-687H"
+      ],
+      "blob_path": "data/blobs/sha256/e6/e6ca807e8232678f278e1693f51d562b5e0dea1d4f669e649273c0315fc3d9df.step",
+      "id": "model-568b3003e690ffec014a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "marwi-europe-sp-687h-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e6ca807e8232678f278e1693f51d562b5e0dea1d4f669e649273c0315fc3d9df",
+      "size": 15525,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/e6/e6ca807e8232678f278e1693f51d562b5e0dea1d4f669e649273c0315fc3d9df.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/e6/e6ca807e8232678f278e1693f51d562b5e0dea1d4f669e649273c0315fc3d9df.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/687h.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/687h.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Classic pedals · 117 × 76 × 29 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Classic pedals · 117 × 76 × 29 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty.\n\nOriginal STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-sp-687h",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-687H",
+      "label": "Length",
+      "numeric_value": "117",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-687H",
+        "source_url": "https://www.marwi-eu.com/687h.php"
+      },
+      "raw_value": "117 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-687H",
+      "label": "Width",
+      "numeric_value": "76",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-687H",
+        "source_url": "https://www.marwi-eu.com/687h.php"
+      },
+      "raw_value": "76 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-687H",
+      "label": "Height",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-687H",
+        "source_url": "https://www.marwi-eu.com/687h.php"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION · Classic pedals · 117 × 76 × 29 mm · 9/16\" × 20 TPI · SP-687H",
+  "offers": [],
+  "part_numbers": [
+    "SP-687H"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/687h.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-687H",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-687h-title.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-687H"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/687h.php"
+      },
+      "rows": [
+        [
+          "SP-687H",
+          "117",
+          "76",
+          "29"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "Boron steel",
+    "Bearing": "Ball and cone",
+    "CAD": "One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+    "Height": "29 mm",
+    "Length": "117 mm",
+    "Length basis": "Maximum lateral projection beyond the crank when mounted",
+    "Order codes": "SP-687H",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Pair mass": "610 g",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-687H. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Classic threaded",
+    "Range": "Classic",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "9/16\" × 20 TPI",
+    "Width": "76 mm"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-687h-title.jpg",
+      "part_number": "SP-687H",
+      "region": "global",
+      "sku": "SP-687H",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 117 × 76 × 29 mm · 9/16\" × 20 TPI · SP-687H",
+      "url": "https://www.marwi-eu.com/687h.php",
+      "variant_id": "SP-687H"
+    }
+  ]
+}

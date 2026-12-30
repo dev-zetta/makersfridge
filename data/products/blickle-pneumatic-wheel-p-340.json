@@ -1,0 +1,261 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.blickle.com/product/p-320-25-75r-304626",
+      "product_id": "blickle-pneumatic-wheel-p-340",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "P 320/25-75R"
+      ],
+      "blob_path": "data/blobs/sha256/fa/fad80d3d980dd88b97987737770dfb8e25d3a6e62c41ea419aec17e2039cb24e.png",
+      "id": "image-9bf288d58cd897398908",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-pneumatic-wheel-p-340-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "fad80d3d980dd88b97987737770dfb8e25d3a6e62c41ea419aec17e2039cb24e",
+      "size": 37066,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/fa/fad80d3d980dd88b97987737770dfb8e25d3a6e62c41ea419aec17e2039cb24e.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/fa/fad80d3d980dd88b97987737770dfb8e25d3a6e62c41ea419aec17e2039cb24e.png"
+    },
+    {
+      "applies_to_skus": [
+        "P 320/25-75R"
+      ],
+      "blob_path": "data/blobs/sha256/a1/a1ddc15b7cb2976f43f41a7ec2077dcac18f414578980c0c147e07905eada733.step",
+      "id": "model-b62ff15b754b7606ce3e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-320-25-75r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a1ddc15b7cb2976f43f41a7ec2077dcac18f414578980c0c147e07905eada733",
+      "size": 17181,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/a1/a1ddc15b7cb2976f43f41a7ec2077dcac18f414578980c0c147e07905eada733.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/a1/a1ddc15b7cb2976f43f41a7ec2077dcac18f414578980c0c147e07905eada733.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-320-25-75r-304626"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-320-25-75r-304626"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pneumatic wheel · 340x120 mm · Ø25 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nPneumatic wheel · 340x120 mm · Ø25 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-pneumatic-wheel-p-340",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "P 320/25-75R",
+      "label": "Wheel diameter",
+      "numeric_value": "340",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 320/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "340 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 320/25-75R",
+      "label": "Tread width",
+      "numeric_value": "120",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 320/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "120 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 320/25-75R",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 320/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 320/25-75R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 320/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle · Pneumatic wheel · 340x120 mm · Ø25 mm bore · P 320/25-75R",
+  "offers": [],
+  "part_numbers": [
+    "P 320/25-75R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.blickle.com/product/p-320-25-75r-304626"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · P 320/25-75R · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "P 320/25-75R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 320/25-75R",
+          "340",
+          "120",
+          "25",
+          "75"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Article number": "304626",
+    "Bearing type": "roller bearing",
+    "Bore": "25 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "75 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "250 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "P 320/25-75R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Ply rating": "2",
+    "Pressure (bar / psi)": "2.8 / 40",
+    "Preview": "Original layout reference for P 320/25-75R. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "P",
+    "Profile": "zig-zag profile",
+    "Size search": "340x120",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Pneumatic rubber, 60 Shore A",
+    "Tread width": "120 mm",
+    "Tyre code": "13 x 5.00-6",
+    "Wheel centre": "Pressed steel",
+    "Wheel diameter": "340 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 320/25-75R",
+      "region": "global",
+      "sku": "P 320/25-75R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 340x120 mm · Ø25 mm bore · P 320/25-75R",
+      "url": "https://www.blickle.com/product/p-320-25-75r-304626",
+      "variant_id": "P 320/25-75R"
+    }
+  ]
+}

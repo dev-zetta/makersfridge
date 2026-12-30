@@ -1,0 +1,854 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-solid-wheel-poth-100",
+      "product_id": "blickle-solid-wheel-poth-100",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "POTH 100/8KA"
+      ],
+      "blob_path": "data/blobs/sha256/05/0554586a4bdac6933232915e87e09f3b252b37da1063c52ce76b3566a107e571.png",
+      "id": "image-d11dd2fe30f7af534345",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-solid-wheel-poth-100-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "0554586a4bdac6933232915e87e09f3b252b37da1063c52ce76b3566a107e571",
+      "size": 37000,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/05/0554586a4bdac6933232915e87e09f3b252b37da1063c52ce76b3566a107e571.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/05/0554586a4bdac6933232915e87e09f3b252b37da1063c52ce76b3566a107e571.png"
+    },
+    {
+      "applies_to_skus": [
+        "POTH 100/8KA"
+      ],
+      "blob_path": "data/blobs/sha256/82/82750b404275111183bdc877db4d72065cdf4d1562e42a9cb10226a81bb99a6f.step",
+      "id": "model-4e6d757b8a7301a04eb6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-poth-100-8ka-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "82750b404275111183bdc877db4d72065cdf4d1562e42a9cb10226a81bb99a6f",
+      "size": 17125,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/82/82750b404275111183bdc877db4d72065cdf4d1562e42a9cb10226a81bb99a6f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/82/82750b404275111183bdc877db4d72065cdf4d1562e42a9cb10226a81bb99a6f.step"
+    },
+    {
+      "applies_to_skus": [
+        "POTH 100/10KA"
+      ],
+      "blob_path": "data/blobs/sha256/b1/b1cf2ec05064979cbc83dfc70d3921f788ebbd7a6831fddd3be05a81e785f2ee.step",
+      "id": "model-87918f21488764c66d5a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-poth-100-10ka-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b1cf2ec05064979cbc83dfc70d3921f788ebbd7a6831fddd3be05a81e785f2ee",
+      "size": 17125,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/b1/b1cf2ec05064979cbc83dfc70d3921f788ebbd7a6831fddd3be05a81e785f2ee.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/b1/b1cf2ec05064979cbc83dfc70d3921f788ebbd7a6831fddd3be05a81e785f2ee.step"
+    },
+    {
+      "applies_to_skus": [
+        "POTH 100/12G"
+      ],
+      "blob_path": "data/blobs/sha256/44/44ea8f8f4a95de85a794f02061d212c5dfab4edb4e45acead840e6743ff01c39.step",
+      "id": "model-1f409a352d1dd5cc0aa1",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-poth-100-12g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "44ea8f8f4a95de85a794f02061d212c5dfab4edb4e45acead840e6743ff01c39",
+      "size": 17139,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/44/44ea8f8f4a95de85a794f02061d212c5dfab4edb4e45acead840e6743ff01c39.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/44/44ea8f8f4a95de85a794f02061d212c5dfab4edb4e45acead840e6743ff01c39.step"
+    },
+    {
+      "applies_to_skus": [
+        "POTH 100/12R"
+      ],
+      "blob_path": "data/blobs/sha256/76/764a5472317d2a09cdb075237d30f0287cbfb421e725cadf2f5ab6467598b81c.step",
+      "id": "model-57f4363dcf15081f05d5",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-poth-100-12r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "764a5472317d2a09cdb075237d30f0287cbfb421e725cadf2f5ab6467598b81c",
+      "size": 17139,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/76/764a5472317d2a09cdb075237d30f0287cbfb421e725cadf2f5ab6467598b81c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/76/764a5472317d2a09cdb075237d30f0287cbfb421e725cadf2f5ab6467598b81c.step"
+    },
+    {
+      "applies_to_skus": [
+        "POTH 100/15G"
+      ],
+      "blob_path": "data/blobs/sha256/75/7578b0f7962d752064185c2542ac7902438961b931775673c61b434e4434b475.step",
+      "id": "model-3a426e11664f3a120b15",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-poth-100-15g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7578b0f7962d752064185c2542ac7902438961b931775673c61b434e4434b475",
+      "size": 17147,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/75/7578b0f7962d752064185c2542ac7902438961b931775673c61b434e4434b475.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/75/7578b0f7962d752064185c2542ac7902438961b931775673c61b434e4434b475.step"
+    },
+    {
+      "applies_to_skus": [
+        "POTH 100/15K"
+      ],
+      "blob_path": "data/blobs/sha256/e4/e4b32bae53b7261374b0ea474d3bd26b9d9fd84e95f91ffb92393f29fe32bbe2.step",
+      "id": "model-857548b13b621bfaf058",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-poth-100-15k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e4b32bae53b7261374b0ea474d3bd26b9d9fd84e95f91ffb92393f29fe32bbe2",
+      "size": 17147,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/e4/e4b32bae53b7261374b0ea474d3bd26b9d9fd84e95f91ffb92393f29fe32bbe2.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/e4/e4b32bae53b7261374b0ea474d3bd26b9d9fd84e95f91ffb92393f29fe32bbe2.step"
+    },
+    {
+      "applies_to_skus": [
+        "POTH 100/15R"
+      ],
+      "blob_path": "data/blobs/sha256/b5/b513fb49836343d98b8d48d9af11c18b77a0d66a40868c2808a5b19648d8df86.step",
+      "id": "model-2553dd74fb8706230e2a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-poth-100-15r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b513fb49836343d98b8d48d9af11c18b77a0d66a40868c2808a5b19648d8df86",
+      "size": 17147,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/b5/b513fb49836343d98b8d48d9af11c18b77a0d66a40868c2808a5b19648d8df86.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/b5/b513fb49836343d98b8d48d9af11c18b77a0d66a40868c2808a5b19648d8df86.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "solid wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/poth-100-8ka-583203"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/poth-100-8ka-583203"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle POTH · solid wheels · Ø100 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle POTH · solid wheels · Ø100 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-solid-wheel-poth-100",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "POTH 100/8KA",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/8KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/8KA",
+      "label": "Tread width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/8KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/8KA",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/8KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/8KA",
+      "label": "Hub length",
+      "numeric_value": "46",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/8KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "46 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/10KA",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/10KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/10KA",
+      "label": "Tread width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/10KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/10KA",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/10KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/10KA",
+      "label": "Hub length",
+      "numeric_value": "46",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/10KA",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "46 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12G",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12G",
+      "label": "Tread width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12G",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12G",
+      "label": "Hub length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12R",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12R",
+      "label": "Tread width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12R",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/12R",
+      "label": "Hub length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15G",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15G",
+      "label": "Tread width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15G",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15G",
+      "label": "Hub length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15K",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15K",
+      "label": "Tread width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15K",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15K",
+      "label": "Hub length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15R",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15R",
+      "label": "Tread width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15R",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "POTH 100/15R",
+      "label": "Hub length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for POTH 100/15R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle POTH · solid wheels · Ø100 mm",
+  "offers": [],
+  "part_numbers": [
+    "POTH 100/8KA",
+    "POTH 100/10KA",
+    "POTH 100/12G",
+    "POTH 100/12R",
+    "POTH 100/15G",
+    "POTH 100/15K",
+    "POTH 100/15R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · POTH 100/8KA · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "POTH 100/8KA",
+    "POTH 100/10KA",
+    "POTH 100/12G",
+    "POTH 100/12R",
+    "POTH 100/15G",
+    "POTH 100/15K",
+    "POTH 100/15R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "rows": [
+        [
+          "POTH 100/8KA",
+          "Hard TPU wheel · 100x35 mm · Ø8 mm bore"
+        ],
+        [
+          "POTH 100/10KA",
+          "Hard TPU wheel · 100x35 mm · Ø10 mm bore"
+        ],
+        [
+          "POTH 100/12G",
+          "Hard TPU wheel · 100x35 mm · Ø12 mm bore"
+        ],
+        [
+          "POTH 100/12R",
+          "Hard TPU wheel · 100x35 mm · Ø12 mm bore"
+        ],
+        [
+          "POTH 100/15G",
+          "Hard TPU wheel · 100x35 mm · Ø15 mm bore"
+        ],
+        [
+          "POTH 100/15K",
+          "Hard TPU wheel · 100x35 mm · Ø15 mm bore"
+        ],
+        [
+          "POTH 100/15R",
+          "Hard TPU wheel · 100x35 mm · Ø15 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "rows": [
+        [
+          "POTH 100/8KA",
+          "100",
+          "35",
+          "8",
+          "46"
+        ],
+        [
+          "POTH 100/10KA",
+          "100",
+          "35",
+          "10",
+          "46"
+        ],
+        [
+          "POTH 100/12G",
+          "100",
+          "35",
+          "12",
+          "45"
+        ],
+        [
+          "POTH 100/12R",
+          "100",
+          "35",
+          "12",
+          "45"
+        ],
+        [
+          "POTH 100/15G",
+          "100",
+          "35",
+          "15",
+          "45"
+        ],
+        [
+          "POTH 100/15K",
+          "100",
+          "35",
+          "15",
+          "45"
+        ],
+        [
+          "POTH 100/15R",
+          "100",
+          "35",
+          "15",
+          "45"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Bearing type"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/injection-moulded-pu-wheels/injection-moulded-pu-wheels-poth-series"
+      },
+      "rows": [
+        [
+          "POTH 100/8KA",
+          "583203",
+          "ball bearing (C)"
+        ],
+        [
+          "POTH 100/10KA",
+          "253609",
+          "ball bearing (C)"
+        ],
+        [
+          "POTH 100/12G",
+          "464784",
+          "plain bore"
+        ],
+        [
+          "POTH 100/12R",
+          "634352",
+          "roller bearing"
+        ],
+        [
+          "POTH 100/15G",
+          "44370",
+          "plain bore"
+        ],
+        [
+          "POTH 100/15K",
+          "5314",
+          "ball bearing"
+        ],
+        [
+          "POTH 100/15R",
+          "44388",
+          "roller bearing"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "300 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "POTH 100/8KA, POTH 100/10KA, POTH 100/12G, POTH 100/12R, POTH 100/15G, POTH 100/15K, POTH 100/15R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for POTH 100/8KA. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "POTH",
+    "Size search": "100x35",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "TPU, 94 Shore A",
+    "Tread width": "35 mm",
+    "Wheel centre": "Nylon",
+    "Wheel diameter": "100 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "solid-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47",
+      "part_number": "POTH 100/8KA",
+      "region": "global",
+      "sku": "POTH 100/8KA",
+      "store_id": "blickle",
+      "title": "Hard TPU wheel · 100x35 mm · Ø8 mm bore · POTH 100/8KA",
+      "url": "https://www.blickle.com/product/poth-100-8ka-583203",
+      "variant_id": "POTH 100/8KA"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47",
+      "part_number": "POTH 100/10KA",
+      "region": "global",
+      "sku": "POTH 100/10KA",
+      "store_id": "blickle",
+      "title": "Hard TPU wheel · 100x35 mm · Ø10 mm bore · POTH 100/10KA",
+      "url": "https://www.blickle.com/product/poth-100-10ka-253609",
+      "variant_id": "POTH 100/10KA"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47",
+      "part_number": "POTH 100/12G",
+      "region": "global",
+      "sku": "POTH 100/12G",
+      "store_id": "blickle",
+      "title": "Hard TPU wheel · 100x35 mm · Ø12 mm bore · POTH 100/12G",
+      "url": "https://www.blickle.com/product/poth-100-12g-464784",
+      "variant_id": "POTH 100/12G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47",
+      "part_number": "POTH 100/12R",
+      "region": "global",
+      "sku": "POTH 100/12R",
+      "store_id": "blickle",
+      "title": "Hard TPU wheel · 100x35 mm · Ø12 mm bore · POTH 100/12R",
+      "url": "https://www.blickle.com/product/poth-100-12r-634352",
+      "variant_id": "POTH 100/12R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47",
+      "part_number": "POTH 100/15G",
+      "region": "global",
+      "sku": "POTH 100/15G",
+      "store_id": "blickle",
+      "title": "Hard TPU wheel · 100x35 mm · Ø15 mm bore · POTH 100/15G",
+      "url": "https://www.blickle.com/product/poth-100-15g-44370",
+      "variant_id": "POTH 100/15G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47",
+      "part_number": "POTH 100/15K",
+      "region": "global",
+      "sku": "POTH 100/15K",
+      "store_id": "blickle",
+      "title": "Hard TPU wheel · 100x35 mm · Ø15 mm bore · POTH 100/15K",
+      "url": "https://www.blickle.com/product/poth-100-15k-5314",
+      "variant_id": "POTH 100/15K"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/gespritztes-pu/poth/poth-raeder.jpg?h=224&iar=0&w=360&fh=5566cb72ff87bafeeda7df2660baa7a0&hash=604053F829F2226DBAD596C51CF8CA47",
+      "part_number": "POTH 100/15R",
+      "region": "global",
+      "sku": "POTH 100/15R",
+      "store_id": "blickle",
+      "title": "Hard TPU wheel · 100x35 mm · Ø15 mm bore · POTH 100/15R",
+      "url": "https://www.blickle.com/product/poth-100-15r-44388",
+      "variant_id": "POTH 100/15R"
+    }
+  ]
+}

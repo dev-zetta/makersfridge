@@ -1,0 +1,190 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm",
+      "product_id": "qu-ax-crank-arm-6001-2",
+      "region": "eu",
+      "store_id": "qu-ax",
+      "supplier_id": "qu-ax"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "6001-2"
+      ],
+      "blob_path": "data/blobs/sha256/2d/2dce53a9c5b6141d9147b1883bf4b26bbc34841a8d92fea1725b05478df30e4f.png",
+      "id": "image-5f25f3d2a7e375c90a90",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "qu-ax-crank-arm-6001-2-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "2dce53a9c5b6141d9147b1883bf4b26bbc34841a8d92fea1725b05478df30e4f",
+      "size": 30716,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/2d/2dce53a9c5b6141d9147b1883bf4b26bbc34841a8d92fea1725b05478df30e4f.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/2d/2dce53a9c5b6141d9147b1883bf4b26bbc34841a8d92fea1725b05478df30e4f.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "crank arm",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Aluminium square taper cranks · 114 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Aluminium square taper cranks · 114 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "qu-ax-crank-arm-6001-2",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "QU-AX",
+  "measurements": [
+    {
+      "applies_to": "6001-2",
+      "label": "Crank length",
+      "numeric_value": "114",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 6001-2",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm"
+      },
+      "raw_value": "114 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "QU-AX · Aluminium square taper cranks · 114 mm · 6001-2",
+  "offers": [
+    {
+      "available": false,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "24.95",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "qu-ax",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm"
+    }
+  ],
+  "part_numbers": [
+    "6001-2"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 6001-2",
+      "url": "https://qu-ax.de/catalog/media/image/product/672/lg/qu-ax-vierkant-alukurbeln-114-mm.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference for interfaces",
+      "url": "https://qu-ax.de/wp-content/uploads/instructions/cranks-kurbeln-assembly-bedienungsanleitung.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "6001-2"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Crank length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm"
+      },
+      "rows": [
+        [
+          "6001-2",
+          "114"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle interface": "Square taper",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Crank length": "114 mm",
+    "GTIN": "4260025094309",
+    "Order codes": "6001-2",
+    "Pack basis": "One pair of unicycle cranks. Match left and right pedal threads.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 6001-2. Confirm actual product appearance with the seller.",
+    "Product series": "Aluminium square taper",
+    "Quote basis": "Pair, VAT included, shipping extra. Confirm destination and despatch.",
+    "Supplier": "QU-AX"
+  },
+  "supplier_id": "qu-ax",
+  "tags": [
+    "crank-arm",
+    "crank",
+    "unicycle",
+    "pedal-crank"
+  ],
+  "variants": [
+    {
+      "available": false,
+      "currency": "EUR",
+      "image_url": "https://qu-ax.de/catalog/media/image/product/672/lg/qu-ax-vierkant-alukurbeln-114-mm.jpg",
+      "part_number": "6001-2",
+      "price": "24.95",
+      "region": "eu",
+      "sku": "6001-2",
+      "store_id": "qu-ax",
+      "title": "Aluminium square taper cranks · 114 mm · 6001-2",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-aluminium-Cranks-114-mm",
+      "variant_id": "6001-2"
+    }
+  ]
+}

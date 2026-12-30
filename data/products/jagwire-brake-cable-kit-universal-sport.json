@@ -1,0 +1,780 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "jagwire-brake-cable-kit-universal-sport",
+      "product_id": "jagwire-brake-cable-kit-universal-sport",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "UCK400"
+      ],
+      "blob_path": "data/blobs/sha256/df/df70d6b8b07038d575e3e98d58f373a749269b3ef9bba8b934a6b85cad7e19da.png",
+      "id": "image-ca900cb6f3cfc406e825",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-cable-kit-universal-sport-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "df70d6b8b07038d575e3e98d58f373a749269b3ef9bba8b934a6b85cad7e19da",
+      "size": 35916,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/df/df70d6b8b07038d575e3e98d58f373a749269b3ef9bba8b934a6b85cad7e19da.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/df/df70d6b8b07038d575e3e98d58f373a749269b3ef9bba8b934a6b85cad7e19da.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake cable kit",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Jagwire · Universal Sport · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Jagwire · Universal Sport · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-cable-kit-universal-sport",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "UCK400",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK400",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK400",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK400",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK400",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK400",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK400",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK400",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK410",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK410",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK410",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK410",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK410",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK410",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK410",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK410",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK412",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK412",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK412",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK412",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK412",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK412",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK412",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK412",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK416",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK416",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK416",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK416",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK416",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK416",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK416",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK416",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK418",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK418",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK418",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK418",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK418",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK418",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK418",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK418",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK422",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK422",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK422",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK422",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK422",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK422",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK422",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK422",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK424",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK424",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK424",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK424",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK424",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK424",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK424",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK424",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK426",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK426",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK426",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK426",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK426",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK426",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK426",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK426",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Universal Sport · brake cable kit",
+  "offers": [],
+  "part_numbers": [
+    "UCK400",
+    "UCK410",
+    "UCK412",
+    "UCK416",
+    "UCK418",
+    "UCK422",
+    "UCK424",
+    "UCK426"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · UCK400 · representative",
+      "url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Length source (2022)",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=23"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "UCK400",
+    "UCK410",
+    "UCK412",
+    "UCK416",
+    "UCK418",
+    "UCK422",
+    "UCK424",
+    "UCK426"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "rows": [
+        [
+          "UCK400",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · Black"
+        ],
+        [
+          "UCK410",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · Ice Gray"
+        ],
+        [
+          "UCK412",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · White"
+        ],
+        [
+          "UCK416",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · Purple"
+        ],
+        [
+          "UCK418",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · Braided White"
+        ],
+        [
+          "UCK422",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · Pink"
+        ],
+        [
+          "UCK424",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · Carbon Silver"
+        ],
+        [
+          "UCK426",
+          "Universal Sport brake cable kit · 1350 / 2350 mm · Sterling Silver"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Front cable length (mm)",
+        "Rear cable length (mm)",
+        "Housing length (mm)",
+        "Housing outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "rows": [
+        [
+          "UCK400",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ],
+        [
+          "UCK410",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ],
+        [
+          "UCK412",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ],
+        [
+          "UCK416",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ],
+        [
+          "UCK418",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ],
+        [
+          "UCK422",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ],
+        [
+          "UCK424",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ],
+        [
+          "UCK426",
+          "1350",
+          "2350",
+          "3000",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Color"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit"
+      },
+      "rows": [
+        [
+          "UCK400",
+          "Black"
+        ],
+        [
+          "UCK410",
+          "Ice Gray"
+        ],
+        [
+          "UCK412",
+          "White"
+        ],
+        [
+          "UCK416",
+          "Purple"
+        ],
+        [
+          "UCK418",
+          "Braided White"
+        ],
+        [
+          "UCK422",
+          "Pink"
+        ],
+        [
+          "UCK424",
+          "Carbon Silver"
+        ],
+        [
+          "UCK426",
+          "Sterling Silver"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Cable family": "SRAM / Shimano MTB and road",
+    "Front cable length": "1350 mm",
+    "Housing": "CGX-SL",
+    "Housing length": "3000 mm",
+    "Housing outside diameter": "5 mm",
+    "Order codes": "UCK400, UCK410, UCK412, UCK416, UCK418, UCK422, UCK424, UCK426",
+    "Pack contents": "One front and rear kit with two inners, housing, caps and tips",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External series illustration. Size, finish and package may differ.",
+    "Preview": "Original layout reference for UCK400. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Universal Sport",
+    "Rear cable length": "2350 mm",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-cable-kit",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK400",
+      "region": "global",
+      "sku": "UCK400",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · Black · UCK400",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK400"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK410",
+      "region": "global",
+      "sku": "UCK410",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · Ice Gray · UCK410",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK410"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK412",
+      "region": "global",
+      "sku": "UCK412",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · White · UCK412",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK412"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK416",
+      "region": "global",
+      "sku": "UCK416",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · Purple · UCK416",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK416"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK418",
+      "region": "global",
+      "sku": "UCK418",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · Braided White · UCK418",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK418"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK422",
+      "region": "global",
+      "sku": "UCK422",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · Pink · UCK422",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK422"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK424",
+      "region": "global",
+      "sku": "UCK424",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · Carbon Silver · UCK424",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK424"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000018.jpg",
+      "part_number": "UCK426",
+      "region": "global",
+      "sku": "UCK426",
+      "store_id": "jagwire",
+      "title": "Universal Sport brake cable kit · 1350 / 2350 mm · Sterling Silver · UCK426",
+      "url": "https://www.jagwire.com/en/article/48/universal-sport-brake-kit",
+      "variant_id": "UCK426"
+    }
+  ]
+}

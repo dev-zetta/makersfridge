@@ -1,0 +1,162 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://productinfo.shimano.com/index.html/product/BR-M375",
+      "product_id": "shimano-brake-caliper-br-m375",
+      "region": "global",
+      "store_id": "shimano",
+      "supplier_id": "shimano"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake caliper",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://productinfo.shimano.com/index.html/product/BR-M375"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://productinfo.shimano.com/index.html/product/BR-M375"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "BR-M375 mechanical disc caliper · post mount. Bicycle model reference. Verify order suffix, rotor diameter, adapter, torque path and interference for the installed orientation."
+    }
+  ],
+  "description_html": "",
+  "description_text": "BR-M375 mechanical disc caliper · post mount. Bicycle model reference. Verify order suffix, rotor diameter, adapter, torque path and interference for the installed orientation.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "shimano-brake-caliper-br-m375",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Shimano",
+  "measurements": [
+    {
+      "applies_to": "BR-M375",
+      "label": "Fixing tool size",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BR-M375",
+        "source_url": "https://productinfo.shimano.com/index.html/product/BR-M375"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Shimano · BR-M375 mechanical disc caliper · post mount",
+  "offers": [],
+  "part_numbers": [
+    "BR-M375"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://productinfo.shimano.com/index.html/product/BR-M375"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · BR-M375 · representative",
+      "url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICBrake/cg4SHICBrakeMechanicalDiscBrake/P-BR-M375_unkMY0058.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Pairing table",
+      "url": "https://si.shimano.com/en/pdfs/dm/BR0007/DM-BR0007-04-ENG.pdf#page=5"
+    },
+    {
+      "kind": "documentation",
+      "title": "Component page",
+      "url": "https://bike.shimano.com/products/components/pdp.P-BR-M375.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "BR-M375"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Fixing tool size (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://productinfo.shimano.com/index.html/product/BR-M375"
+      },
+      "rows": [
+        [
+          "BR-M375",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Fixing tool size": "5 mm",
+    "Lever examples": "BL-T4000, BL-T610",
+    "Mount": "Post mount",
+    "Order codes": "BR-M375",
+    "Pad": "BP-B05S-RX resin, split pin",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External listing illustration.",
+    "Price": "Unverified",
+    "Product series": "BR-M375",
+    "Rotor families": "SM-RT10, SM-RT30, RT-CL300 and SM-RT26",
+    "Supplier": "Shimano",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Type": "Single-piston mechanical disc, black aluminium"
+  },
+  "supplier_id": "shimano",
+  "tags": [
+    "brake-caliper",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICBrake/cg4SHICBrakeMechanicalDiscBrake/P-BR-M375_unkMY0058.jpg",
+      "part_number": "BR-M375",
+      "region": "global",
+      "sku": "BR-M375",
+      "store_id": "shimano",
+      "title": "BR-M375 mechanical disc caliper · post mount",
+      "url": "https://productinfo.shimano.com/index.html/product/BR-M375",
+      "variant_id": "BR-M375"
+    }
+  ]
+}

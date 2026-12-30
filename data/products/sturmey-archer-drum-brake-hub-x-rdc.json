@@ -1,0 +1,262 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92",
+      "product_id": "sturmey-archer-drum-brake-hub-x-rdc",
+      "region": "global",
+      "store_id": "sturmey-archer",
+      "supplier_id": "sturmey-archer"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "THSXD.CBLS.AA0"
+      ],
+      "blob_path": "data/blobs/sha256/14/142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063.png",
+      "id": "image-d9796ea63bea3ef5cd2b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "sturmey-archer-drum-brake-hub-x-rdc-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063",
+      "size": 47246,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/14/142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/14/142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "drum brake hub",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "X-RDC rear 8/9-speed cassette drum hub · 70 mm · 10 × 185 mm. Bicycle hub for opposed supports. Confirm anchor, spokes, wheel build, brake direction and current designation. No driven through-shaft interface established."
+    }
+  ],
+  "description_html": "",
+  "description_text": "X-RDC rear 8/9-speed cassette drum hub · 70 mm · 10 × 185 mm. Bicycle hub for opposed supports. Confirm anchor, spokes, wheel build, brake direction and current designation. No driven through-shaft interface established.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "sturmey-archer-drum-brake-hub-x-rdc",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Sturmey-Archer",
+  "measurements": [
+    {
+      "applies_to": "THSXD.CBLS.AA0",
+      "label": "Drum diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.CBLS.AA0",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.CBLS.AA0",
+      "label": "Axle diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.CBLS.AA0",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.CBLS.AA0",
+      "label": "Axle length",
+      "numeric_value": "185",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.CBLS.AA0",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "raw_value": "185 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.CBLS.AA0",
+      "label": "Over locknut width",
+      "numeric_value": "135",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.CBLS.AA0",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "raw_value": "135 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.CBLS.AA0",
+      "label": "Spoke pitch circle",
+      "numeric_value": "89.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.CBLS.AA0",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "raw_value": "89.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.CBLS.AA0",
+      "label": "Flange spacing",
+      "numeric_value": "64.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.CBLS.AA0",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "raw_value": "64.2 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Sturmey-Archer · X-RDC rear 8/9-speed cassette drum hub · 70 mm · 10 × 185 mm · THSXD.CBLS.AA0",
+  "offers": [],
+  "part_numbers": [
+    "THSXD.CBLS.AA0"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+    },
+    {
+      "kind": "documentation",
+      "title": "Family illustrations",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=38"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "THSXD.CBLS.AA0"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Drum diameter (mm)",
+        "Axle diameter (mm)",
+        "Axle length (mm)",
+        "Over locknut width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "rows": [
+        [
+          "THSXD.CBLS.AA0",
+          "70",
+          "10",
+          "185",
+          "135"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Spoke pitch circle (mm)",
+        "Flange spacing (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92"
+      },
+      "rows": [
+        [
+          "THSXD.CBLS.AA0",
+          "89.8",
+          "64.2"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "Solid, nutted",
+    "Axle diameter": "10 mm",
+    "Axle length": "185 mm",
+    "Bearings": "Sealed cartridge",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Drum diameter": "70 mm",
+    "Flange spacing": "64.2 mm",
+    "Mass": "950 g",
+    "Model": "X-RDC",
+    "Order codes": "THSXD.CBLS.AA0",
+    "Over locknut width": "135 mm",
+    "Position": "Rear 8/9-speed cassette",
+    "Preview": "Original layout reference for THSXD.CBLS.AA0. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "X-RDC",
+    "Shell": "A356 aluminium, natural finish, 36H for 13G or 14G spokes",
+    "Spoke pitch circle": "89.8 mm",
+    "Supplier": "Sturmey-Archer",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "sturmey-archer",
+  "tags": [
+    "drum-brake-hub",
+    "brake",
+    "braking",
+    "drum-brake"
+  ],
+  "variants": [
+    {
+      "part_number": "THSXD.CBLS.AA0",
+      "region": "global",
+      "sku": "THSXD.CBLS.AA0",
+      "store_id": "sturmey-archer",
+      "title": "X-RDC rear 8/9-speed cassette drum hub · 70 mm · 10 × 185 mm · THSXD.CBLS.AA0",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=92",
+      "variant_id": "THSXD.CBLS.AA0"
+    }
+  ]
+}

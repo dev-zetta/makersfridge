@@ -1,0 +1,381 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-solid-wheel-vwpp-200",
+      "product_id": "blickle-solid-wheel-vwpp-200",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "VWPP 200/20G"
+      ],
+      "blob_path": "data/blobs/sha256/25/257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9.png",
+      "id": "image-631482acae1c78249cd7",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-solid-wheel-vwpp-200-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9",
+      "size": 35205,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/25/257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/25/257ab0ce88b0f137f751218716676083e985e63c5f350c224aff5d3615c28cb9.png"
+    },
+    {
+      "applies_to_skus": [
+        "VWPP 200/20G"
+      ],
+      "blob_path": "data/blobs/sha256/8b/8beb1af3c5e77b1cdc0aff258492417235d30d9333669f6272e2959bf63a96cb.step",
+      "id": "model-562072fb08c83a2e3397",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-vwpp-200-20g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8beb1af3c5e77b1cdc0aff258492417235d30d9333669f6272e2959bf63a96cb",
+      "size": 17109,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/8b/8beb1af3c5e77b1cdc0aff258492417235d30d9333669f6272e2959bf63a96cb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/8b/8beb1af3c5e77b1cdc0aff258492417235d30d9333669f6272e2959bf63a96cb.step"
+    },
+    {
+      "applies_to_skus": [
+        "VWPP 200/20R"
+      ],
+      "blob_path": "data/blobs/sha256/62/62f320f74dcee5f25e1876e42b7bc708043c24a6832f829dd2caee079c4c81c9.step",
+      "id": "model-b91bd769cb16520c0128",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-vwpp-200-20r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "62f320f74dcee5f25e1876e42b7bc708043c24a6832f829dd2caee079c4c81c9",
+      "size": 17109,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/62/62f320f74dcee5f25e1876e42b7bc708043c24a6832f829dd2caee079c4c81c9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/62/62f320f74dcee5f25e1876e42b7bc708043c24a6832f829dd2caee079c4c81c9.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "solid wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vwpp-200-20g-567164"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vwpp-200-20g-567164"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle VWPP · solid wheels · Ø200 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle VWPP · solid wheels · Ø200 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-solid-wheel-vwpp-200",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "VWPP 200/20G",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 200/20G",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 200/20G",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 200/20G",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 200/20R",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 200/20R",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 200/20R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 200/20R",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 200/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle VWPP · solid wheels · Ø200 mm",
+  "offers": [],
+  "part_numbers": [
+    "VWPP 200/20G",
+    "VWPP 200/20R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · VWPP 200/20G · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vwpp/vwpp-raeder.jpg?h=224&iar=0&w=360&fh=6d8d3327378285104fc92b6ec840791c&hash=5197FFB16C0BD050BF77E46096B39490"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "VWPP 200/20G",
+    "VWPP 200/20R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "rows": [
+        [
+          "VWPP 200/20G",
+          "Puncture-proof rubber wheel · 200x50 mm · Ø20 mm bore"
+        ],
+        [
+          "VWPP 200/20R",
+          "Puncture-proof rubber wheel · 200x50 mm · Ø20 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "rows": [
+        [
+          "VWPP 200/20G",
+          "200",
+          "50",
+          "20",
+          "60"
+        ],
+        [
+          "VWPP 200/20R",
+          "200",
+          "50",
+          "20",
+          "60"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Bearing type"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "rows": [
+        [
+          "VWPP 200/20G",
+          "567164",
+          "plain bore"
+        ],
+        [
+          "VWPP 200/20R",
+          "529594",
+          "roller bearing"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "20 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "60 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "100 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "VWPP 200/20G, VWPP 200/20R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for VWPP 200/20G. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "VWPP",
+    "Size search": "200x50",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Soft rubber, 50 Shore A",
+    "Tread width": "50 mm",
+    "Wheel centre": "Polypropylene",
+    "Wheel diameter": "200 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "solid-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vwpp/vwpp-raeder.jpg?h=224&iar=0&w=360&fh=6d8d3327378285104fc92b6ec840791c&hash=5197FFB16C0BD050BF77E46096B39490",
+      "part_number": "VWPP 200/20G",
+      "region": "global",
+      "sku": "VWPP 200/20G",
+      "store_id": "blickle",
+      "title": "Puncture-proof rubber wheel · 200x50 mm · Ø20 mm bore · VWPP 200/20G",
+      "url": "https://www.blickle.com/product/vwpp-200-20g-567164",
+      "variant_id": "VWPP 200/20G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vwpp/vwpp-raeder.jpg?h=224&iar=0&w=360&fh=6d8d3327378285104fc92b6ec840791c&hash=5197FFB16C0BD050BF77E46096B39490",
+      "part_number": "VWPP 200/20R",
+      "region": "global",
+      "sku": "VWPP 200/20R",
+      "store_id": "blickle",
+      "title": "Puncture-proof rubber wheel · 200x50 mm · Ø20 mm bore · VWPP 200/20R",
+      "url": "https://www.blickle.com/product/vwpp-200-20r-529594",
+      "variant_id": "VWPP 200/20R"
+    }
+  ]
+}

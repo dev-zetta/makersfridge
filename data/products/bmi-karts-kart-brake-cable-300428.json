@@ -1,0 +1,212 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html",
+      "product_id": "bmi-karts-kart-brake-cable-300428",
+      "region": "us",
+      "store_id": "bmi-karts",
+      "supplier_id": "bmi-karts"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "300428"
+      ],
+      "blob_path": "data/blobs/sha256/58/5861f2195f3d725dcd967fcea5fe03db4898c21788b001e6ab6d16902d3069b8.png",
+      "id": "image-31fe54cf8c470b6cd294",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "bmi-karts-kart-brake-cable-300428-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "5861f2195f3d725dcd967fcea5fe03db4898c21788b001e6ab6d16902d3069b8",
+      "size": 32777,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/58/5861f2195f3d725dcd967fcea5fe03db4898c21788b001e6ab6d16902d3069b8.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/58/5861f2195f3d725dcd967fcea5fe03db4898c21788b001e6ab6d16902d3069b8.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "kart brake cable",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Brake cable · 19 in · 10.875 in conduit. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Brake cable · 19 in · 10.875 in conduit. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "bmi-karts-kart-brake-cable-300428",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "300428",
+      "label": "Cable length",
+      "numeric_value": "482.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 300428",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+      },
+      "raw_value": "482.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "300428",
+      "label": "Overall conduit length",
+      "numeric_value": "276.225",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 300428",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+      },
+      "raw_value": "276.225 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "300428",
+      "label": "Sheath without threads",
+      "numeric_value": "225.425",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 300428",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+      },
+      "raw_value": "225.425 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "BMI Karts · Brake cable · 19 in · 10.875 in conduit · 300428",
+  "offers": [
+    {
+      "available": true,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "29.95",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "bmi-karts",
+      "url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+    }
+  ],
+  "part_numbers": [
+    "300428"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 300428",
+      "url": "https://www.bmikarts.com/assets/images/300428-1.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "300428"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Cable length (mm)",
+        "Overall conduit length (mm)",
+        "Sheath without threads (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html"
+      },
+      "rows": [
+        [
+          "300428",
+          "482.6",
+          "276.225",
+          "225.425"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Application": "Threaded conduit ends",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Cable length": "482.6 mm",
+    "Conversion": "Inch dimensions use exactly 25.4 mm per inch. Check seller rounding.",
+    "Order codes": "300428",
+    "Overall conduit length": "276.225 mm",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 300428. Confirm actual product appearance with the seller.",
+    "Sheath without threads": "225.425 mm",
+    "Source dimensions": "19 in cable, 10.875 in conduit including threaded ends",
+    "Supplier": "BMI Karts"
+  },
+  "supplier_id": "bmi-karts",
+  "tags": [
+    "kart-brake-cable",
+    "go-kart",
+    "pedal-kart"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "USD",
+      "image_url": "https://www.bmikarts.com/assets/images/300428-1.jpg",
+      "part_number": "300428",
+      "price": "29.95",
+      "region": "us",
+      "sku": "300428",
+      "store_id": "bmi-karts",
+      "title": "Brake cable · 19 in · 10.875 in conduit · 300428",
+      "url": "https://www.bmikarts.com/Brake-Cable--19_p_3817.html",
+      "variant_id": "300428"
+    }
+  ]
+}

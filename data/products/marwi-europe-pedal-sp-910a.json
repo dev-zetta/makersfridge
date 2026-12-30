@@ -1,0 +1,227 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.marwi-eu.com/910a.php",
+      "product_id": "marwi-europe-pedal-sp-910a",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-910A"
+      ],
+      "blob_path": "data/blobs/sha256/fa/fadc9b467c0e5cf8a6526680dc6b378be50df574033b40f4dc7dcd8801e9df0b.png",
+      "id": "image-a512b153aa97aa60cc6b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-sp-910a-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "fadc9b467c0e5cf8a6526680dc6b378be50df574033b40f4dc7dcd8801e9df0b",
+      "size": 23988,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/fa/fadc9b467c0e5cf8a6526680dc6b378be50df574033b40f4dc7dcd8801e9df0b.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/fa/fadc9b467c0e5cf8a6526680dc6b378be50df574033b40f4dc7dcd8801e9df0b.png"
+    },
+    {
+      "applies_to_skus": [
+        "SP-910A"
+      ],
+      "blob_path": "data/blobs/sha256/e7/e75e856990de108d7e60e9a5b56507f87cb2d211834b50891c3ed7b363f96f8f.step",
+      "id": "model-99a985cbbd217fcff47c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "marwi-europe-sp-910a-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e75e856990de108d7e60e9a5b56507f87cb2d211834b50891c3ed7b363f96f8f",
+      "size": 15525,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/e7/e75e856990de108d7e60e9a5b56507f87cb2d211834b50891c3ed7b363f96f8f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/e7/e75e856990de108d7e60e9a5b56507f87cb2d211834b50891c3ed7b363f96f8f.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/910a.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/910a.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Cage pedals · 102 × 63 × 26 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Cage pedals · 102 × 63 × 26 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty.\n\nOriginal STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-sp-910a",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-910A",
+      "label": "Length",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-910A",
+        "source_url": "https://www.marwi-eu.com/910a.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-910A",
+      "label": "Width",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-910A",
+        "source_url": "https://www.marwi-eu.com/910a.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-910A",
+      "label": "Height",
+      "numeric_value": "26",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-910A",
+        "source_url": "https://www.marwi-eu.com/910a.php"
+      },
+      "raw_value": "26 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION · Cage pedals · 102 × 63 × 26 mm · 9/16\" × 20 TPI · SP-910A",
+  "offers": [],
+  "part_numbers": [
+    "SP-910A"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/910a.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-910A",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-910a-title.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-910A"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/910a.php"
+      },
+      "rows": [
+        [
+          "SP-910A",
+          "102",
+          "63",
+          "26"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "Boron steel",
+    "Bearing": "Ball and cone",
+    "CAD": "One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+    "Height": "26 mm",
+    "Length": "102 mm",
+    "Length basis": "Maximum lateral projection beyond the crank when mounted",
+    "Order codes": "SP-910A",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Pair mass": "366 g",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-910A. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Cage threaded",
+    "Range": "Cage",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "9/16\" × 20 TPI",
+    "Width": "63 mm"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-910a-title.jpg",
+      "part_number": "SP-910A",
+      "region": "global",
+      "sku": "SP-910A",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 63 × 26 mm · 9/16\" × 20 TPI · SP-910A",
+      "url": "https://www.marwi-eu.com/910a.php",
+      "variant_id": "SP-910A"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://productinfo.shimano.com/en/product/BR-TX805",
+      "product_id": "shimano-brake-caliper-br-tx805",
+      "region": "global",
+      "store_id": "shimano",
+      "supplier_id": "shimano"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake caliper",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://productinfo.shimano.com/en/product/BR-TX805"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://productinfo.shimano.com/en/product/BR-TX805"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "BR-TX805 mechanical disc caliper · post mount. Bicycle model reference. Verify order suffix, rotor diameter, adapter, torque path and interference for the installed orientation."
+    }
+  ],
+  "description_html": "",
+  "description_text": "BR-TX805 mechanical disc caliper · post mount. Bicycle model reference. Verify order suffix, rotor diameter, adapter, torque path and interference for the installed orientation.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "shimano-brake-caliper-br-tx805",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Shimano",
+  "measurements": [
+    {
+      "applies_to": "BR-TX805",
+      "label": "Fixing tool size",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BR-TX805",
+        "source_url": "https://productinfo.shimano.com/en/product/BR-TX805"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Shimano · BR-TX805 mechanical disc caliper · post mount",
+  "offers": [],
+  "part_numbers": [
+    "BR-TX805"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://productinfo.shimano.com/en/product/BR-TX805"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · BR-TX805 · representative",
+      "url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICBrake/cg4SHICBrakeMechanicalDiscBrake/P-BR-TX805_3117_1.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Pairing table",
+      "url": "https://si.shimano.com/en/pdfs/dm/BR0007/DM-BR0007-04-ENG.pdf#page=5"
+    },
+    {
+      "kind": "documentation",
+      "title": "Component page",
+      "url": "https://bike.shimano.com/products/components/pdp.P-BR-TX805.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "BR-TX805"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Fixing tool size (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://productinfo.shimano.com/en/product/BR-TX805"
+      },
+      "rows": [
+        [
+          "BR-TX805",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Fixing tool size": "5 mm",
+    "Lever examples": "BL-T4000, BL-T610",
+    "Mount": "Post mount",
+    "Order codes": "BR-TX805",
+    "Pad": "BP-B05S-RX resin, split pin",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External listing illustration.",
+    "Price": "Unverified",
+    "Product series": "BR-TX805",
+    "Rotor families": "SM-RT10 and SM-RT26",
+    "Rotor sizes": "160 and 180 mm",
+    "Supplier": "Shimano",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Type": "Single-piston mechanical disc, black aluminium"
+  },
+  "supplier_id": "shimano",
+  "tags": [
+    "brake-caliper",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICBrake/cg4SHICBrakeMechanicalDiscBrake/P-BR-TX805_3117_1.jpg",
+      "part_number": "BR-TX805",
+      "region": "global",
+      "sku": "BR-TX805",
+      "store_id": "shimano",
+      "title": "BR-TX805 mechanical disc caliper · post mount",
+      "url": "https://productinfo.shimano.com/en/product/BR-TX805",
+      "variant_id": "BR-TX805"
+    }
+  ]
+}

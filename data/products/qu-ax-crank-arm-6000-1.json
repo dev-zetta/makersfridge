@@ -1,0 +1,190 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm",
+      "product_id": "qu-ax-crank-arm-6000-1",
+      "region": "eu",
+      "store_id": "qu-ax",
+      "supplier_id": "qu-ax"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "6000-1"
+      ],
+      "blob_path": "data/blobs/sha256/cf/cf1be2a33ad1b12340221112976725cee90a2ea226628fb0699d370419035703.png",
+      "id": "image-6fa5e196703ed657efa0",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "qu-ax-crank-arm-6000-1-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "cf1be2a33ad1b12340221112976725cee90a2ea226628fb0699d370419035703",
+      "size": 30037,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/cf/cf1be2a33ad1b12340221112976725cee90a2ea226628fb0699d370419035703.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/cf/cf1be2a33ad1b12340221112976725cee90a2ea226628fb0699d370419035703.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "crank arm",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Steel square taper cranks · 75 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Steel square taper cranks · 75 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "qu-ax-crank-arm-6000-1",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "QU-AX",
+  "measurements": [
+    {
+      "applies_to": "6000-1",
+      "label": "Crank length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 6000-1",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "QU-AX · Steel square taper cranks · 75 mm · 6000-1",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "14.90",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "qu-ax",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm"
+    }
+  ],
+  "part_numbers": [
+    "6000-1"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 6000-1",
+      "url": "https://qu-ax.de/catalog/media/image/product/666/lg/qu-ax-vierkant-kurbeln-75-mm.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference for interfaces",
+      "url": "https://qu-ax.de/wp-content/uploads/instructions/cranks-kurbeln-assembly-bedienungsanleitung.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "6000-1"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Crank length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm"
+      },
+      "rows": [
+        [
+          "6000-1",
+          "75"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle interface": "Square taper",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Crank length": "75 mm",
+    "GTIN": "4255798300986",
+    "Order codes": "6000-1",
+    "Pack basis": "One pair of unicycle cranks. Match left and right pedal threads.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 6000-1. Confirm actual product appearance with the seller.",
+    "Product series": "Steel square taper",
+    "Quote basis": "Pair, VAT included, shipping extra. Confirm destination and despatch.",
+    "Supplier": "QU-AX"
+  },
+  "supplier_id": "qu-ax",
+  "tags": [
+    "crank-arm",
+    "crank",
+    "unicycle",
+    "pedal-crank"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://qu-ax.de/catalog/media/image/product/666/lg/qu-ax-vierkant-kurbeln-75-mm.jpg",
+      "part_number": "6000-1",
+      "price": "14.90",
+      "region": "eu",
+      "sku": "6000-1",
+      "store_id": "qu-ax",
+      "title": "Steel square taper cranks · 75 mm · 6000-1",
+      "url": "https://qu-ax.de/catalog/QU-AX-Square-Taper-Steel-Cranks-75-mm",
+      "variant_id": "6000-1"
+    }
+  ]
+}

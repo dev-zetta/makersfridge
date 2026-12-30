@@ -1,0 +1,553 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "sturmey-archer-side-drum-hub-xl-sd-left",
+      "product_id": "sturmey-archer-side-drum-hub-xl-sd-left",
+      "region": "global",
+      "store_id": "sturmey-archer",
+      "supplier_id": "sturmey-archer"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "THH80.LBCS.AA3"
+      ],
+      "blob_path": "data/blobs/sha256/6b/6b0d26b27f0a5630dbda45a59701f7ae836ed5aa518b763ce0f61023649c4111.png",
+      "id": "image-bad1c24f7e0e2a89a5e2",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "sturmey-archer-side-drum-hub-xl-sd-left-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "6b0d26b27f0a5630dbda45a59701f7ae836ed5aa518b763ce0f61023649c4111",
+      "size": 47482,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/6b/6b0d26b27f0a5630dbda45a59701f7ae836ed5aa518b763ce0f61023649c4111.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/6b/6b0d26b27f0a5630dbda45a59701f7ae836ed5aa518b763ce0f61023649c4111.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "side drum hub",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sturmey-Archer · XL-SD left · side drum hub. One side only. Requires a separate spoke wheel and fixed support with a brake reaction anchor. Check lever pull, axle retention, clearance and braking in both directions. Verify current stock and revision."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sturmey-Archer · XL-SD left · side drum hub. One side only. Requires a separate spoke wheel and fixed support with a brake reaction anchor. Check lever pull, axle retention, clearance and braking in both directions. Verify current stock and revision.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "sturmey-archer-side-drum-hub-xl-sd-left",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Sturmey-Archer",
+  "measurements": [
+    {
+      "applies_to": "THH80.LBCS.AA3",
+      "label": "Drum diameter",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBCS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBCS.AA3",
+      "label": "Axle diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBCS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBCS.AA3",
+      "label": "Axle length",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBCS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBCS.AA3",
+      "label": "Axle projection",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBCS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBCS.AA3",
+      "label": "Spoke pitch circle",
+      "numeric_value": "109",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBCS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "109 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBCS.AA3",
+      "label": "Flange spacing",
+      "numeric_value": "53",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBCS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "53 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBCS.AA3",
+      "label": "Head height",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBCS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBSS.AA3",
+      "label": "Drum diameter",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBSS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBSS.AA3",
+      "label": "Axle diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBSS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBSS.AA3",
+      "label": "Axle length",
+      "numeric_value": "130",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBSS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "130 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBSS.AA3",
+      "label": "Axle projection",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBSS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBSS.AA3",
+      "label": "Spoke pitch circle",
+      "numeric_value": "109",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBSS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "109 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBSS.AA3",
+      "label": "Flange spacing",
+      "numeric_value": "53",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBSS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "53 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH80.LBSS.AA3",
+      "label": "Head height",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH80.LBSS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH90.LBQS.AA3",
+      "label": "Drum diameter",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH90.LBQS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH90.LBQS.AA3",
+      "label": "Axle diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH90.LBQS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH90.LBQS.AA3",
+      "label": "Axle length",
+      "numeric_value": "150",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH90.LBQS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "150 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH90.LBQS.AA3",
+      "label": "Axle projection",
+      "numeric_value": "62",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH90.LBQS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "62 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH90.LBQS.AA3",
+      "label": "Spoke pitch circle",
+      "numeric_value": "109",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH90.LBQS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "109 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH90.LBQS.AA3",
+      "label": "Flange spacing",
+      "numeric_value": "53",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH90.LBQS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "53 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THH90.LBQS.AA3",
+      "label": "Base diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THH90.LBQS.AA3",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Sturmey-Archer · XL-SD left · side drum hub",
+  "offers": [],
+  "part_numbers": [
+    "THH80.LBCS.AA3",
+    "THH80.LBSS.AA3",
+    "THH90.LBQS.AA3"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+    },
+    {
+      "kind": "documentation",
+      "title": "Parts table",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "THH80.LBCS.AA3",
+    "THH80.LBSS.AA3",
+    "THH90.LBQS.AA3"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THH80.LBCS.AA3",
+          "XL-SD 90 mm drum hub · left · 12 × 100 mm nutted"
+        ],
+        [
+          "THH80.LBSS.AA3",
+          "XL-SD 90 mm drum hub · left · 12 × 130 mm nutted"
+        ],
+        [
+          "THH90.LBQS.AA3",
+          "XL-SD 90 mm drum hub · left · 12 × 150 mm QR"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Drum diameter (mm)",
+        "Axle diameter (mm)",
+        "Axle length (mm)",
+        "Axle projection (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THH80.LBCS.AA3",
+          "90",
+          "12",
+          "100",
+          "20"
+        ],
+        [
+          "THH80.LBSS.AA3",
+          "90",
+          "12",
+          "130",
+          "50"
+        ],
+        [
+          "THH90.LBQS.AA3",
+          "90",
+          "12",
+          "150",
+          "62"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Spoke pitch circle (mm)",
+        "Flange spacing (mm)",
+        "Head height (mm)",
+        "Base diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THH80.LBCS.AA3",
+          "109",
+          "53",
+          "4",
+          "—"
+        ],
+        [
+          "THH80.LBSS.AA3",
+          "109",
+          "53",
+          "4",
+          "—"
+        ],
+        [
+          "THH90.LBQS.AA3",
+          "109",
+          "53",
+          "—",
+          "16"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Length basis",
+        "Mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THH80.LBCS.AA3",
+          "HSL885 solid, nutted",
+          "Axle length excludes 4 mm head",
+          "935 g"
+        ],
+        [
+          "THH80.LBSS.AA3",
+          "HSL881 solid, nutted",
+          "Axle length excludes 4 mm head",
+          "960 g"
+        ],
+        [
+          "THH90.LBQS.AA3",
+          "HSL819 quick release, verify revision against HSL994 in service table",
+          "Projection includes 12 mm from QR base",
+          "1020 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle diameter": "12 mm",
+    "Bearings": "2 × 6001-ZZ",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Drum diameter": "90 mm",
+    "Flange spacing": "53 mm",
+    "Model": "XL-SD",
+    "Opposite side catalog ID": "sturmey-archer-side-drum-hub-xl-sd-right",
+    "Opposite side order codes": "THH80.RBCS.AA3, THH80.RBSS.AA3, THH90.RBQS.AA3",
+    "Order codes": "THH80.LBCS.AA3, THH80.LBSS.AA3, THH90.LBQS.AA3",
+    "Preview": "Original layout reference for THH80.LBCS.AA3. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "XL-SD-left",
+    "Shell": "A356 aluminium, 36H, 13G or 14G spokes",
+    "Side": "Left",
+    "Spoke pitch circle": "109 mm",
+    "Supplier": "Sturmey-Archer",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "sturmey-archer",
+  "tags": [
+    "side-drum-hub",
+    "brake",
+    "braking",
+    "trike",
+    "drum-brake"
+  ],
+  "variants": [
+    {
+      "part_number": "THH80.LBCS.AA3",
+      "region": "global",
+      "sku": "THH80.LBCS.AA3",
+      "store_id": "sturmey-archer",
+      "title": "XL-SD 90 mm drum hub · left · 12 × 100 mm nutted · THH80.LBCS.AA3",
+      "url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1",
+      "variant_id": "THH80.LBCS.AA3"
+    },
+    {
+      "part_number": "THH80.LBSS.AA3",
+      "region": "global",
+      "sku": "THH80.LBSS.AA3",
+      "store_id": "sturmey-archer",
+      "title": "XL-SD 90 mm drum hub · left · 12 × 130 mm nutted · THH80.LBSS.AA3",
+      "url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1",
+      "variant_id": "THH80.LBSS.AA3"
+    },
+    {
+      "part_number": "THH90.LBQS.AA3",
+      "region": "global",
+      "sku": "THH90.LBQS.AA3",
+      "store_id": "sturmey-archer",
+      "title": "XL-SD 90 mm drum hub · left · 12 × 150 mm QR · THH90.LBQS.AA3",
+      "url": "https://www.sturmey-archer.com/files/catalog/files/184/SPECIFICATIONS%20-%20SIDE%20DRUM%20BRAKE%20HUBS.pdf#page=1",
+      "variant_id": "THH90.LBQS.AA3"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "sturmey-archer-drum-brake-plate-x-sd-plate",
+      "product_id": "sturmey-archer-drum-brake-plate-x-sd-plate",
+      "region": "global",
+      "store_id": "sturmey-archer",
+      "supplier_id": "sturmey-archer"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "drum brake plate",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sturmey-Archer · X-SD-plate · drum brake plate. Plate assembly for the identified hub family. Verify handedness, reaction mount and cable components before selection."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sturmey-Archer · X-SD-plate · drum brake plate. Plate assembly for the identified hub family. Verify handedness, reaction mount and cable components before selection.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "sturmey-archer-drum-brake-plate-x-sd-plate",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Sturmey-Archer",
+  "measurements": [
+    {
+      "applies_to": "HSB514",
+      "label": "Drum diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB514",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HSB515",
+      "label": "Drum diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB515",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HSB530",
+      "label": "Drum diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB530",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HSB531",
+      "label": "Drum diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB531",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Sturmey-Archer · X-SD-plate · drum brake plate",
+  "offers": [],
+  "part_numbers": [
+    "HSB514",
+    "HSB515",
+    "HSB530",
+    "HSB531"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HSB514",
+    "HSB515",
+    "HSB530",
+    "HSB531"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "rows": [
+        [
+          "HSB514",
+          "X-SD 70 mm brake plate assembly · left · QR base"
+        ],
+        [
+          "HSB515",
+          "X-SD 70 mm brake plate assembly · right · QR base"
+        ],
+        [
+          "HSB530",
+          "X-SD 70 mm brake plate assembly · left · A2 solid"
+        ],
+        [
+          "HSB531",
+          "X-SD 70 mm brake plate assembly · right · A2 solid"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Drum diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "rows": [
+        [
+          "HSB514",
+          "70"
+        ],
+        [
+          "HSB515",
+          "70"
+        ],
+        [
+          "HSB530",
+          "70"
+        ],
+        [
+          "HSB531",
+          "70"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Side",
+        "Mount",
+        "Part number"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "rows": [
+        [
+          "HSB514",
+          "Left",
+          "QR base",
+          "3899.0000.667"
+        ],
+        [
+          "HSB515",
+          "Right",
+          "QR base",
+          "3899.0000.668"
+        ],
+        [
+          "HSB530",
+          "Left",
+          "A2 solid",
+          "3899.0000.665"
+        ],
+        [
+          "HSB531",
+          "Right",
+          "A2 solid",
+          "3899.0000.666"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Drum diameter": "70 mm",
+    "Model": "X-SD",
+    "Order codes": "HSB514, HSB515, HSB530, HSB531",
+    "Price": "Unverified",
+    "Product series": "X-SD-plate",
+    "Supplier": "Sturmey-Archer",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "sturmey-archer",
+  "tags": [
+    "drum-brake-plate",
+    "brake",
+    "braking",
+    "drum-brake"
+  ],
+  "variants": [
+    {
+      "part_number": "HSB514",
+      "region": "global",
+      "sku": "HSB514",
+      "store_id": "sturmey-archer",
+      "title": "X-SD 70 mm brake plate assembly · left · QR base · HSB514",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB514"
+    },
+    {
+      "part_number": "HSB515",
+      "region": "global",
+      "sku": "HSB515",
+      "store_id": "sturmey-archer",
+      "title": "X-SD 70 mm brake plate assembly · right · QR base · HSB515",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB515"
+    },
+    {
+      "part_number": "HSB530",
+      "region": "global",
+      "sku": "HSB530",
+      "store_id": "sturmey-archer",
+      "title": "X-SD 70 mm brake plate assembly · left · A2 solid · HSB530",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB530"
+    },
+    {
+      "part_number": "HSB531",
+      "region": "global",
+      "sku": "HSB531",
+      "store_id": "sturmey-archer",
+      "title": "X-SD 70 mm brake plate assembly · right · A2 solid · HSB531",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB531"
+    }
+  ]
+}

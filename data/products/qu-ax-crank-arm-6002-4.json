@@ -1,0 +1,190 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1",
+      "product_id": "qu-ax-crank-arm-6002-4",
+      "region": "eu",
+      "store_id": "qu-ax",
+      "supplier_id": "qu-ax"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "6002-4"
+      ],
+      "blob_path": "data/blobs/sha256/06/06808231654c73c916829cd1707b06a42ac08f8740e761aff43893fb7cfa28ff.png",
+      "id": "image-4b761d40afa38adefa8f",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "qu-ax-crank-arm-6002-4-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "06808231654c73c916829cd1707b06a42ac08f8740e761aff43893fb7cfa28ff",
+      "size": 31536,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/06/06808231654c73c916829cd1707b06a42ac08f8740e761aff43893fb7cfa28ff.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/06/06808231654c73c916829cd1707b06a42ac08f8740e761aff43893fb7cfa28ff.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "crank arm",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "ISIS cranks · 125 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft."
+    }
+  ],
+  "description_html": "",
+  "description_text": "ISIS cranks · 125 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "qu-ax-crank-arm-6002-4",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "QU-AX",
+  "measurements": [
+    {
+      "applies_to": "6002-4",
+      "label": "Crank length",
+      "numeric_value": "125",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 6002-4",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1"
+      },
+      "raw_value": "125 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "QU-AX · ISIS cranks · 125 mm · 6002-4",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "27.90",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "qu-ax",
+      "url": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1"
+    }
+  ],
+  "part_numbers": [
+    "6002-4"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 6002-4",
+      "url": "https://qu-ax.de/catalog/media/image/product/677/lg/qu-ax-isis-alukurbeln-125-mm.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference for interfaces",
+      "url": "https://qu-ax.de/wp-content/uploads/instructions/cranks-kurbeln-assembly-bedienungsanleitung.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "6002-4"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Crank length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1"
+      },
+      "rows": [
+        [
+          "6002-4",
+          "125"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle interface": "ISIS · 10 tapered splines",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Crank length": "125 mm",
+    "GTIN": "4260025094354",
+    "Order codes": "6002-4",
+    "Pack basis": "One pair of unicycle cranks. Match left and right pedal threads.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 6002-4. Confirm actual product appearance with the seller.",
+    "Product series": "ISIS",
+    "Quote basis": "Pair, VAT included, shipping extra. Confirm destination and despatch.",
+    "Supplier": "QU-AX"
+  },
+  "supplier_id": "qu-ax",
+  "tags": [
+    "crank-arm",
+    "crank",
+    "unicycle",
+    "pedal-crank"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://qu-ax.de/catalog/media/image/product/677/lg/qu-ax-isis-alukurbeln-125-mm.jpg",
+      "part_number": "6002-4",
+      "price": "27.90",
+      "region": "eu",
+      "sku": "6002-4",
+      "store_id": "qu-ax",
+      "title": "ISIS cranks · 125 mm · 6002-4",
+      "url": "https://qu-ax.de/catalog/QU-AX-ISIS-aluminum-Cranks_1",
+      "variant_id": "6002-4"
+    }
+  ]
+}

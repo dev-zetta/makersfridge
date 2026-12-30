@@ -1,0 +1,331 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-non-slip-range",
+      "product_id": "marwi-europe-pedal-non-slip-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-802"
+      ],
+      "blob_path": "data/blobs/sha256/1d/1dab5a9d6537c93b0becce2b05307b715ef27a4138fb420a8ddfe27c13184e0e.png",
+      "id": "image-235e9c0d0cd874cdc3cf",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-non-slip-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "1dab5a9d6537c93b0becce2b05307b715ef27a4138fb420a8ddfe27c13184e0e",
+      "size": 26206,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/1d/1dab5a9d6537c93b0becce2b05307b715ef27a4138fb420a8ddfe27c13184e0e.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/1d/1dab5a9d6537c93b0becce2b05307b715ef27a4138fb420a8ddfe27c13184e0e.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · Non-slip range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · Non-slip range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-non-slip-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-802",
+      "label": "Size A",
+      "numeric_value": "104",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-802",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "raw_value": "104 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-802",
+      "label": "Size B",
+      "numeric_value": "73",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-802",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "raw_value": "73 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-809",
+      "label": "Size A",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-809",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-809",
+      "label": "Size B",
+      "numeric_value": "78",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-809",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "raw_value": "78 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-813",
+      "label": "Size A",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-813",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-813",
+      "label": "Size B",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-813",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · Non-slip range",
+  "offers": [],
+  "part_numbers": [
+    "SP-802",
+    "SP-809",
+    "SP-813"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-802",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-802.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-809",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-809.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-813",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-813.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-802",
+    "SP-809",
+    "SP-813"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-802",
+          "Non-slip pedals · 104 × 73 mm"
+        ],
+        [
+          "SP-809",
+          "Non-slip pedals · 108 × 78 mm"
+        ],
+        [
+          "SP-813",
+          "Non-slip pedals · 110 × 69 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-802",
+          "104",
+          "73"
+        ],
+        [
+          "SP-809",
+          "108",
+          "78"
+        ],
+        [
+          "SP-813",
+          "110",
+          "69"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/nonslip-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-802",
+          "boron steel",
+          "385 g"
+        ],
+        [
+          "SP-809",
+          "boron steel",
+          "370 g"
+        ],
+        [
+          "SP-813",
+          "boron steel or carbon steel",
+          "290 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bearing": "Adjustable ball",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-802, SP-809, SP-813",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-802. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Non-slip range",
+    "Range": "Non-slip",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-802.jpg",
+      "part_number": "SP-802",
+      "region": "global",
+      "sku": "SP-802",
+      "store_id": "marwi-europe",
+      "title": "Non-slip pedals · 104 × 73 mm · SP-802",
+      "url": "https://www.marwi-eu.com/nonslip-pedals-list.php",
+      "variant_id": "SP-802"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-809.jpg",
+      "part_number": "SP-809",
+      "region": "global",
+      "sku": "SP-809",
+      "store_id": "marwi-europe",
+      "title": "Non-slip pedals · 108 × 78 mm · SP-809",
+      "url": "https://www.marwi-eu.com/nonslip-pedals-list.php",
+      "variant_id": "SP-809"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-813.jpg",
+      "part_number": "SP-813",
+      "region": "global",
+      "sku": "SP-813",
+      "store_id": "marwi-europe",
+      "title": "Non-slip pedals · 110 × 69 mm · SP-813",
+      "url": "https://www.marwi-eu.com/nonslip-pedals-list.php",
+      "variant_id": "SP-813"
+    }
+  ]
+}

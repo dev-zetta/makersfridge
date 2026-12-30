@@ -1,0 +1,262 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.blickle.com/product/p-340-25-90k-584003",
+      "product_id": "blickle-pneumatic-wheel-p-350",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "P 340/25-90K"
+      ],
+      "blob_path": "data/blobs/sha256/95/9532846587278d09ed60deb07c76a0a2261df12d4794f733a4b0b426dd31fe63.png",
+      "id": "image-44c1c476295b00cd30ba",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-pneumatic-wheel-p-350-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "9532846587278d09ed60deb07c76a0a2261df12d4794f733a4b0b426dd31fe63",
+      "size": 36398,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/95/9532846587278d09ed60deb07c76a0a2261df12d4794f733a4b0b426dd31fe63.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/95/9532846587278d09ed60deb07c76a0a2261df12d4794f733a4b0b426dd31fe63.png"
+    },
+    {
+      "applies_to_skus": [
+        "P 340/25-90K"
+      ],
+      "blob_path": "data/blobs/sha256/f0/f0b66afa77554b3b6d34827590055c08d51166149b60e38abbe56af6ab06fa64.step",
+      "id": "model-45e21b3e4a1549222299",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-340-25-90k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f0b66afa77554b3b6d34827590055c08d51166149b60e38abbe56af6ab06fa64",
+      "size": 17207,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f0/f0b66afa77554b3b6d34827590055c08d51166149b60e38abbe56af6ab06fa64.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f0/f0b66afa77554b3b6d34827590055c08d51166149b60e38abbe56af6ab06fa64.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-340-25-90k-584003"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-340-25-90k-584003"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pneumatic wheel · 350x115 mm · Ø25 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nPneumatic wheel · 350x115 mm · Ø25 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-pneumatic-wheel-p-350",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "P 340/25-90K",
+      "label": "Wheel diameter",
+      "numeric_value": "350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 340/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 340/25-90K",
+      "label": "Tread width",
+      "numeric_value": "115",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 340/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "115 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 340/25-90K",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 340/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 340/25-90K",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 340/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle · Pneumatic wheel · 350x115 mm · Ø25 mm bore · P 340/25-90K",
+  "offers": [],
+  "part_numbers": [
+    "P 340/25-90K"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.blickle.com/product/p-340-25-90k-584003"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · P 340/25-90K · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "P 340/25-90K"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 340/25-90K",
+          "350",
+          "115",
+          "25",
+          "90"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Article number": "584003",
+    "Bearing type": "ball bearing",
+    "Bore": "25 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "90 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 16 km/h": "230 kg",
+    "Load capacity at 4 km/h": "300 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "P 340/25-90K",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Ply rating": "4",
+    "Pressure (bar / psi)": "3.5 / 50",
+    "Preview": "Original layout reference for P 340/25-90K. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "P",
+    "Profile": "ribbed profile",
+    "Size search": "350x115",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Pneumatic rubber, 60 Shore A",
+    "Tread width": "115 mm",
+    "Tyre code": "4.00-6",
+    "Wheel centre": "Pressed steel",
+    "Wheel diameter": "350 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 340/25-90K",
+      "region": "global",
+      "sku": "P 340/25-90K",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 350x115 mm · Ø25 mm bore · P 340/25-90K",
+      "url": "https://www.blickle.com/product/p-340-25-90k-584003",
+      "variant_id": "P 340/25-90K"
+    }
+  ]
+}

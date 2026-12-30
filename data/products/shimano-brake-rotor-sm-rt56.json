@@ -1,0 +1,203 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "shimano-brake-rotor-sm-rt56",
+      "product_id": "shimano-brake-rotor-sm-rt56",
+      "region": "global",
+      "store_id": "shimano",
+      "supplier_id": "shimano"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake rotor",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Shimano · SM-RT56 · brake rotor. Verify caliper family, intended rotor size, hub interface, lock hardware and clearance. Selection by diameter alone is insufficient."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Shimano · SM-RT56 · brake rotor. Verify caliper family, intended rotor size, hub interface, lock hardware and clearance. Selection by diameter alone is insufficient.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "shimano-brake-rotor-sm-rt56",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Shimano",
+  "measurements": [
+    {
+      "applies_to": "ESMRT56MP",
+      "label": "Rotor diameter",
+      "numeric_value": "180",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ESMRT56MP",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "raw_value": "180 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ESMRT56SP",
+      "label": "Rotor diameter",
+      "numeric_value": "160",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ESMRT56SP",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "raw_value": "160 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Shimano · SM-RT56 · brake rotor",
+  "offers": [],
+  "part_numbers": [
+    "ESMRT56MP",
+    "ESMRT56SP"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · ESMRT56MP · representative",
+      "url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICDiscBrakeRotor/cg4SHICDiscBrakeRotor/SM-RT56_M_C219_1.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Product reference",
+      "url": "https://bike.shimano.com/products/components/pdp.P-SM-RT56.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ESMRT56MP",
+    "ESMRT56SP"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "rows": [
+        [
+          "ESMRT56MP",
+          "SM-RT56 · 6-bolt disc rotor · 180 mm"
+        ],
+        [
+          "ESMRT56SP",
+          "SM-RT56 · 6-bolt disc rotor · 160 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Rotor diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "rows": [
+        [
+          "ESMRT56MP",
+          "180"
+        ],
+        [
+          "ESMRT56SP",
+          "160"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Model": "SM-RT56",
+    "Mount": "6-bolt",
+    "Order codes": "ESMRT56MP, ESMRT56SP",
+    "Pad material": "Resin only",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External series illustration. Size, finish and package may differ.",
+    "Price": "Unverified",
+    "Product series": "SM-RT56",
+    "Supplier": "Shimano",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "shimano",
+  "tags": [
+    "brake-rotor",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICDiscBrakeRotor/cg4SHICDiscBrakeRotor/SM-RT56_M_C219_1.jpg",
+      "part_number": "ESMRT56MP",
+      "region": "global",
+      "sku": "ESMRT56MP",
+      "store_id": "shimano",
+      "title": "SM-RT56 · 6-bolt disc rotor · 180 mm · ESMRT56MP",
+      "url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9",
+      "variant_id": "ESMRT56MP"
+    },
+    {
+      "image_url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICDiscBrakeRotor/cg4SHICDiscBrakeRotor/SM-RT56_M_C219_1.jpg",
+      "part_number": "ESMRT56SP",
+      "region": "global",
+      "sku": "ESMRT56SP",
+      "store_id": "shimano",
+      "title": "SM-RT56 · 6-bolt disc rotor · 160 mm · ESMRT56SP",
+      "url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9",
+      "variant_id": "ESMRT56SP"
+    }
+  ]
+}

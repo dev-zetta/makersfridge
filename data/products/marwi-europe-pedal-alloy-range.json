@@ -1,0 +1,441 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-alloy-range",
+      "product_id": "marwi-europe-pedal-alloy-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-108"
+      ],
+      "blob_path": "data/blobs/sha256/9c/9c17cba219d098c8a49ac460ec7f6b094be67e58ee07dc15f96b6f71bc52b89b.png",
+      "id": "image-34a5c7b66950cae17758",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-alloy-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "9c17cba219d098c8a49ac460ec7f6b094be67e58ee07dc15f96b6f71bc52b89b",
+      "size": 24969,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/9c/9c17cba219d098c8a49ac460ec7f6b094be67e58ee07dc15f96b6f71bc52b89b.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/9c/9c17cba219d098c8a49ac460ec7f6b094be67e58ee07dc15f96b6f71bc52b89b.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · Alloy range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · Alloy range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-alloy-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-108",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-108",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-108",
+      "label": "Size B",
+      "numeric_value": "115",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-108",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "115 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-120",
+      "label": "Size A",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-120",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-120",
+      "label": "Size B",
+      "numeric_value": "98",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-120",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "98 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-160",
+      "label": "Size A",
+      "numeric_value": "107",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-160",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "107 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-160",
+      "label": "Size B",
+      "numeric_value": "87",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-160",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "87 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-309",
+      "label": "Size A",
+      "numeric_value": "113",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-309",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "113 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-309",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-309",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-610",
+      "label": "Size A",
+      "numeric_value": "105",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-610",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "105 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-610",
+      "label": "Size B",
+      "numeric_value": "81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-610",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "raw_value": "81 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · Alloy range",
+  "offers": [],
+  "part_numbers": [
+    "SP-108",
+    "SP-120",
+    "SP-160",
+    "SP-309",
+    "SP-610"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-108",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-108.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-120",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-120.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-160",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-160.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-309",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-309.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-610",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-610.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-108",
+    "SP-120",
+    "SP-160",
+    "SP-309",
+    "SP-610"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-108",
+          "Alloy pedals · 111 × 115 mm"
+        ],
+        [
+          "SP-120",
+          "Alloy pedals · 100 × 98 mm"
+        ],
+        [
+          "SP-160",
+          "Alloy pedals · 107 × 87 mm"
+        ],
+        [
+          "SP-309",
+          "Alloy pedals · 113 × 100 mm"
+        ],
+        [
+          "SP-610",
+          "Alloy pedals · 105 × 81 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-108",
+          "111",
+          "115"
+        ],
+        [
+          "SP-120",
+          "100",
+          "98"
+        ],
+        [
+          "SP-160",
+          "107",
+          "87"
+        ],
+        [
+          "SP-309",
+          "113",
+          "100"
+        ],
+        [
+          "SP-610",
+          "105",
+          "81"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/alloy-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-108",
+          "boron steel or carbon steel",
+          "512 g"
+        ],
+        [
+          "SP-120",
+          "boron steel",
+          "470 g"
+        ],
+        [
+          "SP-160",
+          "boron steel",
+          "348 g"
+        ],
+        [
+          "SP-309",
+          "boron steel",
+          "570 g"
+        ],
+        [
+          "SP-610",
+          "boron steel or carbon steel",
+          "374 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bearing": "Adjustable ball",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-108, SP-120, SP-160, SP-309, SP-610",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-108. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Alloy range",
+    "Range": "Alloy",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-108.jpg",
+      "part_number": "SP-108",
+      "region": "global",
+      "sku": "SP-108",
+      "store_id": "marwi-europe",
+      "title": "Alloy pedals · 111 × 115 mm · SP-108",
+      "url": "https://www.marwi-eu.com/alloy-pedals-list.php",
+      "variant_id": "SP-108"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-120.jpg",
+      "part_number": "SP-120",
+      "region": "global",
+      "sku": "SP-120",
+      "store_id": "marwi-europe",
+      "title": "Alloy pedals · 100 × 98 mm · SP-120",
+      "url": "https://www.marwi-eu.com/alloy-pedals-list.php",
+      "variant_id": "SP-120"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-160.jpg",
+      "part_number": "SP-160",
+      "region": "global",
+      "sku": "SP-160",
+      "store_id": "marwi-europe",
+      "title": "Alloy pedals · 107 × 87 mm · SP-160",
+      "url": "https://www.marwi-eu.com/alloy-pedals-list.php",
+      "variant_id": "SP-160"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-309.jpg",
+      "part_number": "SP-309",
+      "region": "global",
+      "sku": "SP-309",
+      "store_id": "marwi-europe",
+      "title": "Alloy pedals · 113 × 100 mm · SP-309",
+      "url": "https://www.marwi-eu.com/alloy-pedals-list.php",
+      "variant_id": "SP-309"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-610.jpg",
+      "part_number": "SP-610",
+      "region": "global",
+      "sku": "SP-610",
+      "store_id": "marwi-europe",
+      "title": "Alloy pedals · 105 × 81 mm · SP-610",
+      "url": "https://www.marwi-eu.com/alloy-pedals-list.php",
+      "variant_id": "SP-610"
+    }
+  ]
+}

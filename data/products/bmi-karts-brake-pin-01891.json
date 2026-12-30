@@ -1,0 +1,220 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html",
+      "product_id": "bmi-karts-brake-pin-01891",
+      "region": "us",
+      "store_id": "bmi-karts",
+      "supplier_id": "bmi-karts"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "01891"
+      ],
+      "blob_path": "data/blobs/sha256/c7/c7015625ef90dcaec327bf00c4ec56368a925e5e07209969cd3751c38d5bb8ad.png",
+      "id": "image-32b8baf0e3d46600498f",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "bmi-karts-brake-pin-01891-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "c7015625ef90dcaec327bf00c4ec56368a925e5e07209969cd3751c38d5bb8ad",
+      "size": 8045,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/c7/c7015625ef90dcaec327bf00c4ec56368a925e5e07209969cd3751c38d5bb8ad.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/c7/c7015625ef90dcaec327bf00c4ec56368a925e5e07209969cd3751c38d5bb8ad.png"
+    },
+    {
+      "applies_to_skus": [
+        "01891"
+      ],
+      "blob_path": "data/blobs/sha256/2b/2b7234da888d7d900bf4e109bf8cbfd7721805eb369ff62829874428f9119fe6.step",
+      "id": "model-d9a6ab2717940e8af8f6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "bmi-karts-01891-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2b7234da888d7d900bf4e109bf8cbfd7721805eb369ff62829874428f9119fe6",
+      "size": 5707,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/2b/2b7234da888d7d900bf4e109bf8cbfd7721805eb369ff62829874428f9119fe6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/2b/2b7234da888d7d900bf4e109bf8cbfd7721805eb369ff62829874428f9119fe6.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake pin",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Steel clevis brake pin · 0.31 × 1.5 in. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Outside cylinder only. Omits end details, shoulders and holes."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Steel clevis brake pin · 0.31 × 1.5 in. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering.\n\nOriginal STEP reference in millimetres. Outside cylinder only. Omits end details, shoulders and holes.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "bmi-karts-brake-pin-01891",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "01891",
+      "label": "Diameter",
+      "numeric_value": "7.874",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 01891",
+        "source_url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html"
+      },
+      "raw_value": "7.874 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "01891",
+      "label": "Length",
+      "numeric_value": "38.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 01891",
+        "source_url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html"
+      },
+      "raw_value": "38.1 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "BMI Karts · Steel clevis brake pin · 0.31 × 1.5 in · 01891",
+  "offers": [
+    {
+      "available": true,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "1.05",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "bmi-karts",
+      "url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html"
+    }
+  ],
+  "part_numbers": [
+    "01891"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 01891",
+      "url": "https://www.bmikarts.com/assets/images/01891.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "01891"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html"
+      },
+      "rows": [
+        [
+          "01891",
+          "7.874",
+          "38.1"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Outside cylinder only. Omits end details, shoulders and holes.",
+    "Conversion": "Inch dimensions use exactly 25.4 mm per inch. Check seller rounding.",
+    "Diameter": "7.874 mm",
+    "Length": "38.1 mm",
+    "Material": "Steel",
+    "Order codes": "01891",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 01891. Confirm actual product appearance with the seller.",
+    "Supplier": "BMI Karts"
+  },
+  "supplier_id": "bmi-karts",
+  "tags": [
+    "brake-pin",
+    "brake",
+    "braking",
+    "go-kart"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "USD",
+      "image_url": "https://www.bmikarts.com/assets/images/01891.jpg",
+      "part_number": "01891",
+      "price": "1.05",
+      "region": "us",
+      "sku": "01891",
+      "store_id": "bmi-karts",
+      "title": "Steel clevis brake pin · 0.31 × 1.5 in · 01891",
+      "url": "https://www.bmikarts.com/Replacement-Brake-Pin-for-Clevis-31-OD-x-15-L_p_3107.html",
+      "variant_id": "01891"
+    }
+  ]
+}

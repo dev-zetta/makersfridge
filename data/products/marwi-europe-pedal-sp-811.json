@@ -1,0 +1,227 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.marwi-eu.com/811.php",
+      "product_id": "marwi-europe-pedal-sp-811",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-811"
+      ],
+      "blob_path": "data/blobs/sha256/cf/cf650f331026840dc986018fc60cfa5a78a9c8aa32a422973850a3f7399588db.png",
+      "id": "image-ec1ce2b0aa8d04ee875d",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-sp-811-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "cf650f331026840dc986018fc60cfa5a78a9c8aa32a422973850a3f7399588db",
+      "size": 23947,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/cf/cf650f331026840dc986018fc60cfa5a78a9c8aa32a422973850a3f7399588db.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/cf/cf650f331026840dc986018fc60cfa5a78a9c8aa32a422973850a3f7399588db.png"
+    },
+    {
+      "applies_to_skus": [
+        "SP-811"
+      ],
+      "blob_path": "data/blobs/sha256/0d/0df65e16804e889ce46491a7035829f5eb31cf613a4af0181f33242d873edd05.step",
+      "id": "model-6ac0cf054f3c2f4c2ce8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "marwi-europe-sp-811-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0df65e16804e889ce46491a7035829f5eb31cf613a4af0181f33242d873edd05",
+      "size": 15551,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/0d/0df65e16804e889ce46491a7035829f5eb31cf613a4af0181f33242d873edd05.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/0d/0df65e16804e889ce46491a7035829f5eb31cf613a4af0181f33242d873edd05.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/811.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/811.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Non-slip alloy pedals · 108 × 69 × 27 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Non-slip alloy pedals · 108 × 69 × 27 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty.\n\nOriginal STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-sp-811",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-811",
+      "label": "Length",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-811",
+        "source_url": "https://www.marwi-eu.com/811.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-811",
+      "label": "Width",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-811",
+        "source_url": "https://www.marwi-eu.com/811.php"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-811",
+      "label": "Height",
+      "numeric_value": "27",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-811",
+        "source_url": "https://www.marwi-eu.com/811.php"
+      },
+      "raw_value": "27 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION · Non-slip alloy pedals · 108 × 69 × 27 mm · 9/16\" × 20 TPI · SP-811",
+  "offers": [],
+  "part_numbers": [
+    "SP-811"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/811.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-811",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-811-title.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-811"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/811.php"
+      },
+      "rows": [
+        [
+          "SP-811",
+          "108",
+          "69",
+          "27"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "Boron steel",
+    "Bearing": "Ball and cone",
+    "CAD": "One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+    "Height": "27 mm",
+    "Length": "108 mm",
+    "Length basis": "Maximum lateral projection beyond the crank when mounted",
+    "Order codes": "SP-811",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Pair mass": "398 g",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-811. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Non-slip alloy threaded",
+    "Range": "Non-slip alloy",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "9/16\" × 20 TPI",
+    "Width": "69 mm"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-811-title.jpg",
+      "part_number": "SP-811",
+      "region": "global",
+      "sku": "SP-811",
+      "store_id": "marwi-europe",
+      "title": "Non-slip alloy pedals · 108 × 69 × 27 mm · 9/16\" × 20 TPI · SP-811",
+      "url": "https://www.marwi-eu.com/811.php",
+      "variant_id": "SP-811"
+    }
+  ]
+}

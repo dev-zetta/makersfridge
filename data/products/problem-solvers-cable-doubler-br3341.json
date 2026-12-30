@@ -1,0 +1,226 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675",
+      "product_id": "problem-solvers-cable-doubler-br3341",
+      "region": "us",
+      "store_id": "problem-solvers",
+      "supplier_id": "problem-solvers"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "BR3341"
+      ],
+      "blob_path": "data/blobs/sha256/43/43e509711f4242caa39fda889474396282a8917585420f73688d4d3f757b75c1.png",
+      "id": "image-f368fecf3c895abf8d5e",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "problem-solvers-cable-doubler-br3341-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "43e509711f4242caa39fda889474396282a8917585420f73688d4d3f757b75c1",
+      "size": 8188,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/43/43e509711f4242caa39fda889474396282a8917585420f73688d4d3f757b75c1.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/43/43e509711f4242caa39fda889474396282a8917585420f73688d4d3f757b75c1.png"
+    },
+    {
+      "applies_to_skus": [
+        "BR3341"
+      ],
+      "blob_path": "data/blobs/sha256/89/891ef1e0988f89ff3d9228387259ecf511513d88d13d53d54cbba1c3eafe0032.step",
+      "id": "model-59011d44ab4084d4074c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "problem-solvers-br3341-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "891ef1e0988f89ff3d9228387259ecf511513d88d13d53d54cbba1c3eafe0032",
+      "size": 5668,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/89/891ef1e0988f89ff3d9228387259ecf511513d88d13d53d54cbba1c3eafe0032.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/89/891ef1e0988f89ff3d9228387259ecf511513d88d13d53d54cbba1c3eafe0032.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "cable doubler",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Cable doubler · 1:2 (One Lever for Two Brakes). One lever, two brakes. The slider requires cable and housing cutting, end preparation and manual synchronisation. Request a preassembled run. Equal travel does not establish force balance."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Body cylinder only. End stops, cables, travel, adjusters and fixing details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Cable doubler · 1:2 (One Lever for Two Brakes). One lever, two brakes. The slider requires cable and housing cutting, end preparation and manual synchronisation. Request a preassembled run. Equal travel does not establish force balance.\n\nOriginal STEP reference in millimetres. Body cylinder only. End stops, cables, travel, adjusters and fixing details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "problem-solvers-cable-doubler-br3341",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Problem Solvers",
+  "measurements": [
+    {
+      "applies_to": "BR3341",
+      "label": "Body length",
+      "numeric_value": "82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BR3341",
+        "source_url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675"
+      },
+      "raw_value": "82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "BR3341",
+      "label": "Body diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BR3341",
+        "source_url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Problem Solvers · Cable doubler · 1:2 (One Lever for Two Brakes) · BR3341",
+  "offers": [
+    {
+      "available": false,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "59.99",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "problem-solvers",
+      "url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675"
+    }
+  ],
+  "part_numbers": [
+    "BR3341"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · BR3341",
+      "url": "https://problemsolversbike.com/cdn/shop/files/BR3341_1000x1000_f5090d7b-7c95-4b07-a0e9-1fddaeb958e3.jpg?v=1683035095"
+    },
+    {
+      "kind": "documentation",
+      "title": "Installation manual",
+      "url": "https://cdn.shopify.com/s/files/1/0754/3668/7667/files/6516_pro_cable1-2_inst.pdf?v=1683035315"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "BR3341"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Body length (mm)",
+        "Body diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675"
+      },
+      "rows": [
+        [
+          "BR3341",
+          "82",
+          "18"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Body diameter": "18 mm",
+    "Body length": "82 mm",
+    "CAD": "Body cylinder only. End stops, cables, travel, adjusters and fixing details omitted.",
+    "Control arrangement": "1:2 (One Lever for Two Brakes)",
+    "Includes": "Cable doubler only. Cables and housings sold separately.",
+    "Inner cables": "1.5 or 1.6 mm per installation sheet",
+    "Order codes": "BR3341",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for BR3341. Confirm actual product appearance with the seller.",
+    "Supplier": "Problem Solvers",
+    "Supplier warning": "Review the manufacturer lead exposure notice before selection."
+  },
+  "supplier_id": "problem-solvers",
+  "tags": [
+    "cable-doubler",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "available": false,
+      "currency": "USD",
+      "image_url": "https://problemsolversbike.com/cdn/shop/files/BR3341_1000x1000_f5090d7b-7c95-4b07-a0e9-1fddaeb958e3.jpg?v=1683035095",
+      "part_number": "BR3341",
+      "price": "59.99",
+      "region": "us",
+      "sku": "BR3341",
+      "store_id": "problem-solvers",
+      "title": "Cable doubler · 1:2 (One Lever for Two Brakes) · BR3341",
+      "url": "https://problemsolversbike.com/products/cable-doubler?variant=44994681274675",
+      "variant_id": "44994681274675"
+    }
+  ]
+}

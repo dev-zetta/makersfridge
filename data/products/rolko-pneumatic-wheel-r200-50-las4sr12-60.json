@@ -1,0 +1,253 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60",
+      "product_id": "rolko-pneumatic-wheel-r200-50-las4sr12-60",
+      "region": "eu",
+      "store_id": "rolko",
+      "supplier_id": "rolko"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "R200/50-LAS4SR12/60"
+      ],
+      "blob_path": "data/blobs/sha256/ec/ecefb1f619090e78d81c8a17489ddc62d86e2968d11b63ee3766e19c4df8f11f.png",
+      "id": "image-94acba922b07bf753bc7",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "rolko-pneumatic-wheel-r200-50-las4sr12-60-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "ecefb1f619090e78d81c8a17489ddc62d86e2968d11b63ee3766e19c4df8f11f",
+      "size": 34396,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/ec/ecefb1f619090e78d81c8a17489ddc62d86e2968d11b63ee3766e19c4df8f11f.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/ec/ecefb1f619090e78d81c8a17489ddc62d86e2968d11b63ee3766e19c4df8f11f.png"
+    },
+    {
+      "applies_to_skus": [
+        "R200/50-LAS4SR12/60"
+      ],
+      "blob_path": "data/blobs/sha256/be/be8df87071796786d36801e73115ad8502ed58abe1cf8fe64ca82387f4c60ffe.step",
+      "id": "model-0dfee24db640c5655ffb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "rolko-r200-50-las4sr12-60-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "be8df87071796786d36801e73115ad8502ed58abe1cf8fe64ca82387f4c60ffe",
+      "size": 17103,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/be/be8df87071796786d36801e73115ad8502ed58abe1cf8fe64ca82387f4c60ffe.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/be/be8df87071796786d36801e73115ad8502ed58abe1cf8fe64ca82387f4c60ffe.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pneumatic wheel · 200x50 mm · Ø12 mm bore. Quote on request. Confirm the inner bearing span, spacers and end restraints. The listed carrying capacity has no verified vehicle duty or brake rating."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nPneumatic wheel · 200x50 mm · Ø12 mm bore. Quote on request. Confirm the inner bearing span, spacers and end restraints. The listed carrying capacity has no verified vehicle duty or brake rating.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "rolko-pneumatic-wheel-r200-50-las4sr12-60",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Rolko",
+  "measurements": [
+    {
+      "applies_to": "R200/50-LAS4SR12/60",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for R200/50-LAS4SR12/60",
+        "source_url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "R200/50-LAS4SR12/60",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for R200/50-LAS4SR12/60",
+        "source_url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "R200/50-LAS4SR12/60",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for R200/50-LAS4SR12/60",
+        "source_url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "R200/50-LAS4SR12/60",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for R200/50-LAS4SR12/60",
+        "source_url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Rolko · Pneumatic wheel · 200x50 mm · Ø12 mm bore · R200/50-LAS4SR12/60",
+  "offers": [],
+  "part_numbers": [
+    "R200/50-LAS4SR12/60"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · R200/50-LAS4SR12/60",
+      "url": "https://media.rolko.shop/media/photos/R200x50-LAS4SR12x60.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "R200/50-LAS4SR12/60"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60"
+      },
+      "rows": [
+        [
+          "R200/50-LAS4SR12/60",
+          "200",
+          "50",
+          "12",
+          "60"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bearing type": "Ball bearing",
+    "Bore": "12 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Carrying capacity": "60 kg",
+    "Hub length": "60 mm",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "R200/50-LAS4SR12/60",
+    "PLY-Rating": "2PR",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for R200/50-LAS4SR12/60. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "R200",
+    "Rim": "Aluminium",
+    "Rim colour": "Black",
+    "Rim type": "2-part",
+    "Size (inches)": "8x2\"",
+    "Size search": "200x50",
+    "Supplier": "Rolko",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread type": "Groove",
+    "Tread width": "50 mm",
+    "Tyre": "Pneumatic",
+    "Tyre colour": "Black",
+    "Tyre tread": "R-103",
+    "Wheel diameter": "200 mm"
+  },
+  "supplier_id": "rolko",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://media.rolko.shop/media/photos/R200x50-LAS4SR12x60.jpg",
+      "part_number": "R200/50-LAS4SR12/60",
+      "region": "eu",
+      "sku": "R200/50-LAS4SR12/60",
+      "store_id": "rolko",
+      "title": "Pneumatic wheel · 200x50 mm · Ø12 mm bore · R200/50-LAS4SR12/60",
+      "url": "https://www.rolko.shop/industry/wheels-and-castors/wheels-with-pneumatic-tyre/r200x50-las4sr12x60",
+      "variant_id": "R200/50-LAS4SR12/60"
+    }
+  ]
+}

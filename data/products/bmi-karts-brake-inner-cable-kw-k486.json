@@ -1,0 +1,220 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html",
+      "product_id": "bmi-karts-brake-inner-cable-kw-k486",
+      "region": "us",
+      "store_id": "bmi-karts",
+      "supplier_id": "bmi-karts"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "KW_K486"
+      ],
+      "blob_path": "data/blobs/sha256/b1/b1761601b79b80194e304bd68d4fcc709ddb435ceadb3b61531baad814940c09.png",
+      "id": "image-b80b69b3b0e477c4551b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "bmi-karts-brake-inner-cable-kw-k486-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "b1761601b79b80194e304bd68d4fcc709ddb435ceadb3b61531baad814940c09",
+      "size": 25770,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/b1/b1761601b79b80194e304bd68d4fcc709ddb435ceadb3b61531baad814940c09.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/b1/b1761601b79b80194e304bd68d4fcc709ddb435ceadb3b61531baad814940c09.png"
+    },
+    {
+      "applies_to_skus": [
+        "KW_K486"
+      ],
+      "blob_path": "data/blobs/sha256/71/71e93f16fcb82126f592ea2ef0a535d936f07c6b367d2bb5da6b6acdc8160559.step",
+      "id": "model-0dcf6c90dce978f79dd7",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "bmi-karts-kw-k486-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "71e93f16fcb82126f592ea2ef0a535d936f07c6b367d2bb5da6b6acdc8160559",
+      "size": 5681,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/71/71e93f16fcb82126f592ea2ef0a535d936f07c6b367d2bb5da6b6acdc8160559.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/71/71e93f16fcb82126f592ea2ef0a535d936f07c6b367d2bb5da6b6acdc8160559.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake inner cable",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Barrel-end brake or clutch cable · nominal 2 m. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Barrel-end brake or clutch cable · nominal 2 m. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering.\n\nOriginal STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "bmi-karts-brake-inner-cable-kw-k486",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "KW_K486",
+      "label": "Cable diameter",
+      "numeric_value": "1.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for KW_K486",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html"
+      },
+      "raw_value": "1.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "KW_K486",
+      "label": "Cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for KW_K486",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "BMI Karts · Barrel-end brake or clutch cable · nominal 2 m · KW_K486",
+  "offers": [
+    {
+      "available": true,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "11.95",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "bmi-karts",
+      "url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html"
+    }
+  ],
+  "part_numbers": [
+    "KW_K486"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · KW_K486",
+      "url": "https://www.bmikarts.com/assets/images/KW_K486.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "KW_K486"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Cable diameter (mm)",
+        "Cable length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html"
+      },
+      "rows": [
+        [
+          "KW_K486",
+          "1.9",
+          "2000"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+    "Cable diameter": "1.9 mm",
+    "Cable length": "2000 mm",
+    "Listing discrepancy": "78 inches converts to 1981.2 mm. Listing also states 2000 mm. Verify usable length.",
+    "Order codes": "KW_K486",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for KW_K486. Confirm actual product appearance with the seller.",
+    "Supplier": "BMI Karts",
+    "Wire": "49 strands"
+  },
+  "supplier_id": "bmi-karts",
+  "tags": [
+    "brake-inner-cable",
+    "brake",
+    "braking",
+    "go-kart"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "USD",
+      "image_url": "https://www.bmikarts.com/assets/images/KW_K486.jpg",
+      "part_number": "KW_K486",
+      "price": "11.95",
+      "region": "us",
+      "sku": "KW_K486",
+      "store_id": "bmi-karts",
+      "title": "Barrel-end brake or clutch cable · nominal 2 m · KW_K486",
+      "url": "https://www.bmikarts.com/Brake-Cable--78_p_30509.html",
+      "variant_id": "KW_K486"
+    }
+  ]
+}

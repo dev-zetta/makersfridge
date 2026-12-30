@@ -1,0 +1,726 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-freestyle-range",
+      "product_id": "marwi-europe-pedal-freestyle-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-400"
+      ],
+      "blob_path": "data/blobs/sha256/09/0930076ed59f20f59a62ce585df9d14a77df171d07637cdef200ad8e54884124.png",
+      "id": "image-5bd04ff66dfde6b316c9",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-freestyle-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "0930076ed59f20f59a62ce585df9d14a77df171d07637cdef200ad8e54884124",
+      "size": 24837,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/09/0930076ed59f20f59a62ce585df9d14a77df171d07637cdef200ad8e54884124.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/09/0930076ed59f20f59a62ce585df9d14a77df171d07637cdef200ad8e54884124.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · Freestyle range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · Freestyle range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-freestyle-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-400",
+      "label": "Size A",
+      "numeric_value": "112",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-400",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "112 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-400",
+      "label": "Size B",
+      "numeric_value": "101",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-400",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "101 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-405",
+      "label": "Size A",
+      "numeric_value": "104",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-405",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "104 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-405",
+      "label": "Size B",
+      "numeric_value": "103",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-405",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "103 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-410",
+      "label": "Size A",
+      "numeric_value": "112",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-410",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "112 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-410",
+      "label": "Size B",
+      "numeric_value": "101",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-410",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "101 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-420",
+      "label": "Size A",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-420",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-420",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-420",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-450",
+      "label": "Size A",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-450",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-450",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-450",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-460",
+      "label": "Size A",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-460",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-460",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-460",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-620",
+      "label": "Size A",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-620",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-620",
+      "label": "Size B",
+      "numeric_value": "97",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-620",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "97 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-626",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-626",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-626",
+      "label": "Size B",
+      "numeric_value": "89",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-626",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "89 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-700",
+      "label": "Size A",
+      "numeric_value": "106",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-700",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "106 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-700",
+      "label": "Size B",
+      "numeric_value": "85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-700",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-767",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-767",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-767",
+      "label": "Size B",
+      "numeric_value": "88",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-767",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "raw_value": "88 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · Freestyle range",
+  "offers": [],
+  "part_numbers": [
+    "SP-400",
+    "SP-405",
+    "SP-410",
+    "SP-420",
+    "SP-450",
+    "SP-460",
+    "SP-620",
+    "SP-626",
+    "SP-700",
+    "SP-767"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-400",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-400.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-405",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-405.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-410",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-410.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-420",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-420.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-450",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-450.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-460",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-460.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-620",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-620.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-626",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-626.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-700",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-700.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-767",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-767.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-400",
+    "SP-405",
+    "SP-410",
+    "SP-420",
+    "SP-450",
+    "SP-460",
+    "SP-620",
+    "SP-626",
+    "SP-700",
+    "SP-767"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-400",
+          "Freestyle pedals · 112 × 101 mm"
+        ],
+        [
+          "SP-405",
+          "Freestyle pedals · 104 × 103 mm"
+        ],
+        [
+          "SP-410",
+          "Freestyle pedals · 112 × 101 mm"
+        ],
+        [
+          "SP-420",
+          "Freestyle pedals · 110 × 100 mm"
+        ],
+        [
+          "SP-450",
+          "Freestyle pedals · 100 × 100 mm"
+        ],
+        [
+          "SP-460",
+          "Freestyle pedals · 110 × 100 mm"
+        ],
+        [
+          "SP-620",
+          "Freestyle pedals · 108 × 97 mm"
+        ],
+        [
+          "SP-626",
+          "Freestyle pedals · 111 × 89 mm"
+        ],
+        [
+          "SP-700",
+          "Freestyle pedals · 106 × 85 mm"
+        ],
+        [
+          "SP-767",
+          "Freestyle pedals · 111 × 88 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-400",
+          "112",
+          "101"
+        ],
+        [
+          "SP-405",
+          "104",
+          "103"
+        ],
+        [
+          "SP-410",
+          "112",
+          "101"
+        ],
+        [
+          "SP-420",
+          "110",
+          "100"
+        ],
+        [
+          "SP-450",
+          "100",
+          "100"
+        ],
+        [
+          "SP-460",
+          "110",
+          "100"
+        ],
+        [
+          "SP-620",
+          "108",
+          "97"
+        ],
+        [
+          "SP-626",
+          "111",
+          "89"
+        ],
+        [
+          "SP-700",
+          "106",
+          "85"
+        ],
+        [
+          "SP-767",
+          "111",
+          "88"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Bearing",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/freestyle-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-400",
+          "boron steel",
+          "Adjustable ball",
+          "370 g"
+        ],
+        [
+          "SP-405",
+          "boron steel",
+          "Adjustable ball",
+          "370 g"
+        ],
+        [
+          "SP-410",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "352 g"
+        ],
+        [
+          "SP-420",
+          "carbon steel",
+          "Adjustable ball",
+          "338 g"
+        ],
+        [
+          "SP-450",
+          "boron steel",
+          "Adjustable ball",
+          "330 g"
+        ],
+        [
+          "SP-460",
+          "boron steel",
+          "Adjustable ball",
+          "305 g"
+        ],
+        [
+          "SP-620",
+          "boron steel",
+          "Adjustable ball",
+          "410 g"
+        ],
+        [
+          "SP-626",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "312 g"
+        ],
+        [
+          "SP-700",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "346 g"
+        ],
+        [
+          "SP-767",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "344 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-400, SP-405, SP-410, SP-420, SP-450, SP-460, SP-620, SP-626, SP-700, SP-767",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-400. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Freestyle range",
+    "Range": "Freestyle",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-400.jpg",
+      "part_number": "SP-400",
+      "region": "global",
+      "sku": "SP-400",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 112 × 101 mm · SP-400",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-400"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-405.jpg",
+      "part_number": "SP-405",
+      "region": "global",
+      "sku": "SP-405",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 104 × 103 mm · SP-405",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-405"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-410.jpg",
+      "part_number": "SP-410",
+      "region": "global",
+      "sku": "SP-410",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 112 × 101 mm · SP-410",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-410"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-420.jpg",
+      "part_number": "SP-420",
+      "region": "global",
+      "sku": "SP-420",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 110 × 100 mm · SP-420",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-420"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-450.jpg",
+      "part_number": "SP-450",
+      "region": "global",
+      "sku": "SP-450",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 100 × 100 mm · SP-450",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-450"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-460.jpg",
+      "part_number": "SP-460",
+      "region": "global",
+      "sku": "SP-460",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 110 × 100 mm · SP-460",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-460"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-620.jpg",
+      "part_number": "SP-620",
+      "region": "global",
+      "sku": "SP-620",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 108 × 97 mm · SP-620",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-620"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-626.jpg",
+      "part_number": "SP-626",
+      "region": "global",
+      "sku": "SP-626",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 111 × 89 mm · SP-626",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-626"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-700.jpg",
+      "part_number": "SP-700",
+      "region": "global",
+      "sku": "SP-700",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 106 × 85 mm · SP-700",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-700"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-767.jpg",
+      "part_number": "SP-767",
+      "region": "global",
+      "sku": "SP-767",
+      "store_id": "marwi-europe",
+      "title": "Freestyle pedals · 111 × 88 mm · SP-767",
+      "url": "https://www.marwi-eu.com/freestyle-pedals-list.php",
+      "variant_id": "SP-767"
+    }
+  ]
+}

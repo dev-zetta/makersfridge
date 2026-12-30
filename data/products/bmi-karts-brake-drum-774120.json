@@ -1,0 +1,282 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html",
+      "product_id": "bmi-karts-brake-drum-774120",
+      "region": "us",
+      "store_id": "bmi-karts",
+      "supplier_id": "bmi-karts"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "774120"
+      ],
+      "blob_path": "data/blobs/sha256/a5/a59be2eaccf97c3b75a89155aa3ccaad86b795588d842e77dfb99c1eacea2bb3.png",
+      "id": "image-910c40db976bf0a10b83",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "bmi-karts-brake-drum-774120-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "a59be2eaccf97c3b75a89155aa3ccaad86b795588d842e77dfb99c1eacea2bb3",
+      "size": 33685,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/a5/a59be2eaccf97c3b75a89155aa3ccaad86b795588d842e77dfb99c1eacea2bb3.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/a5/a59be2eaccf97c3b75a89155aa3ccaad86b795588d842e77dfb99c1eacea2bb3.png"
+    },
+    {
+      "applies_to_skus": [
+        "774120"
+      ],
+      "blob_path": "data/blobs/sha256/97/977f4da0b169ca436e994b133dda6a1f6f1fca4bdb656593ea61aca6ce556c65.step",
+      "id": "model-eefc157a0176ae06d735",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "bmi-karts-774120-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "977f4da0b169ca436e994b133dda6a1f6f1fca4bdb656593ea61aca6ce556c65",
+      "size": 20643,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/97/977f4da0b169ca436e994b133dda6a1f6f1fca4bdb656593ea61aca6ce556c65.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/97/977f4da0b169ca436e994b133dda6a1f6f1fca4bdb656593ea61aca6ce556c65.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake drum",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Steel brake drum · 2.75 in · three holes. Verify mounting stack, lining, fasteners, surface condition, running clearance and braking in both directions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Outside cylinder and nominal bore. Three equally spaced through holes assumed. Dish, friction track, flanges and section unknown."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Steel brake drum · 2.75 in · three holes. Verify mounting stack, lining, fasteners, surface condition, running clearance and braking in both directions.\n\nOriginal STEP reference in millimetres. Outside cylinder and nominal bore. Three equally spaced through holes assumed. Dish, friction track, flanges and section unknown.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "bmi-karts-brake-drum-774120",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "774120",
+      "label": "Drum diameter",
+      "numeric_value": "69.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 774120",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      },
+      "raw_value": "69.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "774120",
+      "label": "Width",
+      "numeric_value": "25.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 774120",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      },
+      "raw_value": "25.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "774120",
+      "label": "Bore",
+      "numeric_value": "40.64",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 774120",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      },
+      "raw_value": "40.64 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "774120",
+      "label": "Bolt circle",
+      "numeric_value": "57.15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 774120",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      },
+      "raw_value": "57.15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "774120",
+      "label": "Hole diameter",
+      "numeric_value": "6.35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 774120",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      },
+      "raw_value": "6.35 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "BMI Karts · Steel brake drum · 2.75 in · three holes · 774120",
+  "offers": [
+    {
+      "available": true,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "12.95",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "bmi-karts",
+      "url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+    }
+  ],
+  "part_numbers": [
+    "774120"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 774120",
+      "url": "https://www.bmikarts.com/assets/images/774120.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "774120"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Drum diameter (mm)",
+        "Width (mm)",
+        "Bore (mm)",
+        "Bolt circle (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      },
+      "rows": [
+        [
+          "774120",
+          "69.85",
+          "25.4",
+          "40.64",
+          "57.15"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Hole diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html"
+      },
+      "rows": [
+        [
+          "774120",
+          "6.35"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bolt circle": "57.15 mm",
+    "Bore": "40.64 mm",
+    "CAD": "Outside cylinder and nominal bore. Three equally spaced through holes assumed. Dish, friction track, flanges and section unknown.",
+    "Condition": "Seller reports surface rust from storage.",
+    "Conversion": "Inch dimensions use exactly 25.4 mm per inch. Check seller rounding.",
+    "Drum diameter": "69.85 mm",
+    "Hole count": "3",
+    "Hole diameter": "6.35 mm",
+    "Material": "Steel",
+    "Order codes": "774120",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 774120. Confirm actual product appearance with the seller.",
+    "Supplier": "BMI Karts",
+    "Width": "25.4 mm"
+  },
+  "supplier_id": "bmi-karts",
+  "tags": [
+    "brake-drum",
+    "brake",
+    "braking",
+    "go-kart"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "USD",
+      "image_url": "https://www.bmikarts.com/assets/images/774120.jpg",
+      "part_number": "774120",
+      "price": "12.95",
+      "region": "us",
+      "sku": "774120",
+      "store_id": "bmi-karts",
+      "title": "Steel brake drum · 2.75 in · three holes · 774120",
+      "url": "https://www.bmikarts.com/2-34-Brake-Drum_p_10939.html",
+      "variant_id": "774120"
+    }
+  ]
+}

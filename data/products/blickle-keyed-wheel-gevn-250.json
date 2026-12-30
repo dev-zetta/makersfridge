@@ -1,0 +1,610 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-keyed-wheel-gevn-250",
+      "product_id": "blickle-keyed-wheel-gevn-250",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GEVN 250/30H7"
+      ],
+      "blob_path": "data/blobs/sha256/9f/9f227e7b7e5c617b3b0b34e1b7cc5d2501cc2f7ed2f68393cfb34676d9163d90.png",
+      "id": "image-af1054ad42bdab1682f5",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-keyed-wheel-gevn-250-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "9f227e7b7e5c617b3b0b34e1b7cc5d2501cc2f7ed2f68393cfb34676d9163d90",
+      "size": 32078,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/9f/9f227e7b7e5c617b3b0b34e1b7cc5d2501cc2f7ed2f68393cfb34676d9163d90.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/9f/9f227e7b7e5c617b3b0b34e1b7cc5d2501cc2f7ed2f68393cfb34676d9163d90.png"
+    },
+    {
+      "applies_to_skus": [
+        "GEVN 250/30H7"
+      ],
+      "blob_path": "data/blobs/sha256/b6/b650002772f42ecec13377c5bcee4d649bd2c9e9edafcbbc94e16fea4c54ac38.step",
+      "id": "model-ce17adea556629317645",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gevn-250-30h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b650002772f42ecec13377c5bcee4d649bd2c9e9edafcbbc94e16fea4c54ac38",
+      "size": 26712,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/b6/b650002772f42ecec13377c5bcee4d649bd2c9e9edafcbbc94e16fea4c54ac38.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/b6/b650002772f42ecec13377c5bcee4d649bd2c9e9edafcbbc94e16fea4c54ac38.step"
+    },
+    {
+      "applies_to_skus": [
+        "GEVN 250/40H7"
+      ],
+      "blob_path": "data/blobs/sha256/2a/2adacbbac8b61826981b0b3763fd94b708139298daaf8cae198be239fc6b7508.step",
+      "id": "model-c722c35758e8c32ab2cf",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gevn-250-40h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2adacbbac8b61826981b0b3763fd94b708139298daaf8cae198be239fc6b7508",
+      "size": 26715,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/2a/2adacbbac8b61826981b0b3763fd94b708139298daaf8cae198be239fc6b7508.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/2a/2adacbbac8b61826981b0b3763fd94b708139298daaf8cae198be239fc6b7508.step"
+    },
+    {
+      "applies_to_skus": [
+        "GEVN 252/40H7"
+      ],
+      "blob_path": "data/blobs/sha256/4b/4b0765ff9b07694998abe53aa58dc3e5f9c3b561caf28dbecfee5c400a2ba47f.step",
+      "id": "model-2d66b949fa6b9647707c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gevn-252-40h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4b0765ff9b07694998abe53aa58dc3e5f9c3b561caf28dbecfee5c400a2ba47f",
+      "size": 26715,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/4b/4b0765ff9b07694998abe53aa58dc3e5f9c3b561caf28dbecfee5c400a2ba47f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/4b/4b0765ff9b07694998abe53aa58dc3e5f9c3b561caf28dbecfee5c400a2ba47f.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "keyed wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gevn-250-30h7-760570"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gevn-250-30h7-760570"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle GEVN · keyed wheels · Ø250 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes. Allow for wheel centre projection beyond the tread."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle GEVN · keyed wheels · Ø250 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes. Allow for wheel centre projection beyond the tread.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-keyed-wheel-gevn-250",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "GEVN 250/30H7",
+      "label": "Wheel diameter",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/30H7",
+      "label": "Tread width",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/30H7",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/30H7",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/30H7",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/30H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "33.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "33.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/40H7",
+      "label": "Wheel diameter",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/40H7",
+      "label": "Tread width",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/40H7",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/40H7",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/40H7",
+      "label": "Keyway width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 250/40H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "43.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 250/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "43.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 252/40H7",
+      "label": "Wheel diameter",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 252/40H7",
+      "label": "Tread width",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 252/40H7",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 252/40H7",
+      "label": "Hub length",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 252/40H7",
+      "label": "Keyway width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 252/40H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "43.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "43.3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle GEVN · keyed wheels · Ø250 mm",
+  "offers": [],
+  "part_numbers": [
+    "GEVN 250/30H7",
+    "GEVN 250/40H7",
+    "GEVN 252/40H7"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GEVN 250/30H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE"
+    },
+    {
+      "kind": "documentation",
+      "title": "Dimension convention",
+      "url": "https://www.elesa-ganter.si/siteassets/technical/DIN6885_Keyways_SL.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GEVN 250/30H7",
+    "GEVN 250/40H7",
+    "GEVN 252/40H7"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 250/30H7",
+          "Keyed rubber drive wheel · 250x60 mm · Ø30 mm bore"
+        ],
+        [
+          "GEVN 250/40H7",
+          "Keyed rubber drive wheel · 250x60 mm · Ø40 mm bore"
+        ],
+        [
+          "GEVN 252/40H7",
+          "Keyed rubber drive wheel · 250x80 mm · Ø40 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 250/30H7",
+          "250",
+          "60",
+          "30",
+          "60"
+        ],
+        [
+          "GEVN 250/40H7",
+          "250",
+          "60",
+          "40",
+          "60"
+        ],
+        [
+          "GEVN 252/40H7",
+          "250",
+          "80",
+          "40",
+          "80"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Keyway width (mm)",
+        "Opposite bore wall to keyway roof (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 250/30H7",
+          "8",
+          "33.3"
+        ],
+        [
+          "GEVN 250/40H7",
+          "12",
+          "43.3"
+        ],
+        [
+          "GEVN 252/40H7",
+          "12",
+          "43.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Load capacity at 4 km/h",
+        "Load capacity at 10 km/h"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 250/30H7",
+          "760570",
+          "630 kg",
+          "420 kg"
+        ],
+        [
+          "GEVN 250/40H7",
+          "754373",
+          "630 kg",
+          "420 kg"
+        ],
+        [
+          "GEVN 252/40H7",
+          "658310",
+          "810 kg",
+          "540 kg"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Load capacity at 16 km/h"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 250/30H7",
+          "320 kg"
+        ],
+        [
+          "GEVN 250/40H7",
+          "320 kg"
+        ],
+        [
+          "GEVN 252/40H7",
+          "410 kg"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore fit": "H7 from designation",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+    "Hub height H": "Full dimension including bore, H = d + t2. Confirm key engagement and tolerances on drawing.",
+    "Image scope": "Series illustration only",
+    "Keyway": "DIN 6885, JS9 width",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "GEVN 250/30H7, GEVN 250/40H7, GEVN 252/40H7",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for GEVN 250/30H7. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GEVN",
+    "Size search": "250x60, 250x80",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Elastic solid rubber",
+    "Wheel centre": "Cast iron",
+    "Wheel diameter": "250 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "keyed-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GEVN 250/30H7",
+      "region": "global",
+      "sku": "GEVN 250/30H7",
+      "store_id": "blickle",
+      "title": "Keyed rubber drive wheel · 250x60 mm · Ø30 mm bore · GEVN 250/30H7",
+      "url": "https://www.blickle.com/product/gevn-250-30h7-760570",
+      "variant_id": "GEVN 250/30H7"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GEVN 250/40H7",
+      "region": "global",
+      "sku": "GEVN 250/40H7",
+      "store_id": "blickle",
+      "title": "Keyed rubber drive wheel · 250x60 mm · Ø40 mm bore · GEVN 250/40H7",
+      "url": "https://www.blickle.com/product/gevn-250-40h7-754373",
+      "variant_id": "GEVN 250/40H7"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GEVN 252/40H7",
+      "region": "global",
+      "sku": "GEVN 252/40H7",
+      "store_id": "blickle",
+      "title": "Keyed rubber drive wheel · 250x80 mm · Ø40 mm bore · GEVN 252/40H7",
+      "url": "https://www.blickle.com/product/gevn-252-40h7-658310",
+      "variant_id": "GEVN 252/40H7"
+    }
+  ]
+}

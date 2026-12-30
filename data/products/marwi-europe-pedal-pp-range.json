@@ -1,0 +1,614 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-pp-range",
+      "product_id": "marwi-europe-pedal-pp-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-202"
+      ],
+      "blob_path": "data/blobs/sha256/f6/f696977c32dadddbbce7096a7206e20b8013b2245a5f7a7fa98707f315c0a457.png",
+      "id": "image-d8420942484e2b3d3771",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-pp-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f696977c32dadddbbce7096a7206e20b8013b2245a5f7a7fa98707f315c0a457",
+      "size": 25640,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f6/f696977c32dadddbbce7096a7206e20b8013b2245a5f7a7fa98707f315c0a457.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f6/f696977c32dadddbbce7096a7206e20b8013b2245a5f7a7fa98707f315c0a457.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · PP range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · PP range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-pp-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-202",
+      "label": "Size A",
+      "numeric_value": "104",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-202",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "104 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-202",
+      "label": "Size B",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-202",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-300",
+      "label": "Size A",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-300",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-300",
+      "label": "Size B",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-300",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-301",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-301",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-301",
+      "label": "Size B",
+      "numeric_value": "74",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-301",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "74 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-305",
+      "label": "Size A",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-305",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-305",
+      "label": "Size B",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-305",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-601",
+      "label": "Size A",
+      "numeric_value": "101",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-601",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "101 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-601",
+      "label": "Size B",
+      "numeric_value": "87",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-601",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "87 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-698",
+      "label": "Size A",
+      "numeric_value": "114",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-698",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "114 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-698",
+      "label": "Size B",
+      "numeric_value": "78",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-698",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "78 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-875",
+      "label": "Size A",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-875",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-875",
+      "label": "Size B",
+      "numeric_value": "84",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-875",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "84 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-877",
+      "label": "Size A",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-877",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-877",
+      "label": "Size B",
+      "numeric_value": "79",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-877",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "raw_value": "79 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · PP range",
+  "offers": [],
+  "part_numbers": [
+    "SP-202",
+    "SP-300",
+    "SP-301",
+    "SP-305",
+    "SP-601",
+    "SP-698",
+    "SP-875",
+    "SP-877"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-202",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-202.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-300",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-300.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-301",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-301.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-305",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-305.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-601",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-601.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-698",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-698.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-875",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-875.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-877",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-877.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-202",
+    "SP-300",
+    "SP-301",
+    "SP-305",
+    "SP-601",
+    "SP-698",
+    "SP-875",
+    "SP-877"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-202",
+          "PP pedals · 104 × 90 mm"
+        ],
+        [
+          "SP-300",
+          "PP pedals · 108 × 69 mm"
+        ],
+        [
+          "SP-301",
+          "PP pedals · 111 × 74 mm"
+        ],
+        [
+          "SP-305",
+          "PP pedals · 108 × 69 mm"
+        ],
+        [
+          "SP-601",
+          "PP pedals · 101 × 87 mm"
+        ],
+        [
+          "SP-698",
+          "PP pedals · 114 × 78 mm"
+        ],
+        [
+          "SP-875",
+          "PP pedals · 108 × 84 mm"
+        ],
+        [
+          "SP-877",
+          "PP pedals · 110 × 79 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-202",
+          "104",
+          "90"
+        ],
+        [
+          "SP-300",
+          "108",
+          "69"
+        ],
+        [
+          "SP-301",
+          "111",
+          "74"
+        ],
+        [
+          "SP-305",
+          "108",
+          "69"
+        ],
+        [
+          "SP-601",
+          "101",
+          "87"
+        ],
+        [
+          "SP-698",
+          "114",
+          "78"
+        ],
+        [
+          "SP-875",
+          "108",
+          "84"
+        ],
+        [
+          "SP-877",
+          "110",
+          "79"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Bearing",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/pp-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-202",
+          "boron steel or carbon steel",
+          "Adjustable ball",
+          "317 g"
+        ],
+        [
+          "SP-300",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "346 g"
+        ],
+        [
+          "SP-301",
+          "boron steel",
+          "Adjustable ball",
+          "341 g"
+        ],
+        [
+          "SP-305",
+          "boron steel or carbon steel",
+          "Adjustable ball",
+          "268 g"
+        ],
+        [
+          "SP-601",
+          "boron steel",
+          "Adjustable ball",
+          "390 g"
+        ],
+        [
+          "SP-698",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "279 g"
+        ],
+        [
+          "SP-875",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "292 g"
+        ],
+        [
+          "SP-877",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "341 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-202, SP-300, SP-301, SP-305, SP-601, SP-698, SP-875, SP-877",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-202. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "PP range",
+    "Range": "PP",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-202.jpg",
+      "part_number": "SP-202",
+      "region": "global",
+      "sku": "SP-202",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 104 × 90 mm · SP-202",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-202"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-300.jpg",
+      "part_number": "SP-300",
+      "region": "global",
+      "sku": "SP-300",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 108 × 69 mm · SP-300",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-300"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-301.jpg",
+      "part_number": "SP-301",
+      "region": "global",
+      "sku": "SP-301",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 111 × 74 mm · SP-301",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-301"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-305.jpg",
+      "part_number": "SP-305",
+      "region": "global",
+      "sku": "SP-305",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 108 × 69 mm · SP-305",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-305"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-601.jpg",
+      "part_number": "SP-601",
+      "region": "global",
+      "sku": "SP-601",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 101 × 87 mm · SP-601",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-601"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-698.jpg",
+      "part_number": "SP-698",
+      "region": "global",
+      "sku": "SP-698",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 114 × 78 mm · SP-698",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-698"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-875.jpg",
+      "part_number": "SP-875",
+      "region": "global",
+      "sku": "SP-875",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 108 × 84 mm · SP-875",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-875"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-877.jpg",
+      "part_number": "SP-877",
+      "region": "global",
+      "sku": "SP-877",
+      "store_id": "marwi-europe",
+      "title": "PP pedals · 110 × 79 mm · SP-877",
+      "url": "https://www.marwi-eu.com/pp-pedals-list.php",
+      "variant_id": "SP-877"
+    }
+  ]
+}

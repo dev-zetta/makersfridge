@@ -1,0 +1,950 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-cage-range",
+      "product_id": "marwi-europe-pedal-cage-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-2512"
+      ],
+      "blob_path": "data/blobs/sha256/94/94b73fd239aa07a03dc9e9cc954304a907e3ca3de5e9c53c3203853128138be1.png",
+      "id": "image-e52fa139ad3ad396b6e3",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-cage-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "94b73fd239aa07a03dc9e9cc954304a907e3ca3de5e9c53c3203853128138be1",
+      "size": 25217,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/94/94b73fd239aa07a03dc9e9cc954304a907e3ca3de5e9c53c3203853128138be1.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/94/94b73fd239aa07a03dc9e9cc954304a907e3ca3de5e9c53c3203853128138be1.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · Cage range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · Cage range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-cage-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-2512",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2512",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2512",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2512",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2552",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2552",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2552",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2552",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2612",
+      "label": "Size A",
+      "numeric_value": "107",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2612",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "107 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2612",
+      "label": "Size B",
+      "numeric_value": "81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2612",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2662",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2662",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2662",
+      "label": "Size B",
+      "numeric_value": "76",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2662",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "76 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2672",
+      "label": "Size A",
+      "numeric_value": "88",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2672",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "88 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2672",
+      "label": "Size B",
+      "numeric_value": "76",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2672",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "76 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-311",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-311",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-311",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-311",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-322",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-322",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-322",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-322",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-910T",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-910T",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-910T",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-910T",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-931T",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-931T",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-931T",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-931T",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-932",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-932",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-932",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-932",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-933",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-933",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-933",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-933",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-940",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-940",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-940",
+      "label": "Size B",
+      "numeric_value": "64",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-940",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "64 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-941",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-941",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-941",
+      "label": "Size B",
+      "numeric_value": "64",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-941",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "64 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-942",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-942",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-942",
+      "label": "Size B",
+      "numeric_value": "64",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-942",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "raw_value": "64 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · Cage range",
+  "offers": [],
+  "part_numbers": [
+    "SP-2512",
+    "SP-2552",
+    "SP-2612",
+    "SP-2662",
+    "SP-2672",
+    "SP-311",
+    "SP-322",
+    "SP-910T",
+    "SP-931T",
+    "SP-932",
+    "SP-933",
+    "SP-940",
+    "SP-941",
+    "SP-942"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2512",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2512.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2552",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2552.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2612",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2612.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2662",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2662.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2672",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2672.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-311",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-311.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-322",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-322.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-910T",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-910t.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-931T",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-931t.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-932",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-932.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-933",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-933.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-940",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-940.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-941",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-941.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-942",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-942.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-2512",
+    "SP-2552",
+    "SP-2612",
+    "SP-2662",
+    "SP-2672",
+    "SP-311",
+    "SP-322",
+    "SP-910T",
+    "SP-931T",
+    "SP-932",
+    "SP-933",
+    "SP-940",
+    "SP-941",
+    "SP-942"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-2512",
+          "Cage pedals · 111 × 63 mm"
+        ],
+        [
+          "SP-2552",
+          "Cage pedals · 111 × 63 mm"
+        ],
+        [
+          "SP-2612",
+          "Cage pedals · 107 × 81 mm"
+        ],
+        [
+          "SP-2662",
+          "Cage pedals · 102 × 76 mm"
+        ],
+        [
+          "SP-2672",
+          "Cage pedals · 88 × 76 mm"
+        ],
+        [
+          "SP-311",
+          "Cage pedals · 102 × 63 mm"
+        ],
+        [
+          "SP-322",
+          "Cage pedals · 102 × 63 mm"
+        ],
+        [
+          "SP-910T",
+          "Cage pedals · 102 × 63 mm"
+        ],
+        [
+          "SP-931T",
+          "Cage pedals · 102 × 63 mm"
+        ],
+        [
+          "SP-932",
+          "Cage pedals · 102 × 63 mm"
+        ],
+        [
+          "SP-933",
+          "Cage pedals · 102 × 63 mm"
+        ],
+        [
+          "SP-940",
+          "Cage pedals · 102 × 64 mm"
+        ],
+        [
+          "SP-941",
+          "Cage pedals · 102 × 64 mm"
+        ],
+        [
+          "SP-942",
+          "Cage pedals · 102 × 64 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-2512",
+          "111",
+          "63"
+        ],
+        [
+          "SP-2552",
+          "111",
+          "63"
+        ],
+        [
+          "SP-2612",
+          "107",
+          "81"
+        ],
+        [
+          "SP-2662",
+          "102",
+          "76"
+        ],
+        [
+          "SP-2672",
+          "88",
+          "76"
+        ],
+        [
+          "SP-311",
+          "102",
+          "63"
+        ],
+        [
+          "SP-322",
+          "102",
+          "63"
+        ],
+        [
+          "SP-910T",
+          "102",
+          "63"
+        ],
+        [
+          "SP-931T",
+          "102",
+          "63"
+        ],
+        [
+          "SP-932",
+          "102",
+          "63"
+        ],
+        [
+          "SP-933",
+          "102",
+          "63"
+        ],
+        [
+          "SP-940",
+          "102",
+          "64"
+        ],
+        [
+          "SP-941",
+          "102",
+          "64"
+        ],
+        [
+          "SP-942",
+          "102",
+          "64"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Bearing",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/cage-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-2512",
+          "CrMo steel",
+          "Adjustable ball (sealed)",
+          "295 g"
+        ],
+        [
+          "SP-2552",
+          "CrMo steel",
+          "Adjustable ball (sealed)",
+          "295 g"
+        ],
+        [
+          "SP-2612",
+          "boron steel",
+          "Adjustable ball",
+          "293 g"
+        ],
+        [
+          "SP-2662",
+          "boron steel",
+          "Adjustable ball",
+          "255 g"
+        ],
+        [
+          "SP-2672",
+          "boron steel",
+          "Adjustable ball",
+          "245 g"
+        ],
+        [
+          "SP-311",
+          "boron steel",
+          "Adjustable ball",
+          "301 g"
+        ],
+        [
+          "SP-322",
+          "boron steel",
+          "Adjustable ball",
+          "301 g"
+        ],
+        [
+          "SP-910T",
+          "boron steel",
+          "Adjustable ball",
+          "366 g"
+        ],
+        [
+          "SP-931T",
+          "boron steel",
+          "Adjustable ball",
+          "301 g"
+        ],
+        [
+          "SP-932",
+          "boron steel",
+          "Adjustable ball",
+          "301 g"
+        ],
+        [
+          "SP-933",
+          "boron steel",
+          "Adjustable ball",
+          "301 g"
+        ],
+        [
+          "SP-940",
+          "boron steel",
+          "Adjustable ball",
+          "320 g"
+        ],
+        [
+          "SP-941",
+          "boron steel",
+          "Adjustable ball",
+          "320 g"
+        ],
+        [
+          "SP-942",
+          "boron steel",
+          "Adjustable ball",
+          "320 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-2512, SP-2552, SP-2612, SP-2662, SP-2672, SP-311, SP-322, SP-910T, SP-931T, SP-932, SP-933, SP-940, SP-941, SP-942",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-2512. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Cage range",
+    "Range": "Cage",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2512.jpg",
+      "part_number": "SP-2512",
+      "region": "global",
+      "sku": "SP-2512",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 111 × 63 mm · SP-2512",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-2512"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2552.jpg",
+      "part_number": "SP-2552",
+      "region": "global",
+      "sku": "SP-2552",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 111 × 63 mm · SP-2552",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-2552"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2612.jpg",
+      "part_number": "SP-2612",
+      "region": "global",
+      "sku": "SP-2612",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 107 × 81 mm · SP-2612",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-2612"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2662.jpg",
+      "part_number": "SP-2662",
+      "region": "global",
+      "sku": "SP-2662",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 76 mm · SP-2662",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-2662"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2672.jpg",
+      "part_number": "SP-2672",
+      "region": "global",
+      "sku": "SP-2672",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 88 × 76 mm · SP-2672",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-2672"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-311.jpg",
+      "part_number": "SP-311",
+      "region": "global",
+      "sku": "SP-311",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 63 mm · SP-311",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-311"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-322.jpg",
+      "part_number": "SP-322",
+      "region": "global",
+      "sku": "SP-322",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 63 mm · SP-322",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-322"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-910t.jpg",
+      "part_number": "SP-910T",
+      "region": "global",
+      "sku": "SP-910T",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 63 mm · SP-910T",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-910T"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-931t.jpg",
+      "part_number": "SP-931T",
+      "region": "global",
+      "sku": "SP-931T",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 63 mm · SP-931T",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-931T"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-932.jpg",
+      "part_number": "SP-932",
+      "region": "global",
+      "sku": "SP-932",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 63 mm · SP-932",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-932"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-933.jpg",
+      "part_number": "SP-933",
+      "region": "global",
+      "sku": "SP-933",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 63 mm · SP-933",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-933"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-940.jpg",
+      "part_number": "SP-940",
+      "region": "global",
+      "sku": "SP-940",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 64 mm · SP-940",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-940"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-941.jpg",
+      "part_number": "SP-941",
+      "region": "global",
+      "sku": "SP-941",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 64 mm · SP-941",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-941"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-942.jpg",
+      "part_number": "SP-942",
+      "region": "global",
+      "sku": "SP-942",
+      "store_id": "marwi-europe",
+      "title": "Cage pedals · 102 × 64 mm · SP-942",
+      "url": "https://www.marwi-eu.com/cage-pedals-list.php",
+      "variant_id": "SP-942"
+    }
+  ]
+}
