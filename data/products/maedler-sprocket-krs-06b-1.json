@@ -1,0 +1,1940 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maedler-sprocket-krs-06b-1",
+      "product_id": "maedler-sprocket-krs-06b-1",
+      "region": "eu",
+      "store_id": "maedler",
+      "supplier_id": "maedler"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "10111000"
+      ],
+      "blob_path": "data/blobs/sha256/30/3094501a509ffb5b2593644041594fc7e5a6460500ec4bff309aa3cb116c7e86.png",
+      "id": "image-7d8190ae72decfd532fc",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maedler-sprocket-krs-06b-1-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "3094501a509ffb5b2593644041594fc7e5a6460500ec4bff309aa3cb116c7e86",
+      "size": 46407,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/30/3094501a509ffb5b2593644041594fc7e5a6460500ec4bff309aa3cb116c7e86.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/30/3094501a509ffb5b2593644041594fc7e5a6460500ec4bff309aa3cb116c7e86.png"
+    },
+    {
+      "applies_to_skus": [
+        "10111000"
+      ],
+      "blob_path": "data/blobs/sha256/7b/7b65d7ad21bb06f09ec282257fa0509c040399c1c7885f1a6a74caf18be6c2af.step",
+      "id": "model-9ce44fc11d691310b172",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10111000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7b65d7ad21bb06f09ec282257fa0509c040399c1c7885f1a6a74caf18be6c2af",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7b/7b65d7ad21bb06f09ec282257fa0509c040399c1c7885f1a6a74caf18be6c2af.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7b/7b65d7ad21bb06f09ec282257fa0509c040399c1c7885f1a6a74caf18be6c2af.step"
+    },
+    {
+      "applies_to_skus": [
+        "10111200"
+      ],
+      "blob_path": "data/blobs/sha256/2d/2d16fadb6b25e4c7ae2caa23b5bd5dd55e962820c8ec2bb03f6bec28bcb2da40.step",
+      "id": "model-aef257a315a6ccf6fbc7",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10111200-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2d16fadb6b25e4c7ae2caa23b5bd5dd55e962820c8ec2bb03f6bec28bcb2da40",
+      "size": 14694,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/2d/2d16fadb6b25e4c7ae2caa23b5bd5dd55e962820c8ec2bb03f6bec28bcb2da40.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/2d/2d16fadb6b25e4c7ae2caa23b5bd5dd55e962820c8ec2bb03f6bec28bcb2da40.step"
+    },
+    {
+      "applies_to_skus": [
+        "10111400"
+      ],
+      "blob_path": "data/blobs/sha256/78/78da10b3ecbc3e50458964752ac30103342c5d9d2c70c77ad96c6f2fb57b2a03.step",
+      "id": "model-aa7292b89ac7c5b6a067",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10111400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "78da10b3ecbc3e50458964752ac30103342c5d9d2c70c77ad96c6f2fb57b2a03",
+      "size": 14686,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/78/78da10b3ecbc3e50458964752ac30103342c5d9d2c70c77ad96c6f2fb57b2a03.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/78/78da10b3ecbc3e50458964752ac30103342c5d9d2c70c77ad96c6f2fb57b2a03.step"
+    },
+    {
+      "applies_to_skus": [
+        "10111500"
+      ],
+      "blob_path": "data/blobs/sha256/b4/b4c40ea959d98b686a7e15e85b93302dcc1d28b3c09265320e4b56322554d28c.step",
+      "id": "model-42d84be11666e6b1d609",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10111500-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b4c40ea959d98b686a7e15e85b93302dcc1d28b3c09265320e4b56322554d28c",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b4/b4c40ea959d98b686a7e15e85b93302dcc1d28b3c09265320e4b56322554d28c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b4/b4c40ea959d98b686a7e15e85b93302dcc1d28b3c09265320e4b56322554d28c.step"
+    },
+    {
+      "applies_to_skus": [
+        "10111600"
+      ],
+      "blob_path": "data/blobs/sha256/11/11a6ec0cc3dfb619a22214cea893b78be653b75a33e3c1d54e4d058ddd008581.step",
+      "id": "model-2d9e9adbcf224282d9f8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10111600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "11a6ec0cc3dfb619a22214cea893b78be653b75a33e3c1d54e4d058ddd008581",
+      "size": 14694,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/11/11a6ec0cc3dfb619a22214cea893b78be653b75a33e3c1d54e4d058ddd008581.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/11/11a6ec0cc3dfb619a22214cea893b78be653b75a33e3c1d54e4d058ddd008581.step"
+    },
+    {
+      "applies_to_skus": [
+        "10111800"
+      ],
+      "blob_path": "data/blobs/sha256/ca/caee664533dfbc0c2de9e599526cbcc5dfe610723f17bdb764658adae71b3900.step",
+      "id": "model-0fa9694ba42d0bfd4309",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10111800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "caee664533dfbc0c2de9e599526cbcc5dfe610723f17bdb764658adae71b3900",
+      "size": 14686,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ca/caee664533dfbc0c2de9e599526cbcc5dfe610723f17bdb764658adae71b3900.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ca/caee664533dfbc0c2de9e599526cbcc5dfe610723f17bdb764658adae71b3900.step"
+    },
+    {
+      "applies_to_skus": [
+        "10112000"
+      ],
+      "blob_path": "data/blobs/sha256/d6/d68d3a908cf700ea6065e900f5accf95307d777d148a59754116bef9e21e2d9d.step",
+      "id": "model-fcc4e449488f6823efc1",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10112000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d68d3a908cf700ea6065e900f5accf95307d777d148a59754116bef9e21e2d9d",
+      "size": 14682,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/d6/d68d3a908cf700ea6065e900f5accf95307d777d148a59754116bef9e21e2d9d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/d6/d68d3a908cf700ea6065e900f5accf95307d777d148a59754116bef9e21e2d9d.step"
+    },
+    {
+      "applies_to_skus": [
+        "10112400"
+      ],
+      "blob_path": "data/blobs/sha256/97/977a483b82ae96e261d54da1a6f191ac34b1d2e9eaa2f57e6e945bc200185242.step",
+      "id": "model-0731dbde34fdd19a15c3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10112400-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "977a483b82ae96e261d54da1a6f191ac34b1d2e9eaa2f57e6e945bc200185242",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/97/977a483b82ae96e261d54da1a6f191ac34b1d2e9eaa2f57e6e945bc200185242.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/97/977a483b82ae96e261d54da1a6f191ac34b1d2e9eaa2f57e6e945bc200185242.step"
+    },
+    {
+      "applies_to_skus": [
+        "10113000"
+      ],
+      "blob_path": "data/blobs/sha256/34/3469e6cc3a510ac8255f026b3922f6a27bfa10263f50c7e721d17e7960a2c98a.step",
+      "id": "model-7fa37ee082c96902790e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10113000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3469e6cc3a510ac8255f026b3922f6a27bfa10263f50c7e721d17e7960a2c98a",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/34/3469e6cc3a510ac8255f026b3922f6a27bfa10263f50c7e721d17e7960a2c98a.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/34/3469e6cc3a510ac8255f026b3922f6a27bfa10263f50c7e721d17e7960a2c98a.step"
+    },
+    {
+      "applies_to_skus": [
+        "10113600"
+      ],
+      "blob_path": "data/blobs/sha256/3e/3e0022d25ae88d54500ef50b2ace26f657a41d926c9cd0b689ea90fe7c5e4fc9.step",
+      "id": "model-769af44d3683567c4269",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10113600-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3e0022d25ae88d54500ef50b2ace26f657a41d926c9cd0b689ea90fe7c5e4fc9",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/3e/3e0022d25ae88d54500ef50b2ace26f657a41d926c9cd0b689ea90fe7c5e4fc9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/3e/3e0022d25ae88d54500ef50b2ace26f657a41d926c9cd0b689ea90fe7c5e4fc9.step"
+    },
+    {
+      "applies_to_skus": [
+        "10114000"
+      ],
+      "blob_path": "data/blobs/sha256/cc/cc4aad03d6d53194e476388eb5923e1d0d421b110675f5c5c7f419de2425f0ec.step",
+      "id": "model-047df9d2f02c02d942c3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10114000-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "cc4aad03d6d53194e476388eb5923e1d0d421b110675f5c5c7f419de2425f0ec",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/cc/cc4aad03d6d53194e476388eb5923e1d0d421b110675f5c5c7f419de2425f0ec.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/cc/cc4aad03d6d53194e476388eb5923e1d0d421b110675f5c5c7f419de2425f0ec.step"
+    },
+    {
+      "applies_to_skus": [
+        "10114800"
+      ],
+      "blob_path": "data/blobs/sha256/eb/eb9708ed15ba155562908660814c804a319324e4d7592dd6f5b9a9f9b15ba16f.step",
+      "id": "model-c9dd87e532a868457825",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maedler-10114800-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "eb9708ed15ba155562908660814c804a319324e4d7592dd6f5b9a9f9b15ba16f",
+      "size": 14674,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/eb/eb9708ed15ba155562908660814c804a319324e4d7592dd6f5b9a9f9b15ba16f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/eb/eb9708ed15ba155562908660814c804a319324e4d7592dd6f5b9a9f9b15ba16f.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "sprocket",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10111000"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.maedler.de/Article/10111000"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mädler · KRS 06B-1 · sprocket. Pilot bore only. Specify final bore and drive retention with the supplier before use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMädler · KRS 06B-1 · sprocket. Pilot bore only. Specify final bore and drive retention with the supplier before use.\n\nOriginal STEP reference in millimetres. Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maedler-sprocket-krs-06b-1",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Mädler",
+  "measurements": [
+    {
+      "applies_to": "10111000",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111000",
+      "label": "Outside diameter",
+      "numeric_value": "34.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "34.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111000",
+      "label": "Pitch diameter",
+      "numeric_value": "30.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "30.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111000",
+      "label": "Hub diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111000",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111000",
+      "label": "Overall width",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111000",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111200",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111200",
+      "label": "Outside diameter",
+      "numeric_value": "40.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "40.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111200",
+      "label": "Pitch diameter",
+      "numeric_value": "36.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "36.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111200",
+      "label": "Hub diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111200",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111200",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111200",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111200",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111400",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111400",
+      "label": "Outside diameter",
+      "numeric_value": "46.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "46.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111400",
+      "label": "Pitch diameter",
+      "numeric_value": "42.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "42.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111400",
+      "label": "Hub diameter",
+      "numeric_value": "31",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "31 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111400",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111400",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111400",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111500",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111500",
+      "label": "Outside diameter",
+      "numeric_value": "49.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "49.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111500",
+      "label": "Pitch diameter",
+      "numeric_value": "45.81",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "45.81 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111500",
+      "label": "Hub diameter",
+      "numeric_value": "34",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "34 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111500",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111500",
+      "label": "Overall width",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111500",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111500",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111600",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111600",
+      "label": "Outside diameter",
+      "numeric_value": "52.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "52.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111600",
+      "label": "Pitch diameter",
+      "numeric_value": "48.82",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "48.82 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111600",
+      "label": "Hub diameter",
+      "numeric_value": "37",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "37 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111600",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111600",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111600",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111800",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111800",
+      "label": "Outside diameter",
+      "numeric_value": "58.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "58.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111800",
+      "label": "Pitch diameter",
+      "numeric_value": "54.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "54.85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111800",
+      "label": "Hub diameter",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111800",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111800",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10111800",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10111800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112000",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112000",
+      "label": "Outside diameter",
+      "numeric_value": "64.9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "64.9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112000",
+      "label": "Pitch diameter",
+      "numeric_value": "60.89",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "60.89 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112000",
+      "label": "Hub diameter",
+      "numeric_value": "46",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "46 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112000",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112000",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112000",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112400",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112400",
+      "label": "Outside diameter",
+      "numeric_value": "77",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "77 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112400",
+      "label": "Pitch diameter",
+      "numeric_value": "72.97",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "72.97 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112400",
+      "label": "Hub diameter",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112400",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112400",
+      "label": "Overall width",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10112400",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10112400",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113000",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113000",
+      "label": "Outside diameter",
+      "numeric_value": "95.2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "95.2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113000",
+      "label": "Pitch diameter",
+      "numeric_value": "91.12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "91.12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113000",
+      "label": "Hub diameter",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113000",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113000",
+      "label": "Overall width",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113000",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113600",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113600",
+      "label": "Outside diameter",
+      "numeric_value": "113.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "113.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113600",
+      "label": "Pitch diameter",
+      "numeric_value": "109.29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "109.29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113600",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113600",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113600",
+      "label": "Overall width",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10113600",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10113600",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114000",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114000",
+      "label": "Outside diameter",
+      "numeric_value": "125.6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "125.6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114000",
+      "label": "Pitch diameter",
+      "numeric_value": "121.4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "121.4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114000",
+      "label": "Hub diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114000",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114000",
+      "label": "Overall width",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114000",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114000",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114800",
+      "label": "Bore",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114800",
+      "label": "Outside diameter",
+      "numeric_value": "149.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "149.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114800",
+      "label": "Pitch diameter",
+      "numeric_value": "145.64",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "145.64 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114800",
+      "label": "Hub diameter",
+      "numeric_value": "78",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "78 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114800",
+      "label": "Face width",
+      "numeric_value": "5.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "5.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114800",
+      "label": "Overall width",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "10114800",
+      "label": "Pitch",
+      "numeric_value": "9.525",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 10114800",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "raw_value": "9.525 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Mädler · KRS 06B-1 · sprocket",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maedler",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+    }
+  ],
+  "part_numbers": [
+    "10111000",
+    "10111200",
+    "10111400",
+    "10111500",
+    "10111600",
+    "10111800",
+    "10112000",
+    "10112400",
+    "10113000",
+    "10113600",
+    "10114000",
+    "10114800"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10111000",
+      "url": "https://www.maedler.de/Article/10111000"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 10111000 · representative",
+      "url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10111200",
+      "url": "https://www.maedler.de/Article/10111200"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10111400",
+      "url": "https://www.maedler.de/Article/10111400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10111500",
+      "url": "https://www.maedler.de/Article/10111500"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10111600",
+      "url": "https://www.maedler.de/Article/10111600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10111800",
+      "url": "https://www.maedler.de/Article/10111800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10112000",
+      "url": "https://www.maedler.de/Article/10112000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10112400",
+      "url": "https://www.maedler.de/Article/10112400"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10113000",
+      "url": "https://www.maedler.de/Article/10113000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10113600",
+      "url": "https://www.maedler.de/Article/10113600"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10114000",
+      "url": "https://www.maedler.de/Article/10114000"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · 10114800",
+      "url": "https://www.maedler.de/Article/10114800"
+    },
+    {
+      "kind": "documentation",
+      "title": "Drawing",
+      "url": "https://smarthost.maedler.de/datenblaetter/K44_N134.pdf"
+    },
+    {
+      "kind": "documentation",
+      "title": "Chain table",
+      "url": "https://www.maedler.de/product/1643/1615/640/einfach-rollenketten-standard"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "10111000",
+    "10111200",
+    "10111400",
+    "10111500",
+    "10111600",
+    "10111800",
+    "10112000",
+    "10112400",
+    "10113000",
+    "10113600",
+    "10114000",
+    "10114800"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "rows": [
+        [
+          "10111000",
+          "06B-1 sprocket, 10T, 8 mm pilot bore"
+        ],
+        [
+          "10111200",
+          "06B-1 sprocket, 12T, 8 mm pilot bore"
+        ],
+        [
+          "10111400",
+          "06B-1 sprocket, 14T, 10 mm pilot bore"
+        ],
+        [
+          "10111500",
+          "06B-1 sprocket, 15T, 10 mm pilot bore"
+        ],
+        [
+          "10111600",
+          "06B-1 sprocket, 16T, 10 mm pilot bore"
+        ],
+        [
+          "10111800",
+          "06B-1 sprocket, 18T, 10 mm pilot bore"
+        ],
+        [
+          "10112000",
+          "06B-1 sprocket, 20T, 10 mm pilot bore"
+        ],
+        [
+          "10112400",
+          "06B-1 sprocket, 24T, 12 mm pilot bore"
+        ],
+        [
+          "10113000",
+          "06B-1 sprocket, 30T, 12 mm pilot bore"
+        ],
+        [
+          "10113600",
+          "06B-1 sprocket, 36T, 16 mm pilot bore"
+        ],
+        [
+          "10114000",
+          "06B-1 sprocket, 40T, 16 mm pilot bore"
+        ],
+        [
+          "10114800",
+          "06B-1 sprocket, 48T, 16 mm pilot bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Pitch diameter (mm)",
+        "Hub diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "rows": [
+        [
+          "10111000",
+          "8",
+          "34.4",
+          "30.82",
+          "20"
+        ],
+        [
+          "10111200",
+          "8",
+          "40.5",
+          "36.8",
+          "25"
+        ],
+        [
+          "10111400",
+          "10",
+          "46.6",
+          "42.8",
+          "31"
+        ],
+        [
+          "10111500",
+          "10",
+          "49.7",
+          "45.81",
+          "34"
+        ],
+        [
+          "10111600",
+          "10",
+          "52.7",
+          "48.82",
+          "37"
+        ],
+        [
+          "10111800",
+          "10",
+          "58.8",
+          "54.85",
+          "43"
+        ],
+        [
+          "10112000",
+          "10",
+          "64.9",
+          "60.89",
+          "46"
+        ],
+        [
+          "10112400",
+          "12",
+          "77",
+          "72.97",
+          "54"
+        ],
+        [
+          "10113000",
+          "12",
+          "95.2",
+          "91.12",
+          "60"
+        ],
+        [
+          "10113600",
+          "16",
+          "113.4",
+          "109.29",
+          "70"
+        ],
+        [
+          "10114000",
+          "16",
+          "125.6",
+          "121.4",
+          "70"
+        ],
+        [
+          "10114800",
+          "16",
+          "149.8",
+          "145.64",
+          "78"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Face width (mm)",
+        "Overall width (mm)",
+        "Pitch (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "rows": [
+        [
+          "10111000",
+          "5.3",
+          "22",
+          "9.525"
+        ],
+        [
+          "10111200",
+          "5.3",
+          "25",
+          "9.525"
+        ],
+        [
+          "10111400",
+          "5.3",
+          "25",
+          "9.525"
+        ],
+        [
+          "10111500",
+          "5.3",
+          "25",
+          "9.525"
+        ],
+        [
+          "10111600",
+          "5.3",
+          "28",
+          "9.525"
+        ],
+        [
+          "10111800",
+          "5.3",
+          "28",
+          "9.525"
+        ],
+        [
+          "10112000",
+          "5.3",
+          "28",
+          "9.525"
+        ],
+        [
+          "10112400",
+          "5.3",
+          "28",
+          "9.525"
+        ],
+        [
+          "10113000",
+          "5.3",
+          "30",
+          "9.525"
+        ],
+        [
+          "10113600",
+          "5.3",
+          "30",
+          "9.525"
+        ],
+        [
+          "10114000",
+          "5.3",
+          "30",
+          "9.525"
+        ],
+        [
+          "10114800",
+          "5.3",
+          "35",
+          "9.525"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Teeth",
+        "Price basis"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.maedler.de/product/1643/1615/362/1656/2122/kettenraeder-krs-stahl-grauguss-mit-nabe-06-b-1"
+      },
+      "rows": [
+        [
+          "10111000",
+          "10",
+          "—"
+        ],
+        [
+          "10111200",
+          "12",
+          "First tier per piece"
+        ],
+        [
+          "10111400",
+          "14",
+          "—"
+        ],
+        [
+          "10111500",
+          "15",
+          "—"
+        ],
+        [
+          "10111600",
+          "16",
+          "—"
+        ],
+        [
+          "10111800",
+          "18",
+          "—"
+        ],
+        [
+          "10112000",
+          "20",
+          "—"
+        ],
+        [
+          "10112400",
+          "24",
+          "—"
+        ],
+        [
+          "10113000",
+          "30",
+          "—"
+        ],
+        [
+          "10113600",
+          "36",
+          "—"
+        ],
+        [
+          "10114000",
+          "40",
+          "—"
+        ],
+        [
+          "10114800",
+          "48",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore type": "Pilot bore",
+    "CAD": "Nominal toothed rim envelope, hub and round bore only. Omits tooth profiles, keyways, reliefs and set screws. Check the bore type and supplier drawing before assembly.",
+    "Chain size": "06B-1",
+    "Face width": "5.3 mm",
+    "Hub": "Single sided",
+    "Image scope": "Series illustration",
+    "Interface family": "06B-1",
+    "Matching chain": "10100000",
+    "Material": "C45 steel, unhardened",
+    "Order codes": "10111000, 10111200, 10111400, 10111500, 10111600, 10111800, 10112000, 10112400, 10113000, 10113600, 10114000, 10114800",
+    "Pack": "1 pc",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "9.525 mm",
+    "Preview": "Original layout reference for 10111000. Confirm actual product appearance with the seller.",
+    "Price": "Listed for selected options only",
+    "Product series": "KRS 06B-1",
+    "Strands": "1",
+    "Supplier": "Mädler"
+  },
+  "supplier_id": "maedler",
+  "tags": [
+    "sprocket",
+    "roller-chain",
+    "chain-drive"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10111000",
+      "region": "eu",
+      "sku": "10111000",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 10T, 8 mm pilot bore · 10111000",
+      "url": "https://www.maedler.de/Article/10111000",
+      "variant_id": "10111000"
+    },
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10111200",
+      "price": "3.62",
+      "region": "eu",
+      "sku": "10111200",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 12T, 8 mm pilot bore · 10111200",
+      "url": "https://www.maedler.de/Article/10111200",
+      "variant_id": "10111200"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10111400",
+      "region": "eu",
+      "sku": "10111400",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 14T, 10 mm pilot bore · 10111400",
+      "url": "https://www.maedler.de/Article/10111400",
+      "variant_id": "10111400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10111500",
+      "region": "eu",
+      "sku": "10111500",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 15T, 10 mm pilot bore · 10111500",
+      "url": "https://www.maedler.de/Article/10111500",
+      "variant_id": "10111500"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10111600",
+      "region": "eu",
+      "sku": "10111600",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 16T, 10 mm pilot bore · 10111600",
+      "url": "https://www.maedler.de/Article/10111600",
+      "variant_id": "10111600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10111800",
+      "region": "eu",
+      "sku": "10111800",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 18T, 10 mm pilot bore · 10111800",
+      "url": "https://www.maedler.de/Article/10111800",
+      "variant_id": "10111800"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10112000",
+      "region": "eu",
+      "sku": "10112000",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 20T, 10 mm pilot bore · 10112000",
+      "url": "https://www.maedler.de/Article/10112000",
+      "variant_id": "10112000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10112400",
+      "region": "eu",
+      "sku": "10112400",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 24T, 12 mm pilot bore · 10112400",
+      "url": "https://www.maedler.de/Article/10112400",
+      "variant_id": "10112400"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10113000",
+      "region": "eu",
+      "sku": "10113000",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 30T, 12 mm pilot bore · 10113000",
+      "url": "https://www.maedler.de/Article/10113000",
+      "variant_id": "10113000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10113600",
+      "region": "eu",
+      "sku": "10113600",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 36T, 16 mm pilot bore · 10113600",
+      "url": "https://www.maedler.de/Article/10113600",
+      "variant_id": "10113600"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10114000",
+      "region": "eu",
+      "sku": "10114000",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 40T, 16 mm pilot bore · 10114000",
+      "url": "https://www.maedler.de/Article/10114000",
+      "variant_id": "10114000"
+    },
+    {
+      "available": true,
+      "image_url": "https://www.maedler.de/Images/250-250/Bilder_Ecomm/Productpics/DIN606_KRS_Group.jpg",
+      "part_number": "10114800",
+      "region": "eu",
+      "sku": "10114800",
+      "store_id": "maedler",
+      "title": "06B-1 sprocket, 48T, 16 mm pilot bore · 10114800",
+      "url": "https://www.maedler.de/Article/10114800",
+      "variant_id": "10114800"
+    }
+  ]
+}

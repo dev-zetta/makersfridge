@@ -1,0 +1,477 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "maker-store-lead-screw-t8-tr8x8-p2",
+      "product_id": "maker-store-lead-screw-t8-tr8x8-p2",
+      "region": "uk",
+      "store_id": "maker-store",
+      "supplier_id": "maker-store"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "HARD-ACME-8-281"
+      ],
+      "blob_path": "data/blobs/sha256/3e/3e99d15747305e235250cabe694a83819e1a6c14d5dc106b9908f107e8f4a585.png",
+      "id": "image-f2a4673174a0a7ab0f48",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "maker-store-lead-screw-t8-tr8x8-p2-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "3e99d15747305e235250cabe694a83819e1a6c14d5dc106b9908f107e8f4a585",
+      "size": 34564,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/3e/3e99d15747305e235250cabe694a83819e1a6c14d5dc106b9908f107e8f4a585.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/3e/3e99d15747305e235250cabe694a83819e1a6c14d5dc106b9908f107e8f4a585.png"
+    },
+    {
+      "applies_to_skus": [
+        "HARD-ACME-8-281"
+      ],
+      "blob_path": "data/blobs/sha256/13/13de493706afe76e6b99e93f738bf7d0e851d1f279078bb5b1043a08e0461ece.step",
+      "id": "model-d52c782130dd510b001c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maker-store-hard-acme-8-281-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "13de493706afe76e6b99e93f738bf7d0e851d1f279078bb5b1043a08e0461ece",
+      "size": 5662,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/13/13de493706afe76e6b99e93f738bf7d0e851d1f279078bb5b1043a08e0461ece.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/13/13de493706afe76e6b99e93f738bf7d0e851d1f279078bb5b1043a08e0461ece.step"
+    },
+    {
+      "applies_to_skus": [
+        "HARD-ACME-8-1070"
+      ],
+      "blob_path": "data/blobs/sha256/7c/7c5d2238643084c93c6fee9fe061b0b6e0f13273a368a71210670df26f916615.step",
+      "id": "model-c0ed3c49c61685dbbe39",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maker-store-hard-acme-8-1070-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7c5d2238643084c93c6fee9fe061b0b6e0f13273a368a71210670df26f916615",
+      "size": 5678,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/7c/7c5d2238643084c93c6fee9fe061b0b6e0f13273a368a71210670df26f916615.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/7c/7c5d2238643084c93c6fee9fe061b0b6e0f13273a368a71210670df26f916615.step"
+    },
+    {
+      "applies_to_skus": [
+        "HARD-ACME-8-1570"
+      ],
+      "blob_path": "data/blobs/sha256/dc/dc44fd3a152aead8e319a2b60edca8dedb8f77145d27097bae38d5b7562b6b0f.step",
+      "id": "model-88dfde6b9f1dce426274",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "maker-store-hard-acme-8-1570-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dc44fd3a152aead8e319a2b60edca8dedb8f77145d27097bae38d5b7562b6b0f",
+      "size": 5678,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/dc/dc44fd3a152aead8e319a2b60edca8dedb8f77145d27097bae38d5b7562b6b0f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/dc/dc44fd3a152aead8e319a2b60edca8dedb8f77145d27097bae38d5b7562b6b0f.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead screw",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368155943137"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368155943137"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Maker Store · T8 Tr8x8-P2 · lead screw. Verify thread hand, fit and end geometry before ordering. No turned ends assumed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nMaker Store · T8 Tr8x8-P2 · lead screw. Verify thread hand, fit and end geometry before ordering. No turned ends assumed.\n\nOriginal STEP reference in millimetres. Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "maker-store-lead-screw-t8-tr8x8-p2",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Maker Store",
+  "measurements": [
+    {
+      "applies_to": "HARD-ACME-8-281",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-281",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-281",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-281",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-281",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-281",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-281",
+      "label": "Length",
+      "numeric_value": "281",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-281",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "281 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1070",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1070",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1070",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1070",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1070",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1070",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1070",
+      "label": "Length",
+      "numeric_value": "1070",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1070",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "1070 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1570",
+      "label": "Diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1570",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1570",
+      "label": "Pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1570",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1570",
+      "label": "Lead",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1570",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HARD-ACME-8-1570",
+      "label": "Length",
+      "numeric_value": "1570",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HARD-ACME-8-1570",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "raw_value": "1570 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Maker Store · T8 Tr8x8-P2 · lead screw",
+  "offers": [
+    {
+      "available": true,
+      "currency": "GBP",
+      "listed": true,
+      "missing_runs": 0,
+      "region": "uk",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "maker-store",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+    }
+  ],
+  "part_numbers": [
+    "HARD-ACME-8-281",
+    "HARD-ACME-8-1070",
+    "HARD-ACME-8-1570"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · HARD-ACME-8-281",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368155943137"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · HARD-ACME-8-281",
+      "url": "https://makerstore.co.uk/cdn/shop/products/8mm-Metric-Lead-Screw-ACME-11-1024x768.jpg?v=1660717312"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · HARD-ACME-8-1070",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368155975905"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · HARD-ACME-8-1570",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368156008673"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HARD-ACME-8-281",
+    "HARD-ACME-8-1070",
+    "HARD-ACME-8-1570"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "rows": [
+        [
+          "HARD-ACME-8-281",
+          "Tr8x8(P2) lead screw 281 mm"
+        ],
+        [
+          "HARD-ACME-8-1070",
+          "Tr8x8(P2) lead screw 1070 mm"
+        ],
+        [
+          "HARD-ACME-8-1570",
+          "Tr8x8(P2) lead screw 1570 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Diameter (mm)",
+        "Pitch (mm)",
+        "Lead (mm)",
+        "Length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme"
+      },
+      "rows": [
+        [
+          "HARD-ACME-8-281",
+          "8",
+          "2",
+          "8",
+          "281"
+        ],
+        [
+          "HARD-ACME-8-1070",
+          "8",
+          "2",
+          "8",
+          "1070"
+        ],
+        [
+          "HARD-ACME-8-1570",
+          "8",
+          "2",
+          "8",
+          "1570"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Nominal major diameter along Z. Helix, thread starts and end details omitted. Match lead and pitch using the record.",
+    "Diameter": "8 mm",
+    "End finish": "Unspecified. No journals assumed.",
+    "Hand": "Unconfirmed",
+    "Interface family": "Tr8x8-P2",
+    "Lead": "8 mm",
+    "Material": "Stainless steel",
+    "Order codes": "HARD-ACME-8-281, HARD-ACME-8-1070, HARD-ACME-8-1570",
+    "Pack": "1 screw",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Pitch": "2 mm",
+    "Preview": "Original layout reference for HARD-ACME-8-281. Confirm actual product appearance with the seller.",
+    "Price basis": "Excludes VAT",
+    "Product series": "T8",
+    "Same lead nuts": "1214006, P8T8, MK3TPORCA, T8PN8, EP8T8, T8P8MM, HW1021GC, HW1079GC, HW1080GC",
+    "Starts": "4",
+    "Supplier": "Maker Store",
+    "Thread": "Tr8x8(P2)"
+  },
+  "supplier_id": "maker-store",
+  "tags": [
+    "lead-screw",
+    "trapezoidal",
+    "t8"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "GBP",
+      "image_url": "https://makerstore.co.uk/cdn/shop/products/8mm-Metric-Lead-Screw-ACME-11-1024x768.jpg?v=1660717312",
+      "part_number": "HARD-ACME-8-281",
+      "price": "6.13",
+      "region": "uk",
+      "sku": "HARD-ACME-8-281",
+      "store_id": "maker-store",
+      "title": "Tr8x8(P2) lead screw 281 mm · HARD-ACME-8-281",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368155943137",
+      "variant_id": "HARD-ACME-8-281"
+    },
+    {
+      "available": true,
+      "currency": "GBP",
+      "image_url": "https://makerstore.co.uk/cdn/shop/products/8mm-Metric-Lead-Screw-ACME-11-1024x768.jpg?v=1660717312",
+      "part_number": "HARD-ACME-8-1070",
+      "price": "23.21",
+      "region": "uk",
+      "sku": "HARD-ACME-8-1070",
+      "store_id": "maker-store",
+      "title": "Tr8x8(P2) lead screw 1070 mm · HARD-ACME-8-1070",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368155975905",
+      "variant_id": "HARD-ACME-8-1070"
+    },
+    {
+      "available": true,
+      "currency": "GBP",
+      "image_url": "https://makerstore.co.uk/cdn/shop/products/8mm-Metric-Lead-Screw-ACME-11-1024x768.jpg?v=1660717312",
+      "part_number": "HARD-ACME-8-1570",
+      "price": "34.05",
+      "region": "uk",
+      "sku": "HARD-ACME-8-1570",
+      "store_id": "maker-store",
+      "title": "Tr8x8(P2) lead screw 1570 mm · HARD-ACME-8-1570",
+      "url": "https://makerstore.co.uk/products/8mm-metric-lead-screw-acme?variant=42368156008673",
+      "variant_id": "HARD-ACME-8-1570"
+    }
+  ]
+}

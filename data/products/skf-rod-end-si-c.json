@@ -1,0 +1,4232 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "skf-rod-end-si-c",
+      "product_id": "skf-rod-end-si-c",
+      "region": "global",
+      "store_id": "skf",
+      "supplier_id": "skf"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SI 6 C"
+      ],
+      "blob_path": "data/blobs/sha256/b9/b987c421bf92235169feb361ca570ab4d7457559a0621cf299cd3700f4dae2e0.png",
+      "id": "image-f46dad858eb3aec3696c",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "skf-rod-end-si-c-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "b987c421bf92235169feb361ca570ab4d7457559a0621cf299cd3700f4dae2e0",
+      "size": 40167,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b9/b987c421bf92235169feb361ca570ab4d7457559a0621cf299cd3700f4dae2e0.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b9/b987c421bf92235169feb361ca570ab4d7457559a0621cf299cd3700f4dae2e0.png"
+    },
+    {
+      "applies_to_skus": [
+        "SI 6 C"
+      ],
+      "blob_path": "data/blobs/sha256/0a/0a2a3017d3eb36bfb61b2f7ec5adcc77c226eee4b663c4bb8aaedb2773b08eee.step",
+      "id": "model-2e66476024b0f416a8e6",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-6-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0a2a3017d3eb36bfb61b2f7ec5adcc77c226eee4b663c4bb8aaedb2773b08eee",
+      "size": 87308,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/0a/0a2a3017d3eb36bfb61b2f7ec5adcc77c226eee4b663c4bb8aaedb2773b08eee.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/0a/0a2a3017d3eb36bfb61b2f7ec5adcc77c226eee4b663c4bb8aaedb2773b08eee.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 6 C"
+      ],
+      "blob_path": "data/blobs/sha256/d3/d3e8c5f822d4e03bab79e01eabf8544d70b2688e6c0b1084735de04aec0955ae.step",
+      "id": "model-62fc491514ac87d9b24b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-6-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "d3e8c5f822d4e03bab79e01eabf8544d70b2688e6c0b1084735de04aec0955ae",
+      "size": 87308,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/d3/d3e8c5f822d4e03bab79e01eabf8544d70b2688e6c0b1084735de04aec0955ae.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/d3/d3e8c5f822d4e03bab79e01eabf8544d70b2688e6c0b1084735de04aec0955ae.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 8 C"
+      ],
+      "blob_path": "data/blobs/sha256/ea/eac24e0ffd98b3047a3b0bac2efe93b00f418a7fc22c0eacd7a5320eea91d92f.step",
+      "id": "model-451cc8b6c14f01640486",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-8-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "eac24e0ffd98b3047a3b0bac2efe93b00f418a7fc22c0eacd7a5320eea91d92f",
+      "size": 98479,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ea/eac24e0ffd98b3047a3b0bac2efe93b00f418a7fc22c0eacd7a5320eea91d92f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ea/eac24e0ffd98b3047a3b0bac2efe93b00f418a7fc22c0eacd7a5320eea91d92f.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 8 C"
+      ],
+      "blob_path": "data/blobs/sha256/e0/e02ef396020956b41715e42e1125c2b9b9e2054c498c6ee341e571efe674fc26.step",
+      "id": "model-a39d7507f62a4ef703a2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-8-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e02ef396020956b41715e42e1125c2b9b9e2054c498c6ee341e571efe674fc26",
+      "size": 98479,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/e0/e02ef396020956b41715e42e1125c2b9b9e2054c498c6ee341e571efe674fc26.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/e0/e02ef396020956b41715e42e1125c2b9b9e2054c498c6ee341e571efe674fc26.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 10 C"
+      ],
+      "blob_path": "data/blobs/sha256/34/3491b3ccd8f657c720c33214a62a96fda7df969aca421e4ee56a6df9d39b2c54.step",
+      "id": "model-5f23df32cd1107e514eb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-10-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3491b3ccd8f657c720c33214a62a96fda7df969aca421e4ee56a6df9d39b2c54",
+      "size": 97638,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/34/3491b3ccd8f657c720c33214a62a96fda7df969aca421e4ee56a6df9d39b2c54.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/34/3491b3ccd8f657c720c33214a62a96fda7df969aca421e4ee56a6df9d39b2c54.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 10 C"
+      ],
+      "blob_path": "data/blobs/sha256/b8/b88f4f9d07048bf00a1ff9d1dedaeb8a5e82ce2f7cb5505a53c2cf9ef424b734.step",
+      "id": "model-decf8aa26ebc27de1cd3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-10-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b88f4f9d07048bf00a1ff9d1dedaeb8a5e82ce2f7cb5505a53c2cf9ef424b734",
+      "size": 97638,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b8/b88f4f9d07048bf00a1ff9d1dedaeb8a5e82ce2f7cb5505a53c2cf9ef424b734.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b8/b88f4f9d07048bf00a1ff9d1dedaeb8a5e82ce2f7cb5505a53c2cf9ef424b734.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 12 C"
+      ],
+      "blob_path": "data/blobs/sha256/23/23a0622abb111272349bad96c9d875dc31bac2180ee140e0e01f6a0ab1f84306.step",
+      "id": "model-f7630180a256b4de976c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-12-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "23a0622abb111272349bad96c9d875dc31bac2180ee140e0e01f6a0ab1f84306",
+      "size": 98822,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/23/23a0622abb111272349bad96c9d875dc31bac2180ee140e0e01f6a0ab1f84306.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/23/23a0622abb111272349bad96c9d875dc31bac2180ee140e0e01f6a0ab1f84306.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 12 C"
+      ],
+      "blob_path": "data/blobs/sha256/42/42b1526191b66c6cb67f7e4fe5bf48483636c76fb7ea6e088a9f8b17cf21457d.step",
+      "id": "model-ea18eaf2e14acf7b0508",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-12-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "42b1526191b66c6cb67f7e4fe5bf48483636c76fb7ea6e088a9f8b17cf21457d",
+      "size": 98822,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/42/42b1526191b66c6cb67f7e4fe5bf48483636c76fb7ea6e088a9f8b17cf21457d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/42/42b1526191b66c6cb67f7e4fe5bf48483636c76fb7ea6e088a9f8b17cf21457d.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 15 C"
+      ],
+      "blob_path": "data/blobs/sha256/71/71aca754cf0c93839d8aff344d48e4142f7b1ad06321b330096f686146bf62dc.step",
+      "id": "model-5f8b468c25acbb5ff131",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-15-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "71aca754cf0c93839d8aff344d48e4142f7b1ad06321b330096f686146bf62dc",
+      "size": 101767,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/71/71aca754cf0c93839d8aff344d48e4142f7b1ad06321b330096f686146bf62dc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/71/71aca754cf0c93839d8aff344d48e4142f7b1ad06321b330096f686146bf62dc.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 15 C"
+      ],
+      "blob_path": "data/blobs/sha256/b4/b46a7b032f333c249d60aad37649d2d3af5cf76aad32f12e37a6c8912d87de7f.step",
+      "id": "model-497c32546087ce7d5895",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-15-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "b46a7b032f333c249d60aad37649d2d3af5cf76aad32f12e37a6c8912d87de7f",
+      "size": 101767,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/b4/b46a7b032f333c249d60aad37649d2d3af5cf76aad32f12e37a6c8912d87de7f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/b4/b46a7b032f333c249d60aad37649d2d3af5cf76aad32f12e37a6c8912d87de7f.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 17 C"
+      ],
+      "blob_path": "data/blobs/sha256/92/92ba723579ddf210984be5955331d0cbe24d9a5849f32a7766f25066f245900c.step",
+      "id": "model-4147525355af9aff1fbb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-17-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "92ba723579ddf210984be5955331d0cbe24d9a5849f32a7766f25066f245900c",
+      "size": 100848,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/92/92ba723579ddf210984be5955331d0cbe24d9a5849f32a7766f25066f245900c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/92/92ba723579ddf210984be5955331d0cbe24d9a5849f32a7766f25066f245900c.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 17 C"
+      ],
+      "blob_path": "data/blobs/sha256/ad/ad9dc680850aec9f79015e484042a0392079adcd44d2c99de92a862030ab7b30.step",
+      "id": "model-fd7174c46f6b02616e04",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-17-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "ad9dc680850aec9f79015e484042a0392079adcd44d2c99de92a862030ab7b30",
+      "size": 100848,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ad/ad9dc680850aec9f79015e484042a0392079adcd44d2c99de92a862030ab7b30.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ad/ad9dc680850aec9f79015e484042a0392079adcd44d2c99de92a862030ab7b30.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 20 C"
+      ],
+      "blob_path": "data/blobs/sha256/94/94066354ed0792ac3ec125fc6427ee853b4e03a5ece9313128bf7d25e233c26e.step",
+      "id": "model-4150189fbc16823a8bc8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-20-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "94066354ed0792ac3ec125fc6427ee853b4e03a5ece9313128bf7d25e233c26e",
+      "size": 105556,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/94/94066354ed0792ac3ec125fc6427ee853b4e03a5ece9313128bf7d25e233c26e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/94/94066354ed0792ac3ec125fc6427ee853b4e03a5ece9313128bf7d25e233c26e.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 20 C"
+      ],
+      "blob_path": "data/blobs/sha256/64/6442f88a94f9f8cf6b8d8804bce05d91a2bc66ed04b23f3dd802232f3b2f5f0e.step",
+      "id": "model-46cd70b8ab03f33df0f3",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-20-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "6442f88a94f9f8cf6b8d8804bce05d91a2bc66ed04b23f3dd802232f3b2f5f0e",
+      "size": 105556,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/64/6442f88a94f9f8cf6b8d8804bce05d91a2bc66ed04b23f3dd802232f3b2f5f0e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/64/6442f88a94f9f8cf6b8d8804bce05d91a2bc66ed04b23f3dd802232f3b2f5f0e.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 25 C"
+      ],
+      "blob_path": "data/blobs/sha256/41/41ea6aa267cbea12b8a9e758c962651336419a0956758072f79cd846eba38d60.step",
+      "id": "model-a9e3d30868bd0f5d1d99",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-25-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "41ea6aa267cbea12b8a9e758c962651336419a0956758072f79cd846eba38d60",
+      "size": 104581,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/41/41ea6aa267cbea12b8a9e758c962651336419a0956758072f79cd846eba38d60.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/41/41ea6aa267cbea12b8a9e758c962651336419a0956758072f79cd846eba38d60.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 25 C"
+      ],
+      "blob_path": "data/blobs/sha256/9c/9c71d4532a8dead20d30de71234d5704d290752e06fc266976810ec253ca861d.step",
+      "id": "model-b0d146cb8e1d4ff92318",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-25-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "9c71d4532a8dead20d30de71234d5704d290752e06fc266976810ec253ca861d",
+      "size": 104581,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/9c/9c71d4532a8dead20d30de71234d5704d290752e06fc266976810ec253ca861d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/9c/9c71d4532a8dead20d30de71234d5704d290752e06fc266976810ec253ca861d.step"
+    },
+    {
+      "applies_to_skus": [
+        "SI 30 C"
+      ],
+      "blob_path": "data/blobs/sha256/5c/5c7321dc888f52afc1a6d21d5f8b44cc028cb348d19554f31814c5fd862f5a9b.step",
+      "id": "model-f610cebee64fbae06e59",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-si-30-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "5c7321dc888f52afc1a6d21d5f8b44cc028cb348d19554f31814c5fd862f5a9b",
+      "size": 105143,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/5c/5c7321dc888f52afc1a6d21d5f8b44cc028cb348d19554f31814c5fd862f5a9b.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/5c/5c7321dc888f52afc1a6d21d5f8b44cc028cb348d19554f31814c5fd862f5a9b.step"
+    },
+    {
+      "applies_to_skus": [
+        "SIL 30 C"
+      ],
+      "blob_path": "data/blobs/sha256/55/55929bb0f2737f302b3c6f2aeabdac35dd10ce93d3b91676d8b2e55d76ccaab7.step",
+      "id": "model-f52ce4574a085a826c63",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "skf-sil-30-c-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "55929bb0f2737f302b3c6f2aeabdac35dd10ce93d3b91676d8b2e55d76ccaab7",
+      "size": 105143,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/55/55929bb0f2737f302b3c6f2aeabdac35dd10ce93d3b91676d8b2e55d76ccaab7.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/55/55929bb0f2737f302b3c6f2aeabdac35dd10ce93d3b91676d8b2e55d76ccaab7.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "rod end",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "SKF · SI C · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "SKF · SI C · rod end. Verify hand, engagement, locknut access and articulation with actual mounting hardware. C and C0 are bearing data. Check application loads and lubrication independently.\n\nOriginal STEP reference in millimetres. Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "skf-rod-end-si-c",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "SKF",
+  "measurements": [
+    {
+      "applies_to": "SI 6 C",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Head diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Inner ring width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Head width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Eye centre height",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Thread diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Thread pitch",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Sphere diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Shank diameter",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Across flats",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Thread length",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 6 C",
+      "label": "Maximum length",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Bore",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Head diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Inner ring width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Head width",
+      "numeric_value": "4.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "4.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Eye centre height",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Thread diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Thread pitch",
+      "numeric_value": "1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Sphere diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Shank diameter",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Across flats",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Thread length",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 6 C",
+      "label": "Maximum length",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 6 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Inner ring width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Head width",
+      "numeric_value": "6.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Eye centre height",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Sphere diameter",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Shank diameter",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Across flats",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Thread length",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 8 C",
+      "label": "Maximum length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Head diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Inner ring width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Head width",
+      "numeric_value": "6.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "6.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Eye centre height",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Sphere diameter",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Shank diameter",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Across flats",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Thread length",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 8 C",
+      "label": "Maximum length",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 8 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Head diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Inner ring width",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Head width",
+      "numeric_value": "7.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "7.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Eye centre height",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Thread diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Sphere diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Across flats",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Thread length",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 10 C",
+      "label": "Maximum length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Bore",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Head diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Inner ring width",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Head width",
+      "numeric_value": "7.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "7.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Eye centre height",
+      "numeric_value": "43",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "43 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Thread diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Sphere diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Shank diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Across flats",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Thread length",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 10 C",
+      "label": "Maximum length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 10 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Head diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Inner ring width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Head width",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Eye centre height",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Thread diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Sphere diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Shank diameter",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Across flats",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Thread length",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 12 C",
+      "label": "Maximum length",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Head diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Inner ring width",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Head width",
+      "numeric_value": "8.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "8.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Eye centre height",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Thread diameter",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Sphere diameter",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Shank diameter",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Across flats",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Thread length",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 12 C",
+      "label": "Maximum length",
+      "numeric_value": "69",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 12 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "69 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Head diameter",
+      "numeric_value": "41",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "41 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Inner ring width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Head width",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Eye centre height",
+      "numeric_value": "61",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "61 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Thread diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Sphere diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Shank diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Across flats",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Thread length",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 15 C",
+      "label": "Maximum length",
+      "numeric_value": "83",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "83 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Head diameter",
+      "numeric_value": "41",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "41 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Inner ring width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Head width",
+      "numeric_value": "10.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "10.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Eye centre height",
+      "numeric_value": "61",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "61 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Thread diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Sphere diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Shank diameter",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Across flats",
+      "numeric_value": "19",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "19 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Thread length",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 15 C",
+      "label": "Maximum length",
+      "numeric_value": "83",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 15 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "83 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Bore",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Head diameter",
+      "numeric_value": "47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Inner ring width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Head width",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Eye centre height",
+      "numeric_value": "67",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "67 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Thread diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Sphere diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Shank diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Across flats",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Thread length",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 17 C",
+      "label": "Maximum length",
+      "numeric_value": "92",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "92 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Bore",
+      "numeric_value": "17",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "17 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Head diameter",
+      "numeric_value": "47",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "47 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Inner ring width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Head width",
+      "numeric_value": "11.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "11.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Eye centre height",
+      "numeric_value": "67",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "67 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Thread diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Sphere diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Shank diameter",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Across flats",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Thread length",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 17 C",
+      "label": "Maximum length",
+      "numeric_value": "92",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 17 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "92 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Head diameter",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Inner ring width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Head width",
+      "numeric_value": "13.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "13.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Eye centre height",
+      "numeric_value": "77",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "77 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Thread diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Sphere diameter",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Shank diameter",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Across flats",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Thread length",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 20 C",
+      "label": "Maximum length",
+      "numeric_value": "106",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "106 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Head diameter",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Inner ring width",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Head width",
+      "numeric_value": "13.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "13.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Eye centre height",
+      "numeric_value": "77",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "77 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Thread diameter",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Thread pitch",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Sphere diameter",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Shank diameter",
+      "numeric_value": "28",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "28 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Across flats",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Thread length",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 20 C",
+      "label": "Maximum length",
+      "numeric_value": "106",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 20 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "106 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Head diameter",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Inner ring width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Head width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Eye centre height",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Thread diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Sphere diameter",
+      "numeric_value": "35.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "35.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Shank diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Across flats",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Thread length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 25 C",
+      "label": "Maximum length",
+      "numeric_value": "128",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "128 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Head diameter",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Inner ring width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Head width",
+      "numeric_value": "18",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "18 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Eye centre height",
+      "numeric_value": "94",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "94 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Thread diameter",
+      "numeric_value": "24",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "24 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Sphere diameter",
+      "numeric_value": "35.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "35.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Shank diameter",
+      "numeric_value": "35",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "35 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Across flats",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Thread length",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 25 C",
+      "label": "Maximum length",
+      "numeric_value": "128",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 25 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "128 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Head diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Inner ring width",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Head width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Eye centre height",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Thread diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Sphere diameter",
+      "numeric_value": "40.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "40.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Shank diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Across flats",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Thread length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SI 30 C",
+      "label": "Maximum length",
+      "numeric_value": "149",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SI 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "149 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Head diameter",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Inner ring width",
+      "numeric_value": "22",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "22 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Head width",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Eye centre height",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Thread diameter",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Thread pitch",
+      "numeric_value": "2",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "2 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Sphere diameter",
+      "numeric_value": "40.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "40.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Shank diameter",
+      "numeric_value": "42",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "42 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Across flats",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Thread length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SIL 30 C",
+      "label": "Maximum length",
+      "numeric_value": "149",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SIL 30 C",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "raw_value": "149 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "SKF · SI C · rod end",
+  "offers": [],
+  "part_numbers": [
+    "SI 6 C",
+    "SIL 6 C",
+    "SI 8 C",
+    "SIL 8 C",
+    "SI 10 C",
+    "SIL 10 C",
+    "SI 12 C",
+    "SIL 12 C",
+    "SI 15 C",
+    "SIL 15 C",
+    "SI 17 C",
+    "SIL 17 C",
+    "SI 20 C",
+    "SIL 20 C",
+    "SI 25 C",
+    "SIL 25 C",
+    "SI 30 C",
+    "SIL 30 C"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+    },
+    {
+      "kind": "documentation",
+      "title": "Additional dimensions",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=197"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SI 6 C",
+    "SIL 6 C",
+    "SI 8 C",
+    "SIL 8 C",
+    "SI 10 C",
+    "SIL 10 C",
+    "SI 12 C",
+    "SIL 12 C",
+    "SI 15 C",
+    "SIL 15 C",
+    "SI 17 C",
+    "SIL 17 C",
+    "SI 20 C",
+    "SIL 20 C",
+    "SI 25 C",
+    "SIL 25 C",
+    "SI 30 C",
+    "SIL 30 C"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "SKF SI 6 C rod end · 6 mm bore · female M6 × 1 RH"
+        ],
+        [
+          "SIL 6 C",
+          "SKF SIL 6 C rod end · 6 mm bore · female M6 × 1 LH"
+        ],
+        [
+          "SI 8 C",
+          "SKF SI 8 C rod end · 8 mm bore · female M8 × 1.25 RH"
+        ],
+        [
+          "SIL 8 C",
+          "SKF SIL 8 C rod end · 8 mm bore · female M8 × 1.25 LH"
+        ],
+        [
+          "SI 10 C",
+          "SKF SI 10 C rod end · 10 mm bore · female M10 × 1.5 RH"
+        ],
+        [
+          "SIL 10 C",
+          "SKF SIL 10 C rod end · 10 mm bore · female M10 × 1.5 LH"
+        ],
+        [
+          "SI 12 C",
+          "SKF SI 12 C rod end · 12 mm bore · female M12 × 1.75 RH"
+        ],
+        [
+          "SIL 12 C",
+          "SKF SIL 12 C rod end · 12 mm bore · female M12 × 1.75 LH"
+        ],
+        [
+          "SI 15 C",
+          "SKF SI 15 C rod end · 15 mm bore · female M14 × 2 RH"
+        ],
+        [
+          "SIL 15 C",
+          "SKF SIL 15 C rod end · 15 mm bore · female M14 × 2 LH"
+        ],
+        [
+          "SI 17 C",
+          "SKF SI 17 C rod end · 17 mm bore · female M16 × 2 RH"
+        ],
+        [
+          "SIL 17 C",
+          "SKF SIL 17 C rod end · 17 mm bore · female M16 × 2 LH"
+        ],
+        [
+          "SI 20 C",
+          "SKF SI 20 C rod end · 20 mm bore · female M20 × 1.5 RH"
+        ],
+        [
+          "SIL 20 C",
+          "SKF SIL 20 C rod end · 20 mm bore · female M20 × 1.5 LH"
+        ],
+        [
+          "SI 25 C",
+          "SKF SI 25 C rod end · 25 mm bore · female M24 × 2 RH"
+        ],
+        [
+          "SIL 25 C",
+          "SKF SIL 25 C rod end · 25 mm bore · female M24 × 2 LH"
+        ],
+        [
+          "SI 30 C",
+          "SKF SI 30 C rod end · 30 mm bore · female M30 × 2 RH"
+        ],
+        [
+          "SIL 30 C",
+          "SKF SIL 30 C rod end · 30 mm bore · female M30 × 2 LH"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Head diameter (mm)",
+        "Inner ring width (mm)",
+        "Head width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "6",
+          "22",
+          "6",
+          "4.5"
+        ],
+        [
+          "SIL 6 C",
+          "6",
+          "22",
+          "6",
+          "4.5"
+        ],
+        [
+          "SI 8 C",
+          "8",
+          "25",
+          "8",
+          "6.5"
+        ],
+        [
+          "SIL 8 C",
+          "8",
+          "25",
+          "8",
+          "6.5"
+        ],
+        [
+          "SI 10 C",
+          "10",
+          "30",
+          "9",
+          "7.5"
+        ],
+        [
+          "SIL 10 C",
+          "10",
+          "30",
+          "9",
+          "7.5"
+        ],
+        [
+          "SI 12 C",
+          "12",
+          "35",
+          "10",
+          "8.5"
+        ],
+        [
+          "SIL 12 C",
+          "12",
+          "35",
+          "10",
+          "8.5"
+        ],
+        [
+          "SI 15 C",
+          "15",
+          "41",
+          "12",
+          "10.5"
+        ],
+        [
+          "SIL 15 C",
+          "15",
+          "41",
+          "12",
+          "10.5"
+        ],
+        [
+          "SI 17 C",
+          "17",
+          "47",
+          "14",
+          "11.5"
+        ],
+        [
+          "SIL 17 C",
+          "17",
+          "47",
+          "14",
+          "11.5"
+        ],
+        [
+          "SI 20 C",
+          "20",
+          "54",
+          "16",
+          "13.5"
+        ],
+        [
+          "SIL 20 C",
+          "20",
+          "54",
+          "16",
+          "13.5"
+        ],
+        [
+          "SI 25 C",
+          "25",
+          "65",
+          "20",
+          "18"
+        ],
+        [
+          "SIL 25 C",
+          "25",
+          "65",
+          "20",
+          "18"
+        ],
+        [
+          "SI 30 C",
+          "30",
+          "75",
+          "22",
+          "20"
+        ],
+        [
+          "SIL 30 C",
+          "30",
+          "75",
+          "22",
+          "20"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Eye centre height (mm)",
+        "Thread diameter (mm)",
+        "Thread pitch (mm)",
+        "Sphere diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "30",
+          "6",
+          "1",
+          "10"
+        ],
+        [
+          "SIL 6 C",
+          "30",
+          "6",
+          "1",
+          "10"
+        ],
+        [
+          "SI 8 C",
+          "36",
+          "8",
+          "1.25",
+          "13"
+        ],
+        [
+          "SIL 8 C",
+          "36",
+          "8",
+          "1.25",
+          "13"
+        ],
+        [
+          "SI 10 C",
+          "43",
+          "10",
+          "1.5",
+          "16"
+        ],
+        [
+          "SIL 10 C",
+          "43",
+          "10",
+          "1.5",
+          "16"
+        ],
+        [
+          "SI 12 C",
+          "50",
+          "12",
+          "1.75",
+          "18"
+        ],
+        [
+          "SIL 12 C",
+          "50",
+          "12",
+          "1.75",
+          "18"
+        ],
+        [
+          "SI 15 C",
+          "61",
+          "14",
+          "2",
+          "22"
+        ],
+        [
+          "SIL 15 C",
+          "61",
+          "14",
+          "2",
+          "22"
+        ],
+        [
+          "SI 17 C",
+          "67",
+          "16",
+          "2",
+          "25"
+        ],
+        [
+          "SIL 17 C",
+          "67",
+          "16",
+          "2",
+          "25"
+        ],
+        [
+          "SI 20 C",
+          "77",
+          "20",
+          "1.5",
+          "29"
+        ],
+        [
+          "SIL 20 C",
+          "77",
+          "20",
+          "1.5",
+          "29"
+        ],
+        [
+          "SI 25 C",
+          "94",
+          "24",
+          "2",
+          "35.5"
+        ],
+        [
+          "SIL 25 C",
+          "94",
+          "24",
+          "2",
+          "35.5"
+        ],
+        [
+          "SI 30 C",
+          "110",
+          "30",
+          "2",
+          "40.7"
+        ],
+        [
+          "SIL 30 C",
+          "110",
+          "30",
+          "2",
+          "40.7"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Shank diameter (mm)",
+        "Across flats (mm)",
+        "Thread length (mm)",
+        "Maximum length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "11",
+          "9",
+          "11",
+          "43"
+        ],
+        [
+          "SIL 6 C",
+          "11",
+          "9",
+          "11",
+          "43"
+        ],
+        [
+          "SI 8 C",
+          "13",
+          "11",
+          "15",
+          "50"
+        ],
+        [
+          "SIL 8 C",
+          "13",
+          "11",
+          "15",
+          "50"
+        ],
+        [
+          "SI 10 C",
+          "16",
+          "14",
+          "15",
+          "60"
+        ],
+        [
+          "SIL 10 C",
+          "16",
+          "14",
+          "15",
+          "60"
+        ],
+        [
+          "SI 12 C",
+          "19",
+          "17",
+          "18",
+          "69"
+        ],
+        [
+          "SIL 12 C",
+          "19",
+          "17",
+          "18",
+          "69"
+        ],
+        [
+          "SI 15 C",
+          "22",
+          "19",
+          "21",
+          "83"
+        ],
+        [
+          "SIL 15 C",
+          "22",
+          "19",
+          "21",
+          "83"
+        ],
+        [
+          "SI 17 C",
+          "25",
+          "22",
+          "24",
+          "92"
+        ],
+        [
+          "SIL 17 C",
+          "25",
+          "22",
+          "24",
+          "92"
+        ],
+        [
+          "SI 20 C",
+          "28",
+          "24",
+          "30",
+          "106"
+        ],
+        [
+          "SIL 20 C",
+          "28",
+          "24",
+          "30",
+          "106"
+        ],
+        [
+          "SI 25 C",
+          "35",
+          "30",
+          "36",
+          "128"
+        ],
+        [
+          "SIL 25 C",
+          "35",
+          "30",
+          "36",
+          "128"
+        ],
+        [
+          "SI 30 C",
+          "42",
+          "36",
+          "45",
+          "149"
+        ],
+        [
+          "SIL 30 C",
+          "42",
+          "36",
+          "45",
+          "149"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Thread hand",
+        "Thread",
+        "Pitch basis"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "RH",
+          "M6 × 1 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 6 C",
+          "LH",
+          "M6 × 1 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 8 C",
+          "RH",
+          "M8 × 1.25 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 8 C",
+          "LH",
+          "M8 × 1.25 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 10 C",
+          "RH",
+          "M10 × 1.5 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 10 C",
+          "LH",
+          "M10 × 1.5 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 12 C",
+          "RH",
+          "M12 × 1.75 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 12 C",
+          "LH",
+          "M12 × 1.75 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 15 C",
+          "RH",
+          "M14 × 2 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 15 C",
+          "LH",
+          "M14 × 2 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 17 C",
+          "RH",
+          "M16 × 2 RH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SIL 17 C",
+          "LH",
+          "M16 × 2 LH",
+          "DIN 13 coarse pitch for unqualified metric thread"
+        ],
+        [
+          "SI 20 C",
+          "RH",
+          "M20 × 1.5 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SIL 20 C",
+          "LH",
+          "M20 × 1.5 LH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SI 25 C",
+          "RH",
+          "M24 × 2 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SIL 25 C",
+          "LH",
+          "M24 × 2 LH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SI 30 C",
+          "RH",
+          "M30 × 2 RH",
+          "SKF explicit pitch"
+        ],
+        [
+          "SIL 30 C",
+          "LH",
+          "M30 × 2 LH",
+          "SKF explicit pitch"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Tilt angle",
+        "Dynamic C",
+        "Static C0"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "13°",
+          "3.6 kN",
+          "8.15 kN"
+        ],
+        [
+          "SIL 6 C",
+          "13°",
+          "3.6 kN",
+          "8.15 kN"
+        ],
+        [
+          "SI 8 C",
+          "15°",
+          "5.8 kN",
+          "12.9 kN"
+        ],
+        [
+          "SIL 8 C",
+          "15°",
+          "5.8 kN",
+          "12.9 kN"
+        ],
+        [
+          "SI 10 C",
+          "12°",
+          "8.65 kN",
+          "19 kN"
+        ],
+        [
+          "SIL 10 C",
+          "12°",
+          "8.65 kN",
+          "19 kN"
+        ],
+        [
+          "SI 12 C",
+          "10°",
+          "11.4 kN",
+          "25.5 kN"
+        ],
+        [
+          "SIL 12 C",
+          "10°",
+          "11.4 kN",
+          "25.5 kN"
+        ],
+        [
+          "SI 15 C",
+          "8°",
+          "18 kN",
+          "37.5 kN"
+        ],
+        [
+          "SIL 15 C",
+          "8°",
+          "18 kN",
+          "37.5 kN"
+        ],
+        [
+          "SI 17 C",
+          "10°",
+          "22.4 kN",
+          "46.5 kN"
+        ],
+        [
+          "SIL 17 C",
+          "10°",
+          "22.4 kN",
+          "46.5 kN"
+        ],
+        [
+          "SI 20 C",
+          "9°",
+          "31.5 kN",
+          "57 kN"
+        ],
+        [
+          "SIL 20 C",
+          "9°",
+          "31.5 kN",
+          "57 kN"
+        ],
+        [
+          "SI 25 C",
+          "7°",
+          "51 kN",
+          "90 kN"
+        ],
+        [
+          "SIL 25 C",
+          "7°",
+          "51 kN",
+          "90 kN"
+        ],
+        [
+          "SI 30 C",
+          "6°",
+          "65.5 kN",
+          "118 kN"
+        ],
+        [
+          "SIL 30 C",
+          "6°",
+          "65.5 kN",
+          "118 kN"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Mass",
+        "Pitch table",
+        "Interface family"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "0.023 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-6-C"
+        ],
+        [
+          "SIL 6 C",
+          "0.023 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-6-C"
+        ],
+        [
+          "SI 8 C",
+          "0.036 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-8-C"
+        ],
+        [
+          "SIL 8 C",
+          "0.036 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-8-C"
+        ],
+        [
+          "SI 10 C",
+          "0.065 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-10-C"
+        ],
+        [
+          "SIL 10 C",
+          "0.065 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-10-C"
+        ],
+        [
+          "SI 12 C",
+          "0.11 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-12-C"
+        ],
+        [
+          "SIL 12 C",
+          "0.11 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-12-C"
+        ],
+        [
+          "SI 15 C",
+          "0.18 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-15-C"
+        ],
+        [
+          "SIL 15 C",
+          "0.18 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-15-C"
+        ],
+        [
+          "SI 17 C",
+          "0.25 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-17-C"
+        ],
+        [
+          "SIL 17 C",
+          "0.25 kg",
+          "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment",
+          "SI-17-C"
+        ],
+        [
+          "SI 20 C",
+          "0.35 kg",
+          "—",
+          "SI-20-C"
+        ],
+        [
+          "SIL 20 C",
+          "0.35 kg",
+          "—",
+          "SI-20-C"
+        ],
+        [
+          "SI 25 C",
+          "0.65 kg",
+          "—",
+          "SI-25-C"
+        ],
+        [
+          "SIL 25 C",
+          "0.65 kg",
+          "—",
+          "SI-25-C"
+        ],
+        [
+          "SI 30 C",
+          "1.05 kg",
+          "—",
+          "SI-30-C"
+        ],
+        [
+          "SIL 30 C",
+          "1.05 kg",
+          "—",
+          "SI-30-C"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Opposite thread hand"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196"
+      },
+      "rows": [
+        [
+          "SI 6 C",
+          "SIL 6 C"
+        ],
+        [
+          "SIL 6 C",
+          "SI 6 C"
+        ],
+        [
+          "SI 8 C",
+          "SIL 8 C"
+        ],
+        [
+          "SIL 8 C",
+          "SI 8 C"
+        ],
+        [
+          "SI 10 C",
+          "SIL 10 C"
+        ],
+        [
+          "SIL 10 C",
+          "SI 10 C"
+        ],
+        [
+          "SI 12 C",
+          "SIL 12 C"
+        ],
+        [
+          "SIL 12 C",
+          "SI 12 C"
+        ],
+        [
+          "SI 15 C",
+          "SIL 15 C"
+        ],
+        [
+          "SIL 15 C",
+          "SI 15 C"
+        ],
+        [
+          "SI 17 C",
+          "SIL 17 C"
+        ],
+        [
+          "SIL 17 C",
+          "SI 17 C"
+        ],
+        [
+          "SI 20 C",
+          "SIL 20 C"
+        ],
+        [
+          "SIL 20 C",
+          "SI 20 C"
+        ],
+        [
+          "SI 25 C",
+          "SIL 25 C"
+        ],
+        [
+          "SIL 25 C",
+          "SI 25 C"
+        ],
+        [
+          "SI 30 C",
+          "SIL 30 C"
+        ],
+        [
+          "SIL 30 C",
+          "SI 30 C"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Fixed eye at neutral tilt. Simplified round head and shank transition, approximate flat extent. Threads use smooth major diameters at minimum female depth. Hand, grease fittings and joint motion omitted.",
+    "Contact": "steel/PTFE sintered bronze",
+    "Limits": "Head diameter and head width are maxima. Thread length is minimum.",
+    "Maintenance": "Maintenance-free sliding pair",
+    "Order codes": "SI 6 C, SIL 6 C, SI 8 C, SIL 8 C, SI 10 C, SIL 10 C, SI 12 C, SIL 12 C, SI 15 C, SIL 15 C, SI 17 C, SIL 17 C, SI 20 C, SIL 20 C, SI 25 C, SIL 25 C, SI 30 C, SIL 30 C",
+    "Pack": "One assembly for selection. Verify sales quantity.",
+    "Preview": "Original layout reference for SI 6 C. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "SI C",
+    "Supplier": "SKF",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread fit": "6H",
+    "Thread type": "Female"
+  },
+  "supplier_id": "skf",
+  "tags": [
+    "rod-end",
+    "tie-rod",
+    "spherical-bearing",
+    "linkage"
+  ],
+  "variants": [
+    {
+      "part_number": "SI 6 C",
+      "region": "global",
+      "sku": "SI 6 C",
+      "store_id": "skf",
+      "title": "SKF SI 6 C rod end · 6 mm bore · female M6 × 1 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 6 C"
+    },
+    {
+      "part_number": "SIL 6 C",
+      "region": "global",
+      "sku": "SIL 6 C",
+      "store_id": "skf",
+      "title": "SKF SIL 6 C rod end · 6 mm bore · female M6 × 1 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 6 C"
+    },
+    {
+      "part_number": "SI 8 C",
+      "region": "global",
+      "sku": "SI 8 C",
+      "store_id": "skf",
+      "title": "SKF SI 8 C rod end · 8 mm bore · female M8 × 1.25 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 8 C"
+    },
+    {
+      "part_number": "SIL 8 C",
+      "region": "global",
+      "sku": "SIL 8 C",
+      "store_id": "skf",
+      "title": "SKF SIL 8 C rod end · 8 mm bore · female M8 × 1.25 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 8 C"
+    },
+    {
+      "part_number": "SI 10 C",
+      "region": "global",
+      "sku": "SI 10 C",
+      "store_id": "skf",
+      "title": "SKF SI 10 C rod end · 10 mm bore · female M10 × 1.5 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 10 C"
+    },
+    {
+      "part_number": "SIL 10 C",
+      "region": "global",
+      "sku": "SIL 10 C",
+      "store_id": "skf",
+      "title": "SKF SIL 10 C rod end · 10 mm bore · female M10 × 1.5 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 10 C"
+    },
+    {
+      "part_number": "SI 12 C",
+      "region": "global",
+      "sku": "SI 12 C",
+      "store_id": "skf",
+      "title": "SKF SI 12 C rod end · 12 mm bore · female M12 × 1.75 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 12 C"
+    },
+    {
+      "part_number": "SIL 12 C",
+      "region": "global",
+      "sku": "SIL 12 C",
+      "store_id": "skf",
+      "title": "SKF SIL 12 C rod end · 12 mm bore · female M12 × 1.75 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 12 C"
+    },
+    {
+      "part_number": "SI 15 C",
+      "region": "global",
+      "sku": "SI 15 C",
+      "store_id": "skf",
+      "title": "SKF SI 15 C rod end · 15 mm bore · female M14 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 15 C"
+    },
+    {
+      "part_number": "SIL 15 C",
+      "region": "global",
+      "sku": "SIL 15 C",
+      "store_id": "skf",
+      "title": "SKF SIL 15 C rod end · 15 mm bore · female M14 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 15 C"
+    },
+    {
+      "part_number": "SI 17 C",
+      "region": "global",
+      "sku": "SI 17 C",
+      "store_id": "skf",
+      "title": "SKF SI 17 C rod end · 17 mm bore · female M16 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 17 C"
+    },
+    {
+      "part_number": "SIL 17 C",
+      "region": "global",
+      "sku": "SIL 17 C",
+      "store_id": "skf",
+      "title": "SKF SIL 17 C rod end · 17 mm bore · female M16 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 17 C"
+    },
+    {
+      "part_number": "SI 20 C",
+      "region": "global",
+      "sku": "SI 20 C",
+      "store_id": "skf",
+      "title": "SKF SI 20 C rod end · 20 mm bore · female M20 × 1.5 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 20 C"
+    },
+    {
+      "part_number": "SIL 20 C",
+      "region": "global",
+      "sku": "SIL 20 C",
+      "store_id": "skf",
+      "title": "SKF SIL 20 C rod end · 20 mm bore · female M20 × 1.5 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 20 C"
+    },
+    {
+      "part_number": "SI 25 C",
+      "region": "global",
+      "sku": "SI 25 C",
+      "store_id": "skf",
+      "title": "SKF SI 25 C rod end · 25 mm bore · female M24 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 25 C"
+    },
+    {
+      "part_number": "SIL 25 C",
+      "region": "global",
+      "sku": "SIL 25 C",
+      "store_id": "skf",
+      "title": "SKF SIL 25 C rod end · 25 mm bore · female M24 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 25 C"
+    },
+    {
+      "part_number": "SI 30 C",
+      "region": "global",
+      "sku": "SI 30 C",
+      "store_id": "skf",
+      "title": "SKF SI 30 C rod end · 30 mm bore · female M30 × 2 RH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SI 30 C"
+    },
+    {
+      "part_number": "SIL 30 C",
+      "region": "global",
+      "sku": "SIL 30 C",
+      "store_id": "skf",
+      "title": "SKF SIL 30 C rod end · 30 mm bore · female M30 × 2 LH",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf#page=196",
+      "variant_id": "SIL 30 C"
+    }
+  ]
+}

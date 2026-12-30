@@ -1,0 +1,236 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://vslot-poland.com/lock-collar-8mm",
+      "product_id": "v-slot-poland-lead-support-hw1043gc",
+      "region": "eu",
+      "store_id": "v-slot-poland",
+      "supplier_id": "v-slot-poland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "HW1043GC"
+      ],
+      "blob_path": "data/blobs/sha256/d8/d8714d6d3a2fd7dc01233033d8f09fba0bde6e8bf2a306468af7c2e20513d1ef.png",
+      "id": "image-e254a26d0f4d116f3160",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "v-slot-poland-lead-support-hw1043gc-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "d8714d6d3a2fd7dc01233033d8f09fba0bde6e8bf2a306468af7c2e20513d1ef",
+      "size": 29070,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/d8/d8714d6d3a2fd7dc01233033d8f09fba0bde6e8bf2a306468af7c2e20513d1ef.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/d8/d8714d6d3a2fd7dc01233033d8f09fba0bde6e8bf2a306468af7c2e20513d1ef.png"
+    },
+    {
+      "applies_to_skus": [
+        "HW1043GC"
+      ],
+      "blob_path": "data/blobs/sha256/78/78a84394dcb76bdb5d221e5b487881143b3592adfa19a5bbd7f1af46417275bb.step",
+      "id": "model-ada85bf4661ec62ae3ca",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "v-slot-poland-hw1043gc-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "78a84394dcb76bdb5d221e5b487881143b3592adfa19a5bbd7f1af46417275bb",
+      "size": 9299,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/78/78a84394dcb76bdb5d221e5b487881143b3592adfa19a5bbd7f1af46417275bb.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/78/78a84394dcb76bdb5d221e5b487881143b3592adfa19a5bbd7f1af46417275bb.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "lead support",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/lock-collar-8mm"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://vslot-poland.com/lock-collar-8mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Steel lock collar 8 × 14 × 7 mm. Confirm retention and seat geometry for the application."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal outside envelope. Only a documented collar bore is represented. Fastener seats, set screws, recesses and edge details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Steel lock collar 8 × 14 × 7 mm. Confirm retention and seat geometry for the application.\n\nOriginal STEP reference in millimetres. Nominal outside envelope. Only a documented collar bore is represented. Fastener seats, set screws, recesses and edge details omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "v-slot-poland-lead-support-hw1043gc",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "V-SLOT",
+  "measurements": [
+    {
+      "applies_to": "HW1043GC",
+      "label": "Bore",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1043GC",
+        "source_url": "https://vslot-poland.com/lock-collar-8mm"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1043GC",
+      "label": "Outside diameter",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1043GC",
+        "source_url": "https://vslot-poland.com/lock-collar-8mm"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HW1043GC",
+      "label": "Width",
+      "numeric_value": "7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HW1043GC",
+        "source_url": "https://vslot-poland.com/lock-collar-8mm"
+      },
+      "raw_value": "7 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "V-SLOT · Steel lock collar 8 × 14 × 7 mm · HW1043GC",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "1.56",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "v-slot-poland",
+      "url": "https://vslot-poland.com/lock-collar-8mm"
+    }
+  ],
+  "part_numbers": [
+    "HW1043GC"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://vslot-poland.com/lock-collar-8mm"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · HW1043GC",
+      "url": "https://vslot-poland.com/environment/cache/images/productGfx_a19ed04b4e6432d6ed0001eb06447a03_500_500.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HW1043GC"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore (mm)",
+        "Outside diameter (mm)",
+        "Width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://vslot-poland.com/lock-collar-8mm"
+      },
+      "rows": [
+        [
+          "HW1043GC",
+          "8",
+          "14",
+          "7"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "8 mm",
+    "CAD": "Nominal outside envelope. Only a documented collar bore is represented. Fastener seats, set screws, recesses and edge details omitted.",
+    "EAN": "6276108245085",
+    "Finish": "Black oxide",
+    "Order codes": "HW1043GC",
+    "Outside diameter": "14 mm",
+    "Pack": "1 collar",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for HW1043GC. Confirm actual product appearance with the seller.",
+    "Price basis": "Includes 23% tax, excludes shipping",
+    "Product series": "T8",
+    "Supplier": "V-SLOT Poland",
+    "Use": "8 mm ACME screw or smooth shaft",
+    "Width": "7 mm"
+  },
+  "supplier_id": "v-slot-poland",
+  "tags": [
+    "lead-support"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://vslot-poland.com/environment/cache/images/productGfx_a19ed04b4e6432d6ed0001eb06447a03_500_500.jpg",
+      "part_number": "HW1043GC",
+      "price": "1.56",
+      "region": "eu",
+      "sku": "HW1043GC",
+      "store_id": "v-slot-poland",
+      "title": "Steel lock collar 8 × 14 × 7 mm · HW1043GC",
+      "url": "https://vslot-poland.com/lock-collar-8mm",
+      "variant_id": "HW1043GC"
+    }
+  ]
+}

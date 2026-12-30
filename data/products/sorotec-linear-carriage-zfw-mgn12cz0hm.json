@@ -1,0 +1,394 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html",
+      "product_id": "sorotec-linear-carriage-zfw-mgn12cz0hm",
+      "region": "eu",
+      "store_id": "sorotec",
+      "supplier_id": "sorotec"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "ZFW.MGN12CZ0HM"
+      ],
+      "blob_path": "data/blobs/sha256/a4/a461dc84f9d8453baa358d077f1bcaa49cf0a613621434d95eba449f99eab5d9.png",
+      "id": "image-546009d10227bc049c1c",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "sorotec-linear-carriage-zfw-mgn12cz0hm-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "a461dc84f9d8453baa358d077f1bcaa49cf0a613621434d95eba449f99eab5d9",
+      "size": 31347,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/a4/a461dc84f9d8453baa358d077f1bcaa49cf0a613621434d95eba449f99eab5d9.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/a4/a461dc84f9d8453baa358d077f1bcaa49cf0a613621434d95eba449f99eab5d9.png"
+    },
+    {
+      "applies_to_skus": [
+        "ZFW.MGN12CZ0HM"
+      ],
+      "blob_path": "data/blobs/sha256/1f/1f7fe68162862af0a90fe90e7d7e749ab810c662250df951f1df31716aca7558.step",
+      "id": "model-40791a41494479c32487",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "sorotec-zfw-mgn12cz0hm-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1f7fe68162862af0a90fe90e7d7e749ab810c662250df951f1df31716aca7558",
+      "size": 45529,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/1f/1f7fe68162862af0a90fe90e7d7e749ab810c662250df951f1df31716aca7558.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/1f/1f7fe68162862af0a90fe90e7d7e749ab810c662250df951f1df31716aca7558.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "linear carriage",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Compare by nominal interface family. Check the exact drawing and application before ordering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "HIWIN MGN12C 12 mm miniature carriage Z0. Verify rail accuracy, preload, seals and transfer procedure before fitting."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Nominal block L along X at installed height H. Rail channel rectangular, mounting threads plain major-diameter cylinders. Raceways, seals, hardware and maximum end projections omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Compare by nominal interface family. Check the exact drawing and application before ordering.\n\nHIWIN MGN12C 12 mm miniature carriage Z0. Verify rail accuracy, preload, seals and transfer procedure before fitting.\n\nOriginal STEP reference in millimetres. Nominal block L along X at installed height H. Rail channel rectangular, mounting threads plain major-diameter cylinders. Raceways, seals, hardware and maximum end projections omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "sorotec-linear-carriage-zfw-mgn12cz0hm",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "HIWIN",
+  "measurements": [
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Length",
+      "numeric_value": "34.7",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "34.7 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Width",
+      "numeric_value": "27",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "27 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Assembly height",
+      "numeric_value": "13",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "13 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Bottom clearance",
+      "numeric_value": "3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Hole spacing across",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Rail width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Rail height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Thread depth",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Maximum length",
+      "numeric_value": "35.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "35.1 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ZFW.MGN12CZ0HM",
+      "label": "Hole spacing along",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ZFW.MGN12CZ0HM",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "HIWIN MGN12C 12 mm miniature carriage Z0 · ZFW.MGN12CZ0HM",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "50.90",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "store_id": "sorotec",
+      "url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+    }
+  ],
+  "part_numbers": [
+    "ZFW.MGN12CZ0HM"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · ZFW.MGN12CZ0HM · representative",
+      "url": "https://www.sorotec.de/shop/images/product_images/info_images/9072_0.png"
+    },
+    {
+      "kind": "documentation",
+      "title": "HIWIN dimensions",
+      "url": "https://hiwin.com/wp-content/uploads/2026/08/HIWIN-Linear-Guideway-Catalog-1.pdf#page=91"
+    },
+    {
+      "kind": "documentation",
+      "title": "HIWIN product",
+      "url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Miniature-guides/MGN-HIRES-series/MGN12CZ0HM/p/5-001030"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ZFW.MGN12CZ0HM"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Assembly height (mm)",
+        "Bottom clearance (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "rows": [
+        [
+          "ZFW.MGN12CZ0HM",
+          "34.7",
+          "27",
+          "13",
+          "3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Hole spacing across (mm)",
+        "Rail width (mm)",
+        "Rail height (mm)",
+        "Thread depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "rows": [
+        [
+          "ZFW.MGN12CZ0HM",
+          "20",
+          "12",
+          "8",
+          "3.5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Maximum length (mm)",
+        "Hole spacing along (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html"
+      },
+      "rows": [
+        [
+          "ZFW.MGN12CZ0HM",
+          "35.1",
+          "15"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Accuracy": "H",
+    "Article number": "5-001030",
+    "Assembly height": "13 mm",
+    "Block type": "C standard",
+    "Bottom clearance": "3 mm",
+    "CAD": "Nominal block L along X at installed height H. Rail channel rectangular, mounting threads plain major-diameter cylinders. Raceways, seals, hardware and maximum end projections omitted.",
+    "Hole spacing across": "20 mm",
+    "Hole spacing along": "15 mm",
+    "Interface family": "MGN12",
+    "Length": "34.7 mm",
+    "Manufacturer code": "MGN12CZ0HM",
+    "Maximum length": "35.1 mm",
+    "Mounting threads": "4 × M3",
+    "Order codes": "ZFW.MGN12CZ0HM",
+    "Pack": "1 block, rail separate",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preload": "Z0",
+    "Preview": "Original layout reference for ZFW.MGN12CZ0HM. Confirm actual product appearance with the seller.",
+    "Price basis": "Includes 19% VAT, excludes shipping",
+    "Product series": "HIWIN MGN",
+    "Rail": "MGNR12",
+    "Rail height": "8 mm",
+    "Rail references": "ZFW.MGNR12.10, ZFW.MGNR12.15, ZFW.MGNR12.20, ZFW.MGNR12.25, ZFW.MGNR12.30, ZFW.MGNR12.40, ZFW.MGNR12.50, ZFW.MGNR12.60, ZFW.MGNR12.70, ZFW.MGNR12.80, ZFW.MGNR12.90, ZFW.MGNR12.100, ZFW.MGNR12.110, ZFW.MGNR12.120",
+    "Rail width": "12 mm",
+    "Supplier": "Sorotec",
+    "Thread depth": "3.5 mm",
+    "Width": "27 mm"
+  },
+  "supplier_id": "sorotec",
+  "tags": [
+    "linear-carriage",
+    "guide-block",
+    "mgn",
+    "linear-guide"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.sorotec.de/shop/images/product_images/info_images/9072_0.png",
+      "part_number": "ZFW.MGN12CZ0HM",
+      "price": "50.90",
+      "region": "eu",
+      "sku": "ZFW.MGN12CZ0HM",
+      "store_id": "sorotec",
+      "title": "HIWIN MGN12C 12 mm miniature carriage Z0 · ZFW.MGN12CZ0HM",
+      "url": "https://www.sorotec.de/shop/HIWIN-mini-guide-MGN12CZ0HM.html",
+      "variant_id": "ZFW.MGN12CZ0HM"
+    }
+  ]
+}

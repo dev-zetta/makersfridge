@@ -1,0 +1,238 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.ruland.com/pcmr32-12-10-a.html",
+      "product_id": "ruland-flexible-coupling-pcmr32-four-beam-clamp",
+      "region": "global",
+      "store_id": "ruland",
+      "supplier_id": "ruland"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "PCMR32-12-10-A"
+      ],
+      "blob_path": "data/blobs/sha256/ef/ef280fda19da4862e63d6279ebbc8009518c7822ebdc77c3eadb519f3cb06859.png",
+      "id": "image-ce0ebb38cd3c6a15c2af",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "ruland-flexible-coupling-pcmr32-four-beam-clamp-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "ef280fda19da4862e63d6279ebbc8009518c7822ebdc77c3eadb519f3cb06859",
+      "size": 39888,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/ef/ef280fda19da4862e63d6279ebbc8009518c7822ebdc77c3eadb519f3cb06859.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/ef/ef280fda19da4862e63d6279ebbc8009518c7822ebdc77c3eadb519f3cb06859.png"
+    },
+    {
+      "applies_to_skus": [
+        "PCMR32-12-10-A"
+      ],
+      "blob_path": "data/blobs/sha256/67/678f08f61f5821e9fcc819af1d3be8bedd078f95c15af1956de53b3e7fbbe1c6.step",
+      "id": "model-688942636eed3c9b04d8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ruland-pcmr32-12-10-a-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "678f08f61f5821e9fcc819af1d3be8bedd078f95c15af1956de53b3e7fbbe1c6",
+      "size": 13218,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/67/678f08f61f5821e9fcc819af1d3be8bedd078f95c15af1956de53b3e7fbbe1c6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/67/678f08f61f5821e9fcc819af1d3be8bedd078f95c15af1956de53b3e7fbbe1c6.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "flexible coupling",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/pcmr32-12-10-a.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ruland.com/pcmr32-12-10-a.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "PCMR32 clamp · 12 mm to 10 mm · body Ø31.8 × 38.1 mm. Confirm engagement at both shaft ends, screw projection, alignment limits, speed and duty with Ruland. Leave the beam section free to flex."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Body and round bores only. Bore A opens at Z = 0. Where unequal, the step at mid-length is illustrative. Omits reliefs, slots, keys, beam cuts, fasteners and projections. Confirm engagement and swept diameter on the drawing."
+    }
+  ],
+  "description_html": "",
+  "description_text": "PCMR32 clamp · 12 mm to 10 mm · body Ø31.8 × 38.1 mm. Confirm engagement at both shaft ends, screw projection, alignment limits, speed and duty with Ruland. Leave the beam section free to flex.\n\nOriginal STEP reference in millimetres. Body and round bores only. Bore A opens at Z = 0. Where unequal, the step at mid-length is illustrative. Omits reliefs, slots, keys, beam cuts, fasteners and projections. Confirm engagement and swept diameter on the drawing.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "ruland-flexible-coupling-pcmr32-four-beam-clamp",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Ruland",
+  "measurements": [
+    {
+      "applies_to": "PCMR32-12-10-A",
+      "label": "Bore A",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCMR32-12-10-A",
+        "source_url": "https://www.ruland.com/servo-couplings/beam-couplings/p-series-four-beam-couplings/pcmr-clamp-metric.html"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCMR32-12-10-A",
+      "label": "Bore B",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCMR32-12-10-A",
+        "source_url": "https://www.ruland.com/servo-couplings/beam-couplings/p-series-four-beam-couplings/pcmr-clamp-metric.html"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCMR32-12-10-A",
+      "label": "Outside diameter",
+      "numeric_value": "31.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCMR32-12-10-A",
+        "source_url": "https://www.ruland.com/servo-couplings/beam-couplings/p-series-four-beam-couplings/pcmr-clamp-metric.html"
+      },
+      "raw_value": "31.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCMR32-12-10-A",
+      "label": "Overall length",
+      "numeric_value": "38.1",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCMR32-12-10-A",
+        "source_url": "https://www.ruland.com/servo-couplings/beam-couplings/p-series-four-beam-couplings/pcmr-clamp-metric.html"
+      },
+      "raw_value": "38.1 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Ruland · PCMR32 clamp · 12 mm to 10 mm · body Ø31.8 × 38.1 mm · PCMR32-12-10-A",
+  "offers": [],
+  "part_numbers": [
+    "PCMR32-12-10-A"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.ruland.com/servo-couplings/beam-couplings/p-series-four-beam-couplings/pcmr-clamp-metric.html"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · PCMR32-12-10-A",
+      "url": "https://www.ruland.com/pcmr32-12-10-a.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "PCMR32-12-10-A"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Bore A (mm)",
+        "Bore B (mm)",
+        "Outside diameter (mm)",
+        "Overall length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.ruland.com/servo-couplings/beam-couplings/p-series-four-beam-couplings/pcmr-clamp-metric.html"
+      },
+      "rows": [
+        [
+          "PCMR32-12-10-A",
+          "12",
+          "10",
+          "31.8",
+          "38.1"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore A": "12 mm",
+    "Bore B": "10 mm",
+    "Bore pairs (mm)": "12x10",
+    "CAD": "Body and round bores only. Bore A opens at Z = 0. Where unequal, the step at mid-length is illustrative. Omits reliefs, slots, keys, beam cuts, fasteners and projections. Confirm engagement and swept diameter on the drawing.",
+    "Material": "Aluminum",
+    "Order codes": "PCMR32-12-10-A",
+    "Outside diameter": "31.8 mm",
+    "Overall length": "38.1 mm",
+    "Preview": "Original layout reference for PCMR32-12-10-A. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "PCMR32 four beam clamp",
+    "Size basis": "Nominal metric listing. Check exact drawing and over-screw diameter.",
+    "Supplier": "Ruland",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Type": "Four beam, clamp"
+  },
+  "supplier_id": "ruland",
+  "tags": [
+    "flexible-coupling",
+    "shaft-coupling",
+    "beam-coupling",
+    "coupler"
+  ],
+  "variants": [
+    {
+      "part_number": "PCMR32-12-10-A",
+      "region": "global",
+      "sku": "PCMR32-12-10-A",
+      "store_id": "ruland",
+      "title": "PCMR32 clamp · 12 mm to 10 mm · body Ø31.8 × 38.1 mm · PCMR32-12-10-A",
+      "url": "https://www.ruland.com/pcmr32-12-10-a.html",
+      "variant_id": "PCMR32-12-10-A"
+    }
+  ]
+}

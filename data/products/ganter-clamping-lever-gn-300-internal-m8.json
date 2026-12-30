@@ -1,0 +1,558 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "ganter-clamping-lever-gn-300-internal-m8",
+      "product_id": "ganter-clamping-lever-gn-300-internal-m8",
+      "region": "eu",
+      "store_id": "ganter",
+      "supplier_id": "ganter"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GN 300-63-M8-SW"
+      ],
+      "blob_path": "data/blobs/sha256/42/42181b3941f044e07fd456b8b1470f0c92f7ea3ad279f902b2014aa97d43dc61.png",
+      "id": "image-4b16d44583892a84b0b7",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "ganter-clamping-lever-gn-300-internal-m8-reference.png",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "42181b3941f044e07fd456b8b1470f0c92f7ea3ad279f902b2014aa97d43dc61",
+      "size": 26081,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/42/42181b3941f044e07fd456b8b1470f0c92f7ea3ad279f902b2014aa97d43dc61.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/42/42181b3941f044e07fd456b8b1470f0c92f7ea3ad279f902b2014aa97d43dc61.png"
+    },
+    {
+      "applies_to_skus": [
+        "GN 300-63-M8-SW"
+      ],
+      "blob_path": "data/blobs/sha256/43/4308fc32cbcd0bcbd156bd399c15ae8f2923700819c451f7af9ddde0023e03e3.step",
+      "id": "model-ea1051adc87b68d15869",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ganter-gn-300-63-m8-sw-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4308fc32cbcd0bcbd156bd399c15ae8f2923700819c451f7af9ddde0023e03e3",
+      "size": 52738,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/43/4308fc32cbcd0bcbd156bd399c15ae8f2923700819c451f7af9ddde0023e03e3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/43/4308fc32cbcd0bcbd156bd399c15ae8f2923700819c451f7af9ddde0023e03e3.step"
+    },
+    {
+      "applies_to_skus": [
+        "GN 300-78-M8-SW"
+      ],
+      "blob_path": "data/blobs/sha256/3d/3d85f93ed94988aa41ff9494d1b854ebab116689da3d74379757c26ddd3b2d21.step",
+      "id": "model-b28373f484e0e68e5613",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "ganter-gn-300-78-m8-sw-envelope.step",
+      "retrieved_at": "2026-12-30T00:54:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "3d85f93ed94988aa41ff9494d1b854ebab116689da3d74379757c26ddd3b2d21",
+      "size": 52788,
+      "source_commit": "d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d",
+      "source_path": "data/blobs/sha256/3d/3d85f93ed94988aa41ff9494d1b854ebab116689da3d74379757c26ddd3b2d21.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/d5a3bb0687357a237e9db28f7b87fffcfe5b4d6d/data/blobs/sha256/3d/3d85f93ed94988aa41ff9494d1b854ebab116689da3d74379757c26ddd3b2d21.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "clamping lever",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ganternorm.com/en/products/2.1-Tensioning-clamping-switching-with-levers/Adjustable-hand-levers-tension-levers/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.ganternorm.com/en/products/2.1-Tensioning-clamping-switching-with-levers/Adjustable-hand-levers-tension-levers/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Ganter · GN 300 internal M8 · clamping lever. Allow axial release stroke and room to reindex the handle. Check engagement and bottoming before tightening. Verify holding torque separately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Locked position only. Includes nominal reach, heights and boss diameters. Grip contour, width and cap simplified. Smooth major diameter for stud or minimum-depth tap. Release stroke, indexing mechanism and motion omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Ganter · GN 300 internal M8 · clamping lever. Allow axial release stroke and room to reindex the handle. Check engagement and bottoming before tightening. Verify holding torque separately.\n\nOriginal STEP reference in millimetres. Locked position only. Includes nominal reach, heights and boss diameters. Grip contour, width and cap simplified. Smooth major diameter for stud or minimum-depth tap. Release stroke, indexing mechanism and motion omitted.",
+  "first_seen": "2026-12-30T00:54:00Z",
+  "id": "ganter-clamping-lever-gn-300-internal-m8",
+  "last_seen": "2026-12-30T00:54:00Z",
+  "manufacturer": "Ganter",
+  "measurements": [
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Lever length",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Base diameter",
+      "numeric_value": "13.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "13.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Head diameter",
+      "numeric_value": "17.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "17.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Height",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Head height",
+      "numeric_value": "31",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "31 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Base height",
+      "numeric_value": "6.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "6.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Release stroke",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Thread pitch",
+      "numeric_value": "1.25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "1.25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-63-M8-SW",
+      "label": "Thread depth",
+      "numeric_value": "11",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-63-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "11 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Lever length",
+      "numeric_value": "78",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "78 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Base diameter",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Head diameter",
+      "numeric_value": "21",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "21 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Height",
+      "numeric_value": "54",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "54 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Head height",
+      "numeric_value": "36",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "36 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Base height",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Release stroke",
+      "numeric_value": "4",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "4 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Thread diameter",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Thread pitch",
+      "numeric_value": "1.25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "1.25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GN 300-78-M8-SW",
+      "label": "Thread depth",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GN 300-78-M8-SW",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Ganter · GN 300 internal M8 · clamping lever",
+  "offers": [],
+  "part_numbers": [
+    "GN 300-63-M8-SW",
+    "GN 300-78-M8-SW"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing · GN 300-63-M8-SW",
+      "url": "https://www.ganternorm.com/en/products/2.1-Tensioning-clamping-switching-with-levers/Adjustable-hand-levers-tension-levers/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GN 300-63-M8-SW · representative",
+      "url": "https://live-katalog.ganternorm.com/catalog-images/ganter/3cc3a15d0bebe568f9b8c5afbe1e7041/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole-SW-Black-RAL-9005-textured-finish.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Pitch table",
+      "url": "https://live-katalog.ganternorm.com/pdf/ganter/en/13_gewinde.pdf?dispositiontype=attachment"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GN 300-63-M8-SW",
+    "GN 300-78-M8-SW"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "rows": [
+        [
+          "GN 300-63-M8-SW",
+          "GN 300-63-M8-SW · Adjustable clamping lever · 63 mm · M8 tapped"
+        ],
+        [
+          "GN 300-78-M8-SW",
+          "GN 300-78-M8-SW · Adjustable clamping lever · 78 mm · M8 tapped"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Lever length (mm)",
+        "Base diameter (mm)",
+        "Head diameter (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "rows": [
+        [
+          "GN 300-63-M8-SW",
+          "63",
+          "13.5",
+          "17.5",
+          "45"
+        ],
+        [
+          "GN 300-78-M8-SW",
+          "78",
+          "16",
+          "21",
+          "54"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Head height (mm)",
+        "Base height (mm)",
+        "Release stroke (mm)",
+        "Thread diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "rows": [
+        [
+          "GN 300-63-M8-SW",
+          "31",
+          "6.5",
+          "4",
+          "8"
+        ],
+        [
+          "GN 300-78-M8-SW",
+          "36",
+          "8",
+          "4",
+          "8"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Thread pitch (mm)",
+        "Thread depth (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://live-katalog.ganternorm.com/pdf/ganter/en/300b.pdf?dispositiontype=attachment"
+      },
+      "rows": [
+        [
+          "GN 300-63-M8-SW",
+          "1.25",
+          "11"
+        ],
+        [
+          "GN 300-78-M8-SW",
+          "1.25",
+          "14"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Locked position only. Includes nominal reach, heights and boss diameters. Grip contour, width and cap simplified. Smooth major diameter for stud or minimum-depth tap. Release stroke, indexing mechanism and motion omitted.",
+    "Connection": "Tapped, minimum depth t",
+    "Handle": "Textured black zinc die casting",
+    "Image scope": "Series illustration only",
+    "Insert": "Blackened steel",
+    "Order codes": "GN 300-63-M8-SW, GN 300-78-M8-SW",
+    "Pack": "One assembly for selection. Verify sales quantity.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for GN 300-63-M8-SW. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GN 300 internal",
+    "Release stroke": "4 mm",
+    "Supplier": "Ganter",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "M8 × 1.25 RH",
+    "Thread basis": "Standard right hand and coarse pitch inferred from metric designation",
+    "Thread diameter": "8 mm",
+    "Thread hand": "RH",
+    "Thread pitch": "1.25 mm",
+    "Thread type": "Female"
+  },
+  "supplier_id": "ganter",
+  "tags": [
+    "clamping-lever",
+    "adjustable-handle",
+    "indexing-lever"
+  ],
+  "variants": [
+    {
+      "image_url": "https://live-katalog.ganternorm.com/catalog-images/ganter/3cc3a15d0bebe568f9b8c5afbe1e7041/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole-SW-Black-RAL-9005-textured-finish.jpg",
+      "part_number": "GN 300-63-M8-SW",
+      "region": "eu",
+      "sku": "GN 300-63-M8-SW",
+      "store_id": "ganter",
+      "title": "GN 300-63-M8-SW · Adjustable clamping lever · 63 mm · M8 tapped",
+      "url": "https://www.ganternorm.com/en/products/2.1-Tensioning-clamping-switching-with-levers/Adjustable-hand-levers-tension-levers/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole",
+      "variant_id": "GN 300-63-M8-SW"
+    },
+    {
+      "image_url": "https://live-katalog.ganternorm.com/catalog-images/ganter/3cc3a15d0bebe568f9b8c5afbe1e7041/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole-SW-Black-RAL-9005-textured-finish.jpg",
+      "part_number": "GN 300-78-M8-SW",
+      "region": "eu",
+      "sku": "GN 300-78-M8-SW",
+      "store_id": "ganter",
+      "title": "GN 300-78-M8-SW · Adjustable clamping lever · 78 mm · M8 tapped",
+      "url": "https://www.ganternorm.com/en/products/2.1-Tensioning-clamping-switching-with-levers/Adjustable-hand-levers-tension-levers/GN-300-Adjustable-Hand-Levers-Zinc-Die-Casting-Insert-Steel-Blackened-with-internal-thread-Reamed-Hole",
+      "variant_id": "GN 300-78-M8-SW"
+    }
+  ]
+}
