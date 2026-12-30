@@ -1,0 +1,460 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-keyed-wheel-gstn-300",
+      "product_id": "blickle-keyed-wheel-gstn-300",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GSTN 302/40H7"
+      ],
+      "blob_path": "data/blobs/sha256/2f/2f4c0b107c21bd667972cd8d6734538e9611e75f7daa701b05ad8e9aa8200ec5.png",
+      "id": "image-545ff9826b3213edae0b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-keyed-wheel-gstn-300-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "2f4c0b107c21bd667972cd8d6734538e9611e75f7daa701b05ad8e9aa8200ec5",
+      "size": 32698,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/2f/2f4c0b107c21bd667972cd8d6734538e9611e75f7daa701b05ad8e9aa8200ec5.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/2f/2f4c0b107c21bd667972cd8d6734538e9611e75f7daa701b05ad8e9aa8200ec5.png"
+    },
+    {
+      "applies_to_skus": [
+        "GSTN 302/40H7"
+      ],
+      "blob_path": "data/blobs/sha256/38/386b8d90156f166f59fe75cb70b248ba15d796046f79c60748a85df60c0fd4e9.step",
+      "id": "model-a9a86aad94061aed5b2e",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gstn-302-40h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "386b8d90156f166f59fe75cb70b248ba15d796046f79c60748a85df60c0fd4e9",
+      "size": 26699,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/38/386b8d90156f166f59fe75cb70b248ba15d796046f79c60748a85df60c0fd4e9.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/38/386b8d90156f166f59fe75cb70b248ba15d796046f79c60748a85df60c0fd4e9.step"
+    },
+    {
+      "applies_to_skus": [
+        "GSTN 304/50H7"
+      ],
+      "blob_path": "data/blobs/sha256/54/545778f036f5f5c69df0f942822e1c5bc0dd861d95333248352f35f07a50ed1c.step",
+      "id": "model-eabb9f9757877aef0418",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gstn-304-50h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "545778f036f5f5c69df0f942822e1c5bc0dd861d95333248352f35f07a50ed1c",
+      "size": 26609,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/54/545778f036f5f5c69df0f942822e1c5bc0dd861d95333248352f35f07a50ed1c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/54/545778f036f5f5c69df0f942822e1c5bc0dd861d95333248352f35f07a50ed1c.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "keyed wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gstn-302-40h7-754403"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gstn-302-40h7-754403"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle GSTN · keyed wheels · Ø300 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle GSTN · keyed wheels · Ø300 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-keyed-wheel-gstn-300",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "GSTN 302/40H7",
+      "label": "Wheel diameter",
+      "numeric_value": "300",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 302/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "300 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 302/40H7",
+      "label": "Tread width",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 302/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 302/40H7",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 302/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 302/40H7",
+      "label": "Hub length",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 302/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 302/40H7",
+      "label": "Keyway width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 302/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 302/40H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "43.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 302/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "43.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 304/50H7",
+      "label": "Wheel diameter",
+      "numeric_value": "300",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 304/50H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "300 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 304/50H7",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 304/50H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 304/50H7",
+      "label": "Bore",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 304/50H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 304/50H7",
+      "label": "Hub length",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 304/50H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 304/50H7",
+      "label": "Keyway width",
+      "numeric_value": "14",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 304/50H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "14 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GSTN 304/50H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "53.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GSTN 304/50H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "53.8 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle GSTN · keyed wheels · Ø300 mm",
+  "offers": [],
+  "part_numbers": [
+    "GSTN 302/40H7",
+    "GSTN 304/50H7"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GSTN 302/40H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE"
+    },
+    {
+      "kind": "documentation",
+      "title": "Dimension convention",
+      "url": "https://www.elesa-ganter.si/siteassets/technical/DIN6885_Keyways_SL.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GSTN 302/40H7",
+    "GSTN 304/50H7"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GSTN 302/40H7",
+          "Keyed PU drive wheel · 300x80 mm · Ø40 mm bore"
+        ],
+        [
+          "GSTN 304/50H7",
+          "Keyed PU drive wheel · 300x100 mm · Ø50 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GSTN 302/40H7",
+          "300",
+          "80",
+          "40",
+          "80"
+        ],
+        [
+          "GSTN 304/50H7",
+          "300",
+          "100",
+          "50",
+          "100"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Keyway width (mm)",
+        "Opposite bore wall to keyway roof (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GSTN 302/40H7",
+          "12",
+          "43.3"
+        ],
+        [
+          "GSTN 304/50H7",
+          "14",
+          "53.8"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Load capacity at 4 km/h",
+        "Load capacity at 10 km/h"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GSTN 302/40H7",
+          "754403",
+          "1,600 kg",
+          "640 kg"
+        ],
+        [
+          "GSTN 304/50H7",
+          "754404",
+          "2,100 kg",
+          "840 kg"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore fit": "H7 from designation",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+    "Hub height H": "Full dimension including bore, H = d + t2. Confirm key engagement and tolerances on drawing.",
+    "Image scope": "Series illustration only",
+    "Keyway": "DIN 6885, JS9 width",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "GSTN 302/40H7, GSTN 304/50H7",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for GSTN 302/40H7. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GSTN",
+    "Size search": "300x80, 300x100",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Softhane PU",
+    "Wheel centre": "Cast iron",
+    "Wheel diameter": "300 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "keyed-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GSTN 302/40H7",
+      "region": "global",
+      "sku": "GSTN 302/40H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 300x80 mm · Ø40 mm bore · GSTN 302/40H7",
+      "url": "https://www.blickle.com/product/gstn-302-40h7-754403",
+      "variant_id": "GSTN 302/40H7"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GSTN 304/50H7",
+      "region": "global",
+      "sku": "GSTN 304/50H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 300x100 mm · Ø50 mm bore · GSTN 304/50H7",
+      "url": "https://www.blickle.com/product/gstn-304-50h7-754404",
+      "variant_id": "GSTN 304/50H7"
+    }
+  ]
+}

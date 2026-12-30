@@ -1,0 +1,156 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1",
+      "product_id": "shimano-brake-lever-spare-y8um98010",
+      "region": "global",
+      "store_id": "shimano",
+      "supplier_id": "shimano"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake lever spare",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "BL-T4000 cable adjuster and nut · M10 × 16. Bicycle service part. Confirm revision, fastener engagement and retention against the exact assembly drawing."
+    }
+  ],
+  "description_html": "",
+  "description_text": "BL-T4000 cable adjuster and nut · M10 × 16. Bicycle service part. Confirm revision, fastener engagement and retention against the exact assembly drawing.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "shimano-brake-lever-spare-y8um98010",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Shimano",
+  "measurements": [
+    {
+      "applies_to": "Y8UM98010",
+      "label": "Nominal thread diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for Y8UM98010",
+        "source_url": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "Y8UM98010",
+      "label": "Screw length",
+      "numeric_value": "16",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for Y8UM98010",
+        "source_url": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1"
+      },
+      "raw_value": "16 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Shimano · BL-T4000 cable adjuster and nut · M10 × 16 · Y8UM98010",
+  "offers": [],
+  "part_numbers": [
+    "Y8UM98010"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "Y8UM98010"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Nominal thread diameter (mm)",
+        "Screw length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1"
+      },
+      "rows": [
+        [
+          "Y8UM98010",
+          "10",
+          "16"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Application": "Shimano BL-T4000-L and BL-T4000-S",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Component": "cable adjuster and nut",
+    "Nominal thread diameter": "10 mm",
+    "Order codes": "Y8UM98010",
+    "Price": "Unverified",
+    "Product series": "Y8UM98010",
+    "Screw length": "16 mm",
+    "Supplier": "Shimano",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "shimano",
+  "tags": [
+    "brake-lever-spare",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "Y8UM98010",
+      "region": "global",
+      "sku": "Y8UM98010",
+      "store_id": "shimano",
+      "title": "BL-T4000 cable adjuster and nut · M10 × 16 · Y8UM98010",
+      "url": "https://si.shimano.com/de/pdfs/ev/BL-T4000-3669/EV-BL-T4000-3669.pdf#page=1",
+      "variant_id": "Y8UM98010"
+    }
+  ]
+}

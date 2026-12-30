@@ -1,0 +1,300 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "jagwire-brake-inner-cable-94el",
+      "product_id": "jagwire-brake-inner-cable-94el",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "94EL2000"
+      ],
+      "blob_path": "data/blobs/sha256/bf/bf210d248efa485a6adc58ed9f592580fe36a2c506d7a3c13f681a05f609cdbb.png",
+      "id": "image-14464aa84c0d13fd4241",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-inner-cable-94el-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "bf210d248efa485a6adc58ed9f592580fe36a2c506d7a3c13f681a05f609cdbb",
+      "size": 24195,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/bf/bf210d248efa485a6adc58ed9f592580fe36a2c506d7a3c13f681a05f609cdbb.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/bf/bf210d248efa485a6adc58ed9f592580fe36a2c506d7a3c13f681a05f609cdbb.png"
+    },
+    {
+      "applies_to_skus": [
+        "94EL2000"
+      ],
+      "blob_path": "data/blobs/sha256/17/17e2f5dd3f5817addb68083f502a38e532a087b38efa3ff91db7d83b6694fe12.step",
+      "id": "model-275a3ddeb7c71605d636",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "jagwire-94el2000-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "17e2f5dd3f5817addb68083f502a38e532a087b38efa3ff91db7d83b6694fe12",
+      "size": 5686,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/17/17e2f5dd3f5817addb68083f502a38e532a087b38efa3ff91db7d83b6694fe12.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/17/17e2f5dd3f5817addb68083f502a38e532a087b38efa3ff91db7d83b6694fe12.step"
+    },
+    {
+      "applies_to_skus": [
+        "94EL2750"
+      ],
+      "blob_path": "data/blobs/sha256/29/2924933ec251c83d41ce896acf2ec9eb872cf6545f28856cd37237ab93096bc6.step",
+      "id": "model-2f69e98402f910435639",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "jagwire-94el2750-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2924933ec251c83d41ce896acf2ec9eb872cf6545f28856cd37237ab93096bc6",
+      "size": 5694,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/29/2924933ec251c83d41ce896acf2ec9eb872cf6545f28856cd37237ab93096bc6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/29/2924933ec251c83d41ce896acf2ec9eb872cf6545f28856cd37237ab93096bc6.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake inner cable",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Jagwire · 94EL · brake inner cable. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Jagwire · 94EL · brake inner cable. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.\n\nOriginal STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-inner-cable-94el",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "94EL2000",
+      "label": "Cable diameter",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 94EL2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "94EL2000",
+      "label": "Cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 94EL2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "94EL2750",
+      "label": "Cable diameter",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 94EL2750",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "94EL2750",
+      "label": "Cable length",
+      "numeric_value": "2750",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 94EL2750",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      },
+      "raw_value": "2750 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · 94EL · brake inner cable",
+  "offers": [],
+  "part_numbers": [
+    "94EL2000",
+    "94EL2750"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "94EL2000",
+    "94EL2750"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      },
+      "rows": [
+        [
+          "94EL2000",
+          "Elite polished stainless brake inner · SRAM / Shimano MTB · 1.5 × 2000 mm"
+        ],
+        [
+          "94EL2750",
+          "Elite polished stainless brake inner · SRAM / Shimano MTB · 1.5 × 2750 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Cable diameter (mm)",
+        "Cable length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      },
+      "rows": [
+        [
+          "94EL2000",
+          "1.5",
+          "2000"
+        ],
+        [
+          "94EL2750",
+          "1.5",
+          "2750"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Product reference"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79"
+      },
+      "rows": [
+        [
+          "94EL2000",
+          "https://www.jagwire.com/en/article/143/mountain-brake-cable"
+        ],
+        [
+          "94EL2750",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+    "Cable diameter": "1.5 mm",
+    "Cable family": "SRAM / Shimano MTB",
+    "Grade": "Elite polished stainless",
+    "Order codes": "94EL2000, 94EL2750",
+    "Preview": "Original layout reference for 94EL2000. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "94EL",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-inner-cable",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "94EL2000",
+      "region": "global",
+      "sku": "94EL2000",
+      "store_id": "jagwire",
+      "title": "Elite polished stainless brake inner · SRAM / Shimano MTB · 1.5 × 2000 mm · 94EL2000",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79",
+      "variant_id": "94EL2000"
+    },
+    {
+      "part_number": "94EL2750",
+      "region": "global",
+      "sku": "94EL2750",
+      "store_id": "jagwire",
+      "title": "Elite polished stainless brake inner · SRAM / Shimano MTB · 1.5 × 2750 mm · 94EL2750",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=79",
+      "variant_id": "94EL2750"
+    }
+  ]
+}

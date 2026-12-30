@@ -1,0 +1,259 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html",
+      "product_id": "wielenzaak-solid-wheel-055609-055340",
+      "region": "eu",
+      "store_id": "wielenzaak",
+      "supplier_id": "wielenzaak"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "055609-055340"
+      ],
+      "blob_path": "data/blobs/sha256/a3/a39db4d42783ddb19ced704a10aea850d341e261f11f33672344efbd4cfcbcd2.png",
+      "id": "image-22dbb2d604a9275f0098",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "wielenzaak-solid-wheel-055609-055340-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "a39db4d42783ddb19ced704a10aea850d341e261f11f33672344efbd4cfcbcd2",
+      "size": 34602,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/a3/a39db4d42783ddb19ced704a10aea850d341e261f11f33672344efbd4cfcbcd2.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/a3/a39db4d42783ddb19ced704a10aea850d341e261f11f33672344efbd4cfcbcd2.png"
+    },
+    {
+      "applies_to_skus": [
+        "055609-055340"
+      ],
+      "blob_path": "data/blobs/sha256/1c/1c482209c32f6b13c742e20f1462b70b319fe29c7f2b1e3d1e63118eeb1b36e6.step",
+      "id": "model-74b956fa1f8bc3bbda05",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "wielenzaak-055609-055340-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1c482209c32f6b13c742e20f1462b70b319fe29c7f2b1e3d1e63118eeb1b36e6",
+      "size": 17111,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/1c/1c482209c32f6b13c742e20f1462b70b319fe29c7f2b1e3d1e63118eeb1b36e6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/1c/1c482209c32f6b13c742e20f1462b70b319fe29c7f2b1e3d1e63118eeb1b36e6.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "solid wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Solid rubber wheel · 200x50 mm · Ø15 mm bore. Confirm sleeve, end faces, retention and axle tolerance. No drive, braking or ride-on rating established."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nSolid rubber wheel · 200x50 mm · Ø15 mm bore. Confirm sleeve, end faces, retention and axle tolerance. No drive, braking or ride-on rating established.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "wielenzaak-solid-wheel-055609-055340",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "TENTE",
+  "measurements": [
+    {
+      "applies_to": "055609-055340",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 055609-055340",
+        "source_url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "055609-055340",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 055609-055340",
+        "source_url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "055609-055340",
+      "label": "Bore",
+      "numeric_value": "15",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 055609-055340",
+        "source_url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+      },
+      "raw_value": "15 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "055609-055340",
+      "label": "Hub length",
+      "numeric_value": "58",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 055609-055340",
+        "source_url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+      },
+      "raw_value": "58 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "TENTE · Solid rubber wheel · 200x50 mm · Ø15 mm bore · 055609-055340",
+  "offers": [
+    {
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "9.75",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "wielenzaak",
+      "url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+    }
+  ],
+  "part_numbers": [
+    "055609-055340"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 055609-055340",
+      "url": "https://cdn.webshopapp.com/shops/259562/files/383221317/rubber-wiel-200mm-3ko-rollager-asgat-15mm.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "055609-055340"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html"
+      },
+      "rows": [
+        [
+          "055609-055340",
+          "200",
+          "50",
+          "15",
+          "58"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bearing type": "Roller bearing",
+    "Bore": "15 mm",
+    "Bore discrepancy": "Seller specifies a 15 mm axle and separately references Ø23 × 58. Verify the sleeve and supplied assembly.",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "58 mm",
+    "Listed capacity": "300 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "055609-055340",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 055609-055340. Confirm actual product appearance with the seller.",
+    "Price basis": "Excluding VAT. EUR 11.80 including VAT at review.",
+    "Product series": "3KO",
+    "Rim": "Polypropylene",
+    "Size search": "200x50",
+    "Supplier": "Wielenzaak",
+    "Tread": "Black solid rubber",
+    "Tread width": "50 mm",
+    "Wheel diameter": "200 mm"
+  },
+  "supplier_id": "wielenzaak",
+  "tags": [
+    "solid-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "currency": "EUR",
+      "image_url": "https://cdn.webshopapp.com/shops/259562/files/383221317/rubber-wiel-200mm-3ko-rollager-asgat-15mm.jpg",
+      "part_number": "055609-055340",
+      "price": "9.75",
+      "region": "eu",
+      "sku": "055609-055340",
+      "store_id": "wielenzaak",
+      "title": "Solid rubber wheel · 200x50 mm · Ø15 mm bore · 055609-055340",
+      "url": "https://www.wielenzaak.nl/rubber-wiel-200mm-3ko-rollager-asgat-15mm.html",
+      "variant_id": "055609-055340"
+    }
+  ]
+}

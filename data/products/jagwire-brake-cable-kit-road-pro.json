@@ -1,0 +1,930 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "jagwire-brake-cable-kit-road-pro",
+      "product_id": "jagwire-brake-cable-kit-road-pro",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "PCK200"
+      ],
+      "blob_path": "data/blobs/sha256/a8/a87433f5c17175d01469861d775362915cfe5326d53795bbf5167a717dd57010.png",
+      "id": "image-7974803840529867014a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-cable-kit-road-pro-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "a87433f5c17175d01469861d775362915cfe5326d53795bbf5167a717dd57010",
+      "size": 35248,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/a8/a87433f5c17175d01469861d775362915cfe5326d53795bbf5167a717dd57010.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/a8/a87433f5c17175d01469861d775362915cfe5326d53795bbf5167a717dd57010.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake cable kit",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Jagwire · Road Pro · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Jagwire · Road Pro · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-cable-kit-road-pro",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "PCK200",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK200",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK200",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK200",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK200",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK200",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK200",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK200",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK201",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK201",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK201",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK201",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK201",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK201",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK201",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK201",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK202",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK202",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK202",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK202",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK202",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK202",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK202",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK202",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK203",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK203",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK203",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK203",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK203",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK203",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK203",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK203",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK204",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK204",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK204",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK204",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK204",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK204",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK204",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK204",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK205",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK205",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK205",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK205",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK205",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK205",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK205",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK205",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK206",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK206",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK206",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK206",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK206",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK206",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK206",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK206",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK207",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK207",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK207",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK207",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK207",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK207",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK207",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK207",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK208",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK208",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK208",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK208",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK208",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK208",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK208",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK208",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK209",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK209",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK209",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK209",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK209",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK209",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK209",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK209",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Road Pro · brake cable kit",
+  "offers": [],
+  "part_numbers": [
+    "PCK200",
+    "PCK201",
+    "PCK202",
+    "PCK203",
+    "PCK204",
+    "PCK205",
+    "PCK206",
+    "PCK207",
+    "PCK208",
+    "PCK209"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · PCK200 · representative",
+      "url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Product reference",
+      "url": "https://www.jagwire.com/en/article/40-244/road-pro-brake-kit"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "PCK200",
+    "PCK201",
+    "PCK202",
+    "PCK203",
+    "PCK204",
+    "PCK205",
+    "PCK206",
+    "PCK207",
+    "PCK208",
+    "PCK209"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "rows": [
+        [
+          "PCK200",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Black"
+        ],
+        [
+          "PCK201",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Ice Gray"
+        ],
+        [
+          "PCK202",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Organic Green"
+        ],
+        [
+          "PCK203",
+          "Road Pro brake cable kit · 1500 / 2800 mm · White"
+        ],
+        [
+          "PCK204",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Red"
+        ],
+        [
+          "PCK205",
+          "Road Pro brake cable kit · 1500 / 2800 mm · SID Blue"
+        ],
+        [
+          "PCK206",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Orange"
+        ],
+        [
+          "PCK207",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Yellow"
+        ],
+        [
+          "PCK208",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Bianchi Celeste"
+        ],
+        [
+          "PCK209",
+          "Road Pro brake cable kit · 1500 / 2800 mm · Stealth Black"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Front cable length (mm)",
+        "Rear cable length (mm)",
+        "Housing length (mm)",
+        "Housing outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "rows": [
+        [
+          "PCK200",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK201",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK202",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK203",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK204",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK205",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK206",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK207",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK208",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK209",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Color"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+      },
+      "rows": [
+        [
+          "PCK200",
+          "Black"
+        ],
+        [
+          "PCK201",
+          "Ice Gray"
+        ],
+        [
+          "PCK202",
+          "Organic Green"
+        ],
+        [
+          "PCK203",
+          "White"
+        ],
+        [
+          "PCK204",
+          "Red"
+        ],
+        [
+          "PCK205",
+          "SID Blue"
+        ],
+        [
+          "PCK206",
+          "Orange"
+        ],
+        [
+          "PCK207",
+          "Yellow"
+        ],
+        [
+          "PCK208",
+          "Bianchi Celeste"
+        ],
+        [
+          "PCK209",
+          "Stealth Black"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Cable family": "SRAM / Shimano road",
+    "Front cable length": "1500 mm",
+    "Housing": "KEB-SL",
+    "Housing length": "3000 mm",
+    "Housing outside diameter": "5 mm",
+    "Order codes": "PCK200, PCK201, PCK202, PCK203, PCK204, PCK205, PCK206, PCK207, PCK208, PCK209",
+    "Pack contents": "One front and rear kit with two inners, housing, caps and tips",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External series illustration. Size, finish and package may differ.",
+    "Preview": "Original layout reference for PCK200. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Road Pro",
+    "Rear cable length": "2800 mm",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-cable-kit",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK200",
+      "region": "global",
+      "sku": "PCK200",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Black · PCK200",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK200"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK201",
+      "region": "global",
+      "sku": "PCK201",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Ice Gray · PCK201",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK201"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK202",
+      "region": "global",
+      "sku": "PCK202",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Organic Green · PCK202",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK202"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK203",
+      "region": "global",
+      "sku": "PCK203",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · White · PCK203",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK203"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK204",
+      "region": "global",
+      "sku": "PCK204",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Red · PCK204",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK204"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK205",
+      "region": "global",
+      "sku": "PCK205",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · SID Blue · PCK205",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK205"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK206",
+      "region": "global",
+      "sku": "PCK206",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Orange · PCK206",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK206"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK207",
+      "region": "global",
+      "sku": "PCK207",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Yellow · PCK207",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK207"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK208",
+      "region": "global",
+      "sku": "PCK208",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Bianchi Celeste · PCK208",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK208"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000273.jpg",
+      "part_number": "PCK209",
+      "region": "global",
+      "sku": "PCK209",
+      "store_id": "jagwire",
+      "title": "Road Pro brake cable kit · 1500 / 2800 mm · Stealth Black · PCK209",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17",
+      "variant_id": "PCK209"
+    }
+  ]
+}

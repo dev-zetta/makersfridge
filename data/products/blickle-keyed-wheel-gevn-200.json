@@ -1,0 +1,469 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-keyed-wheel-gevn-200",
+      "product_id": "blickle-keyed-wheel-gevn-200",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GEVN 200/25H7"
+      ],
+      "blob_path": "data/blobs/sha256/1d/1d30061428ee218f8d4e0786b6cf6ca2f59193c39d5c2e050383db1478742bc1.png",
+      "id": "image-4fa64e7ec10f01cc8fdc",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-keyed-wheel-gevn-200-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "1d30061428ee218f8d4e0786b6cf6ca2f59193c39d5c2e050383db1478742bc1",
+      "size": 36004,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/1d/1d30061428ee218f8d4e0786b6cf6ca2f59193c39d5c2e050383db1478742bc1.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/1d/1d30061428ee218f8d4e0786b6cf6ca2f59193c39d5c2e050383db1478742bc1.png"
+    },
+    {
+      "applies_to_skus": [
+        "GEVN 200/25H7"
+      ],
+      "blob_path": "data/blobs/sha256/37/37093be1c274d08596f577358a160e9e6c6fe0d595bd7bdf1b1b95d432bfdd16.step",
+      "id": "model-353b18df9a35a77b65ae",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gevn-200-25h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "37093be1c274d08596f577358a160e9e6c6fe0d595bd7bdf1b1b95d432bfdd16",
+      "size": 28514,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/37/37093be1c274d08596f577358a160e9e6c6fe0d595bd7bdf1b1b95d432bfdd16.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/37/37093be1c274d08596f577358a160e9e6c6fe0d595bd7bdf1b1b95d432bfdd16.step"
+    },
+    {
+      "applies_to_skus": [
+        "GEVN 200/30H7"
+      ],
+      "blob_path": "data/blobs/sha256/29/2951d7c1da3eb28f38a1541cbd8d3c00fd3f8ff059ddeddcd11f2dca63158704.step",
+      "id": "model-6bed990a20772394d455",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gevn-200-30h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2951d7c1da3eb28f38a1541cbd8d3c00fd3f8ff059ddeddcd11f2dca63158704",
+      "size": 28509,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/29/2951d7c1da3eb28f38a1541cbd8d3c00fd3f8ff059ddeddcd11f2dca63158704.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/29/2951d7c1da3eb28f38a1541cbd8d3c00fd3f8ff059ddeddcd11f2dca63158704.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "keyed wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gevn-200-25h7-755847"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gevn-200-25h7-755847"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle GEVN · keyed wheels · Ø200 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes. Allow for wheel centre projection beyond the tread."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle GEVN · keyed wheels · Ø200 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes. Allow for wheel centre projection beyond the tread.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-keyed-wheel-gevn-200",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "GEVN 200/25H7",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/25H7",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/25H7",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/25H7",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/25H7",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/25H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "28.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "28.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/30H7",
+      "label": "Wheel diameter",
+      "numeric_value": "200",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "200 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/30H7",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/30H7",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/30H7",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/30H7",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GEVN 200/30H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "33.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GEVN 200/30H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "33.3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle GEVN · keyed wheels · Ø200 mm",
+  "offers": [],
+  "part_numbers": [
+    "GEVN 200/25H7",
+    "GEVN 200/30H7"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GEVN 200/25H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/products/7/75/755/755847/gevn20025h7755847jpg?sc_content=ugc&mh=484&mw=460&hash=08BCA6AFEEC04053DFD118C2E9CCF627"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GEVN 200/30H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE"
+    },
+    {
+      "kind": "documentation",
+      "title": "Dimension convention",
+      "url": "https://www.elesa-ganter.si/siteassets/technical/DIN6885_Keyways_SL.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GEVN 200/25H7",
+    "GEVN 200/30H7"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 200/25H7",
+          "Keyed rubber drive wheel · 200x50 mm · Ø25 mm bore"
+        ],
+        [
+          "GEVN 200/30H7",
+          "Keyed rubber drive wheel · 200x50 mm · Ø30 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 200/25H7",
+          "200",
+          "50",
+          "25",
+          "60"
+        ],
+        [
+          "GEVN 200/30H7",
+          "200",
+          "50",
+          "30",
+          "60"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Keyway width (mm)",
+        "Opposite bore wall to keyway roof (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 200/25H7",
+          "8",
+          "28.3"
+        ],
+        [
+          "GEVN 200/30H7",
+          "8",
+          "33.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Image scope",
+        "Unit mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GEVN 200/25H7",
+          "755847",
+          "Product page",
+          "4.4 kg"
+        ],
+        [
+          "GEVN 200/30H7",
+          "754372",
+          "Series illustration only",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore fit": "H7 from designation",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+    "Hub height H": "Full dimension including bore, H = d + t2. Confirm key engagement and tolerances on drawing.",
+    "Hub length": "60 mm",
+    "Keyway": "DIN 6885, JS9 width",
+    "Keyway width": "8 mm",
+    "Load capacity at 10 km/h": "280 kg",
+    "Load capacity at 4 km/h": "420 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "GEVN 200/25H7, GEVN 200/30H7",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for GEVN 200/25H7. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GEVN",
+    "Size search": "200x50",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Elastic solid rubber",
+    "Tread width": "50 mm",
+    "Wheel centre": "Cast iron",
+    "Wheel diameter": "200 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "keyed-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/products/7/75/755/755847/gevn20025h7755847jpg?sc_content=ugc&mh=484&mw=460&hash=08BCA6AFEEC04053DFD118C2E9CCF627",
+      "part_number": "GEVN 200/25H7",
+      "region": "global",
+      "sku": "GEVN 200/25H7",
+      "store_id": "blickle",
+      "title": "Keyed rubber drive wheel · 200x50 mm · Ø25 mm bore · GEVN 200/25H7",
+      "url": "https://www.blickle.com/product/gevn-200-25h7-755847",
+      "variant_id": "GEVN 200/25H7"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GEVN 200/30H7",
+      "region": "global",
+      "sku": "GEVN 200/30H7",
+      "store_id": "blickle",
+      "title": "Keyed rubber drive wheel · 200x50 mm · Ø30 mm bore · GEVN 200/30H7",
+      "url": "https://www.blickle.com/product/gevn-200-30h7-754372",
+      "variant_id": "GEVN 200/30H7"
+    }
+  ]
+}

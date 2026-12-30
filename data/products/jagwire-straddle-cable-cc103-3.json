@@ -1,0 +1,201 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74",
+      "product_id": "jagwire-straddle-cable-cc103-3",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "CC103-3"
+      ],
+      "blob_path": "data/blobs/sha256/4f/4fc90dd7f77a9e8554c87d5cd658fb995862788b84dd09450fdec076932f5100.png",
+      "id": "image-6f3a18630d32cba72d6e",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-straddle-cable-cc103-3-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "4fc90dd7f77a9e8554c87d5cd658fb995862788b84dd09450fdec076932f5100",
+      "size": 24444,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/4f/4fc90dd7f77a9e8554c87d5cd658fb995862788b84dd09450fdec076932f5100.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/4f/4fc90dd7f77a9e8554c87d5cd658fb995862788b84dd09450fdec076932f5100.png"
+    },
+    {
+      "applies_to_skus": [
+        "CC103-3"
+      ],
+      "blob_path": "data/blobs/sha256/09/0950bc537a6bb54d1e5ad5ab0b480aa287bea97f8a99cb85ec9bfe392d88de76.step",
+      "id": "model-8a6e4705acabee92b67c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "jagwire-cc103-3-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "0950bc537a6bb54d1e5ad5ab0b480aa287bea97f8a99cb85ec9bfe392d88de76",
+      "size": 5672,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/09/0950bc537a6bb54d1e5ad5ab0b480aa287bea97f8a99cb85ec9bfe392d88de76.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/09/0950bc537a6bb54d1e5ad5ab0b480aa287bea97f8a99cb85ec9bfe392d88de76.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "straddle cable",
+      "quantity": "10",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Cantilever brake straddle cable · single-ended · 1.8 × 330 mm. Service component for bicycle cables. Confirm original application, seating, pull and retention before use. No dual-wheel balance function established."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Cantilever brake straddle cable · single-ended · 1.8 × 330 mm. Service component for bicycle cables. Confirm original application, seating, pull and retention before use. No dual-wheel balance function established.\n\nOriginal STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-straddle-cable-cc103-3",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "CC103-3",
+      "label": "Cable diameter",
+      "numeric_value": "1.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for CC103-3",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      },
+      "raw_value": "1.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "CC103-3",
+      "label": "Cable length",
+      "numeric_value": "330",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for CC103-3",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      },
+      "raw_value": "330 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Cantilever brake straddle cable · single-ended · 1.8 × 330 mm · CC103-3",
+  "offers": [],
+  "part_numbers": [
+    "CC103-3"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "CC103-3"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Cable diameter (mm)",
+        "Cable length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      },
+      "rows": [
+        [
+          "CC103-3",
+          "1.8",
+          "330"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+    "Cable diameter": "1.8 mm",
+    "Cable length": "330 mm",
+    "Interface": "Cantilever brake, single-ended",
+    "Material": "Galvanized steel",
+    "Order codes": "CC103-3",
+    "Pack": "10 pieces",
+    "Preview": "Original layout reference for CC103-3. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "CC103-3",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "straddle-cable",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "CC103-3",
+      "region": "global",
+      "sku": "CC103-3",
+      "store_id": "jagwire",
+      "title": "Cantilever brake straddle cable · single-ended · 1.8 × 330 mm · CC103-3",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74",
+      "variant_id": "CC103-3"
+    }
+  ]
+}

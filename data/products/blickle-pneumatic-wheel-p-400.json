@@ -1,0 +1,1703 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-pneumatic-wheel-p-400",
+      "product_id": "blickle-pneumatic-wheel-p-400",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "P 401/20-90G"
+      ],
+      "blob_path": "data/blobs/sha256/e8/e889666b2a2516e3644ec61bde48de14428f8440f35f9473b339e65bedb88783.png",
+      "id": "image-dbb4093348a8929cdb6a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-pneumatic-wheel-p-400-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "e889666b2a2516e3644ec61bde48de14428f8440f35f9473b339e65bedb88783",
+      "size": 33478,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/e8/e889666b2a2516e3644ec61bde48de14428f8440f35f9473b339e65bedb88783.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/e8/e889666b2a2516e3644ec61bde48de14428f8440f35f9473b339e65bedb88783.png"
+    },
+    {
+      "applies_to_skus": [
+        "P 401/20-90G"
+      ],
+      "blob_path": "data/blobs/sha256/87/87aaeec5c585ac2c7a0a29b9c71b6d22eb050983934110f9bcb46715d5616b15.step",
+      "id": "model-35823b4c4f3f979bafd4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-401-20-90g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "87aaeec5c585ac2c7a0a29b9c71b6d22eb050983934110f9bcb46715d5616b15",
+      "size": 17125,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/87/87aaeec5c585ac2c7a0a29b9c71b6d22eb050983934110f9bcb46715d5616b15.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/87/87aaeec5c585ac2c7a0a29b9c71b6d22eb050983934110f9bcb46715d5616b15.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 401/20-90R"
+      ],
+      "blob_path": "data/blobs/sha256/2f/2f630bd780fbcfbe6e66a791a8832a756d030b9a1f82dee8a512c6b3275e01bf.step",
+      "id": "model-083019f6c7366022f30c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-401-20-90r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2f630bd780fbcfbe6e66a791a8832a756d030b9a1f82dee8a512c6b3275e01bf",
+      "size": 17125,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/2f/2f630bd780fbcfbe6e66a791a8832a756d030b9a1f82dee8a512c6b3275e01bf.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/2f/2f630bd780fbcfbe6e66a791a8832a756d030b9a1f82dee8a512c6b3275e01bf.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 403/20-90R"
+      ],
+      "blob_path": "data/blobs/sha256/4d/4d4f055ba910ac07af61c5f08309b5372aa14560e3a263aa436efad11626ffe3.step",
+      "id": "model-2573cbc79f4ab36f8f87",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-403-20-90r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4d4f055ba910ac07af61c5f08309b5372aa14560e3a263aa436efad11626ffe3",
+      "size": 17125,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/4d/4d4f055ba910ac07af61c5f08309b5372aa14560e3a263aa436efad11626ffe3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/4d/4d4f055ba910ac07af61c5f08309b5372aa14560e3a263aa436efad11626ffe3.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 401/25-90G"
+      ],
+      "blob_path": "data/blobs/sha256/cf/cf7780022c2edb0e180f18b2cb150488af8aff364c6bc5696370cdf553fb7a28.step",
+      "id": "model-46339970b61e4f514671",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-401-25-90g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "cf7780022c2edb0e180f18b2cb150488af8aff364c6bc5696370cdf553fb7a28",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/cf/cf7780022c2edb0e180f18b2cb150488af8aff364c6bc5696370cdf553fb7a28.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/cf/cf7780022c2edb0e180f18b2cb150488af8aff364c6bc5696370cdf553fb7a28.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 401/25-90K"
+      ],
+      "blob_path": "data/blobs/sha256/66/66c540c9f286ba06f6155e414a6e846556ad63c0631ea7c3088ef84f83a7847c.step",
+      "id": "model-8b68e8d0a2d5d3e5aaf2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-401-25-90k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "66c540c9f286ba06f6155e414a6e846556ad63c0631ea7c3088ef84f83a7847c",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/66/66c540c9f286ba06f6155e414a6e846556ad63c0631ea7c3088ef84f83a7847c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/66/66c540c9f286ba06f6155e414a6e846556ad63c0631ea7c3088ef84f83a7847c.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 401/25-90R"
+      ],
+      "blob_path": "data/blobs/sha256/68/687ee57507c497f091f8c2825d12e85e36ba2eecd524e6f8e39b732e6a390f3d.step",
+      "id": "model-5dfb27c311450e5fde19",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-401-25-90r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "687ee57507c497f091f8c2825d12e85e36ba2eecd524e6f8e39b732e6a390f3d",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/68/687ee57507c497f091f8c2825d12e85e36ba2eecd524e6f8e39b732e6a390f3d.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/68/687ee57507c497f091f8c2825d12e85e36ba2eecd524e6f8e39b732e6a390f3d.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 403/25-90K"
+      ],
+      "blob_path": "data/blobs/sha256/79/79d4e6f3835758e90f06f1da40910bfa4218ed159e497189aa47102b2067b7e6.step",
+      "id": "model-cafb75c8010dcbe53197",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-403-25-90k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "79d4e6f3835758e90f06f1da40910bfa4218ed159e497189aa47102b2067b7e6",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/79/79d4e6f3835758e90f06f1da40910bfa4218ed159e497189aa47102b2067b7e6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/79/79d4e6f3835758e90f06f1da40910bfa4218ed159e497189aa47102b2067b7e6.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 403/25-90R"
+      ],
+      "blob_path": "data/blobs/sha256/22/22d8fd8aa4d5352a75b9d64cb61a7a88228b50bb0701699f9db728c16a8c8f94.step",
+      "id": "model-899141530f9dc65054eb",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-403-25-90r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "22d8fd8aa4d5352a75b9d64cb61a7a88228b50bb0701699f9db728c16a8c8f94",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/22/22d8fd8aa4d5352a75b9d64cb61a7a88228b50bb0701699f9db728c16a8c8f94.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/22/22d8fd8aa4d5352a75b9d64cb61a7a88228b50bb0701699f9db728c16a8c8f94.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 410/25-90K"
+      ],
+      "blob_path": "data/blobs/sha256/22/225ed9e57e6b4fd0a1dd939fa1e7d4a07b734f73c70f2ca8b0af0a9d5f8d6dd1.step",
+      "id": "model-b95c8fd53312d17f7593",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-410-25-90k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "225ed9e57e6b4fd0a1dd939fa1e7d4a07b734f73c70f2ca8b0af0a9d5f8d6dd1",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/22/225ed9e57e6b4fd0a1dd939fa1e7d4a07b734f73c70f2ca8b0af0a9d5f8d6dd1.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/22/225ed9e57e6b4fd0a1dd939fa1e7d4a07b734f73c70f2ca8b0af0a9d5f8d6dd1.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 410/25-90R"
+      ],
+      "blob_path": "data/blobs/sha256/20/20e219c4a22123aa958d2231c7bb0a50c358b1917027e2ee77bbc849011a981c.step",
+      "id": "model-038ce7e0d09e568c5712",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-410-25-90r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "20e219c4a22123aa958d2231c7bb0a50c358b1917027e2ee77bbc849011a981c",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/20/20e219c4a22123aa958d2231c7bb0a50c358b1917027e2ee77bbc849011a981c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/20/20e219c4a22123aa958d2231c7bb0a50c358b1917027e2ee77bbc849011a981c.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 412/25-90K"
+      ],
+      "blob_path": "data/blobs/sha256/1d/1dddf0d9574b56a0a42f893412b5555a5e830554b83386db509de14f29045dd7.step",
+      "id": "model-15219d4c05a72fff4dd7",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-412-25-90k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1dddf0d9574b56a0a42f893412b5555a5e830554b83386db509de14f29045dd7",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/1d/1dddf0d9574b56a0a42f893412b5555a5e830554b83386db509de14f29045dd7.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/1d/1dddf0d9574b56a0a42f893412b5555a5e830554b83386db509de14f29045dd7.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 412/25-90R"
+      ],
+      "blob_path": "data/blobs/sha256/f2/f28624fb472c194cc90bc48e33b7fb9c0c00a713f134550ac8e7ab4e23db58d6.step",
+      "id": "model-ec5c96de74c52fd6bb3f",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-412-25-90r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f28624fb472c194cc90bc48e33b7fb9c0c00a713f134550ac8e7ab4e23db58d6",
+      "size": 17133,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f2/f28624fb472c194cc90bc48e33b7fb9c0c00a713f134550ac8e7ab4e23db58d6.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f2/f28624fb472c194cc90bc48e33b7fb9c0c00a713f134550ac8e7ab4e23db58d6.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 410/30-90K"
+      ],
+      "blob_path": "data/blobs/sha256/f9/f9d680c54845c9732764c10ff4f6f598e50d9f1aca67d849ce33c2ab1f3dd9fc.step",
+      "id": "model-1246900f82372b7a9646",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-410-30-90k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f9d680c54845c9732764c10ff4f6f598e50d9f1aca67d849ce33c2ab1f3dd9fc",
+      "size": 17125,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f9/f9d680c54845c9732764c10ff4f6f598e50d9f1aca67d849ce33c2ab1f3dd9fc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f9/f9d680c54845c9732764c10ff4f6f598e50d9f1aca67d849ce33c2ab1f3dd9fc.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 412/30-90K"
+      ],
+      "blob_path": "data/blobs/sha256/7f/7fd51fb8fc99b0bf5edcbcdf3530a727fc315debc0db7302e3f93413bd7d8789.step",
+      "id": "model-09f92ea8be4e434795c8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-412-30-90k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "7fd51fb8fc99b0bf5edcbcdf3530a727fc315debc0db7302e3f93413bd7d8789",
+      "size": 17125,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/7f/7fd51fb8fc99b0bf5edcbcdf3530a727fc315debc0db7302e3f93413bd7d8789.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/7f/7fd51fb8fc99b0bf5edcbcdf3530a727fc315debc0db7302e3f93413bd7d8789.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-401-20-90g-254813"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-401-20-90g-254813"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle P · pneumatic wheels · Ø400 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle P · pneumatic wheels · Ø400 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-pneumatic-wheel-p-400",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "P 401/20-90G",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/20-90G",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/20-90G",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/20-90G",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/20-90R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/20-90R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/20-90R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/20-90R",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/20-90R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/20-90R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/20-90R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/20-90R",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/20-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90G",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90G",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90G",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90G",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90K",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90K",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90K",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90K",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90R",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 401/25-90R",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 401/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90K",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90K",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90K",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90K",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90R",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 403/25-90R",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 403/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90K",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90K",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90K",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90K",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90R",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/25-90R",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90K",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90K",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90K",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90K",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90R",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/25-90R",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/25-90R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/30-90K",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/30-90K",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/30-90K",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 410/30-90K",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 410/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/30-90K",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/30-90K",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/30-90K",
+      "label": "Bore",
+      "numeric_value": "30",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "30 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 412/30-90K",
+      "label": "Hub length",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 412/30-90K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle P · pneumatic wheels · Ø400 mm",
+  "offers": [],
+  "part_numbers": [
+    "P 401/20-90G",
+    "P 401/20-90R",
+    "P 403/20-90R",
+    "P 401/25-90G",
+    "P 401/25-90K",
+    "P 401/25-90R",
+    "P 403/25-90K",
+    "P 403/25-90R",
+    "P 410/25-90K",
+    "P 410/25-90R",
+    "P 412/25-90K",
+    "P 412/25-90R",
+    "P 410/30-90K",
+    "P 412/30-90K"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · P 401/20-90G · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "P 401/20-90G",
+    "P 401/20-90R",
+    "P 403/20-90R",
+    "P 401/25-90G",
+    "P 401/25-90K",
+    "P 401/25-90R",
+    "P 403/25-90K",
+    "P 403/25-90R",
+    "P 410/25-90K",
+    "P 410/25-90R",
+    "P 412/25-90K",
+    "P 412/25-90R",
+    "P 410/30-90K",
+    "P 412/30-90K"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 401/20-90G",
+          "Pneumatic wheel · 400x100 mm · Ø20 mm bore"
+        ],
+        [
+          "P 401/20-90R",
+          "Pneumatic wheel · 400x100 mm · Ø20 mm bore"
+        ],
+        [
+          "P 403/20-90R",
+          "Pneumatic wheel · 400x100 mm · Ø20 mm bore"
+        ],
+        [
+          "P 401/25-90G",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 401/25-90K",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 401/25-90R",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 403/25-90K",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 403/25-90R",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 410/25-90K",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 410/25-90R",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 412/25-90K",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 412/25-90R",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "P 410/30-90K",
+          "Pneumatic wheel · 400x100 mm · Ø30 mm bore"
+        ],
+        [
+          "P 412/30-90K",
+          "Pneumatic wheel · 400x100 mm · Ø30 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 401/20-90G",
+          "400",
+          "100",
+          "20",
+          "90"
+        ],
+        [
+          "P 401/20-90R",
+          "400",
+          "100",
+          "20",
+          "90"
+        ],
+        [
+          "P 403/20-90R",
+          "400",
+          "100",
+          "20",
+          "90"
+        ],
+        [
+          "P 401/25-90G",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 401/25-90K",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 401/25-90R",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 403/25-90K",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 403/25-90R",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 410/25-90K",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 410/25-90R",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 412/25-90K",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 412/25-90R",
+          "400",
+          "100",
+          "25",
+          "90"
+        ],
+        [
+          "P 410/30-90K",
+          "400",
+          "100",
+          "30",
+          "90"
+        ],
+        [
+          "P 412/30-90K",
+          "400",
+          "100",
+          "30",
+          "90"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Load capacity at 4 km/h",
+        "Ply rating"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 401/20-90G",
+          "254813",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 401/20-90R",
+          "254839",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 403/20-90R",
+          "254847",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 401/25-90G",
+          "254821",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 401/25-90K",
+          "254870",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 401/25-90R",
+          "235713",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 403/25-90K",
+          "254896",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 403/25-90R",
+          "254854",
+          "250 kg",
+          "2"
+        ],
+        [
+          "P 410/25-90K",
+          "254920",
+          "350 kg",
+          "4"
+        ],
+        [
+          "P 410/25-90R",
+          "252056",
+          "350 kg",
+          "4"
+        ],
+        [
+          "P 412/25-90K",
+          "254938",
+          "350 kg",
+          "4"
+        ],
+        [
+          "P 412/25-90R",
+          "254904",
+          "350 kg",
+          "4"
+        ],
+        [
+          "P 410/30-90K",
+          "254946",
+          "350 kg",
+          "4"
+        ],
+        [
+          "P 412/30-90K",
+          "254979",
+          "350 kg",
+          "4"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Profile",
+        "Pressure (bar / psi)",
+        "Bearing type"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 401/20-90G",
+          "ribbed profile",
+          "2.0 / 30",
+          "plain bore"
+        ],
+        [
+          "P 401/20-90R",
+          "ribbed profile",
+          "2.0 / 30",
+          "roller bearing"
+        ],
+        [
+          "P 403/20-90R",
+          "zig-zag profile",
+          "2.0 / 30",
+          "roller bearing"
+        ],
+        [
+          "P 401/25-90G",
+          "ribbed profile",
+          "2.0 / 30",
+          "plain bore"
+        ],
+        [
+          "P 401/25-90K",
+          "ribbed profile",
+          "2.0 / 30",
+          "ball bearing"
+        ],
+        [
+          "P 401/25-90R",
+          "ribbed profile",
+          "2.0 / 30",
+          "roller bearing"
+        ],
+        [
+          "P 403/25-90K",
+          "zig-zag profile",
+          "2.0 / 30",
+          "ball bearing"
+        ],
+        [
+          "P 403/25-90R",
+          "zig-zag profile",
+          "2.0 / 30",
+          "roller bearing"
+        ],
+        [
+          "P 410/25-90K",
+          "ribbed profile",
+          "3.5 / 50",
+          "ball bearing"
+        ],
+        [
+          "P 410/25-90R",
+          "ribbed profile",
+          "3.5 / 50",
+          "roller bearing"
+        ],
+        [
+          "P 412/25-90K",
+          "zig-zag profile",
+          "3.5 / 50",
+          "ball bearing"
+        ],
+        [
+          "P 412/25-90R",
+          "zig-zag profile",
+          "3.5 / 50",
+          "roller bearing"
+        ],
+        [
+          "P 410/30-90K",
+          "ribbed profile",
+          "3.5 / 50",
+          "ball bearing"
+        ],
+        [
+          "P 412/30-90K",
+          "zig-zag profile",
+          "3.5 / 50",
+          "ball bearing"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Load capacity at 16 km/h"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 401/20-90G",
+          "—"
+        ],
+        [
+          "P 401/20-90R",
+          "—"
+        ],
+        [
+          "P 403/20-90R",
+          "—"
+        ],
+        [
+          "P 401/25-90G",
+          "—"
+        ],
+        [
+          "P 401/25-90K",
+          "190 kg"
+        ],
+        [
+          "P 401/25-90R",
+          "—"
+        ],
+        [
+          "P 403/25-90K",
+          "190 kg"
+        ],
+        [
+          "P 403/25-90R",
+          "—"
+        ],
+        [
+          "P 410/25-90K",
+          "300 kg"
+        ],
+        [
+          "P 410/25-90R",
+          "—"
+        ],
+        [
+          "P 412/25-90K",
+          "300 kg"
+        ],
+        [
+          "P 412/25-90R",
+          "—"
+        ],
+        [
+          "P 410/30-90K",
+          "300 kg"
+        ],
+        [
+          "P 412/30-90K",
+          "300 kg"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "90 mm",
+    "Image scope": "Series illustration only",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "P 401/20-90G, P 401/20-90R, P 403/20-90R, P 401/25-90G, P 401/25-90K, P 401/25-90R, P 403/25-90K, P 403/25-90R, P 410/25-90K, P 410/25-90R, P 412/25-90K, P 412/25-90R, P 410/30-90K, P 412/30-90K",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for P 401/20-90G. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "P",
+    "Size search": "400x100",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Pneumatic rubber, 60 Shore A",
+    "Tread width": "100 mm",
+    "Tyre code": "4.00-8",
+    "Wheel centre": "Pressed steel",
+    "Wheel diameter": "400 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 401/20-90G",
+      "region": "global",
+      "sku": "P 401/20-90G",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø20 mm bore · P 401/20-90G",
+      "url": "https://www.blickle.com/product/p-401-20-90g-254813",
+      "variant_id": "P 401/20-90G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 401/20-90R",
+      "region": "global",
+      "sku": "P 401/20-90R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø20 mm bore · P 401/20-90R",
+      "url": "https://www.blickle.com/product/p-401-20-90r-254839",
+      "variant_id": "P 401/20-90R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 403/20-90R",
+      "region": "global",
+      "sku": "P 403/20-90R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø20 mm bore · P 403/20-90R",
+      "url": "https://www.blickle.com/product/p-403-20-90r-254847",
+      "variant_id": "P 403/20-90R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 401/25-90G",
+      "region": "global",
+      "sku": "P 401/25-90G",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 401/25-90G",
+      "url": "https://www.blickle.com/product/p-401-25-90g-254821",
+      "variant_id": "P 401/25-90G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 401/25-90K",
+      "region": "global",
+      "sku": "P 401/25-90K",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 401/25-90K",
+      "url": "https://www.blickle.com/product/p-401-25-90k-254870",
+      "variant_id": "P 401/25-90K"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 401/25-90R",
+      "region": "global",
+      "sku": "P 401/25-90R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 401/25-90R",
+      "url": "https://www.blickle.com/product/p-401-25-90r-235713",
+      "variant_id": "P 401/25-90R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 403/25-90K",
+      "region": "global",
+      "sku": "P 403/25-90K",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 403/25-90K",
+      "url": "https://www.blickle.com/product/p-403-25-90k-254896",
+      "variant_id": "P 403/25-90K"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 403/25-90R",
+      "region": "global",
+      "sku": "P 403/25-90R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 403/25-90R",
+      "url": "https://www.blickle.com/product/p-403-25-90r-254854",
+      "variant_id": "P 403/25-90R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 410/25-90K",
+      "region": "global",
+      "sku": "P 410/25-90K",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 410/25-90K",
+      "url": "https://www.blickle.com/product/p-410-25-90k-254920",
+      "variant_id": "P 410/25-90K"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 410/25-90R",
+      "region": "global",
+      "sku": "P 410/25-90R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 410/25-90R",
+      "url": "https://www.blickle.com/product/p-410-25-90r-252056",
+      "variant_id": "P 410/25-90R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 412/25-90K",
+      "region": "global",
+      "sku": "P 412/25-90K",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 412/25-90K",
+      "url": "https://www.blickle.com/product/p-412-25-90k-254938",
+      "variant_id": "P 412/25-90K"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 412/25-90R",
+      "region": "global",
+      "sku": "P 412/25-90R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · P 412/25-90R",
+      "url": "https://www.blickle.com/product/p-412-25-90r-254904",
+      "variant_id": "P 412/25-90R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 410/30-90K",
+      "region": "global",
+      "sku": "P 410/30-90K",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø30 mm bore · P 410/30-90K",
+      "url": "https://www.blickle.com/product/p-410-30-90k-254946",
+      "variant_id": "P 410/30-90K"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 412/30-90K",
+      "region": "global",
+      "sku": "P 412/30-90K",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø30 mm bore · P 412/30-90K",
+      "url": "https://www.blickle.com/product/p-412-30-90k-254979",
+      "variant_id": "P 412/30-90K"
+    }
+  ]
+}

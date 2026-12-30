@@ -1,0 +1,381 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-solid-wheel-vwpp-125",
+      "product_id": "blickle-solid-wheel-vwpp-125",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "VWPP 125/12G"
+      ],
+      "blob_path": "data/blobs/sha256/23/23592ab73c35e6037ec929808ab5e87c83305de1dca2f09feb78350beb92ac86.png",
+      "id": "image-fe3747ad4b2713a6135e",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-solid-wheel-vwpp-125-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "23592ab73c35e6037ec929808ab5e87c83305de1dca2f09feb78350beb92ac86",
+      "size": 36470,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/23/23592ab73c35e6037ec929808ab5e87c83305de1dca2f09feb78350beb92ac86.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/23/23592ab73c35e6037ec929808ab5e87c83305de1dca2f09feb78350beb92ac86.png"
+    },
+    {
+      "applies_to_skus": [
+        "VWPP 125/12G"
+      ],
+      "blob_path": "data/blobs/sha256/f9/f963ad7d923227237dfc129108eea1641743aa9e755b4c081e3054c536643620.step",
+      "id": "model-1c6ab1aba1370e06793c",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-vwpp-125-12g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f963ad7d923227237dfc129108eea1641743aa9e755b4c081e3054c536643620",
+      "size": 17196,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f9/f963ad7d923227237dfc129108eea1641743aa9e755b4c081e3054c536643620.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f9/f963ad7d923227237dfc129108eea1641743aa9e755b4c081e3054c536643620.step"
+    },
+    {
+      "applies_to_skus": [
+        "VWPP 125/12R"
+      ],
+      "blob_path": "data/blobs/sha256/89/89953af06025039e643bd7a2a366027ef1c009ddfa7236d14a857332cc3448b4.step",
+      "id": "model-02a09f1a98eb73454fbd",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-vwpp-125-12r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "89953af06025039e643bd7a2a366027ef1c009ddfa7236d14a857332cc3448b4",
+      "size": 17196,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/89/89953af06025039e643bd7a2a366027ef1c009ddfa7236d14a857332cc3448b4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/89/89953af06025039e643bd7a2a366027ef1c009ddfa7236d14a857332cc3448b4.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "solid wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vwpp-125-12g-578104"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vwpp-125-12g-578104"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle VWPP · solid wheels · Ø125 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle VWPP · solid wheels · Ø125 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-solid-wheel-vwpp-125",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "VWPP 125/12G",
+      "label": "Wheel diameter",
+      "numeric_value": "125",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "125 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 125/12G",
+      "label": "Tread width",
+      "numeric_value": "37.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "37.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 125/12G",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 125/12G",
+      "label": "Hub length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 125/12R",
+      "label": "Wheel diameter",
+      "numeric_value": "125",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "125 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 125/12R",
+      "label": "Tread width",
+      "numeric_value": "37.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "37.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 125/12R",
+      "label": "Bore",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VWPP 125/12R",
+      "label": "Hub length",
+      "numeric_value": "45",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VWPP 125/12R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "raw_value": "45 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle VWPP · solid wheels · Ø125 mm",
+  "offers": [],
+  "part_numbers": [
+    "VWPP 125/12G",
+    "VWPP 125/12R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · VWPP 125/12G · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vwpp/vwpp-raeder.jpg?h=224&iar=0&w=360&fh=6d8d3327378285104fc92b6ec840791c&hash=5197FFB16C0BD050BF77E46096B39490"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "VWPP 125/12G",
+    "VWPP 125/12R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "rows": [
+        [
+          "VWPP 125/12G",
+          "Puncture-proof rubber wheel · 125x37.5 mm · Ø12 mm bore"
+        ],
+        [
+          "VWPP 125/12R",
+          "Puncture-proof rubber wheel · 125x37.5 mm · Ø12 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "rows": [
+        [
+          "VWPP 125/12G",
+          "125",
+          "37.5",
+          "12",
+          "45"
+        ],
+        [
+          "VWPP 125/12R",
+          "125",
+          "37.5",
+          "12",
+          "45"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Bearing type"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vwpp-series"
+      },
+      "rows": [
+        [
+          "VWPP 125/12G",
+          "578104",
+          "plain bore"
+        ],
+        [
+          "VWPP 125/12R",
+          "755256",
+          "roller bearing"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "12 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "45 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "50 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "VWPP 125/12G, VWPP 125/12R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for VWPP 125/12G. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "VWPP",
+    "Size search": "125x37.5",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Soft rubber, 50 Shore A",
+    "Tread width": "37.5 mm",
+    "Wheel centre": "Polypropylene",
+    "Wheel diameter": "125 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "solid-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vwpp/vwpp-raeder.jpg?h=224&iar=0&w=360&fh=6d8d3327378285104fc92b6ec840791c&hash=5197FFB16C0BD050BF77E46096B39490",
+      "part_number": "VWPP 125/12G",
+      "region": "global",
+      "sku": "VWPP 125/12G",
+      "store_id": "blickle",
+      "title": "Puncture-proof rubber wheel · 125x37.5 mm · Ø12 mm bore · VWPP 125/12G",
+      "url": "https://www.blickle.com/product/vwpp-125-12g-578104",
+      "variant_id": "VWPP 125/12G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vwpp/vwpp-raeder.jpg?h=224&iar=0&w=360&fh=6d8d3327378285104fc92b6ec840791c&hash=5197FFB16C0BD050BF77E46096B39490",
+      "part_number": "VWPP 125/12R",
+      "region": "global",
+      "sku": "VWPP 125/12R",
+      "store_id": "blickle",
+      "title": "Puncture-proof rubber wheel · 125x37.5 mm · Ø12 mm bore · VWPP 125/12R",
+      "url": "https://www.blickle.com/product/vwpp-125-12r-755256",
+      "variant_id": "VWPP 125/12R"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.marwi-eu.com/481sb.php",
+      "product_id": "marwi-europe-pedal-sp-481sb",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-481SB"
+      ],
+      "blob_path": "data/blobs/sha256/93/931b28f18efa1492f511450c30ed1f37bf0c30590b1c93f3b646ef66e7df8744.png",
+      "id": "image-e166cb5f9f42e12c68e2",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-sp-481sb-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "931b28f18efa1492f511450c30ed1f37bf0c30590b1c93f3b646ef66e7df8744",
+      "size": 24022,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/93/931b28f18efa1492f511450c30ed1f37bf0c30590b1c93f3b646ef66e7df8744.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/93/931b28f18efa1492f511450c30ed1f37bf0c30590b1c93f3b646ef66e7df8744.png"
+    },
+    {
+      "applies_to_skus": [
+        "SP-481SB"
+      ],
+      "blob_path": "data/blobs/sha256/e1/e1e91d521233c4ac2d8f7bb46d9e690b373a8dba4d70ba084ab6f26dce79dcad.step",
+      "id": "model-21f81b7daf299d259f4b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "marwi-europe-sp-481sb-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e1e91d521233c4ac2d8f7bb46d9e690b373a8dba4d70ba084ab6f26dce79dcad",
+      "size": 15512,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/e1/e1e91d521233c4ac2d8f7bb46d9e690b373a8dba4d70ba084ab6f26dce79dcad.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/e1/e1e91d521233c4ac2d8f7bb46d9e690b373a8dba4d70ba084ab6f26dce79dcad.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/481sb.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/481sb.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Kids pedals · 98 × 64 × 29 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Kids pedals · 98 × 64 × 29 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty.\n\nOriginal STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-sp-481sb",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-481SB",
+      "label": "Length",
+      "numeric_value": "98",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-481SB",
+        "source_url": "https://www.marwi-eu.com/481sb.php"
+      },
+      "raw_value": "98 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-481SB",
+      "label": "Width",
+      "numeric_value": "64",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-481SB",
+        "source_url": "https://www.marwi-eu.com/481sb.php"
+      },
+      "raw_value": "64 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-481SB",
+      "label": "Height",
+      "numeric_value": "29",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-481SB",
+        "source_url": "https://www.marwi-eu.com/481sb.php"
+      },
+      "raw_value": "29 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION · Kids pedals · 98 × 64 × 29 mm · 9/16\" × 20 TPI · SP-481SB",
+  "offers": [],
+  "part_numbers": [
+    "SP-481SB"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/481sb.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-481SB",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-481sb-title.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Family source",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-481SB"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/481sb.php"
+      },
+      "rows": [
+        [
+          "SP-481SB",
+          "98",
+          "64",
+          "29"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "Boron steel",
+    "Bearing": "Adjustable slide",
+    "CAD": "One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+    "Family listing": "SP-481 · 98 x 64 mm · 289 g per pair. Values here follow the individual sheet. Verify version.",
+    "Height": "29 mm",
+    "Length": "98 mm",
+    "Length basis": "Maximum lateral projection beyond the crank when mounted",
+    "Order codes": "SP-481SB",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Pair mass": "294 g",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-481SB. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Kids threaded",
+    "Range": "Kids",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "9/16\" × 20 TPI",
+    "Width": "64 mm"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-481sb-title.jpg",
+      "part_number": "SP-481SB",
+      "region": "global",
+      "sku": "SP-481SB",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 98 × 64 × 29 mm · 9/16\" × 20 TPI · SP-481SB",
+      "url": "https://www.marwi-eu.com/481sb.php",
+      "variant_id": "SP-481SB"
+    }
+  ]
+}

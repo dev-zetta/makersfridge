@@ -1,0 +1,544 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-classic-range",
+      "product_id": "marwi-europe-pedal-classic-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-261"
+      ],
+      "blob_path": "data/blobs/sha256/e3/e3ba2d5dd3cd9d40dbbc2f52503e8304caf667c048d5c24aaf43e6cafe6971e7.png",
+      "id": "image-fc4fca55cae8805a64cd",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-classic-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "e3ba2d5dd3cd9d40dbbc2f52503e8304caf667c048d5c24aaf43e6cafe6971e7",
+      "size": 26111,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/e3/e3ba2d5dd3cd9d40dbbc2f52503e8304caf667c048d5c24aaf43e6cafe6971e7.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/e3/e3ba2d5dd3cd9d40dbbc2f52503e8304caf667c048d5c24aaf43e6cafe6971e7.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · Classic range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · Classic range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-classic-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-261",
+      "label": "Size A",
+      "numeric_value": "122",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-261",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "122 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-261",
+      "label": "Size B",
+      "numeric_value": "58",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-261",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "58 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-264",
+      "label": "Size A",
+      "numeric_value": "122",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-264",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "122 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-264",
+      "label": "Size B",
+      "numeric_value": "61",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-264",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "61 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-265H",
+      "label": "Size A",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-265H",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-265H",
+      "label": "Size B",
+      "numeric_value": "72",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-265H",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "72 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-605HD",
+      "label": "Size A",
+      "numeric_value": "106",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-605HD",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "106 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-605HD",
+      "label": "Size B",
+      "numeric_value": "68",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-605HD",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "68 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-605K",
+      "label": "Size A",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-605K",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-605K",
+      "label": "Size B",
+      "numeric_value": "68",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-605K",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "68 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-664",
+      "label": "Size A",
+      "numeric_value": "122",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-664",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "122 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-664",
+      "label": "Size B",
+      "numeric_value": "61",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-664",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "61 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-689",
+      "label": "Size A",
+      "numeric_value": "118",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-689",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "118 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-689",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-689",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · Classic range",
+  "offers": [],
+  "part_numbers": [
+    "SP-261",
+    "SP-264",
+    "SP-265H",
+    "SP-605HD",
+    "SP-605K",
+    "SP-664",
+    "SP-689"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-261",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-261.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-264",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-264.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-265H",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-265h.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-605HD",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-605hd.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-605K",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-605k.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-664",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-664.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-689",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-689.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-261",
+    "SP-264",
+    "SP-265H",
+    "SP-605HD",
+    "SP-605K",
+    "SP-664",
+    "SP-689"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-261",
+          "Classic pedals · 122 × 58 mm"
+        ],
+        [
+          "SP-264",
+          "Classic pedals · 122 × 61 mm"
+        ],
+        [
+          "SP-265H",
+          "Classic pedals · 118 × 72 mm"
+        ],
+        [
+          "SP-605HD",
+          "Classic pedals · 106 × 68 mm"
+        ],
+        [
+          "SP-605K",
+          "Classic pedals · 90 × 68 mm"
+        ],
+        [
+          "SP-664",
+          "Classic pedals · 122 × 61 mm"
+        ],
+        [
+          "SP-689",
+          "Classic pedals · 118 × 63 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-261",
+          "122",
+          "58"
+        ],
+        [
+          "SP-264",
+          "122",
+          "61"
+        ],
+        [
+          "SP-265H",
+          "118",
+          "72"
+        ],
+        [
+          "SP-605HD",
+          "106",
+          "68"
+        ],
+        [
+          "SP-605K",
+          "90",
+          "68"
+        ],
+        [
+          "SP-664",
+          "122",
+          "61"
+        ],
+        [
+          "SP-689",
+          "118",
+          "63"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/classic-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-261",
+          "625 g"
+        ],
+        [
+          "SP-264",
+          "685 g"
+        ],
+        [
+          "SP-265H",
+          "645 g"
+        ],
+        [
+          "SP-605HD",
+          "480 g"
+        ],
+        [
+          "SP-605K",
+          "415 g"
+        ],
+        [
+          "SP-664",
+          "664 g"
+        ],
+        [
+          "SP-689",
+          "550 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "boron steel",
+    "Bearing": "Ball type, classic",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-261, SP-264, SP-265H, SP-605HD, SP-605K, SP-664, SP-689",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-261. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Classic range",
+    "Range": "Classic",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-261.jpg",
+      "part_number": "SP-261",
+      "region": "global",
+      "sku": "SP-261",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 122 × 58 mm · SP-261",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php",
+      "variant_id": "SP-261"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-264.jpg",
+      "part_number": "SP-264",
+      "region": "global",
+      "sku": "SP-264",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 122 × 61 mm · SP-264",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php",
+      "variant_id": "SP-264"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-265h.jpg",
+      "part_number": "SP-265H",
+      "region": "global",
+      "sku": "SP-265H",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 118 × 72 mm · SP-265H",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php",
+      "variant_id": "SP-265H"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-605hd.jpg",
+      "part_number": "SP-605HD",
+      "region": "global",
+      "sku": "SP-605HD",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 106 × 68 mm · SP-605HD",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php",
+      "variant_id": "SP-605HD"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-605k.jpg",
+      "part_number": "SP-605K",
+      "region": "global",
+      "sku": "SP-605K",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 90 × 68 mm · SP-605K",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php",
+      "variant_id": "SP-605K"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-664.jpg",
+      "part_number": "SP-664",
+      "region": "global",
+      "sku": "SP-664",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 122 × 61 mm · SP-664",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php",
+      "variant_id": "SP-664"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-689.jpg",
+      "part_number": "SP-689",
+      "region": "global",
+      "sku": "SP-689",
+      "store_id": "marwi-europe",
+      "title": "Classic pedals · 118 × 63 mm · SP-689",
+      "url": "https://www.marwi-eu.com/classic-pedals-list.php",
+      "variant_id": "SP-689"
+    }
+  ]
+}

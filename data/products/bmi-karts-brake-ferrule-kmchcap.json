@@ -1,0 +1,160 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html",
+      "product_id": "bmi-karts-brake-ferrule-kmchcap",
+      "region": "us",
+      "store_id": "bmi-karts",
+      "supplier_id": "bmi-karts"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake ferrule",
+      "quantity": "10",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Conduit end for 5 mm housing · 10 pack. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Conduit end for 5 mm housing · 10 pack. Check the exact application, end fittings, load capacity, stroke, route, retention and condition before ordering.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "bmi-karts-brake-ferrule-kmchcap",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "KMCHCAP",
+      "label": "Housing diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for KMCHCAP",
+        "source_url": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "BMI Karts · Conduit end for 5 mm housing · 10 pack · KMCHCAP",
+  "offers": [
+    {
+      "available": true,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "2.95",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "bmi-karts",
+      "url": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html"
+    }
+  ],
+  "part_numbers": [
+    "KMCHCAP"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · KMCHCAP",
+      "url": "https://www.bmikarts.com/assets/images/KMCHCAP.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "KMCHCAP"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Housing diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html"
+      },
+      "rows": [
+        [
+          "KMCHCAP",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Housing diameter": "5 mm",
+    "Order codes": "KMCHCAP",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Size discrepancy": "Seller lists ID 6 mm and 0.205 in, which converts to 5.207 mm. Verify actual size.",
+    "Supplier": "BMI Karts"
+  },
+  "supplier_id": "bmi-karts",
+  "tags": [
+    "brake-ferrule",
+    "brake",
+    "braking",
+    "go-kart"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "USD",
+      "image_url": "https://www.bmikarts.com/assets/images/KMCHCAP.jpg",
+      "part_number": "KMCHCAP",
+      "price": "2.95",
+      "region": "us",
+      "sku": "KMCHCAP",
+      "store_id": "bmi-karts",
+      "title": "Conduit end for 5 mm housing · 10 pack · KMCHCAP",
+      "url": "https://www.bmikarts.com/Conduit-Cable-Housing-End-10-Pack_p_45333.html",
+      "variant_id": "KMCHCAP"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "sturmey-archer-drum-brake-plate-xl-sd-plate",
+      "product_id": "sturmey-archer-drum-brake-plate-xl-sd-plate",
+      "region": "global",
+      "store_id": "sturmey-archer",
+      "supplier_id": "sturmey-archer"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "drum brake plate",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sturmey-Archer · XL-SD-plate · drum brake plate. Plate assembly for the identified hub family. Verify handedness, reaction mount and cable components before selection."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sturmey-Archer · XL-SD-plate · drum brake plate. Plate assembly for the identified hub family. Verify handedness, reaction mount and cable components before selection.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "sturmey-archer-drum-brake-plate-xl-sd-plate",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Sturmey-Archer",
+  "measurements": [
+    {
+      "applies_to": "HSB516",
+      "label": "Drum diameter",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB516",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HSB517",
+      "label": "Drum diameter",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB517",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HSB518",
+      "label": "Drum diameter",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB518",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "HSB519",
+      "label": "Drum diameter",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for HSB519",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Sturmey-Archer · XL-SD-plate · drum brake plate",
+  "offers": [],
+  "part_numbers": [
+    "HSB516",
+    "HSB517",
+    "HSB518",
+    "HSB519"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "HSB516",
+    "HSB517",
+    "HSB518",
+    "HSB519"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "rows": [
+        [
+          "HSB516",
+          "XL-SD 90 mm brake plate assembly · right · solid"
+        ],
+        [
+          "HSB517",
+          "XL-SD 90 mm brake plate assembly · left · solid"
+        ],
+        [
+          "HSB518",
+          "XL-SD 90 mm brake plate assembly · right · QR base"
+        ],
+        [
+          "HSB519",
+          "XL-SD 90 mm brake plate assembly · left · QR base"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Drum diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "rows": [
+        [
+          "HSB516",
+          "90"
+        ],
+        [
+          "HSB517",
+          "90"
+        ],
+        [
+          "HSB518",
+          "90"
+        ],
+        [
+          "HSB519",
+          "90"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Side",
+        "Mount",
+        "Part number"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39"
+      },
+      "rows": [
+        [
+          "HSB516",
+          "Right",
+          "solid",
+          "3899.0000.607"
+        ],
+        [
+          "HSB517",
+          "Left",
+          "solid",
+          "3899.0000.604"
+        ],
+        [
+          "HSB518",
+          "Right",
+          "QR base",
+          "3899.0000.670"
+        ],
+        [
+          "HSB519",
+          "Left",
+          "QR base",
+          "3899.0000.669"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Drum diameter": "90 mm",
+    "Model": "XL-SD",
+    "Order codes": "HSB516, HSB517, HSB518, HSB519",
+    "Price": "Unverified",
+    "Product series": "XL-SD-plate",
+    "Supplier": "Sturmey-Archer",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "sturmey-archer",
+  "tags": [
+    "drum-brake-plate",
+    "brake",
+    "braking",
+    "drum-brake"
+  ],
+  "variants": [
+    {
+      "part_number": "HSB516",
+      "region": "global",
+      "sku": "HSB516",
+      "store_id": "sturmey-archer",
+      "title": "XL-SD 90 mm brake plate assembly · right · solid · HSB516",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB516"
+    },
+    {
+      "part_number": "HSB517",
+      "region": "global",
+      "sku": "HSB517",
+      "store_id": "sturmey-archer",
+      "title": "XL-SD 90 mm brake plate assembly · left · solid · HSB517",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB517"
+    },
+    {
+      "part_number": "HSB518",
+      "region": "global",
+      "sku": "HSB518",
+      "store_id": "sturmey-archer",
+      "title": "XL-SD 90 mm brake plate assembly · right · QR base · HSB518",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB518"
+    },
+    {
+      "part_number": "HSB519",
+      "region": "global",
+      "sku": "HSB519",
+      "store_id": "sturmey-archer",
+      "title": "XL-SD 90 mm brake plate assembly · left · QR base · HSB519",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=39",
+      "variant_id": "HSB519"
+    }
+  ]
+}

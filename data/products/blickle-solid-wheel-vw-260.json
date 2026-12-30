@@ -1,0 +1,381 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-solid-wheel-vw-260",
+      "product_id": "blickle-solid-wheel-vw-260",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "VW 260/20K"
+      ],
+      "blob_path": "data/blobs/sha256/85/858d3ea8b12c0f3e9d577858ce9c9a6d5c51346216d5851ffceec41842f9325e.png",
+      "id": "image-25618277a2316c9063f1",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-solid-wheel-vw-260-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "858d3ea8b12c0f3e9d577858ce9c9a6d5c51346216d5851ffceec41842f9325e",
+      "size": 36072,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/85/858d3ea8b12c0f3e9d577858ce9c9a6d5c51346216d5851ffceec41842f9325e.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/85/858d3ea8b12c0f3e9d577858ce9c9a6d5c51346216d5851ffceec41842f9325e.png"
+    },
+    {
+      "applies_to_skus": [
+        "VW 260/20K"
+      ],
+      "blob_path": "data/blobs/sha256/46/462edff14aa0de81650d59a036d60cfdfca6e3b1adbb466d3d0491c61ed326c3.step",
+      "id": "model-e43874a0b8abff14467d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-vw-260-20k-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "462edff14aa0de81650d59a036d60cfdfca6e3b1adbb466d3d0491c61ed326c3",
+      "size": 17177,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/46/462edff14aa0de81650d59a036d60cfdfca6e3b1adbb466d3d0491c61ed326c3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/46/462edff14aa0de81650d59a036d60cfdfca6e3b1adbb466d3d0491c61ed326c3.step"
+    },
+    {
+      "applies_to_skus": [
+        "VW 260/20R"
+      ],
+      "blob_path": "data/blobs/sha256/4d/4d973821519db060e877d9389dfa293cdf5dfa97fa04c3f3e5413211e2d88046.step",
+      "id": "model-12e8ad306551e6bd9397",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-vw-260-20r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "4d973821519db060e877d9389dfa293cdf5dfa97fa04c3f3e5413211e2d88046",
+      "size": 17177,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/4d/4d973821519db060e877d9389dfa293cdf5dfa97fa04c3f3e5413211e2d88046.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/4d/4d973821519db060e877d9389dfa293cdf5dfa97fa04c3f3e5413211e2d88046.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "solid wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vw-260-20k-609081"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/vw-260-20k-609081"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle VW · solid wheels · Ø260 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle VW · solid wheels · Ø260 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-solid-wheel-vw-260",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "VW 260/20K",
+      "label": "Wheel diameter",
+      "numeric_value": "260",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "260 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 260/20K",
+      "label": "Tread width",
+      "numeric_value": "85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 260/20K",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 260/20K",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20K",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 260/20R",
+      "label": "Wheel diameter",
+      "numeric_value": "260",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "260 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 260/20R",
+      "label": "Tread width",
+      "numeric_value": "85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "85 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 260/20R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "VW 260/20R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for VW 260/20R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle VW · solid wheels · Ø260 mm",
+  "offers": [],
+  "part_numbers": [
+    "VW 260/20K",
+    "VW 260/20R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · VW 260/20K · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vw/vw-raeder.jpg?h=224&iar=0&w=360&fh=2bd7a6ad91d3885c6f80913dc681cfad&hash=9242DA64CBACC8B78E9FE3538431ABC4"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "VW 260/20K",
+    "VW 260/20R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "rows": [
+        [
+          "VW 260/20K",
+          "Puncture-proof rubber wheel · 260x85 mm · Ø20 mm bore"
+        ],
+        [
+          "VW 260/20R",
+          "Puncture-proof rubber wheel · 260x85 mm · Ø20 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "rows": [
+        [
+          "VW 260/20K",
+          "260",
+          "85",
+          "20",
+          "75"
+        ],
+        [
+          "VW 260/20R",
+          "260",
+          "85",
+          "20",
+          "75"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Bearing type"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/standard-rubber-wheels/standard-rubber-wheels-vw-series"
+      },
+      "rows": [
+        [
+          "VW 260/20K",
+          "609081",
+          "ball bearing"
+        ],
+        [
+          "VW 260/20R",
+          "541763",
+          "roller bearing"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore": "20 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "75 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "200 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "VW 260/20K, VW 260/20R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for VW 260/20K. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "VW",
+    "Size search": "260x85",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Soft rubber, 50 Shore A",
+    "Tread width": "85 mm",
+    "Wheel centre": "Pressed steel",
+    "Wheel diameter": "260 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "solid-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vw/vw-raeder.jpg?h=224&iar=0&w=360&fh=2bd7a6ad91d3885c6f80913dc681cfad&hash=9242DA64CBACC8B78E9FE3538431ABC4",
+      "part_number": "VW 260/20K",
+      "region": "global",
+      "sku": "VW 260/20K",
+      "store_id": "blickle",
+      "title": "Puncture-proof rubber wheel · 260x85 mm · Ø20 mm bore · VW 260/20K",
+      "url": "https://www.blickle.com/product/vw-260-20k-609081",
+      "variant_id": "VW 260/20K"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/standard-gummi/vw/vw-raeder.jpg?h=224&iar=0&w=360&fh=2bd7a6ad91d3885c6f80913dc681cfad&hash=9242DA64CBACC8B78E9FE3538431ABC4",
+      "part_number": "VW 260/20R",
+      "region": "global",
+      "sku": "VW 260/20R",
+      "store_id": "blickle",
+      "title": "Puncture-proof rubber wheel · 260x85 mm · Ø20 mm bore · VW 260/20R",
+      "url": "https://www.blickle.com/product/vw-260-20r-541763",
+      "variant_id": "VW 260/20R"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.marwi-eu.com/833.php",
+      "product_id": "marwi-europe-pedal-sp-833",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-833"
+      ],
+      "blob_path": "data/blobs/sha256/c5/c5ae3c31cf53f3bb06ec23f3d2ea6a2400cbca150c06a6d81608d13a7e6c63fc.png",
+      "id": "image-f2b1d3c4bdd70a8b3dcf",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-sp-833-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "c5ae3c31cf53f3bb06ec23f3d2ea6a2400cbca150c06a6d81608d13a7e6c63fc",
+      "size": 24191,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/c5/c5ae3c31cf53f3bb06ec23f3d2ea6a2400cbca150c06a6d81608d13a7e6c63fc.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/c5/c5ae3c31cf53f3bb06ec23f3d2ea6a2400cbca150c06a6d81608d13a7e6c63fc.png"
+    },
+    {
+      "applies_to_skus": [
+        "SP-833"
+      ],
+      "blob_path": "data/blobs/sha256/71/71201e72f51c14caeb3102c6dcd822984389761603bdc4d1f177f74d620b2ca4.step",
+      "id": "model-a13c6d91a658ed47911d",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "marwi-europe-sp-833-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "71201e72f51c14caeb3102c6dcd822984389761603bdc4d1f177f74d620b2ca4",
+      "size": 15512,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/71/71201e72f51c14caeb3102c6dcd822984389761603bdc4d1f177f74d620b2ca4.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/71/71201e72f51c14caeb3102c6dcd822984389761603bdc4d1f177f74d620b2ca4.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/833.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/833.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Kids pedals · 97 × 72 × 27 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Kids pedals · 97 × 72 × 27 mm · 9/16\" × 20 TPI. Match pedal thread diameter, pitch and handedness. Check full tread sweep and spindle support. Confirm retention for reversing duty.\n\nOriginal STEP reference in millimetres. One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-sp-833",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-833",
+      "label": "Length",
+      "numeric_value": "97",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-833",
+        "source_url": "https://www.marwi-eu.com/833.php"
+      },
+      "raw_value": "97 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-833",
+      "label": "Width",
+      "numeric_value": "72",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-833",
+        "source_url": "https://www.marwi-eu.com/833.php"
+      },
+      "raw_value": "72 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-833",
+      "label": "Height",
+      "numeric_value": "27",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-833",
+        "source_url": "https://www.marwi-eu.com/833.php"
+      },
+      "raw_value": "27 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION · Kids pedals · 97 × 72 × 27 mm · 9/16\" × 20 TPI · SP-833",
+  "offers": [],
+  "part_numbers": [
+    "SP-833"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/833.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-833",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-833-title.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Family source",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-833"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Length (mm)",
+        "Width (mm)",
+        "Height (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/833.php"
+      },
+      "rows": [
+        [
+          "SP-833",
+          "97",
+          "72",
+          "27"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "Boron steel",
+    "Bearing": "Ball and cone",
+    "CAD": "One pedal bounding box. +X projects from the crank face, Y spans the platform and Z is the centred thickness. Thread, spindle, tread, offsets and sweep omitted.",
+    "Family listing": "SP-833 · 97 x 72 mm · 320 g per pair. Values here follow the individual sheet. Verify version.",
+    "Height": "27 mm",
+    "Length": "97 mm",
+    "Length basis": "Maximum lateral projection beyond the crank when mounted",
+    "Order codes": "SP-833",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Pair mass": "316 g",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-833. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Kids threaded",
+    "Range": "Kids",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "9/16\" × 20 TPI",
+    "Width": "72 mm"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-833-title.jpg",
+      "part_number": "SP-833",
+      "region": "global",
+      "sku": "SP-833",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 97 × 72 × 27 mm · 9/16\" × 20 TPI · SP-833",
+      "url": "https://www.marwi-eu.com/833.php",
+      "variant_id": "SP-833"
+    }
+  ]
+}

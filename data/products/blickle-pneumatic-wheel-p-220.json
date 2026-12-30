@@ -1,0 +1,385 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-pneumatic-wheel-p-220",
+      "product_id": "blickle-pneumatic-wheel-p-220",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "P 220/20-75R"
+      ],
+      "blob_path": "data/blobs/sha256/df/dfdf7360b60d1fe3d2937ccee69732dbb27ee0fd8f9c090bc8d1474fec401855.png",
+      "id": "image-04ac574b66330321a0c3",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-pneumatic-wheel-p-220-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "dfdf7360b60d1fe3d2937ccee69732dbb27ee0fd8f9c090bc8d1474fec401855",
+      "size": 36155,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/df/dfdf7360b60d1fe3d2937ccee69732dbb27ee0fd8f9c090bc8d1474fec401855.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/df/dfdf7360b60d1fe3d2937ccee69732dbb27ee0fd8f9c090bc8d1474fec401855.png"
+    },
+    {
+      "applies_to_skus": [
+        "P 220/20-75R"
+      ],
+      "blob_path": "data/blobs/sha256/f3/f3647866cbeecf15cf98715b15c1664a7a1634768c520c09779f825d94e695f3.step",
+      "id": "model-89cb77e1310c213f8b81",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-220-20-75r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f3647866cbeecf15cf98715b15c1664a7a1634768c520c09779f825d94e695f3",
+      "size": 17147,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f3/f3647866cbeecf15cf98715b15c1664a7a1634768c520c09779f825d94e695f3.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f3/f3647866cbeecf15cf98715b15c1664a7a1634768c520c09779f825d94e695f3.step"
+    },
+    {
+      "applies_to_skus": [
+        "P 222/20-75R"
+      ],
+      "blob_path": "data/blobs/sha256/2c/2cb0914b84dafc89c7b4888a96d049abbc3b74b20977c82f79990a6277586bab.step",
+      "id": "model-66f14c3960b42e5cb503",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-222-20-75r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2cb0914b84dafc89c7b4888a96d049abbc3b74b20977c82f79990a6277586bab",
+      "size": 17149,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/2c/2cb0914b84dafc89c7b4888a96d049abbc3b74b20977c82f79990a6277586bab.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/2c/2cb0914b84dafc89c7b4888a96d049abbc3b74b20977c82f79990a6277586bab.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-220-20-75r-254995"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-220-20-75r-254995"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle P · pneumatic wheels · Ø220 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle P · pneumatic wheels · Ø220 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-pneumatic-wheel-p-220",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "P 220/20-75R",
+      "label": "Wheel diameter",
+      "numeric_value": "220",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 220/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "220 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 220/20-75R",
+      "label": "Tread width",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 220/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 220/20-75R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 220/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 220/20-75R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 220/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 222/20-75R",
+      "label": "Wheel diameter",
+      "numeric_value": "220",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 222/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "220 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 222/20-75R",
+      "label": "Tread width",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 222/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 222/20-75R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 222/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 222/20-75R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 222/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle P · pneumatic wheels · Ø220 mm",
+  "offers": [],
+  "part_numbers": [
+    "P 220/20-75R",
+    "P 222/20-75R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · P 220/20-75R · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "P 220/20-75R",
+    "P 222/20-75R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 220/20-75R",
+          "Pneumatic wheel · 220x65 mm · Ø20 mm bore"
+        ],
+        [
+          "P 222/20-75R",
+          "Pneumatic wheel · 220x65 mm · Ø20 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 220/20-75R",
+          "220",
+          "65",
+          "20",
+          "75"
+        ],
+        [
+          "P 222/20-75R",
+          "220",
+          "65",
+          "20",
+          "75"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Profile"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 220/20-75R",
+          "254995",
+          "ribbed profile"
+        ],
+        [
+          "P 222/20-75R",
+          "255000",
+          "zig-zag profile"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bearing type": "roller bearing",
+    "Bore": "20 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "75 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "100 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "P 220/20-75R, P 222/20-75R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Ply rating": "2",
+    "Pressure (bar / psi)": "2.0 / 30",
+    "Preview": "Original layout reference for P 220/20-75R. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "P",
+    "Size search": "220x65",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Pneumatic rubber, 60 Shore A",
+    "Tread width": "65 mm",
+    "Tyre code": "2.50-4",
+    "Wheel centre": "Pressed steel",
+    "Wheel diameter": "220 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 220/20-75R",
+      "region": "global",
+      "sku": "P 220/20-75R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 220x65 mm · Ø20 mm bore · P 220/20-75R",
+      "url": "https://www.blickle.com/product/p-220-20-75r-254995",
+      "variant_id": "P 220/20-75R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 222/20-75R",
+      "region": "global",
+      "sku": "P 222/20-75R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 220x65 mm · Ø20 mm bore · P 222/20-75R",
+      "url": "https://www.blickle.com/product/p-222-20-75r-255000",
+      "variant_id": "P 222/20-75R"
+    }
+  ]
+}

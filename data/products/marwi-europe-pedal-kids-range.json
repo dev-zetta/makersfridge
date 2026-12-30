@@ -1,0 +1,502 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-kids-range",
+      "product_id": "marwi-europe-pedal-kids-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-201"
+      ],
+      "blob_path": "data/blobs/sha256/0f/0f72b7fa4fd45834336fc98dbef59f3ad83c3df6d4ad7ce0d0fb8823d2fbec3d.png",
+      "id": "image-03d7a535d83c4690171d",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-kids-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "0f72b7fa4fd45834336fc98dbef59f3ad83c3df6d4ad7ce0d0fb8823d2fbec3d",
+      "size": 25376,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/0f/0f72b7fa4fd45834336fc98dbef59f3ad83c3df6d4ad7ce0d0fb8823d2fbec3d.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/0f/0f72b7fa4fd45834336fc98dbef59f3ad83c3df6d4ad7ce0d0fb8823d2fbec3d.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · Kids range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · Kids range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-kids-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-201",
+      "label": "Size A",
+      "numeric_value": "87",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-201",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "87 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-201",
+      "label": "Size B",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-201",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-477",
+      "label": "Size A",
+      "numeric_value": "91",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-477",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "91 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-477",
+      "label": "Size B",
+      "numeric_value": "59",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-477",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "59 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-690",
+      "label": "Size A",
+      "numeric_value": "95",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-690",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "95 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-690",
+      "label": "Size B",
+      "numeric_value": "64",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-690",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "64 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-695K",
+      "label": "Size A",
+      "numeric_value": "91",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-695K",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "91 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-695K",
+      "label": "Size B",
+      "numeric_value": "65",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-695K",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "65 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-698K",
+      "label": "Size A",
+      "numeric_value": "99",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-698K",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "99 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-698K",
+      "label": "Size B",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-698K",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-831",
+      "label": "Size A",
+      "numeric_value": "97",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-831",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "97 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-831",
+      "label": "Size B",
+      "numeric_value": "72",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-831",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "raw_value": "72 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · Kids range",
+  "offers": [],
+  "part_numbers": [
+    "SP-201",
+    "SP-477",
+    "SP-690",
+    "SP-695K",
+    "SP-698K",
+    "SP-831"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-201",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-201.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-477",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-477.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-690",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-690.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-695K",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-695k.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-698K",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-698k.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-831",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-831.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-201",
+    "SP-477",
+    "SP-690",
+    "SP-695K",
+    "SP-698K",
+    "SP-831"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-201",
+          "Kids pedals · 87 × 70 mm"
+        ],
+        [
+          "SP-477",
+          "Kids pedals · 91 × 59 mm"
+        ],
+        [
+          "SP-690",
+          "Kids pedals · 95 × 64 mm"
+        ],
+        [
+          "SP-695K",
+          "Kids pedals · 91 × 65 mm"
+        ],
+        [
+          "SP-698K",
+          "Kids pedals · 99 × 60 mm"
+        ],
+        [
+          "SP-831",
+          "Kids pedals · 97 × 72 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-201",
+          "87",
+          "70"
+        ],
+        [
+          "SP-477",
+          "91",
+          "59"
+        ],
+        [
+          "SP-690",
+          "95",
+          "64"
+        ],
+        [
+          "SP-695K",
+          "91",
+          "65"
+        ],
+        [
+          "SP-698K",
+          "99",
+          "60"
+        ],
+        [
+          "SP-831",
+          "97",
+          "72"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Bearing",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/kids-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-201",
+          "boron steel or carbon steel",
+          "Adjustable ball",
+          "267 g"
+        ],
+        [
+          "SP-477",
+          "carbon steel",
+          "ball-less",
+          "248 g"
+        ],
+        [
+          "SP-690",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "294 g"
+        ],
+        [
+          "SP-695K",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "270 g"
+        ],
+        [
+          "SP-698K",
+          "boron steel or carbon steel",
+          "Adjustable ball (other versions listed)",
+          "269 g"
+        ],
+        [
+          "SP-831",
+          "boron steel",
+          "Adjustable ball",
+          "320 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-201, SP-477, SP-690, SP-695K, SP-698K, SP-831",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-201. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Kids range",
+    "Range": "Kids",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-201.jpg",
+      "part_number": "SP-201",
+      "region": "global",
+      "sku": "SP-201",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 87 × 70 mm · SP-201",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php",
+      "variant_id": "SP-201"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-477.jpg",
+      "part_number": "SP-477",
+      "region": "global",
+      "sku": "SP-477",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 91 × 59 mm · SP-477",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php",
+      "variant_id": "SP-477"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-690.jpg",
+      "part_number": "SP-690",
+      "region": "global",
+      "sku": "SP-690",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 95 × 64 mm · SP-690",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php",
+      "variant_id": "SP-690"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-695k.jpg",
+      "part_number": "SP-695K",
+      "region": "global",
+      "sku": "SP-695K",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 91 × 65 mm · SP-695K",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php",
+      "variant_id": "SP-695K"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-698k.jpg",
+      "part_number": "SP-698K",
+      "region": "global",
+      "sku": "SP-698K",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 99 × 60 mm · SP-698K",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php",
+      "variant_id": "SP-698K"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-831.jpg",
+      "part_number": "SP-831",
+      "region": "global",
+      "sku": "SP-831",
+      "store_id": "marwi-europe",
+      "title": "Kids pedals · 97 × 72 mm · SP-831",
+      "url": "https://www.marwi-eu.com/kids-pedals-list.php",
+      "variant_id": "SP-831"
+    }
+  ]
+}

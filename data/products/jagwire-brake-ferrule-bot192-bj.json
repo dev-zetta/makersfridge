@@ -1,0 +1,162 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65",
+      "product_id": "jagwire-brake-ferrule-bot192-bj",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake ferrule",
+      "quantity": "50",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Open brake ferrule · 5 mm housing · Ø6 mm outside. Service component for bicycle cables. Confirm original application, seating, pull and retention before use. No dual-wheel balance function established."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Open brake ferrule · 5 mm housing · Ø6 mm outside. Service component for bicycle cables. Confirm original application, seating, pull and retention before use. No dual-wheel balance function established.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-ferrule-bot192-bj",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "BOT192-BJ",
+      "label": "Housing diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BOT192-BJ",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "BOT192-BJ",
+      "label": "Outside diameter",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BOT192-BJ",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Open brake ferrule · 5 mm housing · Ø6 mm outside · BOT192-BJ",
+  "offers": [],
+  "part_numbers": [
+    "BOT192-BJ"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65"
+    },
+    {
+      "kind": "documentation",
+      "title": "Product reference",
+      "url": "https://www.jagwire.com/en/article/95/end-caps-open-5mm-brake"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "BOT192-BJ"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Housing diameter (mm)",
+        "Outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65"
+      },
+      "rows": [
+        [
+          "BOT192-BJ",
+          "5",
+          "6"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Housing diameter": "5 mm",
+    "Interface": "Brake housing",
+    "Material": "Alloy",
+    "Order codes": "BOT192-BJ",
+    "Outside diameter": "6 mm",
+    "Pack": "50 pieces",
+    "Price": "Unverified",
+    "Product series": "BOT192-BJ",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-ferrule",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "BOT192-BJ",
+      "region": "global",
+      "sku": "BOT192-BJ",
+      "store_id": "jagwire",
+      "title": "Open brake ferrule · 5 mm housing · Ø6 mm outside · BOT192-BJ",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=65",
+      "variant_id": "BOT192-BJ"
+    }
+  ]
+}

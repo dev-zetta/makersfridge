@@ -1,0 +1,261 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.blickle.com/product/p-180-20-48r-sg-40006",
+      "product_id": "blickle-pneumatic-wheel-p-180",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "P 180/20-48R-SG"
+      ],
+      "blob_path": "data/blobs/sha256/8f/8f0ede76bacc7d7a33ffc3a97956e3f8eaff03c6d13e78744d9c46b7a193712e.png",
+      "id": "image-e051d053e8bcc4774f32",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-pneumatic-wheel-p-180-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "8f0ede76bacc7d7a33ffc3a97956e3f8eaff03c6d13e78744d9c46b7a193712e",
+      "size": 34744,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/8f/8f0ede76bacc7d7a33ffc3a97956e3f8eaff03c6d13e78744d9c46b7a193712e.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/8f/8f0ede76bacc7d7a33ffc3a97956e3f8eaff03c6d13e78744d9c46b7a193712e.png"
+    },
+    {
+      "applies_to_skus": [
+        "P 180/20-48R-SG"
+      ],
+      "blob_path": "data/blobs/sha256/c0/c07820924bf9c913c224058b8b97987ae7cdfa5a7740b1348c54b9245993eb4c.step",
+      "id": "model-1ea1fcf826c673ae9f59",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-p-180-20-48r-sg-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c07820924bf9c913c224058b8b97987ae7cdfa5a7740b1348c54b9245993eb4c",
+      "size": 17145,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/c0/c07820924bf9c913c224058b8b97987ae7cdfa5a7740b1348c54b9245993eb4c.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/c0/c07820924bf9c913c224058b8b97987ae7cdfa5a7740b1348c54b9245993eb4c.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-180-20-48r-sg-40006"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/p-180-20-48r-sg-40006"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pneumatic wheel · 180x50 mm · Ø20 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nPneumatic wheel · 180x50 mm · Ø20 mm bore. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-pneumatic-wheel-p-180",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "P 180/20-48R-SG",
+      "label": "Wheel diameter",
+      "numeric_value": "180",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 180/20-48R-SG",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "180 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 180/20-48R-SG",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 180/20-48R-SG",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 180/20-48R-SG",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 180/20-48R-SG",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "P 180/20-48R-SG",
+      "label": "Hub length",
+      "numeric_value": "48",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for P 180/20-48R-SG",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "raw_value": "48 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle · Pneumatic wheel · 180x50 mm · Ø20 mm bore · P 180/20-48R-SG",
+  "offers": [],
+  "part_numbers": [
+    "P 180/20-48R-SG"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.blickle.com/product/p-180-20-48r-sg-40006"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · P 180/20-48R-SG · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "P 180/20-48R-SG"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-p-series"
+      },
+      "rows": [
+        [
+          "P 180/20-48R-SG",
+          "180",
+          "50",
+          "20",
+          "48"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Article number": "40006",
+    "Bearing type": "roller bearing",
+    "Bore": "20 mm",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "48 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "75 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "P 180/20-48R-SG",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Ply rating": "4",
+    "Pressure (bar / psi)": "3.5 / 50",
+    "Preview": "Original layout reference for P 180/20-48R-SG. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "P",
+    "Profile": "ribbed profile",
+    "Size search": "180x50",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Pneumatic rubber, 60 Shore A",
+    "Tread width": "50 mm",
+    "Tyre code": "7 x 1¾",
+    "Wheel centre": "Pressed steel",
+    "Wheel diameter": "180 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/p/p-raeder.jpg?h=224&iar=0&w=360&fh=f06c0c5d36455cbda604f547f6ad27ce&hash=7B49C4628D238130891741646646AA05",
+      "part_number": "P 180/20-48R-SG",
+      "region": "global",
+      "sku": "P 180/20-48R-SG",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 180x50 mm · Ø20 mm bore · P 180/20-48R-SG",
+      "url": "https://www.blickle.com/product/p-180-20-48r-sg-40006",
+      "variant_id": "P 180/20-48R-SG"
+    }
+  ]
+}

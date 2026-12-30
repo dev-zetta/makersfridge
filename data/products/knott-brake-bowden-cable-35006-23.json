@@ -1,0 +1,257 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html",
+      "product_id": "knott-brake-bowden-cable-35006-23",
+      "region": "eu",
+      "store_id": "knott",
+      "supplier_id": "knott"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "35006.23"
+      ],
+      "blob_path": "data/blobs/sha256/5c/5c4be6ab38cd3e540dc7aa025353ee07e14d56ec3d05356ced883a7b5676159a.png",
+      "id": "image-06b55d08beaf379954d2",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "knott-brake-bowden-cable-35006-23-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "5c4be6ab38cd3e540dc7aa025353ee07e14d56ec3d05356ced883a7b5676159a",
+      "size": 31283,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/5c/5c4be6ab38cd3e540dc7aa025353ee07e14d56ec3d05356ced883a7b5676159a.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/5c/5c4be6ab38cd3e540dc7aa025353ee07e14d56ec3d05356ced883a7b5676159a.png"
+    },
+    {
+      "applies_to_skus": [
+        "35006.23"
+      ],
+      "blob_path": "data/blobs/sha256/2d/2da4d4322d591d533243253975676ebceeb8240486806645dc592de466d82a99.step",
+      "id": "model-412fc4a20d1a646728ba",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "knott-35006-23-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "2da4d4322d591d533243253975676ebceeb8240486806645dc592de466d82a99",
+      "size": 13500,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/2d/2da4d4322d591d533243253975676ebceeb8240486806645dc592de466d82a99.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/2d/2da4d4322d591d533243253975676ebceeb8240486806645dc592de466d82a99.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake bowden cable",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Wheel brake Bowden cable · 1175/1450 mm · steel. Finished trailer cable. Sizes are housing and rope lengths. Their difference does not establish available travel. Check end stops, bend radius, actuator and route."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Straight wire and case only, centred illustratively. Excludes housing stops, end fittings, threads, adjusters and bends. Exposed length split is assumed. Does not indicate usable travel."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Wheel brake Bowden cable · 1175/1450 mm · steel. Finished trailer cable. Sizes are housing and rope lengths. Their difference does not establish available travel. Check end stops, bend radius, actuator and route.\n\nOriginal STEP reference in millimetres. Straight wire and case only, centred illustratively. Excludes housing stops, end fittings, threads, adjusters and bends. Exposed length split is assumed. Does not indicate usable travel.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "knott-brake-bowden-cable-35006-23",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "KNOTT",
+  "measurements": [
+    {
+      "applies_to": "35006.23",
+      "label": "Housing length",
+      "numeric_value": "1175",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 35006.23",
+        "source_url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+      },
+      "raw_value": "1175 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "35006.23",
+      "label": "Cable length",
+      "numeric_value": "1450",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 35006.23",
+        "source_url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+      },
+      "raw_value": "1450 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "35006.23",
+      "label": "Cable diameter",
+      "numeric_value": "3.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 35006.23",
+        "source_url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+      },
+      "raw_value": "3.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "35006.23",
+      "label": "Housing outside diameter",
+      "numeric_value": "10",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 35006.23",
+        "source_url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+      },
+      "raw_value": "10 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "KNOTT · Wheel brake Bowden cable · 1175/1450 mm · steel · 35006.23",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "31.16",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "knott",
+      "url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+    }
+  ],
+  "part_numbers": [
+    "35006.23"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 35006.23",
+      "url": "https://www.knott-trailer-shop.com/img/mr/xl/35006-23-pull-cable-1175-1450-for-knott-brake-standard.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "35006.23"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Housing length (mm)",
+        "Cable length (mm)",
+        "Cable diameter (mm)",
+        "Housing outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html"
+      },
+      "rows": [
+        [
+          "35006.23",
+          "1175",
+          "1450",
+          "3.5",
+          "10"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Straight wire and case only, centred illustratively. Excludes housing stops, end fittings, threads, adjusters and bends. Exposed length split is assumed. Does not indicate usable travel.",
+    "Cable diameter": "3.5 mm",
+    "Cable ends": "M8 to eyelet",
+    "Cable length": "1450 mm",
+    "Casing ends": "M12 to plug-in connection",
+    "EAN": "4250269209690",
+    "Housing length": "1175 mm",
+    "Housing outside diameter": "10 mm",
+    "Listed mass": "0.49 kg",
+    "Order codes": "35006.23",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 35006.23. Confirm actual product appearance with the seller.",
+    "Price basis": "Online single unit incl. VAT, shipping extra",
+    "Supplier": "KNOTT",
+    "Wire": "Steel"
+  },
+  "supplier_id": "knott",
+  "tags": [
+    "brake-bowden-cable",
+    "brake",
+    "braking",
+    "trailer",
+    "linkage",
+    "bowden",
+    "cable"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://www.knott-trailer-shop.com/img/mr/xl/35006-23-pull-cable-1175-1450-for-knott-brake-standard.jpg",
+      "part_number": "35006.23",
+      "price": "31.16",
+      "region": "eu",
+      "sku": "35006.23",
+      "store_id": "knott",
+      "title": "Wheel brake Bowden cable · 1175/1450 mm · steel · 35006.23",
+      "url": "https://www.knott-trailer-shop.com/bowden_cable_1175_1450.html",
+      "variant_id": "35006.23"
+    }
+  ]
+}

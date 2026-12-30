@@ -1,0 +1,930 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "jagwire-brake-cable-kit-mountain-pro",
+      "product_id": "jagwire-brake-cable-kit-mountain-pro",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "PCK400"
+      ],
+      "blob_path": "data/blobs/sha256/9d/9da02cfa636156d1279edbdc127450d066b651531a5b9224162e4817d48efdc4.png",
+      "id": "image-9d002b29949a770c574d",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-cable-kit-mountain-pro-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "9da02cfa636156d1279edbdc127450d066b651531a5b9224162e4817d48efdc4",
+      "size": 35102,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/9d/9da02cfa636156d1279edbdc127450d066b651531a5b9224162e4817d48efdc4.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/9d/9da02cfa636156d1279edbdc127450d066b651531a5b9224162e4817d48efdc4.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake cable kit",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Jagwire · Mountain Pro · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Jagwire · Mountain Pro · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-cable-kit-mountain-pro",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "PCK400",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK400",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK400",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK400",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK400",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK400",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK400",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK400",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK401",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK401",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK401",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK401",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK401",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK401",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK401",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK401",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK402",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK402",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK402",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK402",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK402",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK402",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK402",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK402",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK403",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK403",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK403",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK403",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK403",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK403",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK403",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK403",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK404",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK404",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK404",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK404",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK404",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK404",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK404",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK404",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK405",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK405",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK405",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK405",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK405",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK405",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK405",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK405",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK406",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK406",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK406",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK406",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK406",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK406",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK406",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK406",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK407",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK407",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK407",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK407",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK407",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK407",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK407",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK407",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK408",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK408",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK408",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK408",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK408",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK408",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK408",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK408",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK409",
+      "label": "Front cable length",
+      "numeric_value": "1500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK409",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "1500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK409",
+      "label": "Rear cable length",
+      "numeric_value": "2800",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK409",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "2800 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK409",
+      "label": "Housing length",
+      "numeric_value": "3000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK409",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "3000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PCK409",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PCK409",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Mountain Pro · brake cable kit",
+  "offers": [],
+  "part_numbers": [
+    "PCK400",
+    "PCK401",
+    "PCK402",
+    "PCK403",
+    "PCK404",
+    "PCK405",
+    "PCK406",
+    "PCK407",
+    "PCK408",
+    "PCK409"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · PCK400 · representative",
+      "url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Length source (2022)",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=17"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "PCK400",
+    "PCK401",
+    "PCK402",
+    "PCK403",
+    "PCK404",
+    "PCK405",
+    "PCK406",
+    "PCK407",
+    "PCK408",
+    "PCK409"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "rows": [
+        [
+          "PCK400",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Black"
+        ],
+        [
+          "PCK401",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Ice Gray"
+        ],
+        [
+          "PCK402",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Organic Green"
+        ],
+        [
+          "PCK403",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · White"
+        ],
+        [
+          "PCK404",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Red"
+        ],
+        [
+          "PCK405",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · SID Blue"
+        ],
+        [
+          "PCK406",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Orange"
+        ],
+        [
+          "PCK407",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Yellow"
+        ],
+        [
+          "PCK408",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Bianchi Celeste"
+        ],
+        [
+          "PCK409",
+          "Mountain Pro brake cable kit · 1500 / 2800 mm · Stealth Black"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Front cable length (mm)",
+        "Rear cable length (mm)",
+        "Housing length (mm)",
+        "Housing outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "rows": [
+        [
+          "PCK400",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK401",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK402",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK403",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK404",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK405",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK406",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK407",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK408",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ],
+        [
+          "PCK409",
+          "1500",
+          "2800",
+          "3000",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Color"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit"
+      },
+      "rows": [
+        [
+          "PCK400",
+          "Black"
+        ],
+        [
+          "PCK401",
+          "Ice Gray"
+        ],
+        [
+          "PCK402",
+          "Organic Green"
+        ],
+        [
+          "PCK403",
+          "White"
+        ],
+        [
+          "PCK404",
+          "Red"
+        ],
+        [
+          "PCK405",
+          "SID Blue"
+        ],
+        [
+          "PCK406",
+          "Orange"
+        ],
+        [
+          "PCK407",
+          "Yellow"
+        ],
+        [
+          "PCK408",
+          "Bianchi Celeste"
+        ],
+        [
+          "PCK409",
+          "Stealth Black"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Cable family": "SRAM / Shimano MTB",
+    "Front cable length": "1500 mm",
+    "Housing": "KEB-SL",
+    "Housing length": "3000 mm",
+    "Housing outside diameter": "5 mm",
+    "Order codes": "PCK400, PCK401, PCK402, PCK403, PCK404, PCK405, PCK406, PCK407, PCK408, PCK409",
+    "Pack contents": "One front and rear kit with two inners, housing, caps and tips",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External series illustration. Size, finish and package may differ.",
+    "Preview": "Original layout reference for PCK400. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Mountain Pro",
+    "Rear cable length": "2800 mm",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-cable-kit",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK400",
+      "region": "global",
+      "sku": "PCK400",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Black · PCK400",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK400"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK401",
+      "region": "global",
+      "sku": "PCK401",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Ice Gray · PCK401",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK401"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK402",
+      "region": "global",
+      "sku": "PCK402",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Organic Green · PCK402",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK402"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK403",
+      "region": "global",
+      "sku": "PCK403",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · White · PCK403",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK403"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK404",
+      "region": "global",
+      "sku": "PCK404",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Red · PCK404",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK404"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK405",
+      "region": "global",
+      "sku": "PCK405",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · SID Blue · PCK405",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK405"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK406",
+      "region": "global",
+      "sku": "PCK406",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Orange · PCK406",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK406"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK407",
+      "region": "global",
+      "sku": "PCK407",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Yellow · PCK407",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK407"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK408",
+      "region": "global",
+      "sku": "PCK408",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Bianchi Celeste · PCK408",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK408"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000283.jpg",
+      "part_number": "PCK409",
+      "region": "global",
+      "sku": "PCK409",
+      "store_id": "jagwire",
+      "title": "Mountain Pro brake cable kit · 1500 / 2800 mm · Stealth Black · PCK409",
+      "url": "https://www.jagwire.com/en/article/41/mountain-pro-brake-kit",
+      "variant_id": "PCK409"
+    }
+  ]
+}

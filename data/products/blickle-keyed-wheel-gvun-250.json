@@ -1,0 +1,311 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.blickle.com/product/gvun-252-40h7-937392",
+      "product_id": "blickle-keyed-wheel-gvun-250",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GVUN 252/40H7"
+      ],
+      "blob_path": "data/blobs/sha256/48/481059440db7064e11cf5e198300cba7731709f74d2f7c25578ad79ea003b0a4.png",
+      "id": "image-0beac25ceb981cbeec6b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-keyed-wheel-gvun-250-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "481059440db7064e11cf5e198300cba7731709f74d2f7c25578ad79ea003b0a4",
+      "size": 34431,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/48/481059440db7064e11cf5e198300cba7731709f74d2f7c25578ad79ea003b0a4.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/48/481059440db7064e11cf5e198300cba7731709f74d2f7c25578ad79ea003b0a4.png"
+    },
+    {
+      "applies_to_skus": [
+        "GVUN 252/40H7"
+      ],
+      "blob_path": "data/blobs/sha256/c0/c015f47782bc28cd84edf4b135b7f01562606701389c7093e349b3fffea0f63e.step",
+      "id": "model-67e9077edd8e788b8b97",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gvun-252-40h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "c015f47782bc28cd84edf4b135b7f01562606701389c7093e349b3fffea0f63e",
+      "size": 26715,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/c0/c015f47782bc28cd84edf4b135b7f01562606701389c7093e349b3fffea0f63e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/c0/c015f47782bc28cd84edf4b135b7f01562606701389c7093e349b3fffea0f63e.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "keyed wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gvun-252-40h7-937392"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gvun-252-40h7-937392"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Keyed PU drive wheel · 250x80 mm · Ø40 mm bore. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nKeyed PU drive wheel · 250x80 mm · Ø40 mm bore. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-keyed-wheel-gvun-250",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "GVUN 252/40H7",
+      "label": "Wheel diameter",
+      "numeric_value": "250",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "250 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 252/40H7",
+      "label": "Tread width",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 252/40H7",
+      "label": "Bore",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 252/40H7",
+      "label": "Hub length",
+      "numeric_value": "80",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "80 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 252/40H7",
+      "label": "Keyway width",
+      "numeric_value": "12",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "12 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GVUN 252/40H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "43.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GVUN 252/40H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "43.3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle · Keyed PU drive wheel · 250x80 mm · Ø40 mm bore · GVUN 252/40H7",
+  "offers": [],
+  "part_numbers": [
+    "GVUN 252/40H7"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+    },
+    {
+      "kind": "documentation",
+      "title": "Supplier listing",
+      "url": "https://www.blickle.com/product/gvun-252-40h7-937392"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GVUN 252/40H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE"
+    },
+    {
+      "kind": "documentation",
+      "title": "Dimension convention",
+      "url": "https://www.elesa-ganter.si/siteassets/technical/DIN6885_Keyways_SL.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GVUN 252/40H7"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GVUN 252/40H7",
+          "250",
+          "80",
+          "40",
+          "80"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Keyway width (mm)",
+        "Opposite bore wall to keyway roof (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GVUN 252/40H7",
+          "12",
+          "43.3"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Article number": "937392",
+    "Bore": "40 mm",
+    "Bore fit": "H7 from designation",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+    "Hub height H": "Full dimension including bore, H = d + t2. Confirm key engagement and tolerances on drawing.",
+    "Hub length": "80 mm",
+    "Image scope": "Series illustration only",
+    "Keyway": "DIN 6885, JS9 width",
+    "Keyway width": "12 mm",
+    "Load capacity at 10 km/h": "1,250 kg",
+    "Load capacity at 16 km/h": "720 kg",
+    "Load capacity at 4 km/h": "1,800 kg",
+    "Opposite bore wall to keyway roof": "43.3 mm",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "GVUN 252/40H7",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for GVUN 252/40H7. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GVUN",
+    "Size search": "250x80",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Vulkollan PU",
+    "Tread width": "80 mm",
+    "Wheel centre": "Cast iron",
+    "Wheel diameter": "250 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "keyed-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GVUN 252/40H7",
+      "region": "global",
+      "sku": "GVUN 252/40H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 250x80 mm · Ø40 mm bore · GVUN 252/40H7",
+      "url": "https://www.blickle.com/product/gvun-252-40h7-937392",
+      "variant_id": "GVUN 252/40H7"
+    }
+  ]
+}

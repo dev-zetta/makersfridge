@@ -1,0 +1,480 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "jagwire-brake-cable-kit-universal-sport-xl",
+      "product_id": "jagwire-brake-cable-kit-universal-sport-xl",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "UCK800"
+      ],
+      "blob_path": "data/blobs/sha256/f5/f5c124f9136016ae41c9d4dc09dcf77882a46e0df9f0fd25741fc8809490b538.png",
+      "id": "image-5e2e43826bc9f756795b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-cable-kit-universal-sport-xl-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "f5c124f9136016ae41c9d4dc09dcf77882a46e0df9f0fd25741fc8809490b538",
+      "size": 35515,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f5/f5c124f9136016ae41c9d4dc09dcf77882a46e0df9f0fd25741fc8809490b538.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f5/f5c124f9136016ae41c9d4dc09dcf77882a46e0df9f0fd25741fc8809490b538.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake cable kit",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Jagwire · Universal Sport XL · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Jagwire · Universal Sport XL · brake cable kit. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-cable-kit-universal-sport-xl",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "UCK800",
+      "label": "Front cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK800",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK800",
+      "label": "Rear cable length",
+      "numeric_value": "2500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK800",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK800",
+      "label": "Housing length",
+      "numeric_value": "3500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK800",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "3500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK800",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK800",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK801",
+      "label": "Front cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK801",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK801",
+      "label": "Rear cable length",
+      "numeric_value": "2500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK801",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK801",
+      "label": "Housing length",
+      "numeric_value": "3500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK801",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "3500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK801",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK801",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK802",
+      "label": "Front cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK802",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK802",
+      "label": "Rear cable length",
+      "numeric_value": "2500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK802",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK802",
+      "label": "Housing length",
+      "numeric_value": "3500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK802",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "3500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK802",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK802",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK803",
+      "label": "Front cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK803",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK803",
+      "label": "Rear cable length",
+      "numeric_value": "2500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK803",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "2500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK803",
+      "label": "Housing length",
+      "numeric_value": "3500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK803",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "3500 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "UCK803",
+      "label": "Housing outside diameter",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for UCK803",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Universal Sport XL · brake cable kit",
+  "offers": [],
+  "part_numbers": [
+    "UCK800",
+    "UCK801",
+    "UCK802",
+    "UCK803"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · UCK800 · representative",
+      "url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000136.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Length source (2022)",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=25"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "UCK800",
+    "UCK801",
+    "UCK802",
+    "UCK803"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "rows": [
+        [
+          "UCK800",
+          "Universal Sport XL brake cable kit · 2000 / 2500 mm · Black"
+        ],
+        [
+          "UCK801",
+          "Universal Sport XL brake cable kit · 2000 / 2500 mm · White"
+        ],
+        [
+          "UCK802",
+          "Universal Sport XL brake cable kit · 2000 / 2500 mm · Red"
+        ],
+        [
+          "UCK803",
+          "Universal Sport XL brake cable kit · 2000 / 2500 mm · SID Blue"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Front cable length (mm)",
+        "Rear cable length (mm)",
+        "Housing length (mm)",
+        "Housing outside diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "rows": [
+        [
+          "UCK800",
+          "2000",
+          "2500",
+          "3500",
+          "5"
+        ],
+        [
+          "UCK801",
+          "2000",
+          "2500",
+          "3500",
+          "5"
+        ],
+        [
+          "UCK802",
+          "2000",
+          "2500",
+          "3500",
+          "5"
+        ],
+        [
+          "UCK803",
+          "2000",
+          "2500",
+          "3500",
+          "5"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Color"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit"
+      },
+      "rows": [
+        [
+          "UCK800",
+          "Black"
+        ],
+        [
+          "UCK801",
+          "White"
+        ],
+        [
+          "UCK802",
+          "Red"
+        ],
+        [
+          "UCK803",
+          "SID Blue"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Cable family": "SRAM / Shimano MTB and road",
+    "Front cable length": "2000 mm",
+    "Housing": "CGX-SL",
+    "Housing length": "3500 mm",
+    "Housing outside diameter": "5 mm",
+    "Order codes": "UCK800, UCK801, UCK802, UCK803",
+    "Pack contents": "One front and rear kit with two inners, housing, caps and tips",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External series illustration. Size, finish and package may differ.",
+    "Preview": "Original layout reference for UCK800. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Universal Sport XL",
+    "Rear cable length": "2500 mm",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-cable-kit",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000136.jpg",
+      "part_number": "UCK800",
+      "region": "global",
+      "sku": "UCK800",
+      "store_id": "jagwire",
+      "title": "Universal Sport XL brake cable kit · 2000 / 2500 mm · Black · UCK800",
+      "url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit",
+      "variant_id": "UCK800"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000136.jpg",
+      "part_number": "UCK801",
+      "region": "global",
+      "sku": "UCK801",
+      "store_id": "jagwire",
+      "title": "Universal Sport XL brake cable kit · 2000 / 2500 mm · White · UCK801",
+      "url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit",
+      "variant_id": "UCK801"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000136.jpg",
+      "part_number": "UCK802",
+      "region": "global",
+      "sku": "UCK802",
+      "store_id": "jagwire",
+      "title": "Universal Sport XL brake cable kit · 2000 / 2500 mm · Red · UCK802",
+      "url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit",
+      "variant_id": "UCK802"
+    },
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000136.jpg",
+      "part_number": "UCK803",
+      "region": "global",
+      "sku": "UCK803",
+      "store_id": "jagwire",
+      "title": "Universal Sport XL brake cable kit · 2000 / 2500 mm · SID Blue · UCK803",
+      "url": "https://www.jagwire.com/en/article/50/universal-sport-brake-xl-kit",
+      "variant_id": "UCK803"
+    }
+  ]
+}

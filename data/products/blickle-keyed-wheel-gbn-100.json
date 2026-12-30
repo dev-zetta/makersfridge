@@ -1,0 +1,581 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-keyed-wheel-gbn-100",
+      "product_id": "blickle-keyed-wheel-gbn-100",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "GBN 100/20H7"
+      ],
+      "blob_path": "data/blobs/sha256/4f/4ffad32ca93376662ef33fe4f3d987011afdf4cb7af743adb66f3e1fac293933.png",
+      "id": "image-c9c53223f761cf3c1c04",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-keyed-wheel-gbn-100-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "4ffad32ca93376662ef33fe4f3d987011afdf4cb7af743adb66f3e1fac293933",
+      "size": 36190,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/4f/4ffad32ca93376662ef33fe4f3d987011afdf4cb7af743adb66f3e1fac293933.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/4f/4ffad32ca93376662ef33fe4f3d987011afdf4cb7af743adb66f3e1fac293933.png"
+    },
+    {
+      "applies_to_skus": [
+        "GBN 100/20H7"
+      ],
+      "blob_path": "data/blobs/sha256/28/28daaac369dca4f2326d0e6c9f280511ad922b9cb311b978f778916b41f944ab.step",
+      "id": "model-408f9adbf3a82856d7b4",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gbn-100-20h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "28daaac369dca4f2326d0e6c9f280511ad922b9cb311b978f778916b41f944ab",
+      "size": 26688,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/28/28daaac369dca4f2326d0e6c9f280511ad922b9cb311b978f778916b41f944ab.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/28/28daaac369dca4f2326d0e6c9f280511ad922b9cb311b978f778916b41f944ab.step"
+    },
+    {
+      "applies_to_skus": [
+        "GBN 100/25H7"
+      ],
+      "blob_path": "data/blobs/sha256/bd/bdce96b41897e0f51cbbf7c933b5a28eaac79793a35e1aa25d4c49a45136f7ef.step",
+      "id": "model-f19ade11c687170807ef",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gbn-100-25h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "bdce96b41897e0f51cbbf7c933b5a28eaac79793a35e1aa25d4c49a45136f7ef",
+      "size": 26659,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/bd/bdce96b41897e0f51cbbf7c933b5a28eaac79793a35e1aa25d4c49a45136f7ef.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/bd/bdce96b41897e0f51cbbf7c933b5a28eaac79793a35e1aa25d4c49a45136f7ef.step"
+    },
+    {
+      "applies_to_skus": [
+        "GBN 101/25H7"
+      ],
+      "blob_path": "data/blobs/sha256/e4/e428e1420ee90bddfbd4dd003ecf69758985b4d107ac031cb946f08435436986.step",
+      "id": "model-afb4ab0aed52bbac7a0a",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-gbn-101-25h7-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "e428e1420ee90bddfbd4dd003ecf69758985b4d107ac031cb946f08435436986",
+      "size": 28506,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/e4/e428e1420ee90bddfbd4dd003ecf69758985b4d107ac031cb946f08435436986.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/e4/e428e1420ee90bddfbd4dd003ecf69758985b4d107ac031cb946f08435436986.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "keyed wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gbn-100-20h7-754338"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/gbn-100-20h7-754338"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle GBN · keyed wheels · Ø100 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle GBN · keyed wheels · Ø100 mm. Check key and shaft fit, mass, axial restraint and drive torque separately. Industrial wheel capacities exclude qualification of the complete vehicle and its brakes.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-keyed-wheel-gbn-100",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "GBN 100/20H7",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/20H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/20H7",
+      "label": "Tread width",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/20H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/20H7",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/20H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/20H7",
+      "label": "Hub length",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/20H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/20H7",
+      "label": "Keyway width",
+      "numeric_value": "6",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/20H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "6 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/20H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "22.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/20H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "22.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/25H7",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/25H7",
+      "label": "Tread width",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/25H7",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/25H7",
+      "label": "Hub length",
+      "numeric_value": "40",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "40 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/25H7",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 100/25H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "28.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 100/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "28.3 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 101/25H7",
+      "label": "Wheel diameter",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 101/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 101/25H7",
+      "label": "Tread width",
+      "numeric_value": "50",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 101/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "50 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 101/25H7",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 101/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 101/25H7",
+      "label": "Hub length",
+      "numeric_value": "60",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 101/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "60 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 101/25H7",
+      "label": "Keyway width",
+      "numeric_value": "8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 101/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "GBN 101/25H7",
+      "label": "Opposite bore wall to keyway roof",
+      "numeric_value": "28.3",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for GBN 101/25H7",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "raw_value": "28.3 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle GBN · keyed wheels · Ø100 mm",
+  "offers": [],
+  "part_numbers": [
+    "GBN 100/20H7",
+    "GBN 100/25H7",
+    "GBN 101/25H7"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · GBN 100/20H7 · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE"
+    },
+    {
+      "kind": "documentation",
+      "title": "Dimension convention",
+      "url": "https://www.elesa-ganter.si/siteassets/technical/DIN6885_Keyways_SL.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "GBN 100/20H7",
+    "GBN 100/25H7",
+    "GBN 101/25H7"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GBN 100/20H7",
+          "Keyed PU drive wheel · 100x40 mm · Ø20 mm bore"
+        ],
+        [
+          "GBN 100/25H7",
+          "Keyed PU drive wheel · 100x40 mm · Ø25 mm bore"
+        ],
+        [
+          "GBN 101/25H7",
+          "Keyed PU drive wheel · 100x50 mm · Ø25 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GBN 100/20H7",
+          "100",
+          "40",
+          "20",
+          "40"
+        ],
+        [
+          "GBN 100/25H7",
+          "100",
+          "40",
+          "25",
+          "40"
+        ],
+        [
+          "GBN 101/25H7",
+          "100",
+          "50",
+          "25",
+          "60"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Keyway width (mm)",
+        "Opposite bore wall to keyway roof (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GBN 100/20H7",
+          "6",
+          "22.8"
+        ],
+        [
+          "GBN 100/25H7",
+          "8",
+          "28.3"
+        ],
+        [
+          "GBN 101/25H7",
+          "8",
+          "28.3"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Load capacity at 4 km/h"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/drive-wheels/drive-wheels"
+      },
+      "rows": [
+        [
+          "GBN 100/20H7",
+          "754338",
+          "400 kg"
+        ],
+        [
+          "GBN 100/25H7",
+          "754339",
+          "400 kg"
+        ],
+        [
+          "GBN 101/25H7",
+          "754340",
+          "500 kg"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Bore fit": "H7 from designation",
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted. Nominal keyway opens on +X and is shown through. Verify key fit and actual runout.",
+    "Hub height H": "Full dimension including bore, H = d + t2. Confirm key engagement and tolerances on drawing.",
+    "Image scope": "Series illustration only",
+    "Keyway": "DIN 6885, JS9 width",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "GBN 100/20H7, GBN 100/25H7, GBN 101/25H7",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for GBN 100/20H7. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "GBN",
+    "Size search": "100x40, 100x50",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Besthane PU",
+    "Wheel centre": "Cast iron",
+    "Wheel diameter": "100 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "keyed-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GBN 100/20H7",
+      "region": "global",
+      "sku": "GBN 100/20H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 100x40 mm · Ø20 mm bore · GBN 100/20H7",
+      "url": "https://www.blickle.com/product/gbn-100-20h7-754338",
+      "variant_id": "GBN 100/20H7"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GBN 100/25H7",
+      "region": "global",
+      "sku": "GBN 100/25H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 100x40 mm · Ø25 mm bore · GBN 100/25H7",
+      "url": "https://www.blickle.com/product/gbn-100-25h7-754339",
+      "variant_id": "GBN 100/25H7"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/antriebsraeder_anflanschraeder/antriebsraeder/gevn-gthn-gstn-gbn-gvun-spkvsn-antriebsraeder-serien.jpg?h=194&iar=0&w=360&fh=b5db7f0e0a9c99a5bdd1c88c7bd6db40&hash=AA903C443ED6AF0B81DB399D3C127ABE",
+      "part_number": "GBN 101/25H7",
+      "region": "global",
+      "sku": "GBN 101/25H7",
+      "store_id": "blickle",
+      "title": "Keyed PU drive wheel · 100x50 mm · Ø25 mm bore · GBN 101/25H7",
+      "url": "https://www.blickle.com/product/gbn-101-25h7-754340",
+      "variant_id": "GBN 101/25H7"
+    }
+  ]
+}

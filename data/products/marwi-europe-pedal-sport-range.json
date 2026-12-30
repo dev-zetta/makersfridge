@@ -1,0 +1,1619 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "marwi-europe-pedal-sport-range",
+      "product_id": "marwi-europe-pedal-sport-range",
+      "region": "global",
+      "store_id": "marwi-europe",
+      "supplier_id": "marwi-europe"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "SP-1020"
+      ],
+      "blob_path": "data/blobs/sha256/4c/4cebd58fedee58ef2adcab68b7ceebc3f6e8867af620fd41c09622a5d311fa4c.png",
+      "id": "image-a4bdca2578d211ae5e9e",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "marwi-europe-pedal-sport-range-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "4cebd58fedee58ef2adcab68b7ceebc3f6e8867af620fd41c09622a5d311fa4c",
+      "size": 26110,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/4c/4cebd58fedee58ef2adcab68b7ceebc3f6e8867af620fd41c09622a5d311fa4c.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/4c/4cebd58fedee58ef2adcab68b7ceebc3f6e8867af620fd41c09622a5d311fa4c.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pedal",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "UNION pedals · Sport range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal."
+    }
+  ],
+  "description_html": "",
+  "description_text": "UNION pedals · Sport range. Family reference. Confirm thread, hand, variant and full envelope with supplier. Verify retention through reversal.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "marwi-europe-pedal-sport-range",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "UNION",
+  "measurements": [
+    {
+      "applies_to": "SP-1020",
+      "label": "Size A",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1020",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1020",
+      "label": "Size B",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1020",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1040PRO",
+      "label": "Size A",
+      "numeric_value": "108",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1040PRO",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "108 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1040PRO",
+      "label": "Size B",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1040PRO",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1055",
+      "label": "Size A",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1055",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1055",
+      "label": "Size B",
+      "numeric_value": "73",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1055",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "73 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1080",
+      "label": "Size A",
+      "numeric_value": "101",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1080",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "101 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1080",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1080",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1082",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1082",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1082",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1082",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1091",
+      "label": "Size A",
+      "numeric_value": "97",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1091",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "97 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1091",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1091",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1092",
+      "label": "Size A",
+      "numeric_value": "97",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1092",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "97 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1092",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1092",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1210",
+      "label": "Size A",
+      "numeric_value": "104",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1210",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "104 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1210",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1210",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1300",
+      "label": "Size A",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1300",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1300",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1300",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1400",
+      "label": "Size A",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1400",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1400",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1400",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1410",
+      "label": "Size A",
+      "numeric_value": "110",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1410",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "110 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-1410",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-1410",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2150",
+      "label": "Size A",
+      "numeric_value": "99",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2150",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "99 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2150",
+      "label": "Size B",
+      "numeric_value": "72",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2150",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "72 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2151",
+      "label": "Size A",
+      "numeric_value": "105",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2151",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "105 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2151",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2151",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2160",
+      "label": "Size A",
+      "numeric_value": "101",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2160",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "101 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2160",
+      "label": "Size B",
+      "numeric_value": "87",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2160",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "87 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2309",
+      "label": "Size A",
+      "numeric_value": "111",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2309",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "111 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2309",
+      "label": "Size B",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2309",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2363",
+      "label": "Size A",
+      "numeric_value": "105",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2363",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "105 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2363",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2363",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2511",
+      "label": "Size A",
+      "numeric_value": "105",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2511",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "105 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2511",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2511",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2551",
+      "label": "Size A",
+      "numeric_value": "105",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2551",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "105 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2551",
+      "label": "Size B",
+      "numeric_value": "63",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2551",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "63 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2611",
+      "label": "Size A",
+      "numeric_value": "105",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2611",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "105 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2611",
+      "label": "Size B",
+      "numeric_value": "76",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2611",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "76 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2661",
+      "label": "Size A",
+      "numeric_value": "102",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2661",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "102 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2661",
+      "label": "Size B",
+      "numeric_value": "76",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2661",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "76 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2671",
+      "label": "Size A",
+      "numeric_value": "88",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2671",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "88 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2671",
+      "label": "Size B",
+      "numeric_value": "76",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2671",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "76 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2712",
+      "label": "Size A",
+      "numeric_value": "90",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2712",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "90 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2712",
+      "label": "Size B",
+      "numeric_value": "59",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2712",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "59 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2714",
+      "label": "Size A",
+      "numeric_value": "95",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2714",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "95 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-2714",
+      "label": "Size B",
+      "numeric_value": "73",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-2714",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "73 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-308",
+      "label": "Size A",
+      "numeric_value": "114",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-308",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "114 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "SP-308",
+      "label": "Size B",
+      "numeric_value": "109",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for SP-308",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "raw_value": "109 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "UNION pedals · Sport range",
+  "offers": [],
+  "part_numbers": [
+    "SP-1020",
+    "SP-1040PRO",
+    "SP-1055",
+    "SP-1080",
+    "SP-1082",
+    "SP-1091",
+    "SP-1092",
+    "SP-1210",
+    "SP-1300",
+    "SP-1400",
+    "SP-1410",
+    "SP-2150",
+    "SP-2151",
+    "SP-2160",
+    "SP-2309",
+    "SP-2363",
+    "SP-2511",
+    "SP-2551",
+    "SP-2611",
+    "SP-2661",
+    "SP-2671",
+    "SP-2712",
+    "SP-2714",
+    "SP-308"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1020",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1020.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1040PRO",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1040pro.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1055",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1055.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1080",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1080.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1082",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1082.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1091",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1091.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1092",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1092.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1210",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1210-black.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1300",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1300-silver.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1400",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1400.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-1410",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-1410.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2150",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2150-silver.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2151",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2151.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2160",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2160-silver.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2309",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2309.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2363",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2363.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2511",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2511.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2551",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2551.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2611",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2611.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2661",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2661.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2671",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2671.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2712",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2712.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-2714",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-2714.jpg"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · SP-308",
+      "url": "https://www.marwi-eu.com/pictures/pedals/sp-308.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "SP-1020",
+    "SP-1040PRO",
+    "SP-1055",
+    "SP-1080",
+    "SP-1082",
+    "SP-1091",
+    "SP-1092",
+    "SP-1210",
+    "SP-1300",
+    "SP-1400",
+    "SP-1410",
+    "SP-2150",
+    "SP-2151",
+    "SP-2160",
+    "SP-2309",
+    "SP-2363",
+    "SP-2511",
+    "SP-2551",
+    "SP-2611",
+    "SP-2661",
+    "SP-2671",
+    "SP-2712",
+    "SP-2714",
+    "SP-308"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-1020",
+          "Sport pedals · 108 × 110 mm"
+        ],
+        [
+          "SP-1040PRO",
+          "Sport pedals · 108 × 110 mm"
+        ],
+        [
+          "SP-1055",
+          "Sport pedals · 100 × 73 mm"
+        ],
+        [
+          "SP-1080",
+          "Sport pedals · 101 × 100 mm"
+        ],
+        [
+          "SP-1082",
+          "Sport pedals · 111 × 100 mm"
+        ],
+        [
+          "SP-1091",
+          "Sport pedals · 97 × 100 mm"
+        ],
+        [
+          "SP-1092",
+          "Sport pedals · 97 × 100 mm"
+        ],
+        [
+          "SP-1210",
+          "Sport pedals · 104 × 100 mm"
+        ],
+        [
+          "SP-1300",
+          "Sport pedals · 110 × 100 mm"
+        ],
+        [
+          "SP-1400",
+          "Sport pedals · 110 × 100 mm"
+        ],
+        [
+          "SP-1410",
+          "Sport pedals · 110 × 100 mm"
+        ],
+        [
+          "SP-2150",
+          "Sport pedals · 99 × 72 mm"
+        ],
+        [
+          "SP-2151",
+          "Sport pedals · 105 × 63 mm"
+        ],
+        [
+          "SP-2160",
+          "Sport pedals · 101 × 87 mm"
+        ],
+        [
+          "SP-2309",
+          "Sport pedals · 111 × 100 mm"
+        ],
+        [
+          "SP-2363",
+          "Sport pedals · 105 × 63 mm"
+        ],
+        [
+          "SP-2511",
+          "Sport pedals · 105 × 63 mm"
+        ],
+        [
+          "SP-2551",
+          "Sport pedals · 105 × 63 mm"
+        ],
+        [
+          "SP-2611",
+          "Sport pedals · 105 × 76 mm"
+        ],
+        [
+          "SP-2661",
+          "Sport pedals · 102 × 76 mm"
+        ],
+        [
+          "SP-2671",
+          "Sport pedals · 88 × 76 mm"
+        ],
+        [
+          "SP-2712",
+          "Sport pedals · 90 × 59 mm"
+        ],
+        [
+          "SP-2714",
+          "Sport pedals · 95 × 73 mm"
+        ],
+        [
+          "SP-308",
+          "Sport pedals · 114 × 109 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Size A (mm)",
+        "Size B (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-1020",
+          "108",
+          "110"
+        ],
+        [
+          "SP-1040PRO",
+          "108",
+          "110"
+        ],
+        [
+          "SP-1055",
+          "100",
+          "73"
+        ],
+        [
+          "SP-1080",
+          "101",
+          "100"
+        ],
+        [
+          "SP-1082",
+          "111",
+          "100"
+        ],
+        [
+          "SP-1091",
+          "97",
+          "100"
+        ],
+        [
+          "SP-1092",
+          "97",
+          "100"
+        ],
+        [
+          "SP-1210",
+          "104",
+          "100"
+        ],
+        [
+          "SP-1300",
+          "110",
+          "100"
+        ],
+        [
+          "SP-1400",
+          "110",
+          "100"
+        ],
+        [
+          "SP-1410",
+          "110",
+          "100"
+        ],
+        [
+          "SP-2150",
+          "99",
+          "72"
+        ],
+        [
+          "SP-2151",
+          "105",
+          "63"
+        ],
+        [
+          "SP-2160",
+          "101",
+          "87"
+        ],
+        [
+          "SP-2309",
+          "111",
+          "100"
+        ],
+        [
+          "SP-2363",
+          "105",
+          "63"
+        ],
+        [
+          "SP-2511",
+          "105",
+          "63"
+        ],
+        [
+          "SP-2551",
+          "105",
+          "63"
+        ],
+        [
+          "SP-2611",
+          "105",
+          "76"
+        ],
+        [
+          "SP-2661",
+          "102",
+          "76"
+        ],
+        [
+          "SP-2671",
+          "88",
+          "76"
+        ],
+        [
+          "SP-2712",
+          "90",
+          "59"
+        ],
+        [
+          "SP-2714",
+          "95",
+          "73"
+        ],
+        [
+          "SP-308",
+          "114",
+          "109"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Axle",
+        "Bearing",
+        "Pair mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-1020",
+          "Cr-Mo steel",
+          "sealed cartridge",
+          "636 g"
+        ],
+        [
+          "SP-1040PRO",
+          "Cr-Mo steel",
+          "sealed cartridge",
+          "675 g"
+        ],
+        [
+          "SP-1055",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "250 g"
+        ],
+        [
+          "SP-1080",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "336 g"
+        ],
+        [
+          "SP-1082",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "334 g"
+        ],
+        [
+          "SP-1091",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "347 g"
+        ],
+        [
+          "SP-1092",
+          "boron steel",
+          "Adjustable ball",
+          "350 g"
+        ],
+        [
+          "SP-1210",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "304 g"
+        ],
+        [
+          "SP-1300",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "416 g"
+        ],
+        [
+          "SP-1400",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "414 g"
+        ],
+        [
+          "SP-1410",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "412 g"
+        ],
+        [
+          "SP-2150",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "314 g"
+        ],
+        [
+          "SP-2151",
+          "Cr-Mo steel",
+          "sealed cartridge (with grease fitting)",
+          "296 g"
+        ],
+        [
+          "SP-2160",
+          "Cr-Mo steel",
+          "cartridge + bushing",
+          "339 g"
+        ],
+        [
+          "SP-2309",
+          "Cr-Mo steel",
+          "needle + cartridge",
+          "592 g"
+        ],
+        [
+          "SP-2363",
+          "Cr-Mo steel",
+          "sealed cartridge",
+          "312 g"
+        ],
+        [
+          "SP-2511",
+          "Cr-Mo steel",
+          "sealed cartridge",
+          "280 g"
+        ],
+        [
+          "SP-2551",
+          "Cr-Mo steel",
+          "sealed cartridge",
+          "280 g"
+        ],
+        [
+          "SP-2611",
+          "Cr-Mo steel",
+          "Cartridge-Bushing",
+          "287 g"
+        ],
+        [
+          "SP-2661",
+          "Cr-Mo steel",
+          "Cartridge-Bushing",
+          "250 g"
+        ],
+        [
+          "SP-2671",
+          "Cr-Mo steel",
+          "Cartridge-Bushing",
+          "240 g"
+        ],
+        [
+          "SP-2712",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "204 g"
+        ],
+        [
+          "SP-2714",
+          "Cr-Mo steel",
+          "Cartridge + Bushing",
+          "234 g"
+        ],
+        [
+          "SP-308",
+          "boron steel",
+          "cartridge + cartridge",
+          "635 g"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Finish"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.marwi-eu.com/high-end-pedals-list.php"
+      },
+      "rows": [
+        [
+          "SP-1020",
+          "—"
+        ],
+        [
+          "SP-1040PRO",
+          "—"
+        ],
+        [
+          "SP-1055",
+          "—"
+        ],
+        [
+          "SP-1080",
+          "—"
+        ],
+        [
+          "SP-1082",
+          "—"
+        ],
+        [
+          "SP-1091",
+          "—"
+        ],
+        [
+          "SP-1092",
+          "—"
+        ],
+        [
+          "SP-1210",
+          "—"
+        ],
+        [
+          "SP-1300",
+          "—"
+        ],
+        [
+          "SP-1400",
+          "—"
+        ],
+        [
+          "SP-1410",
+          "—"
+        ],
+        [
+          "SP-2150",
+          "Silver"
+        ],
+        [
+          "SP-2151",
+          "—"
+        ],
+        [
+          "SP-2160",
+          "Silver"
+        ],
+        [
+          "SP-2309",
+          "—"
+        ],
+        [
+          "SP-2363",
+          "—"
+        ],
+        [
+          "SP-2511",
+          "—"
+        ],
+        [
+          "SP-2551",
+          "—"
+        ],
+        [
+          "SP-2611",
+          "—"
+        ],
+        [
+          "SP-2661",
+          "—"
+        ],
+        [
+          "SP-2671",
+          "—"
+        ],
+        [
+          "SP-2712",
+          "—"
+        ],
+        [
+          "SP-2714",
+          "—"
+        ],
+        [
+          "SP-308",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Order codes": "SP-1020, SP-1040PRO, SP-1055, SP-1080, SP-1082, SP-1091, SP-1092, SP-1210, SP-1300, SP-1400, SP-1410, SP-2150, SP-2151, SP-2160, SP-2309, SP-2363, SP-2511, SP-2551, SP-2611, SP-2661, SP-2671, SP-2712, SP-2714, SP-308",
+    "Pack basis": "Two pedals per published pair mass. Confirm left and right supply and dealer pack.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for SP-1020. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Sport range",
+    "Range": "Sport",
+    "Size basis": "First and second values in the manufacturer size column. Confirm mounting datum, orientation and thickness.",
+    "Supplier": "Marwi Europe",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Thread": "Verify on selected version"
+  },
+  "supplier_id": "marwi-europe",
+  "tags": [
+    "pedal",
+    "pedals",
+    "platform"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1020.jpg",
+      "part_number": "SP-1020",
+      "region": "global",
+      "sku": "SP-1020",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 108 × 110 mm · SP-1020",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1020"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1040pro.jpg",
+      "part_number": "SP-1040PRO",
+      "region": "global",
+      "sku": "SP-1040PRO",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 108 × 110 mm · SP-1040PRO",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1040PRO"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1055.jpg",
+      "part_number": "SP-1055",
+      "region": "global",
+      "sku": "SP-1055",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 100 × 73 mm · SP-1055",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1055"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1080.jpg",
+      "part_number": "SP-1080",
+      "region": "global",
+      "sku": "SP-1080",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 101 × 100 mm · SP-1080",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1080"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1082.jpg",
+      "part_number": "SP-1082",
+      "region": "global",
+      "sku": "SP-1082",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 111 × 100 mm · SP-1082",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1082"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1091.jpg",
+      "part_number": "SP-1091",
+      "region": "global",
+      "sku": "SP-1091",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 97 × 100 mm · SP-1091",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1091"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1092.jpg",
+      "part_number": "SP-1092",
+      "region": "global",
+      "sku": "SP-1092",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 97 × 100 mm · SP-1092",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1092"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1210-black.jpg",
+      "part_number": "SP-1210",
+      "region": "global",
+      "sku": "SP-1210",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 104 × 100 mm · SP-1210",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1210"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1300-silver.jpg",
+      "part_number": "SP-1300",
+      "region": "global",
+      "sku": "SP-1300",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 110 × 100 mm · SP-1300",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1300"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1400.jpg",
+      "part_number": "SP-1400",
+      "region": "global",
+      "sku": "SP-1400",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 110 × 100 mm · SP-1400",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1400"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-1410.jpg",
+      "part_number": "SP-1410",
+      "region": "global",
+      "sku": "SP-1410",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 110 × 100 mm · SP-1410",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-1410"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2150-silver.jpg",
+      "part_number": "SP-2150",
+      "region": "global",
+      "sku": "SP-2150",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 99 × 72 mm · SP-2150",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2150"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2151.jpg",
+      "part_number": "SP-2151",
+      "region": "global",
+      "sku": "SP-2151",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 105 × 63 mm · SP-2151",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2151"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2160-silver.jpg",
+      "part_number": "SP-2160",
+      "region": "global",
+      "sku": "SP-2160",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 101 × 87 mm · SP-2160",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2160"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2309.jpg",
+      "part_number": "SP-2309",
+      "region": "global",
+      "sku": "SP-2309",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 111 × 100 mm · SP-2309",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2309"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2363.jpg",
+      "part_number": "SP-2363",
+      "region": "global",
+      "sku": "SP-2363",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 105 × 63 mm · SP-2363",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2363"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2511.jpg",
+      "part_number": "SP-2511",
+      "region": "global",
+      "sku": "SP-2511",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 105 × 63 mm · SP-2511",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2511"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2551.jpg",
+      "part_number": "SP-2551",
+      "region": "global",
+      "sku": "SP-2551",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 105 × 63 mm · SP-2551",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2551"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2611.jpg",
+      "part_number": "SP-2611",
+      "region": "global",
+      "sku": "SP-2611",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 105 × 76 mm · SP-2611",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2611"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2661.jpg",
+      "part_number": "SP-2661",
+      "region": "global",
+      "sku": "SP-2661",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 102 × 76 mm · SP-2661",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2661"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2671.jpg",
+      "part_number": "SP-2671",
+      "region": "global",
+      "sku": "SP-2671",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 88 × 76 mm · SP-2671",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2671"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2712.jpg",
+      "part_number": "SP-2712",
+      "region": "global",
+      "sku": "SP-2712",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 90 × 59 mm · SP-2712",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2712"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-2714.jpg",
+      "part_number": "SP-2714",
+      "region": "global",
+      "sku": "SP-2714",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 95 × 73 mm · SP-2714",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-2714"
+    },
+    {
+      "image_url": "https://www.marwi-eu.com/pictures/pedals/sp-308.jpg",
+      "part_number": "SP-308",
+      "region": "global",
+      "sku": "SP-308",
+      "store_id": "marwi-europe",
+      "title": "Sport pedals · 114 × 109 mm · SP-308",
+      "url": "https://www.marwi-eu.com/high-end-pedals-list.php",
+      "variant_id": "SP-308"
+    }
+  ]
+}

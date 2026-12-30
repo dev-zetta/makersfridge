@@ -1,0 +1,397 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "sturmey-archer-drum-brake-hub-x-fd",
+      "product_id": "sturmey-archer-drum-brake-hub-x-fd",
+      "region": "global",
+      "store_id": "sturmey-archer",
+      "supplier_id": "sturmey-archer"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "THSXD.FBLS.AA1"
+      ],
+      "blob_path": "data/blobs/sha256/14/142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063.png",
+      "id": "image-d43a37ac1dc33defc386",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "sturmey-archer-drum-brake-hub-x-fd-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063",
+      "size": 47246,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/14/142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/14/142c8f8e0c91341b1cfe807d10ff01618b22155c779e3bb0a5e63e62866f0063.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "drum brake hub",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sturmey-Archer · X-FD · drum brake hub. Bicycle hub for opposed supports. Confirm anchor, spokes, wheel build, brake direction and current designation. No driven through-shaft interface established."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sturmey-Archer · X-FD · drum brake hub. Bicycle hub for opposed supports. Confirm anchor, spokes, wheel build, brake direction and current designation. No driven through-shaft interface established.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "sturmey-archer-drum-brake-hub-x-fd",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Sturmey-Archer",
+  "measurements": [
+    {
+      "applies_to": "THSXD.FBLS.AA1",
+      "label": "Drum diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBLS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBLS.AA1",
+      "label": "Axle diameter",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBLS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBLS.AA1",
+      "label": "Axle length",
+      "numeric_value": "152",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBLS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "152 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBLS.AA1",
+      "label": "Over locknut width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBLS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBLS.AA1",
+      "label": "Spoke pitch circle",
+      "numeric_value": "89.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBLS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "89.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBLS.AA1",
+      "label": "Flange spacing",
+      "numeric_value": "58",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBLS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "58 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBSS.AA1",
+      "label": "Drum diameter",
+      "numeric_value": "70",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBSS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "70 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBSS.AA1",
+      "label": "Axle diameter",
+      "numeric_value": "9",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBSS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "9 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBSS.AA1",
+      "label": "Axle length",
+      "numeric_value": "136",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBSS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "136 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBSS.AA1",
+      "label": "Over locknut width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBSS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBSS.AA1",
+      "label": "Spoke pitch circle",
+      "numeric_value": "89.8",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBSS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "89.8 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "THSXD.FBSS.AA1",
+      "label": "Flange spacing",
+      "numeric_value": "58",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for THSXD.FBSS.AA1",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "raw_value": "58 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Sturmey-Archer · X-FD · drum brake hub",
+  "offers": [],
+  "part_numbers": [
+    "THSXD.FBLS.AA1",
+    "THSXD.FBSS.AA1"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+    },
+    {
+      "kind": "documentation",
+      "title": "Family illustrations",
+      "url": "https://www.sturmey-archer.com/pdf/Sturmey-Archer-Catalogue-2016-2017.pdf#page=38"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "THSXD.FBLS.AA1",
+    "THSXD.FBSS.AA1"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THSXD.FBLS.AA1",
+          "X-FD front drum hub · 70 mm · 9 × 152 mm"
+        ],
+        [
+          "THSXD.FBSS.AA1",
+          "X-FD front drum hub · 70 mm · 9 × 136 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Drum diameter (mm)",
+        "Axle diameter (mm)",
+        "Axle length (mm)",
+        "Over locknut width (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THSXD.FBLS.AA1",
+          "70",
+          "9",
+          "152",
+          "100"
+        ],
+        [
+          "THSXD.FBSS.AA1",
+          "70",
+          "9",
+          "136",
+          "100"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Spoke pitch circle (mm)",
+        "Flange spacing (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THSXD.FBLS.AA1",
+          "89.8",
+          "58"
+        ],
+        [
+          "THSXD.FBSS.AA1",
+          "89.8",
+          "58"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Mass"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1"
+      },
+      "rows": [
+        [
+          "THSXD.FBLS.AA1",
+          "780 g"
+        ],
+        [
+          "THSXD.FBSS.AA1",
+          "770 g"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle": "Solid, nutted",
+    "Axle diameter": "9 mm",
+    "Bearings": "Sealed cartridge",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Drum diameter": "70 mm",
+    "Flange spacing": "58 mm",
+    "Model": "X-FD",
+    "Order codes": "THSXD.FBLS.AA1, THSXD.FBSS.AA1",
+    "Over locknut width": "100 mm",
+    "Position": "Front",
+    "Preview": "Original layout reference for THSXD.FBLS.AA1. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "X-FD",
+    "Shell": "A356 aluminium, natural finish, 36H for 13G or 14G spokes",
+    "Spoke pitch circle": "89.8 mm",
+    "Supplier": "Sturmey-Archer",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "sturmey-archer",
+  "tags": [
+    "drum-brake-hub",
+    "brake",
+    "braking",
+    "drum-brake"
+  ],
+  "variants": [
+    {
+      "part_number": "THSXD.FBLS.AA1",
+      "region": "global",
+      "sku": "THSXD.FBLS.AA1",
+      "store_id": "sturmey-archer",
+      "title": "X-FD front drum hub · 70 mm · 9 × 152 mm · THSXD.FBLS.AA1",
+      "url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1",
+      "variant_id": "THSXD.FBLS.AA1"
+    },
+    {
+      "part_number": "THSXD.FBSS.AA1",
+      "region": "global",
+      "sku": "THSXD.FBSS.AA1",
+      "store_id": "sturmey-archer",
+      "title": "X-FD front drum hub · 70 mm · 9 × 136 mm · THSXD.FBSS.AA1",
+      "url": "https://www.sturmey-archer.com/files/catalog/files/171/SPECIFICATIONS%20-%20FRONT%20DRUM%20BRAKE%20HUBS.pdf#page=1",
+      "variant_id": "THSXD.FBSS.AA1"
+    }
+  ]
+}

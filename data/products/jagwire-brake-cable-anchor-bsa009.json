@@ -1,0 +1,147 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74",
+      "product_id": "jagwire-brake-cable-anchor-bsa009",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake cable anchor",
+      "quantity": "25",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Cable anchor bolt · 5 mm. Service component for bicycle cables. Confirm original application, seating, pull and retention before use. No dual-wheel balance function established."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Cable anchor bolt · 5 mm. Service component for bicycle cables. Confirm original application, seating, pull and retention before use. No dual-wheel balance function established.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-cable-anchor-bsa009",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "BSA009",
+      "label": "Nominal size",
+      "numeric_value": "5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BSA009",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      },
+      "raw_value": "5 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Cable anchor bolt · 5 mm · BSA009",
+  "offers": [],
+  "part_numbers": [
+    "BSA009"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+    },
+    {
+      "kind": "documentation",
+      "title": "Product reference",
+      "url": "https://www.jagwire.com/en/article/132/5mm-anchor-bolt-steel"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "BSA009"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Nominal size (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74"
+      },
+      "rows": [
+        [
+          "BSA009",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Interface": "Cable clamp, verify thread, head and wire limits",
+    "Material": "Galvanized steel",
+    "Nominal size": "5 mm",
+    "Order codes": "BSA009",
+    "Pack": "25 pieces",
+    "Price": "Unverified",
+    "Product series": "BSA009",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-cable-anchor",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "BSA009",
+      "region": "global",
+      "sku": "BSA009",
+      "store_id": "jagwire",
+      "title": "Cable anchor bolt · 5 mm · BSA009",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=74",
+      "variant_id": "BSA009"
+    }
+  ]
+}

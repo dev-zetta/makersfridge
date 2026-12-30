@@ -1,0 +1,962 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "blickle-pneumatic-wheel-pk-400",
+      "product_id": "blickle-pneumatic-wheel-pk-400",
+      "region": "global",
+      "store_id": "blickle",
+      "supplier_id": "blickle"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "PK 400/20-75G"
+      ],
+      "blob_path": "data/blobs/sha256/ff/ffcd3b8971485ae2a3cfb8d00dad02f426154692308d1d93767a5c9e231132fa.png",
+      "id": "image-1798de6f224b3da6d24a",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "blickle-pneumatic-wheel-pk-400-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "ffcd3b8971485ae2a3cfb8d00dad02f426154692308d1d93767a5c9e231132fa",
+      "size": 34293,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/ff/ffcd3b8971485ae2a3cfb8d00dad02f426154692308d1d93767a5c9e231132fa.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/ff/ffcd3b8971485ae2a3cfb8d00dad02f426154692308d1d93767a5c9e231132fa.png"
+    },
+    {
+      "applies_to_skus": [
+        "PK 400/20-75G"
+      ],
+      "blob_path": "data/blobs/sha256/57/571d7a5614570b1a68eb3d7c25c0cc0678e4b2a981e34166a0164ebca65f4a28.step",
+      "id": "model-964f93a2f442fb991e6b",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-400-20-75g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "571d7a5614570b1a68eb3d7c25c0cc0678e4b2a981e34166a0164ebca65f4a28",
+      "size": 17141,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/57/571d7a5614570b1a68eb3d7c25c0cc0678e4b2a981e34166a0164ebca65f4a28.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/57/571d7a5614570b1a68eb3d7c25c0cc0678e4b2a981e34166a0164ebca65f4a28.step"
+    },
+    {
+      "applies_to_skus": [
+        "PK 400/20-75R"
+      ],
+      "blob_path": "data/blobs/sha256/fd/fd91feb84f8234afe61a197cde3887a4c53e593169de0c10ee177d92088f8f9f.step",
+      "id": "model-dfbb86a7a4e8f4ae31a8",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-400-20-75r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "fd91feb84f8234afe61a197cde3887a4c53e593169de0c10ee177d92088f8f9f",
+      "size": 17141,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/fd/fd91feb84f8234afe61a197cde3887a4c53e593169de0c10ee177d92088f8f9f.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/fd/fd91feb84f8234afe61a197cde3887a4c53e593169de0c10ee177d92088f8f9f.step"
+    },
+    {
+      "applies_to_skus": [
+        "PK 402/20-75G"
+      ],
+      "blob_path": "data/blobs/sha256/dc/dcc47ccda19cecb6ee5f7eba93be5e73be4decc8c8d549eaa0411d3d9eb7f3d8.step",
+      "id": "model-66167f4a95e77ee1f541",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-402-20-75g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "dcc47ccda19cecb6ee5f7eba93be5e73be4decc8c8d549eaa0411d3d9eb7f3d8",
+      "size": 17141,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/dc/dcc47ccda19cecb6ee5f7eba93be5e73be4decc8c8d549eaa0411d3d9eb7f3d8.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/dc/dcc47ccda19cecb6ee5f7eba93be5e73be4decc8c8d549eaa0411d3d9eb7f3d8.step"
+    },
+    {
+      "applies_to_skus": [
+        "PK 402/20-75R"
+      ],
+      "blob_path": "data/blobs/sha256/36/361397c33ff85615d67371aa5d24c6a555d59d7b6a924b230e0d9f316ad6e99e.step",
+      "id": "model-737cfc4d4b2a15dd72fd",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-402-20-75r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "361397c33ff85615d67371aa5d24c6a555d59d7b6a924b230e0d9f316ad6e99e",
+      "size": 17141,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/36/361397c33ff85615d67371aa5d24c6a555d59d7b6a924b230e0d9f316ad6e99e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/36/361397c33ff85615d67371aa5d24c6a555d59d7b6a924b230e0d9f316ad6e99e.step"
+    },
+    {
+      "applies_to_skus": [
+        "PK 400/25-75G"
+      ],
+      "blob_path": "data/blobs/sha256/8d/8d9c36842a53c6d855038e8c3bca5caab46074f0e36fdf97bfdc8cb1970c77ef.step",
+      "id": "model-6258edf02935f3fb5a75",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-400-25-75g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "8d9c36842a53c6d855038e8c3bca5caab46074f0e36fdf97bfdc8cb1970c77ef",
+      "size": 17149,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/8d/8d9c36842a53c6d855038e8c3bca5caab46074f0e36fdf97bfdc8cb1970c77ef.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/8d/8d9c36842a53c6d855038e8c3bca5caab46074f0e36fdf97bfdc8cb1970c77ef.step"
+    },
+    {
+      "applies_to_skus": [
+        "PK 400/25-75R"
+      ],
+      "blob_path": "data/blobs/sha256/6b/6b2bf42de177e702055dc593171144a44e2b2b6122bb15a1585d31349aab4bdc.step",
+      "id": "model-e56c8bc97e851f701ac2",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-400-25-75r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "6b2bf42de177e702055dc593171144a44e2b2b6122bb15a1585d31349aab4bdc",
+      "size": 17149,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/6b/6b2bf42de177e702055dc593171144a44e2b2b6122bb15a1585d31349aab4bdc.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/6b/6b2bf42de177e702055dc593171144a44e2b2b6122bb15a1585d31349aab4bdc.step"
+    },
+    {
+      "applies_to_skus": [
+        "PK 402/25-75G"
+      ],
+      "blob_path": "data/blobs/sha256/26/26f8f8d0be3f76ea8b339805d58c951f7e12d274452c27fc3a7f9e2e8841e632.step",
+      "id": "model-d8b1d7ae3b7af4c0d1bd",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-402-25-75g-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "26f8f8d0be3f76ea8b339805d58c951f7e12d274452c27fc3a7f9e2e8841e632",
+      "size": 17149,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/26/26f8f8d0be3f76ea8b339805d58c951f7e12d274452c27fc3a7f9e2e8841e632.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/26/26f8f8d0be3f76ea8b339805d58c951f7e12d274452c27fc3a7f9e2e8841e632.step"
+    },
+    {
+      "applies_to_skus": [
+        "PK 402/25-75R"
+      ],
+      "blob_path": "data/blobs/sha256/1a/1ab85e2c5f60e25ea951e0a4e96bdcb34a5c405002fb2ef14d0434db7a397501.step",
+      "id": "model-7ed1973790589b35a214",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "blickle-pk-402-25-75r-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "1ab85e2c5f60e25ea951e0a4e96bdcb34a5c405002fb2ef14d0434db7a397501",
+      "size": 17149,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/1a/1ab85e2c5f60e25ea951e0a4e96bdcb34a5c405002fb2ef14d0434db7a397501.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/1a/1ab85e2c5f60e25ea951e0a4e96bdcb34a5c405002fb2ef14d0434db7a397501.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "pneumatic wheel",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/pk-400-20-75g-40691"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.blickle.com/product/pk-400-20-75g-40691"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Blickle PK · pneumatic wheels · Ø400 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Select wheel diameter and tread width separately from the hub and axle interface. Check axial capture, offset, service conditions and brake or drive mounting for the specific assembly.\n\nWheel load data apply only at the stated speed and supplier conditions. Check the individual order code before selection.\n\nBlickle PK · pneumatic wheels · Ø400 mm. Wheel only. Verify axial capture, spacers, offset and bearing support. Industrial wheel ratings do not qualify a ride-on vehicle or establish drive and brake interfaces.\n\nOriginal STEP reference in millimetres. Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "blickle-pneumatic-wheel-pk-400",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Blickle",
+  "measurements": [
+    {
+      "applies_to": "PK 400/20-75G",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/20-75G",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/20-75G",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/20-75G",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/20-75R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/20-75R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/20-75R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/20-75R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75G",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75G",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75G",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75G",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75R",
+      "label": "Bore",
+      "numeric_value": "20",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "20 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/20-75R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/20-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75G",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75G",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75G",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75G",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75R",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 400/25-75R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 400/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75G",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75G",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75G",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75G",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75G",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75R",
+      "label": "Wheel diameter",
+      "numeric_value": "400",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "400 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75R",
+      "label": "Tread width",
+      "numeric_value": "100",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "100 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75R",
+      "label": "Bore",
+      "numeric_value": "25",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "25 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "PK 402/25-75R",
+      "label": "Hub length",
+      "numeric_value": "75",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for PK 402/25-75R",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "raw_value": "75 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Blickle PK · pneumatic wheels · Ø400 mm",
+  "offers": [],
+  "part_numbers": [
+    "PK 400/20-75G",
+    "PK 400/20-75R",
+    "PK 402/20-75G",
+    "PK 402/20-75R",
+    "PK 400/25-75G",
+    "PK 400/25-75R",
+    "PK 402/25-75G",
+    "PK 402/25-75R"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · PK 400/20-75G · representative",
+      "url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "PK 400/20-75G",
+    "PK 400/20-75R",
+    "PK 402/20-75G",
+    "PK 402/20-75R",
+    "PK 400/25-75G",
+    "PK 400/25-75R",
+    "PK 402/25-75G",
+    "PK 402/25-75R"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "rows": [
+        [
+          "PK 400/20-75G",
+          "Pneumatic wheel · 400x100 mm · Ø20 mm bore"
+        ],
+        [
+          "PK 400/20-75R",
+          "Pneumatic wheel · 400x100 mm · Ø20 mm bore"
+        ],
+        [
+          "PK 402/20-75G",
+          "Pneumatic wheel · 400x100 mm · Ø20 mm bore"
+        ],
+        [
+          "PK 402/20-75R",
+          "Pneumatic wheel · 400x100 mm · Ø20 mm bore"
+        ],
+        [
+          "PK 400/25-75G",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "PK 400/25-75R",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "PK 402/25-75G",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ],
+        [
+          "PK 402/25-75R",
+          "Pneumatic wheel · 400x100 mm · Ø25 mm bore"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Wheel diameter (mm)",
+        "Tread width (mm)",
+        "Bore (mm)",
+        "Hub length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "rows": [
+        [
+          "PK 400/20-75G",
+          "400",
+          "100",
+          "20",
+          "75"
+        ],
+        [
+          "PK 400/20-75R",
+          "400",
+          "100",
+          "20",
+          "75"
+        ],
+        [
+          "PK 402/20-75G",
+          "400",
+          "100",
+          "20",
+          "75"
+        ],
+        [
+          "PK 402/20-75R",
+          "400",
+          "100",
+          "20",
+          "75"
+        ],
+        [
+          "PK 400/25-75G",
+          "400",
+          "100",
+          "25",
+          "75"
+        ],
+        [
+          "PK 400/25-75R",
+          "400",
+          "100",
+          "25",
+          "75"
+        ],
+        [
+          "PK 402/25-75G",
+          "400",
+          "100",
+          "25",
+          "75"
+        ],
+        [
+          "PK 402/25-75R",
+          "400",
+          "100",
+          "25",
+          "75"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Article number",
+        "Profile",
+        "Bearing type"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.blickle.com/wheels-castors/standard-range/pneumatic-tyres/pneumatic-tyres-pk-series"
+      },
+      "rows": [
+        [
+          "PK 400/20-75G",
+          "40691",
+          "ribbed profile",
+          "plain bore"
+        ],
+        [
+          "PK 400/20-75R",
+          "40717",
+          "ribbed profile",
+          "roller bearing"
+        ],
+        [
+          "PK 402/20-75G",
+          "264176",
+          "zig-zag profile",
+          "plain bore"
+        ],
+        [
+          "PK 402/20-75R",
+          "82917",
+          "zig-zag profile",
+          "roller bearing"
+        ],
+        [
+          "PK 400/25-75G",
+          "40709",
+          "ribbed profile",
+          "plain bore"
+        ],
+        [
+          "PK 400/25-75R",
+          "40725",
+          "ribbed profile",
+          "roller bearing"
+        ],
+        [
+          "PK 402/25-75G",
+          "17558",
+          "zig-zag profile",
+          "plain bore"
+        ],
+        [
+          "PK 402/25-75R",
+          "22673",
+          "zig-zag profile",
+          "roller bearing"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Wheel OD, tread width, bore and hub length. Centred hub and illustrative boss diameter. Offset, profile, bearings, end fittings and retention details omitted.",
+    "Hub length": "75 mm",
+    "Image scope": "Series illustration only",
+    "Load capacity at 4 km/h": "250 kg",
+    "Order basis": "Single wheel reference, confirm order multiple",
+    "Order codes": "PK 400/20-75G, PK 400/20-75R, PK 402/20-75G, PK 402/20-75R, PK 400/25-75G, PK 400/25-75R, PK 402/25-75G, PK 402/25-75R",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Ply rating": "2",
+    "Pressure (bar / psi)": "2.0 / 30",
+    "Preview": "Original layout reference for PK 400/20-75G. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "PK",
+    "Size search": "400x100",
+    "Supplier": "Blickle",
+    "Supply": "Confirm price, revision and availability with supplier.",
+    "Tread": "Pneumatic rubber, 60 Shore A",
+    "Tread width": "100 mm",
+    "Tyre code": "4.00-8",
+    "Wheel centre": "Polypropylene",
+    "Wheel diameter": "400 mm"
+  },
+  "supplier_id": "blickle",
+  "tags": [
+    "pneumatic-wheel",
+    "wheel",
+    "tyre",
+    "tire"
+  ],
+  "variants": [
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 400/20-75G",
+      "region": "global",
+      "sku": "PK 400/20-75G",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø20 mm bore · PK 400/20-75G",
+      "url": "https://www.blickle.com/product/pk-400-20-75g-40691",
+      "variant_id": "PK 400/20-75G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 400/20-75R",
+      "region": "global",
+      "sku": "PK 400/20-75R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø20 mm bore · PK 400/20-75R",
+      "url": "https://www.blickle.com/product/pk-400-20-75r-40717",
+      "variant_id": "PK 400/20-75R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 402/20-75G",
+      "region": "global",
+      "sku": "PK 402/20-75G",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø20 mm bore · PK 402/20-75G",
+      "url": "https://www.blickle.com/product/pk-402-20-75g-264176",
+      "variant_id": "PK 402/20-75G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 402/20-75R",
+      "region": "global",
+      "sku": "PK 402/20-75R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø20 mm bore · PK 402/20-75R",
+      "url": "https://www.blickle.com/product/pk-402-20-75r-82917",
+      "variant_id": "PK 402/20-75R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 400/25-75G",
+      "region": "global",
+      "sku": "PK 400/25-75G",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · PK 400/25-75G",
+      "url": "https://www.blickle.com/product/pk-400-25-75g-40709",
+      "variant_id": "PK 400/25-75G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 400/25-75R",
+      "region": "global",
+      "sku": "PK 400/25-75R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · PK 400/25-75R",
+      "url": "https://www.blickle.com/product/pk-400-25-75r-40725",
+      "variant_id": "PK 400/25-75R"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 402/25-75G",
+      "region": "global",
+      "sku": "PK 402/25-75G",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · PK 402/25-75G",
+      "url": "https://www.blickle.com/product/pk-402-25-75g-17558",
+      "variant_id": "PK 402/25-75G"
+    },
+    {
+      "image_url": "https://www.blickle.com/-/media/project/blickle/global-web/raeder-rollen/standardprogramm/ebene-2/luftreifen/pk/pk-raeder.jpg?h=224&iar=0&w=360&fh=f5332cbf15c8bb729a761be8894c6ac8&hash=98E4EBC64833711B6F78EA9CCF2971E4",
+      "part_number": "PK 402/25-75R",
+      "region": "global",
+      "sku": "PK 402/25-75R",
+      "store_id": "blickle",
+      "title": "Pneumatic wheel · 400x100 mm · Ø25 mm bore · PK 402/25-75R",
+      "url": "https://www.blickle.com/product/pk-402-25-75r-22673",
+      "variant_id": "PK 402/25-75R"
+    }
+  ]
+}

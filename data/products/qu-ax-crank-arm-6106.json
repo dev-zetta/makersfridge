@@ -1,0 +1,191 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm",
+      "product_id": "qu-ax-crank-arm-6106",
+      "region": "eu",
+      "store_id": "qu-ax",
+      "supplier_id": "qu-ax"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "6106"
+      ],
+      "blob_path": "data/blobs/sha256/46/464fb2c826e8db6eff7128065d0c2d9f42947af679757152bc4a25316fa854ac.png",
+      "id": "image-2be4b663f05f9fe197d9",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "qu-ax-crank-arm-6106-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "464fb2c826e8db6eff7128065d0c2d9f42947af679757152bc4a25316fa854ac",
+      "size": 30148,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/46/464fb2c826e8db6eff7128065d0c2d9f42947af679757152bc4a25316fa854ac.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/46/464fb2c826e8db6eff7128065d0c2d9f42947af679757152bc4a25316fa854ac.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "crank arm",
+      "quantity": "2",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Q-Axle cranks · 145 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Q-Axle cranks · 145 mm. Verify axle type, spacers, locking hardware, pedal thread size, handedness and sweep. Does not fit a plain keyed shaft.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "qu-ax-crank-arm-6106",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "QU-AX",
+  "measurements": [
+    {
+      "applies_to": "6106",
+      "label": "Crank length",
+      "numeric_value": "145",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 6106",
+        "source_url": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm"
+      },
+      "raw_value": "145 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "QU-AX · Q-Axle cranks · 145 mm · 6106",
+  "offers": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "66.90",
+      "region": "eu",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "qu-ax",
+      "url": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm"
+    }
+  ],
+  "part_numbers": [
+    "6106"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 6106",
+      "url": "https://qu-ax.de/catalog/media/image/product/126/lg/q-axle-kurbeln-145-mm.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Reference for interfaces",
+      "url": "https://qu-ax.de/wp-content/uploads/instructions/cranks-kurbeln-assembly-bedienungsanleitung.pdf#page=1"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "6106"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Crank length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm"
+      },
+      "rows": [
+        [
+          "6106",
+          "145"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "Axle interface": "Q-Axle · Ø24 mm fine spline with clamps",
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Crank length": "145 mm",
+    "GTIN": "4255798300849",
+    "Order codes": "6106",
+    "Pack basis": "One pair of unicycle cranks. Match left and right pedal threads.",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Preview": "Original layout reference for 6106. Confirm actual product appearance with the seller.",
+    "Product series": "Q-Axle",
+    "Quote basis": "Pair, VAT included, shipping extra. Confirm destination and despatch.",
+    "Spacer": "Black Q-Axle",
+    "Supplier": "QU-AX"
+  },
+  "supplier_id": "qu-ax",
+  "tags": [
+    "crank-arm",
+    "crank",
+    "unicycle",
+    "pedal-crank"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "EUR",
+      "image_url": "https://qu-ax.de/catalog/media/image/product/126/lg/q-axle-kurbeln-145-mm.jpg",
+      "part_number": "6106",
+      "price": "66.90",
+      "region": "eu",
+      "sku": "6106",
+      "store_id": "qu-ax",
+      "title": "Q-Axle cranks · 145 mm · 6106",
+      "url": "https://qu-ax.de/catalog/Q-Axle-Cranks-145-mm",
+      "variant_id": "6106"
+    }
+  ]
+}

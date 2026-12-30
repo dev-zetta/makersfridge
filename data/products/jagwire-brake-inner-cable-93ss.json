@@ -1,0 +1,279 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "jagwire-brake-inner-cable-93ss",
+      "product_id": "jagwire-brake-inner-cable-93ss",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "93SS2000"
+      ],
+      "blob_path": "data/blobs/sha256/b8/b80aa80588e9511c5916d801aac5cd1826aec9e67d1e7b42b8bafded390f159f.png",
+      "id": "image-61d8f0379f5b5afdab23",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-inner-cable-93ss-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "b80aa80588e9511c5916d801aac5cd1826aec9e67d1e7b42b8bafded390f159f",
+      "size": 25686,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/b8/b80aa80588e9511c5916d801aac5cd1826aec9e67d1e7b42b8bafded390f159f.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/b8/b80aa80588e9511c5916d801aac5cd1826aec9e67d1e7b42b8bafded390f159f.png"
+    },
+    {
+      "applies_to_skus": [
+        "93SS2000"
+      ],
+      "blob_path": "data/blobs/sha256/23/23119cede28110c520f77850db6949080144d3895a866cd26716f1e122c8d3be.step",
+      "id": "model-cdaa3c10fb64180c49c1",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "jagwire-93ss2000-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "23119cede28110c520f77850db6949080144d3895a866cd26716f1e122c8d3be",
+      "size": 5688,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/23/23119cede28110c520f77850db6949080144d3895a866cd26716f1e122c8d3be.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/23/23119cede28110c520f77850db6949080144d3895a866cd26716f1e122c8d3be.step"
+    },
+    {
+      "applies_to_skus": [
+        "93SS2750"
+      ],
+      "blob_path": "data/blobs/sha256/a3/a3d622025b3ef6a02e4da148acb96a6ff07738cff2e4492c4805ce953d9b1ed7.step",
+      "id": "model-136ddd11299d9edeed82",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "jagwire-93ss2750-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "a3d622025b3ef6a02e4da148acb96a6ff07738cff2e4492c4805ce953d9b1ed7",
+      "size": 5696,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/a3/a3d622025b3ef6a02e4da148acb96a6ff07738cff2e4492c4805ce953d9b1ed7.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/a3/a3d622025b3ef6a02e4da148acb96a6ff07738cff2e4492c4805ce953d9b1ed7.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake inner cable",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Jagwire · 93SS · brake inner cable. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Jagwire · 93SS · brake inner cable. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.\n\nOriginal STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-inner-cable-93ss",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "93SS2000",
+      "label": "Cable diameter",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 93SS2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "93SS2000",
+      "label": "Cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 93SS2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "93SS2750",
+      "label": "Cable diameter",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 93SS2750",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "93SS2750",
+      "label": "Cable length",
+      "numeric_value": "2750",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 93SS2750",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "2750 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · 93SS · brake inner cable",
+  "offers": [],
+  "part_numbers": [
+    "93SS2000",
+    "93SS2750"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "93SS2000",
+    "93SS2750"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "rows": [
+        [
+          "93SS2000",
+          "Sport stainless brake inner · Campagnolo road · 1.5 × 2000 mm"
+        ],
+        [
+          "93SS2750",
+          "Sport stainless brake inner · Campagnolo road · 1.5 × 2750 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Cable diameter (mm)",
+        "Cable length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "rows": [
+        [
+          "93SS2000",
+          "1.5",
+          "2000"
+        ],
+        [
+          "93SS2750",
+          "1.5",
+          "2750"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+    "Cable diameter": "1.5 mm",
+    "Cable family": "Campagnolo road",
+    "Grade": "Sport stainless",
+    "Order codes": "93SS2000, 93SS2750",
+    "Preview": "Original layout reference for 93SS2000. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "93SS",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-inner-cable",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "93SS2000",
+      "region": "global",
+      "sku": "93SS2000",
+      "store_id": "jagwire",
+      "title": "Sport stainless brake inner · Campagnolo road · 1.5 × 2000 mm · 93SS2000",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80",
+      "variant_id": "93SS2000"
+    },
+    {
+      "part_number": "93SS2750",
+      "region": "global",
+      "sku": "93SS2750",
+      "store_id": "jagwire",
+      "title": "Sport stainless brake inner · Campagnolo road · 1.5 × 2750 mm · 93SS2750",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80",
+      "variant_id": "93SS2750"
+    }
+  ]
+}

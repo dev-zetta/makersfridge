@@ -1,0 +1,207 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit",
+      "product_id": "jagwire-brake-cable-kit-basics-diy",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "BWKB000"
+      ],
+      "blob_path": "data/blobs/sha256/6b/6b9f9b1fc3b9dd6cf45b1d18915af6cd415c118c7a1f0db3958262c6a2d6253d.png",
+      "id": "image-3082732ab7229a1a1801",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-cable-kit-basics-diy-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "6b9f9b1fc3b9dd6cf45b1d18915af6cd415c118c7a1f0db3958262c6a2d6253d",
+      "size": 37055,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/6b/6b9f9b1fc3b9dd6cf45b1d18915af6cd415c118c7a1f0db3958262c6a2d6253d.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/6b/6b9f9b1fc3b9dd6cf45b1d18915af6cd415c118c7a1f0db3958262c6a2d6253d.png"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake cable kit",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Basics DIY brake cable kit · 1350 / 2350 mm · Black. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Basics DIY brake cable kit · 1350 / 2350 mm · Black. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-cable-kit-basics-diy",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "BWKB000",
+      "label": "Front cable length",
+      "numeric_value": "1350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BWKB000",
+        "source_url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit"
+      },
+      "raw_value": "1350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "BWKB000",
+      "label": "Rear cable length",
+      "numeric_value": "2350",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BWKB000",
+        "source_url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit"
+      },
+      "raw_value": "2350 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "BWKB000",
+      "label": "Housing length",
+      "numeric_value": "2500",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for BWKB000",
+        "source_url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit"
+      },
+      "raw_value": "2500 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Basics DIY brake cable kit · 1350 / 2350 mm · Black · BWKB000",
+  "offers": [],
+  "part_numbers": [
+    "BWKB000"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · BWKB000 · representative",
+      "url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000561.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Length source (2022)",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=86"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "BWKB000"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Front cable length (mm)",
+        "Rear cable length (mm)",
+        "Housing length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit"
+      },
+      "rows": [
+        [
+          "BWKB000",
+          "1350",
+          "2350",
+          "2500"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Cable family": "SRAM / Shimano MTB and road rim brakes",
+    "Color": "Black",
+    "Front cable length": "1350 mm",
+    "Housing": "CEX",
+    "Housing length": "2500 mm",
+    "Order codes": "BWKB000",
+    "Pack contents": "One front and rear kit with two inners, housing, caps and tips",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External series illustration. Size, finish and package may differ.",
+    "Preview": "Original layout reference for BWKB000. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "Basics DIY",
+    "Rear cable length": "2350 mm",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-cable-kit",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://img.mcg-parts.de/jagwire/crud-zoom-img/master/7011000561.jpg",
+      "part_number": "BWKB000",
+      "region": "global",
+      "sku": "BWKB000",
+      "store_id": "jagwire",
+      "title": "Basics DIY brake cable kit · 1350 / 2350 mm · Black · BWKB000",
+      "url": "https://www.jagwire.com/en/article/157/basics-brake-diy-kit",
+      "variant_id": "BWKB000"
+    }
+  ]
+}

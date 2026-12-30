@@ -1,0 +1,200 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80",
+      "product_id": "jagwire-brake-inner-cable-96sg",
+      "region": "global",
+      "store_id": "jagwire",
+      "supplier_id": "jagwire"
+    }
+  ],
+  "assets": [
+    {
+      "applies_to_skus": [
+        "96SG2000"
+      ],
+      "blob_path": "data/blobs/sha256/b9/b9ba1ff3ba2725e8e9a37b8e833776cc64c06bc37ffe22aee9cc64919ee4bc76.png",
+      "id": "image-da92a74e3c2d0956cb0b",
+      "kind": "image",
+      "media_type": "image/png",
+      "original_filename": "jagwire-brake-inner-cable-96sg-reference.png",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "image",
+      "sha256": "b9ba1ff3ba2725e8e9a37b8e833776cc64c06bc37ffe22aee9cc64919ee4bc76",
+      "size": 25651,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/b9/b9ba1ff3ba2725e8e9a37b8e833776cc64c06bc37ffe22aee9cc64919ee4bc76.png",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/b9/b9ba1ff3ba2725e8e9a37b8e833776cc64c06bc37ffe22aee9cc64919ee4bc76.png"
+    },
+    {
+      "applies_to_skus": [
+        "96SG2000"
+      ],
+      "blob_path": "data/blobs/sha256/f3/f31b3fbc24de0d0e99a7bd14964e47ff2cc27c187cbf4a8c201bd9f68a90409e.step",
+      "id": "model-1c88da187fb11edd9d31",
+      "kind": "model",
+      "media_type": "application/p21",
+      "original_filename": "jagwire-96sg2000-envelope.step",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "rights_status": "unknown",
+      "role": "component",
+      "sha256": "f31b3fbc24de0d0e99a7bd14964e47ff2cc27c187cbf4a8c201bd9f68a90409e",
+      "size": 5686,
+      "source_commit": "126f21e02f646fe5e8a28c2f9bff423e99e6bebc",
+      "source_path": "data/blobs/sha256/f3/f31b3fbc24de0d0e99a7bd14964e47ff2cc27c187cbf4a8c201bd9f68a90409e.step",
+      "source_repository": "https://github.com/dev-zetta/makersfridge",
+      "source_url": "https://github.com/dev-zetta/makersfridge/blob/126f21e02f646fe5e8a28c2f9bff423e99e6bebc/data/blobs/sha256/f3/f31b3fbc24de0d0e99a7bd14964e47ff2cc27c187cbf4a8c201bd9f68a90409e.step"
+    }
+  ],
+  "box_contents": [
+    {
+      "name": "brake inner cable",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sport galvanized steel brake inner · SRAM / Shimano road · 1.5 × 2000 mm. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Sport galvanized steel brake inner · SRAM / Shimano road · 1.5 × 2000 mm. Bicycle service stock. Confirm cable head, liner, receiver, termination and routed lengths. Have the supplier cut and finish both lines for a no-cut build.\n\nOriginal STEP reference in millimetres. Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "jagwire-brake-inner-cable-96sg",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Jagwire",
+  "measurements": [
+    {
+      "applies_to": "96SG2000",
+      "label": "Cable diameter",
+      "numeric_value": "1.5",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 96SG2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "1.5 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "96SG2000",
+      "label": "Cable length",
+      "numeric_value": "2000",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 96SG2000",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "raw_value": "2000 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Jagwire · Sport galvanized steel brake inner · SRAM / Shimano road · 1.5 × 2000 mm · 96SG2000",
+  "offers": [],
+  "part_numbers": [
+    "96SG2000"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "96SG2000"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Cable diameter (mm)",
+        "Cable length (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80"
+      },
+      "rows": [
+        [
+          "96SG2000",
+          "1.5",
+          "2000"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "Straight wire cylinder. Check stated length datum, terminals, housing, bends, free travel and stretch independently.",
+    "Cable diameter": "1.5 mm",
+    "Cable family": "SRAM / Shimano road",
+    "Cable length": "2000 mm",
+    "Grade": "Sport galvanized steel",
+    "Order codes": "96SG2000",
+    "Preview": "Original layout reference for 96SG2000. Confirm actual product appearance with the seller.",
+    "Price": "Unverified",
+    "Product series": "96SG",
+    "Supplier": "Jagwire",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "jagwire",
+  "tags": [
+    "brake-inner-cable",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "part_number": "96SG2000",
+      "region": "global",
+      "sku": "96SG2000",
+      "store_id": "jagwire",
+      "title": "Sport galvanized steel brake inner · SRAM / Shimano road · 1.5 × 2000 mm · 96SG2000",
+      "url": "https://jagwire.com/files/general/Jagwire_2022_AM_Catalog_v22-02.pdf#page=80",
+      "variant_id": "96SG2000"
+    }
+  ]
+}

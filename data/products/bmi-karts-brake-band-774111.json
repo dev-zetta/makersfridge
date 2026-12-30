@@ -1,0 +1,161 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html",
+      "product_id": "bmi-karts-brake-band-774111",
+      "region": "us",
+      "store_id": "bmi-karts",
+      "supplier_id": "bmi-karts"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake band",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Brake band · 2.75 in drum. Check arc, lining, width, anchor, return, travel and differences between braking directions."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Brake band · 2.75 in drum. Check arc, lining, width, anchor, return, travel and differences between braking directions.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "bmi-karts-brake-band-774111",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Unspecified",
+  "measurements": [
+    {
+      "applies_to": "774111",
+      "label": "Nominal drum diameter",
+      "numeric_value": "69.85",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for 774111",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html"
+      },
+      "raw_value": "69.85 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "BMI Karts · Brake band · 2.75 in drum · 774111",
+  "offers": [
+    {
+      "available": true,
+      "currency": "USD",
+      "listed": true,
+      "missing_runs": 0,
+      "price": "13.95",
+      "region": "us",
+      "retrieved_at": "2026-12-30T00:08:00Z",
+      "store_id": "bmi-karts",
+      "url": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html"
+    }
+  ],
+  "part_numbers": [
+    "774111"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · 774111",
+      "url": "https://www.bmikarts.com/assets/images/774111.jpg"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "774111"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Nominal drum diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html"
+      },
+      "rows": [
+        [
+          "774111",
+          "69.85"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Conversion": "Inch dimensions use exactly 25.4 mm per inch. Check seller rounding.",
+    "Duty": "External band",
+    "Nominal drum diameter": "69.85 mm",
+    "Order codes": "774111",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Supplier": "BMI Karts"
+  },
+  "supplier_id": "bmi-karts",
+  "tags": [
+    "brake-band",
+    "brake",
+    "braking",
+    "go-kart"
+  ],
+  "variants": [
+    {
+      "available": true,
+      "currency": "USD",
+      "image_url": "https://www.bmikarts.com/assets/images/774111.jpg",
+      "part_number": "774111",
+      "price": "13.95",
+      "region": "us",
+      "sku": "774111",
+      "store_id": "bmi-karts",
+      "title": "Brake band · 2.75 in drum · 774111",
+      "url": "https://www.bmikarts.com/2-34-Brake-Band_p_10847.html",
+      "variant_id": "774111"
+    }
+  ]
+}

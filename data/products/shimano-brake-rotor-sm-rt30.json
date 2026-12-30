@@ -1,0 +1,235 @@
+{
+  "active": true,
+  "aliases": [
+    {
+      "handle": "shimano-brake-rotor-sm-rt30",
+      "product_id": "shimano-brake-rotor-sm-rt30",
+      "region": "global",
+      "store_id": "shimano",
+      "supplier_id": "shimano"
+    }
+  ],
+  "assets": [],
+  "box_contents": [
+    {
+      "name": "brake rotor",
+      "quantity": "1",
+      "variant_quantities": []
+    }
+  ],
+  "categories": [
+    "mechanical",
+    "motion"
+  ],
+  "category_assignments": [
+    {
+      "id": "mechanical",
+      "label": "Mechanical Components",
+      "path": [
+        "Hardware",
+        "Mechanical Components"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      }
+    },
+    {
+      "id": "motion",
+      "label": "Bearings & Motion",
+      "path": [
+        "Hardware",
+        "Bearings & Motion"
+      ],
+      "provenance": {
+        "kind": "manual_override",
+        "reference": "Reviewed product type",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      }
+    }
+  ],
+  "description_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Shimano · SM-RT30 · brake rotor. Verify caliper family, intended rotor size, hub interface, lock hardware and clearance. Selection by diameter alone is insufficient."
+    }
+  ],
+  "description_html": "",
+  "description_text": "Shimano · SM-RT30 · brake rotor. Verify caliper family, intended rotor size, hub interface, lock hardware and clearance. Selection by diameter alone is insufficient.",
+  "first_seen": "2026-12-30T00:08:00Z",
+  "id": "shimano-brake-rotor-sm-rt30",
+  "last_seen": "2026-12-30T00:08:00Z",
+  "manufacturer": "Shimano",
+  "measurements": [
+    {
+      "applies_to": "ESMRT30L2",
+      "label": "Rotor diameter",
+      "numeric_value": "203",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ESMRT30L2",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "raw_value": "203 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ESMRT30M2",
+      "label": "Rotor diameter",
+      "numeric_value": "180",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ESMRT30M2",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "raw_value": "180 mm",
+      "unit": "mm"
+    },
+    {
+      "applies_to": "ESMRT30S2",
+      "label": "Rotor diameter",
+      "numeric_value": "160",
+      "provenance": {
+        "kind": "description",
+        "reference": "Supplier dimensions in mm or converted to mm for ESMRT30S2",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "raw_value": "160 mm",
+      "unit": "mm"
+    }
+  ],
+  "name": "Shimano · SM-RT30 · brake rotor",
+  "offers": [],
+  "part_numbers": [
+    "ESMRT30L2",
+    "ESMRT30M2",
+    "ESMRT30S2"
+  ],
+  "related_links": [
+    {
+      "kind": "documentation",
+      "title": "Supplier product, drawing or family table",
+      "url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+    },
+    {
+      "kind": "other",
+      "title": "Supplier image · ESMRT30L2 · representative",
+      "url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICDiscBrakeRotor/cg4SHICDiscBrakeRotor/SM-RT30_S_C219_1.jpg"
+    },
+    {
+      "kind": "documentation",
+      "title": "Product reference",
+      "url": "https://bike.shimano.com/products/components/pdp.P-SM-RT30.html"
+    }
+  ],
+  "schema_version": 5,
+  "skus": [
+    "ESMRT30L2",
+    "ESMRT30M2",
+    "ESMRT30S2"
+  ],
+  "source_tables": [
+    {
+      "headers": [
+        "Order code",
+        "Selection"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "rows": [
+        [
+          "ESMRT30L2",
+          "SM-RT30 · CENTER LOCK disc rotor · 203 mm"
+        ],
+        [
+          "ESMRT30M2",
+          "SM-RT30 · CENTER LOCK disc rotor · 180 mm"
+        ],
+        [
+          "ESMRT30S2",
+          "SM-RT30 · CENTER LOCK disc rotor · 160 mm"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Order code",
+        "Rotor diameter (mm)"
+      ],
+      "provenance": {
+        "kind": "description",
+        "reference": "Order reference, listed sizes and selection notes",
+        "source_url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9"
+      },
+      "rows": [
+        [
+          "ESMRT30L2",
+          "203"
+        ],
+        [
+          "ESMRT30M2",
+          "180"
+        ],
+        [
+          "ESMRT30S2",
+          "160"
+        ]
+      ]
+    }
+  ],
+  "specifications": {
+    "CAD": "No verified solid supplied. Obtain the exact variant drawing before defining mating features.",
+    "Model": "SM-RT30",
+    "Mount": "CENTER LOCK",
+    "Order codes": "ESMRT30L2, ESMRT30M2, ESMRT30S2",
+    "Pad material": "Resin only",
+    "Photo rights": "External reference only. Confirm pictured variant. Reuse rights unverified.",
+    "Photo scope": "External series illustration. Size, finish and package may differ.",
+    "Price": "Unverified",
+    "Product series": "SM-RT30",
+    "Supplier": "Shimano",
+    "Supply": "Confirm price, revision and availability with supplier."
+  },
+  "supplier_id": "shimano",
+  "tags": [
+    "brake-rotor",
+    "brake",
+    "braking"
+  ],
+  "variants": [
+    {
+      "image_url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICDiscBrakeRotor/cg4SHICDiscBrakeRotor/SM-RT30_S_C219_1.jpg",
+      "part_number": "ESMRT30L2",
+      "region": "global",
+      "sku": "ESMRT30L2",
+      "store_id": "shimano",
+      "title": "SM-RT30 · CENTER LOCK disc rotor · 203 mm · ESMRT30L2",
+      "url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9",
+      "variant_id": "ESMRT30L2"
+    },
+    {
+      "image_url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICDiscBrakeRotor/cg4SHICDiscBrakeRotor/SM-RT30_S_C219_1.jpg",
+      "part_number": "ESMRT30M2",
+      "region": "global",
+      "sku": "ESMRT30M2",
+      "store_id": "shimano",
+      "title": "SM-RT30 · CENTER LOCK disc rotor · 180 mm · ESMRT30M2",
+      "url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9",
+      "variant_id": "ESMRT30M2"
+    },
+    {
+      "image_url": "https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICDiscBrakeRotor/cg4SHICDiscBrakeRotor/SM-RT30_S_C219_1.jpg",
+      "part_number": "ESMRT30S2",
+      "region": "global",
+      "sku": "ESMRT30S2",
+      "store_id": "shimano",
+      "title": "SM-RT30 · CENTER LOCK disc rotor · 160 mm · ESMRT30S2",
+      "url": "https://si.shimano.com/en/pdfs/sm/CY25_GENUINE_PARTS/CY25_GENUINE_PARTS_O.pdf#page=9",
+      "variant_id": "ESMRT30S2"
+    }
+  ]
+}
